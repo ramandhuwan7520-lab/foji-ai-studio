@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-      "video_file": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-      "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
-      "track_id": "fauji_safar_train",
-      "part_number": 8,
-      "dialogue": "Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!",
-      "shayari": "Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.",
-      "caption": "🎖️ Part 8: Aalas vs Asli Jazba | Fauji Safar: Train, Trunk & Posting\n\n🗣️ \"Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!\"\n\n🔥 Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.\n\n🎵 Vibe: Desh mere desh mere meri jaan hai tu...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#morningmotivation #faujisafar #indianarmy #haryanviswag #discipline #agniveer #indianrailways #desifauji",
-      "created_at": "30 Nov 2026, 09:31 PM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
@@ -2089,6 +2076,27 @@
       "scheduled_iso": "2027-01-01T12:30:00+05:30",
       "scheduled_for": "2027-01-01 12:30:00",
       "scheduled_full_badge": "01 Jan 2027 • 12:30 PM IST"
+    },
+    {
+      "id": "vid_Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
+      "video_file": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
+      "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
+      "track_id": "fauji_safar_train",
+      "part_number": 8,
+      "dialogue": "Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!",
+      "shayari": "Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.",
+      "caption": "🎖️ Part 8: Aalas vs Asli Jazba | Fauji Safar: Train, Trunk & Posting\n\n🗣️ \"Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!\"\n\n🔥 Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.\n\n🎵 Vibe: Desh mere desh mere meri jaan hai tu...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#morningmotivation #faujisafar #indianarmy #haryanviswag #discipline #agniveer #indianrailways #desifauji",
+      "created_at": "30 Nov 2026, 09:31 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-01_18:30",
+      "scheduled_epoch": 1798808400.0,
+      "scheduled_display": "01 Jan 2027 at 06:30 PM IST",
+      "date_label": "01 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-01T18:30:00+05:30",
+      "scheduled_for": "2027-01-01 18:30:00",
+      "scheduled_full_badge": "01 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3817,7 +3825,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796057740.5249012,
+  "updated_epoch": 1796057933.117462,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
