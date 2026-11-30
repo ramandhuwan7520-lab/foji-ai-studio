@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "\u23f1\ufe0f 15-Min Timeout -> Moving to Next Video",
-  "sub_detail": "6-Minute Smart Render Timeout (12.0 min) reached for Video_175_FestivalOnDuty_Part_08_1130_162329.mp4. Stopping this attempt to start the next video \u2014 Part #8 will be built next run!",
-  "status": "warning",
-  "progress": 0,
-  "updated_at": "04:36:51 PM",
-  "epoch": 1796036811.2953827
+  "step_num": 2,
+  "step_title": "Switching to Account #2",
+  "sub_detail": "Account #1 limit/error (6-Minute Smart Render Timeout (12.0 min) reached for Video_175_FestivalOnDuty_Part_08_1130_1623) \u2014 switching to Account #2!",
+  "status": "active",
+  "progress": 22,
+  "updated_at": "04:36:54 PM",
+  "epoch": 1796036814.3182797
 }
