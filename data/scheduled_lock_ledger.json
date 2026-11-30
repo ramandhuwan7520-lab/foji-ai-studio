@@ -2330,5 +2330,27 @@
     "scheduled_for": "2026-12-31 06:30:00",
     "scheduled_full_badge": "31 Dec 2026 • 06:30 AM IST",
     "locked_at": 1796018022.7310796
+  },
+  "Video_085_BorderNightReality_Part_08_1130_111957.mp4": {
+    "id": "vid_Video_085_BorderNightReality_Part_08_1130_111957.mp4",
+    "video_file": "Video_085_BorderNightReality_Part_08_1130_111957.mp4",
+    "title": "LOC Border Raat Ki Asli Pehredari — Part 8: Viral Proposal aur Garam Laddu",
+    "track_id": "border_night_reality",
+    "part_number": 8,
+    "dialogue": "Ustad ji, duniya viral proposal pe maafi mange, par mhara yo tatta laddu hi asli imtehaan se!",
+    "shayari": "Vardi ki shaan aur ghar ki yaad saath chale hai,\nUstad ki entry aur garam laddu, dono hosh udaave hai!",
+    "caption": "🎖️ Part 8: Viral Proposal aur Garam Laddu | LOC Border Raat Ki Asli Pehredari\n\n🗣️ \"Ustad ji, duniya viral proposal pe maafi mange, par mhara yo tatta laddu hi asli imtehaan se!\"\n\n🔥 Vardi ki shaan aur ghar ki yaad saath chale hai,\nUstad ki entry aur garam laddu, dono hosh udaave hai!\n\n🎵 Vibe: Vardi ki kasam, nibhayenge hum...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+    "created_at": "30 Nov 2026, 11:22 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2026-12-31_12:30",
+    "scheduled_epoch": 1798700400.0,
+    "scheduled_display": "31 Dec 2026 at 12:30 PM IST",
+    "date_label": "31 Dec 2026",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2026-12-31T12:30:00+05:30",
+    "scheduled_for": "2026-12-31 12:30:00",
+    "scheduled_full_badge": "31 Dec 2026 • 12:30 PM IST",
+    "locked_at": 1796021414.405182
   }
 }
