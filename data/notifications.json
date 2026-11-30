@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796018361007",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (298s): I couldn't do that because I'm getting a lot of requests r) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "11:29 AM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796018361.007532
+  },
+  {
     "id": "notif_1796018358951",
     "type": "error",
     "title": "⚠️ Gemini Video Error",
