@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-      "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-      "title": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry",
-      "track_id": "video_call_network",
-      "part_number": 8,
-      "dialogue": "Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!",
-      "shayari": "Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!",
-      "caption": "🎖️ Part 8: Signal, Laddu aur Ustad ki Entry | 1-Bar Network & Fauji Video Call\n\n🗣️ \"Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!\"\n\n🔥 Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!\n\n🎵 Vibe: Soulful Haryanvi flute melody with a sudden comedic beat drop.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "30 Nov 2026, 04:22 PM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
@@ -2069,6 +2056,27 @@
       "scheduled_iso": "2026-12-31T18:30:00+05:30",
       "scheduled_for": "2026-12-31 18:30:00",
       "scheduled_full_badge": "31 Dec 2026 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
+      "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
+      "title": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry",
+      "track_id": "video_call_network",
+      "part_number": 8,
+      "dialogue": "Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!",
+      "shayari": "Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!",
+      "caption": "🎖️ Part 8: Signal, Laddu aur Ustad ki Entry | 1-Bar Network & Fauji Video Call\n\n🗣️ \"Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!\"\n\n🔥 Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!\n\n🎵 Vibe: Soulful Haryanvi flute melody with a sudden comedic beat drop.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 04:22 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-01_06:30",
+      "scheduled_epoch": 1798765200.0,
+      "scheduled_display": "01 Jan 2027 at 06:30 AM IST",
+      "date_label": "01 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-01T06:30:00+05:30",
+      "scheduled_for": "2027-01-01 06:30:00",
+      "scheduled_full_badge": "01 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3797,7 +3805,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796035981.1804452,
+  "updated_epoch": 1796039429.325369,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
