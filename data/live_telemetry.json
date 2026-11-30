@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Switching to Account #2",
-  "sub_detail": "Account #1 limit/error (6-Minute Smart Render Timeout (12.0 min) reached for Video_176_TrainingUstad_Part_09_1201_00202) \u2014 switching to Account #2!",
+  "step_num": 1,
+  "step_title": "Stage 1: AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 22,
-  "updated_at": "12:33:55 AM",
-  "epoch": 1796065435.7093732
+  "progress": 12,
+  "updated_at": "12:33:59 AM",
+  "epoch": 1796065439.485551
 }
