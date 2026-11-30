@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796054259632",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_174_FestivalOnDuty_Part_08_1130_212536.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "09:27 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796054259.6324606
+  },
+  {
     "id": "notif_1796054208844",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
