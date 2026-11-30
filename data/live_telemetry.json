@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (2.5 min)",
-  "sub_detail": "Gemini Veo rendering Video_175_FestivalOnDuty_Part_08_1130_162329.mp4... (150s elapsed)",
+  "step_title": "Stage 6: Rendering 3D Video (3.3 min)",
+  "sub_detail": "Gemini Veo rendering Video_175_FestivalOnDuty_Part_08_1130_162329.mp4... (200s elapsed)",
   "status": "active",
-  "progress": 83,
-  "updated_at": "04:27:21 PM",
-  "epoch": 1796036241.0161839
+  "progress": 86,
+  "updated_at": "04:28:11 PM",
+  "epoch": 1796036291.0298927
 }
