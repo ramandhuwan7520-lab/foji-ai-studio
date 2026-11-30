@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796035953514",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_174_VideoCallNetwork_Part_08_1130_162004.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "04:22 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796035953.5149646
+  },
+  {
     "id": "notif_1796035881218",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
