@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796053997243",
+    "type": "error",
+    "title": "⚠️ Gemini Video Error",
+    "message": "Gemini refused/errored early (92s): Sorry, something went wrong. Please try your request again.",
+    "status": "error",
+    "time_str": "09:23 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796053997.243216
+  },
+  {
     "id": "notif_1796053885364",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
