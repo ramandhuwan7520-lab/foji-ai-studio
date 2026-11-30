@@ -11,18 +11,6 @@
       "caption": "🎖️ Part 8: Viral Proposal aur Garam Laddu | LOC Border Raat Ki Asli Pehredari\n\n🗣️ \"Ustad ji, duniya viral proposal pe maafi mange, par mhara yo tatta laddu hi asli imtehaan se!\"\n\n🔥 Vardi ki shaan aur ghar ki yaad saath chale hai,\nUstad ki entry aur garam laddu, dono hosh udaave hai!\n\n🎵 Vibe: Vardi ki kasam, nibhayenge hum...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
       "created_at": "30 Nov 2026, 11:22 AM IST",
       "status": "awaiting_approval"
-    },
-    {
-      "id": "vid_Video_146_BorderNightReality_Part_06_1128_112554.mp4",
-      "video_file": "Video_146_BorderNightReality_Part_06_1128_112554.mp4",
-      "title": "LOC Border Raat Ki Asli Pehredari — Part 6: AI ki Afwah aur Asli Ragda",
-      "track_id": "border_night_reality",
-      "part_number": 6,
-      "dialogue": "Ustad ji, duniya AI aali afwahon pe nache, par mhara toh yo paseena hi asli sach se!",
-      "shayari": "Afwahon ke baadal chahe kitne bhi gehre hon laadle,\nMhari vardi ki chamak aur maa ka ashirwad kade kam koni hove!",
-      "caption": "🎖️ Part 6: AI ki Afwah aur Asli Ragda | LOC Border Raat Ki Asli Pehredari\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe nache, par mhara toh yo paseena hi asli sach se!\"\n\n🔥 Afwahon ke baadal chahe kitne bhi gehre hon laadle,\nMhari vardi ki chamak aur maa ka ashirwad kade kam koni hove!\n\n🎵 Vibe: Soulful instrumental flute version of 'Teri Mitti' playing softly in the background.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "created_at": "28 Nov 2026, 11:28 AM IST",
-      "status": "awaiting_approval"
     }
   ],
   "scheduled_posts": [
@@ -2040,6 +2028,27 @@
       "scheduled_iso": "2026-12-30T18:30:00+05:30",
       "scheduled_for": "2026-12-30 18:30:00",
       "scheduled_full_badge": "30 Dec 2026 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_146_BorderNightReality_Part_06_1128_112554.mp4",
+      "video_file": "Video_146_BorderNightReality_Part_06_1128_112554.mp4",
+      "title": "LOC Border Raat Ki Asli Pehredari — Part 6: AI ki Afwah aur Asli Ragda",
+      "track_id": "border_night_reality",
+      "part_number": 6,
+      "dialogue": "Ustad ji, duniya AI aali afwahon pe nache, par mhara toh yo paseena hi asli sach se!",
+      "shayari": "Afwahon ke baadal chahe kitne bhi gehre hon laadle,\nMhari vardi ki chamak aur maa ka ashirwad kade kam koni hove!",
+      "caption": "🎖️ Part 6: AI ki Afwah aur Asli Ragda | LOC Border Raat Ki Asli Pehredari\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe nache, par mhara toh yo paseena hi asli sach se!\"\n\n🔥 Afwahon ke baadal chahe kitne bhi gehre hon laadle,\nMhari vardi ki chamak aur maa ka ashirwad kade kam koni hove!\n\n🎵 Vibe: Soulful instrumental flute version of 'Teri Mitti' playing softly in the background.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "created_at": "28 Nov 2026, 11:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-31_06:30",
+      "scheduled_epoch": 1798678800.0,
+      "scheduled_display": "31 Dec 2026 at 06:30 AM IST",
+      "date_label": "31 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-31T06:30:00+05:30",
+      "scheduled_for": "2026-12-31 06:30:00",
+      "scheduled_full_badge": "31 Dec 2026 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3746,7 +3755,7 @@
       "ig_media_pk": "4041467199191511579"
     }
   ],
-  "updated_epoch": 1796018007.9195573,
+  "updated_epoch": 1796018018.7174935,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
