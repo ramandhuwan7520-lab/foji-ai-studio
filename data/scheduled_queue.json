@@ -1,6 +1,18 @@
 {
   "unapproved_videos": [
     {
+      "id": "vid_Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "video_file": "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena",
+      "track_id": "civil_vs_fauji",
+      "part_number": 8,
+      "dialogue": "Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!",
+      "shayari": "Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.",
+      "caption": "🎖️ Part 8: AI Afwah vs Asli Paseena | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!\"\n\n🔥 Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.\n\n🎵 Vibe: O des mere teri shaan pe sadke, koi dhan hai kya teri dhool se badhke...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 11:33 AM IST",
+      "status": "awaiting_approval"
+    },
+    {
       "id": "vid_Video_085_BorderNightReality_Part_08_1130_111957.mp4",
       "video_file": "Video_085_BorderNightReality_Part_08_1130_111957.mp4",
       "title": "LOC Border Raat Ki Asli Pehredari — Part 8: Viral Proposal aur Garam Laddu",
@@ -3755,7 +3767,7 @@
       "ig_media_pk": "4041467199191511579"
     }
   ],
-  "updated_epoch": 1796018018.7174935,
+  "updated_epoch": 1796018626.49131,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
