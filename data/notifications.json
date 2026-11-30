@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796018629427",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena (Video_144_CivilVsFauji_Part_08_1130_113134.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "11:33 AM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796018629.4270666
+  },
+  {
     "id": "notif_1796018604634",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
