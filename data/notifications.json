@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796017985574",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Civil Duniya vs Fauji Asli Hakikat — Part 8: Afwah vs Asli Jazba | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:23 AM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796017985.5748942
+  },
+  {
     "id": "notif_1796017964067",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
