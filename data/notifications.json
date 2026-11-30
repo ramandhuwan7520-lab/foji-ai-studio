@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796065442389",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Academy Training & Morning Drill — Part 9: Sandook Ka Raaz Aur Ustad Ka Ragda | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:34 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796065442.3896186
+  },
+  {
     "id": "notif_1796065437231",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "05:20 PM",
     "date_str": "29 Nov 2026",
     "timestamp": 1795953045.870841
-  },
-  {
-    "id": "notif_1795953042527",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "1-Bar Network & Fauji Video Call — Part 7: Signal Ki Sacrifice Aur Rail Ki Yaad locked for 27 Dec 2026 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "05:20 PM",
-    "date_str": "29 Nov 2026",
-    "timestamp": 1795953042.527513
   }
 ]
