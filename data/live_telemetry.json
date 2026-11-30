@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (2.5 min)",
-  "sub_detail": "Gemini Veo rendering Video_144_CivilVsFauji_Part_08_1130_112302.mp4... (150s elapsed)",
+  "step_title": "Stage 6: Rendering 3D Video (3.3 min)",
+  "sub_detail": "Gemini Veo rendering Video_144_CivilVsFauji_Part_08_1130_112302.mp4... (200s elapsed)",
   "status": "active",
-  "progress": 83,
-  "updated_at": "11:26:46 AM",
-  "epoch": 1796018206.8978572
+  "progress": 86,
+  "updated_at": "11:27:36 AM",
+  "epoch": 1796018256.3459365
 }
