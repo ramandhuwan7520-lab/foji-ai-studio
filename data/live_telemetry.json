@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_num": 5,
+  "step_title": "Stage 5: Prompt Sent -> Rendering Started!",
+  "sub_detail": "Gemini Veo is rendering Video_174_FestivalOnDuty_Part_08_1130_212013.mp4...",
   "status": "active",
-  "progress": 74,
-  "updated_at": "09:21:16 PM",
-  "epoch": 1796053876.962843
+  "progress": 68,
+  "updated_at": "09:21:23 PM",
+  "epoch": 1796053883.9103289
 }
