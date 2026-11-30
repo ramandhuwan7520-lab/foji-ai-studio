@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_174_VideoCallNetwork_Part_08_1130_162004.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_174_VideoCallNetwork_Part_08_1130_162004.mp4... (49s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "04:21:30 PM",
-  "epoch": 1796035890.9791408
+  "progress": 77,
+  "updated_at": "04:22:22 PM",
+  "epoch": 1796035942.4082801
 }
