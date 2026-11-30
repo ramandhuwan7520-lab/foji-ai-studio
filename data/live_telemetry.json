@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_174_FestivalOnDuty_Part_08_1130_212536.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 32s \u2014 hovering & downloading Video_174_FestivalOnDuty_Part_08_1130_212536.mp4...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "09:26:59 PM",
-  "epoch": 1796054219.4767652
+  "progress": 86,
+  "updated_at": "09:27:33 PM",
+  "epoch": 1796054253.3347318
 }
