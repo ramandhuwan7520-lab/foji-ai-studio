@@ -1,53 +1,13 @@
 [
   {
-    "id": "notif_1796017985574",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Civil Duniya vs Fauji Asli Hakikat — Part 8: Afwah vs Asli Jazba | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
+    "id": "notif_1796018010346",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 6: Afwah vs Asli Chai locked for 30 Dec 2026 at 06:30 PM IST!",
+    "status": "success",
     "time_str": "11:23 AM",
     "date_str": "30 Nov 2026",
-    "timestamp": 1796017985.5748942
-  },
-  {
-    "id": "notif_1796017964067",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "LOC Border Raat Ki Asli Pehredari — Part 8: Viral Proposal aur Garam Laddu (Video_085_BorderNightReality_Part_08_1130_111957.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "11:22 AM",
-    "date_str": "30 Nov 2026",
-    "timestamp": 1796017964.0670285
-  },
-  {
-    "id": "notif_1796017919173",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_085_BorderNightReality_Part_08_1130_111957.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "11:21 AM",
-    "date_str": "30 Nov 2026",
-    "timestamp": 1796017919.1739006
-  },
-  {
-    "id": "notif_1796017869252",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "LOC Border Raat Ki Asli Pehredari — Part 8: Viral Proposal aur Garam Laddu is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "11:21 AM",
-    "date_str": "30 Nov 2026",
-    "timestamp": 1796017869.252907
-  },
-  {
-    "id": "notif_1796017800739",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: LOC Border Raat Ki Asli Pehredari — Part 8: Viral Proposal aur Garam Laddu | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "11:20 AM",
-    "date_str": "30 Nov 2026",
-    "timestamp": 1796017800.7396774
+    "timestamp": 1796018010.346943
   },
   {
     "id": "notif_1796012105827_598",
