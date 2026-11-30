@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796039432479",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry locked for 01 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:20 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796039432.479976
+  },
+  {
     "id": "notif_1796036962599",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
