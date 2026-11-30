@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (4.2 min)",
-  "sub_detail": "Gemini Veo rendering Video_144_CivilVsFauji_Part_08_1130_112302.mp4... (250s elapsed)",
-  "status": "active",
-  "progress": 89,
-  "updated_at": "11:28:27 AM",
-  "epoch": 1796018307.973265
+  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
+  "sub_detail": "Gemini refused/errored early (298s): I couldn't do that because I'm getting a lot of requests right now. Please try again later.",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "11:29:17 AM",
+  "epoch": 1796018357.9765606
 }
