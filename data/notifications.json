@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796053817687",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 8: Station Ki Baarish Aur Afwah Ka Sach | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:20 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796053817.6870863
+  },
+  {
     "id": "notif_1796043622121_245",
     "type": "warning",
     "title": "Scheduled Post Auto-Shifted",
