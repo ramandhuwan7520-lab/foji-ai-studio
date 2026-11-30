@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
-  "sub_detail": "Gemini refused/errored early (92s): Sorry, something went wrong. Please try your request again.",
-  "status": "error",
-  "progress": 0,
-  "updated_at": "09:23:15 PM",
-  "epoch": 1796053995.8181026
+  "step_num": 2,
+  "step_title": "Switching to Account #2",
+  "sub_detail": "Account #1 limit/error (Gemini refused/errored early (92s): Sorry, something went wrong. Please try your request again.) \u2014 switching to Account #2!",
+  "status": "active",
+  "progress": 22,
+  "updated_at": "09:23:18 PM",
+  "epoch": 1796053998.9066584
 }
