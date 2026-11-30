@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796057936720",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba locked for 01 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "10:28 PM",
+    "id": "notif_1796057940870",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4 -> 01 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "10:29 PM",
     "date_str": "30 Nov 2026",
-    "timestamp": 1796057936.720444
+    "timestamp": 1796057940.8719015
   },
   {
     "id": "notif_1796057748023",
