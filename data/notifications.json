@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796057743955",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 8: Afwah vs Asli Laddu (Diwali Special) locked for 01 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "10:25 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796057743.9551666
+  },
+  {
     "id": "notif_1796054519236",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
