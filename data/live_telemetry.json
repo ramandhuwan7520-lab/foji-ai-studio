@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Stage 5: Prompt Sent -> Rendering Started!",
-  "sub_detail": "Gemini Veo is rendering Video_174_FestivalOnDuty_Part_08_1130_212536.mp4...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_174_FestivalOnDuty_Part_08_1130_212536.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 68,
-  "updated_at": "09:26:46 PM",
-  "epoch": 1796054206.8087957
+  "progress": 75,
+  "updated_at": "09:26:59 PM",
+  "epoch": 1796054219.4767652
 }
