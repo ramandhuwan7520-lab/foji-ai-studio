@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
-  "sub_detail": "Gemini Veo rendering Video_174_FestivalOnDuty_Part_08_1130_212013.mp4... (50s elapsed)",
-  "status": "active",
-  "progress": 77,
-  "updated_at": "09:22:30 PM",
-  "epoch": 1796053950.0629964
+  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
+  "sub_detail": "Gemini refused/errored early (92s): Sorry, something went wrong. Please try your request again.",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "09:23:15 PM",
+  "epoch": 1796053995.8181026
 }
