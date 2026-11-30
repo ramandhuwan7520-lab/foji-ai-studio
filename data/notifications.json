@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796017919173",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_085_BorderNightReality_Part_08_1130_111957.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "11:21 AM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796017919.1739006
+  },
+  {
     "id": "notif_1796017869252",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
