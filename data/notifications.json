@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796065433887",
+    "type": "warning",
+    "title": "⏱️ 6-Minute Smart Timeout (Part Saved for Next Run)",
+    "message": "6-Minute Smart Render Timeout (12.0 min) reached for Video_176_TrainingUstad_Part_09_1201_002022.mp4. Stopping this attempt to start the next video — Part #9 will be built next run!",
+    "status": "warning",
+    "time_str": "12:33 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796065433.8879058
+  },
+  {
     "id": "notif_1796064700576",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
