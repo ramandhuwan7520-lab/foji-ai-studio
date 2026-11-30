@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
-      "video_file": "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
-      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena",
-      "track_id": "civil_vs_fauji",
-      "part_number": 8,
-      "dialogue": "Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!",
-      "shayari": "Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.",
-      "caption": "🎖️ Part 8: AI Afwah vs Asli Paseena | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!\"\n\n🔥 Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.\n\n🎵 Vibe: O des mere teri shaan pe sadke, koi dhan hai kya teri dhool se badhke...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "30 Nov 2026, 11:33 AM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
@@ -2048,6 +2035,27 @@
       "scheduled_iso": "2026-12-31T12:30:00+05:30",
       "scheduled_for": "2026-12-31 12:30:00",
       "scheduled_full_badge": "31 Dec 2026 • 12:30 PM IST"
+    },
+    {
+      "id": "vid_Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "video_file": "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena",
+      "track_id": "civil_vs_fauji",
+      "part_number": 8,
+      "dialogue": "Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!",
+      "shayari": "Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.",
+      "caption": "🎖️ Part 8: AI Afwah vs Asli Paseena | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!\"\n\n🔥 Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.\n\n🎵 Vibe: O des mere teri shaan pe sadke, koi dhan hai kya teri dhool se badhke...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 11:33 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-31_18:30",
+      "scheduled_epoch": 1798722000.0,
+      "scheduled_display": "31 Dec 2026 at 06:30 PM IST",
+      "date_label": "31 Dec 2026",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-31T18:30:00+05:30",
+      "scheduled_for": "2026-12-31 18:30:00",
+      "scheduled_full_badge": "31 Dec 2026 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3776,7 +3784,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796022102.4241004,
+  "updated_epoch": 1796022133.9343064,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
