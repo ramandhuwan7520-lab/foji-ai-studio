@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796035984906",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry (Video_174_VideoCallNetwork_Part_08_1130_162004.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "04:23 PM",
+    "date_str": "30 Nov 2026",
+    "timestamp": 1796035984.9063654
+  },
+  {
     "id": "notif_1796035953514",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
