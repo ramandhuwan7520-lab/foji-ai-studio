@@ -15,28 +15,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_084_AgniveerReality_Part_03_1123_002357.mp4",
-      "video_file": "Video_084_AgniveerReality_Part_03_1123_002357.mp4",
-      "title": "Agniveer Reality & Pride — Part 3: Station, Sukoon aur Ustad Ka Khauf",
-      "track_id": "agniveer_reality",
-      "part_number": 3,
-      "dialogue": "Bawli, station ki baarish aur garam chai mein sukoon hai, par Ustad piche khade hain, bachiyo!",
-      "shayari": "Vardi ki shaan aur matti ka moh, baarish mein bhi garam hai chai,\nGhar se door hoke bhi, tere fikar ne meri har thakaan mitaai.",
-      "caption": "🎖️ Part 3: Station, Sukoon aur Ustad Ka Khauf | Agniveer Reality & Pride\n\n🗣️ \"Bawli, station ki baarish aur garam chai mein sukoon hai, par Ustad piche khade hain, bachiyo!\"\n\n🔥 Vardi ki shaan aur matti ka moh, baarish mein bhi garam hai chai,\nGhar se door hoke bhi, tere fikar ne meri har thakaan mitaai.\n\n🎵 Vibe: Slow soulful Haryanvi flute mix with rain sounds and rhythmic train clatter.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "23 Nov 2026, 12:26 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-11-30_12:30",
-      "scheduled_epoch": 1796022000.0,
-      "scheduled_display": "30 Nov 2026 at 12:30 PM IST",
-      "date_label": "30 Nov 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-11-30T12:30:00+05:30",
-      "scheduled_for": "2026-11-30 12:30:00",
-      "scheduled_full_badge": "30 Nov 2026 • 12:30 PM IST",
-      "locked_at": 1795377258.2916265
-    },
-    {
       "id": "vid_Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
       "video_file": "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
       "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 3: Chhutti Ka Asli Swad",
@@ -3776,7 +3754,7 @@
       "ig_media_pk": "4041467199191511579"
     }
   ],
-  "updated_epoch": 1796021410.327986,
+  "updated_epoch": 1796022019.3170338,
   "upload_claimed_files": [
     "raw_video_1109_055706_p4.mp4",
     "raw_video_1110_023120_p1.mp4",
@@ -3821,6 +3799,7 @@
     "Video_050_TrainingUstad_Part_05_1116_210700.mp4",
     "Video_053_BorderDuty_Part_05_1117_173209.mp4",
     "Video_053_UnitRagda_Part_06_1118_105940.mp4",
-    "Video_054_TrainingUstad_Part_06_1118_162701.mp4"
+    "Video_054_TrainingUstad_Part_06_1118_162701.mp4",
+    "Video_084_AgniveerReality_Part_03_1123_002357.mp4"
   ]
 }
