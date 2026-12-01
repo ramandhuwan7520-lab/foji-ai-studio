@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_185_SeniorMimicry_Part_01_1201_162339.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 4,
+  "step_title": "Step 4: Cast & 9:16 (Acc #1)",
+  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "04:24:54 PM",
-  "epoch": 1796122494.650302
+  "progress": 48,
+  "updated_at": "04:24:59 PM",
+  "epoch": 1796122499.8057997
 }
