@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_187_DostoKiBackchodi_Part_01_1201_162745.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_186_DostoKiBackchodi_Part_01_1201_162727.mp4... (49s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "04:29:01 PM",
-  "epoch": 1796122741.3347716
+  "progress": 77,
+  "updated_at": "04:29:32 PM",
+  "epoch": 1796122772.2826388
 }
