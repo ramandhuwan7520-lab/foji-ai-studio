@@ -87,6 +87,9 @@ def sync_file_to_github(local_rel_path, commit_msg="Sync studio data"):
     Guarantees MP4s, scheduled_queue.json, cloud_mp4_index.json, cookies & telemetry
     NEVER silently fail when multiple updates happen close together!
     """
+    commit_msg = str(commit_msg or "Sync studio data").strip()
+    if "[skip render]" not in commit_msg.lower():
+        commit_msg = f"{commit_msg} [skip render] [skip ci]"
     token = (os.getenv("GITHUB_PAT") or os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or "").strip()
     repo = os.getenv("GITHUB_REPO", "ramandhuwan7520-lab/foji-ai-studio").strip()
     if not token or not os.path.exists(local_rel_path):

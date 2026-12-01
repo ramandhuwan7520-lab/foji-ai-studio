@@ -385,146 +385,262 @@ def _sanitize_veo_safe_prompt(text):
     return cleaned
 
 
+
+
+
+
+
+
+_V17_LIVE_MODELS_CACHE = {"ts": 0.0, "models": []}
+
+
+def _discover_live_gemini_text_models(api_key):
+    """
+    FAST PRIMARY + BACKUP MODEL PRIORITY (cached 6h):
+    - Primary (#1): `gemini-3.8-flash`
+    - Fast Backups: `gemini-3-flash-preview`, `gemini-3.5-flash`, `gemini-3.1-flash-lite`,
+      `gemini-3.1-flash-lite-preview`, `gemini-flash-lite-latest`, `gemini-flash-latest`
+    - Excludes deprecated `2.5`/`2.0`/`1.5` and 0-quota `pro`/`customtools` models!
+    """
+    now_t = time.time()
+    if _V17_LIVE_MODELS_CACHE["models"] and (now_t - _V17_LIVE_MODELS_CACHE["ts"]) < 6 * 3600:
+        return list(_V17_LIVE_MODELS_CACHE["models"])
+
+    priority_list = [
+        "gemini-3.8-flash",
+        "gemini-3.8-flash-lite",
+        "gemini-3-flash-preview",
+        "gemini-3-flash",
+        "gemini-3.5-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-flash-lite-preview",
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+    ]
+    bad_tokens = (
+        "pro", "customtools", "2.5", "2.0", "1.5", "1.0",
+        "image", "tts", "audio", "embedding", "veo", "robotics",
+        "computer-use", "deep-research", "live", "vision", "aqa", "learnlm"
+    )
+
+    discovered = []
+    try:
+        r = requests.get(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}&pageSize=100",
+            timeout=(10, 15)
+        )
+        if r.status_code == 200:
+            for m in (r.json().get("models") or []):
+                methods = m.get("supportedGenerationMethods") or []
+                if "generateContent" not in methods:
+                    continue
+                name = str(m.get("name") or "").replace("models/", "").strip()
+                low = name.lower()
+                if not low.startswith("gemini-") or "flash" not in low:
+                    continue
+                if any(bt in low for bt in bad_tokens):
+                    continue
+                discovered.append(name)
+    except Exception:
+        pass
+
+    ordered = []
+    for p in priority_list:
+        if (not discovered or p in discovered) and p not in ordered:
+            ordered.append(p)
+    for d in discovered:
+        if d not in ordered:
+            ordered.append(d)
+
+    final_list = ordered[:8] if ordered else priority_list[:7]
+    if discovered:
+        _V17_LIVE_MODELS_CACHE["ts"] = now_t
+        _V17_LIVE_MODELS_CACHE["models"] = final_list
+    return final_list
+
+
 def _call_pure_gemini_api_writer(track_id, track, ep_num, continuity_context, used_dialogues, custom_idea=""):
+    """
+    100% DYNAMIC GEMINI VIRAL SCRIPTWRITER (v18 — ZERO HARDCODED SCENARIOS OR DIALOGUES):
+    - Primary: `gemini-3.8-flash` -> automatic fast flash backups on 503/timeout.
+    - Invents brand-new situation, camera style, actions/reactions & multi-character dialogues EVERY run.
+    - Remembers both past & failed hooks so retries of the same Part # ALWAYS generate fresh scenes!
+    - Strict Solo Male Cast Lock: Female character ONLY in `love_meera` (or explicit custom topic).
+    """
+    import uuid as _uuid_w
+
     all_keys = _get_all_live_gemini_api_keys()
     if not all_keys:
-        raise RuntimeError("No API key found in .env! Please check your .env file.")
+        raise RuntimeError("No Gemini API key found in environment!")
 
-    avoid_sample = " | ".join([d for d in used_dialogues[-22:] if d])
-    user_direction = f"\nDIRECTOR SPECIAL VIRAL CONCEPT: {custom_idea}\n" if custom_idea.strip() else ""
-    unique_nonce = f"{int(time.time()*1000)}-p{ep_num}"
+    banned_items = [str(d).strip() for d in (used_dialogues or [])[-20:] if str(d).strip()]
+    try:
+        if "_load_used_story_hooks" in globals():
+            for h in _load_used_story_hooks()[-25:]:
+                if isinstance(h, dict):
+                    s = f"[{h.get('track','')}] {h.get('title','')} | {h.get('d1','')}"
+                    if s.strip(" []|"):
+                        banned_items.append(s[:140])
+    except Exception:
+        pass
+    avoid_block = "\n".join(f"- {b}" for b in banned_items[-28:]) or "None yet."
 
-    dress_idx = (ep_num + len(used_dialogues)) % len(MEERA_WARDROBE_CATALOG)
+    daily_pulse = ""
+    try:
+        if "_fetch_daily_viral_army_trends" in globals():
+            tr_list = _fetch_daily_viral_army_trends() or []
+            if tr_list:
+                daily_pulse = " | ".join(tr_list[:4])
+    except Exception:
+        pass
+
+    clean_user_idea = (custom_idea or "").strip()
+    user_direction = f"\nUSER CUSTOM TOPIC (PRIORITY): {clean_user_idea}\n" if clean_user_idea else ""
+    unique_seed = f"{datetime.now(IST).strftime('%Y%m%d-%H%M%S')}-{_uuid_w.uuid4().hex[:8]}"
+
+    idea_low = clean_user_idea.lower()
+    explicit_couple_req = any(w in idea_low for w in ("meera", "fojan", "girlfriend", "wife", "maa", "love story"))
+    include_meera = (track_id == "love_meera") or explicit_couple_req
+
+    dress_idx = (ep_num + len(banned_items) + int(time.time())) % len(MEERA_WARDROBE_CATALOG)
     assigned_meera_dress = MEERA_WARDROBE_CATALOG[dress_idx]
-
-    solo_army_tracks = {"training_ustad", "unit_ragda", "funny_fauji", "fauji_masti", "duty_fatigue", "agniveer_reality", "border_duty", "border_night_reality", "fauji_dosti_barracks", "civil_vs_fauji", "festival_on_duty", "fauji_safar_train", "chhutti_ghar_wapsi"}
-    if track_id == "viral_trend":
-        default_needs_meera = (ep_num % 2 == 0)
-    else:
-        default_needs_meera = (track_id in {"love_meera", "video_call_network"})
 
     weekday_idx = datetime.now(IST).weekday()
     daily_tags = globals().get("DAILY_VIRAL_HASHTAGS", {}).get(
         weekday_idx,
-        "#indianarmy #faujilife #haryanvishayari #agniveer #fojifojan #armyreels #viralreels"
+        "#indianarmy #faujilife #agniveer #haryanvishayari #armyreels #faujicomedy #viralreels"
     )
 
-    viral_angles = [
-        "MORNING FITNESS MOTIVATION & HARYANVI SWAG: Sharp, funny or inspiring contrast between sleepy civilian morning and energetic 4 AM cadet life.",
-        "CUTE 'KUCHU PUCHU / JAAN / BAWLI' NOK-JHOK: Playful, ultra-relatable teasing or warm smile on a video call or surprise visit.",
-        "HIGH-ENERGY COACH USTAD DRILL & BROTHERHOOD: Energetic pushups or sprint on a sunny ground with a witty Haryanvi comeback.",
-        "DINING MESS COMEDY PUNCH: Fast visual comedy with hot gulab jamun / laddu / chai in the hostel mess and a funny reaction.",
-        "EMOTIONAL SNOWY MOUNTAIN CHAI & MAA CALL: Warm steaming chai mug in snowfall with soulful pride and love for home."
-    ]
-    chosen_viral_angle = viral_angles[(ep_num + int(time.time() // 300)) % len(viral_angles)]
+    if include_meera:
+        cast_block = (
+            f"CAST MODE: FAMILY & LOVE — Feature young Haryanvi soldier Makra with Fojan Meera "
+            f"(wearing {assigned_meera_dress}) and/or his Indian Mother (Maa). "
+            f"Invent a completely fresh emotional, funny, or heartwarming real-life moment."
+        )
+    else:
+        cast_block = (
+            "CAST MODE: STRICT 100% MALE INDIAN ARMY CAST (ZERO FEMALE CHARACTERS). "
+            "Pick whichever male army characters fit your original story best: "
+            "Makra, strict CHM, egoistic BHM, loud Ustad, Senior Havildar, barracks buddies (Raju/Sonu/Billa/Amit), "
+            "Mess Cook, Sentry Partner, or Civilian Friend. "
+            "STRICT BAN: Do NOT include Meera, girlfriend, wife, mother, or ANY female character in the scene or dialogue!"
+        )
 
-    system_prompt = f"""You are India's #1 Viral 8-Second 3D Animated Reel Writer & Haryanvi Shayar (Seed: {unique_nonce}).
+    system_prompt = f"""You are India's #1 Viral 8-Second 3D Animated Indian Army Reels Director, Comedy Writer & Shayar.
+CREATIVE SEED (MUST BE 100% ORIGINAL EVERY CALL): {unique_seed}
 
-TRACK: {track['name']} ({track['badge']})
-TRACK BRIEF: {track['theme_brief']}
-VIRAL ANGLE: {chosen_viral_angle}
-EPISODE / REEL NUMBER: {"Standalone Viral Special #" + str(ep_num) if track_id == "viral_trend" else "Part #" + str(ep_num)}
-INCLUDE FEMALE PARTNER IN SCENE: {"YES (Young Cadet + His Partner)" if default_needs_meera else "NO (Young Cadet + Coach Ustad / Hostel Friends)"}
-IF FEMALE PARTNER APPEARS, HER OUTFIT: "{assigned_meera_dress}"
-
-PAST CONTEXT (Do NOT repeat):
-{continuity_context}
+SELECTED MODE: {track['name']} ({track['badge']})
+MODE DIRECTION: {track['theme_brief']}
+PART NUMBER: Part #{ep_num}
+TODAY'S LIVE TREND PULSE (Optional inspiration only): {daily_pulse or 'Fresh everyday Indian Army viral truth'}
+{cast_block}
 {user_direction}
-CRITICAL VEO VIDEO SAFETY & 8-SECOND TIMING RULES (MUST FOLLOW 100%):
-1. ZERO TRADEMARKS OR VIOLENCE: NEVER use words like 'Pixar', 'Disney', 'gun', 'rifle', 'weapon', 'blood', 'bleeding', 'combat', 'war', 'enemies', 'LOC', 'bunker', 'firing', 'punishment', or 'death'. Describe safe, lively, family-friendly 3D cartoon scenes (fitness drills, hostel mess comedy, snowy mountain chai, cute video calls, village homecoming).
-2. SHORT 8-SECOND DIALOGUE (10 TO 17 WORDS MAX!): Because the video clip is 8 seconds long, `dialogue_hinglish` MUST be punchy, expressive, and strictly 10 to 17 words so the character finishes speaking cleanly!
-3. CRISP VISUAL SCENE (35 TO 50 WORDS MAX!): Describe one clear location, bright expressive faces, and lively physical motion. No paper letters/chitthi, no on-screen text.
-4. NATURAL PET-NAMES: Never spam 'Makra'/'Meera'. Use natural words like 'Jaan', 'Kuchu Puchu', 'Laado', 'Bawli', 'Fauji Sahab', 'Ustad Ji', 'Sher', 'Laadle'.
-5. NEVER repeat past dialogues: [{avoid_sample}]
-6. Output ONLY a valid JSON object (no markdown fences):
+
+RECENTLY USED OR FAILED STORIES (STRICTLY FORBIDDEN — DO NOT REPEAT ANY IDEA, LOCATION, OR DIALOGUE):
+{avoid_block}
+
+CONTINUITY NOTE:
+{str(continuity_context or '')[:350]}
+
+CREATIVE & VIRAL RULES (FOLLOW 100%):
+1. INVENT EVERYTHING FRESH FROM SCRATCH:
+   - Invent a brand-new original everyday Indian Army situation, unique real-life location, fresh visual/camera style (documentary handheld, dramatic zoom, sudden whip-pan, comic freeze reaction, candid barracks angle), and an unforgettable twist/punchline.
+   - NEVER recycle plots or repeat anything similar to the forbidden list above!
+2. DUMDAR MULTI-CHARACTER DIALOGUES, ACTIONS & REACTIONS:
+   - Do NOT make only Makra speak! Let CHM, BHM, Ustad, Seniors, or Buddies talk back and forth with Makra in sharp, punchy 2-speaker or 3-speaker banter whenever it fits the scene.
+   - Match EVERY dialogue with vivid physical actions, facial expressions, and comedy/emotional reactions.
+   - Use raw, natural, unfiltered desi Fauji/Haryanvi barracks attitude & everyday friendly slang where natural (abe oye, saale, kamine, bakchodi, gyan mat pel, teri bhains ki, band baj gayi, kutta bana diya, dhakkan, savage desi comebacks). Keep it authentic and viral without severe explicit abuse that triggers video refusal.
+   - Keep total spoken `dialogue_hinglish` crisp (14-28 words max) so it fits cleanly inside an 8-second reel with crisp lip-sync.
+3. SAFE CINEMATIC VISUALS (SO ZERO VIDEOS FAIL):
+   - In `visual_scene_description`, avoid depicting firearms, violence, injuries, or trademarked studio names.
+   - For tactical/field-ops/hard-condition modes, describe intense realistic grit (muddy obstacle crawl in monsoon rain, dusty outdoor tactical stance & target-range focus, scorching desert march, misty 2 AM outpost watch with walkie-talkie & intense eyes).
+4. SHAYARI / DESI SONGS / CHUTKULE MODE:
+   - If mode is `Shayari, Desi Songs & Chutkule`, freely invent a fresh viral format each time — killer original Haryanvi/Hindi Fauji Shayari, viral desi Fauji song jam with barracks dhol/tiffin beats, OR a hilarious brand-new Indian Army Chutkula with squad laughter reactions!
+
+Return ONLY valid raw JSON with these exact keys:
 {{
-  "episode_title": "{"🔥 Viral Special: " if track_id == "viral_trend" else f"Part {ep_num}: "}[Catchy Hinglish Title]",
-  "include_meera": {"true" if default_needs_meera else "false"},
-  "meera_outfit": "{assigned_meera_dress}",
-  "opening_hook_3s": "Short 10-word visual action hook.",
-  "visual_scene_description": "Crisp 35-50 word family-friendly 3D animated 9:16 vertical scene description with vivid lighting and facial expression.",
-  "dialogue_hinglish": "Punchy 10-17 word spoken Hinglish/Haryanvi dialogue that fits cleanly inside 8 seconds.",
-  "shayari_hindi": "2-line heart-touching Haryanvi / Fauji shayari for Instagram caption.",
-  "song_lyrics_cue": "1 soulful background mood cue for caption.",
-  "bgm_mood_direction": "Exact BGM mood (funny / emotional / ragda / patriotic).",
-  "hashtags": "{daily_tags}"
+  "episode_title": "Punchy 4-7 word Hinglish title",
+  "opening_hook_3s": "Fresh 2-second visual/camera hook that stops scrolling instantly",
+  "visual_scene_description": "Vivid original 3D cinematic scene with setting, lighting, camera style, character actions, and sharp facial reactions (clean English)",
+  "dialogue_hinglish": "Brand-new dumdar Hindi/Haryanvi spoken dialogue (14-28 words, multi-character where fitting)",
+  "shayari_hindi": "Fresh 2-line Hindi/Haryanvi shayari or viral punchline matching this reel",
+  "song_lyrics_cue": "Matching Bollywood/Haryanvi/Patriotic BGM vibe",
+  "bgm_mood_direction": "Exact BGM & SFX direction matching the scene mood",
+  "hashtags": "8-10 relevant high-reach hashtags including {daily_tags}",
+  "include_meera": {"true" if include_meera else "false"},
+  "meera_outfit": "{assigned_meera_dress if include_meera else 'N/A'}"
 }}"""
 
-    base_host = "https://generativelanguage.googleapis.com"
-    default_chain = [
-        "gemini-3-flash-preview", "gemini-flash-lite-latest", "gemma-4-26b-a4b-it",
-        "gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-1.5-flash"
-    ]
-    cached_best = []
-    if os.path.exists("data/working_model_cache.json"):
-        try:
-            cached_best = json.load(open("data/working_model_cache.json", "r", encoding="utf-8")).get("verified_models", [])
-        except Exception:
-            pass
-    ordered_models = cached_best + [m for m in default_chain if m not in cached_best]
+    live_models = _discover_live_gemini_text_models(all_keys[0])
+    dead_models = set()
+    quota_exhausted = set()
+    summary_by_model = {}
 
-    for api_key in all_keys:
-        if api_key.startswith("gsk_") or api_key.startswith("sk-"):
-            oa_url = "https://api.groq.com/openai/v1/chat/completions" if api_key.startswith("gsk_") else (
-                "https://openrouter.ai/api/v1/chat/completions" if api_key.startswith("sk-or-") else "https://api.openai.com/v1/chat/completions"
-            )
-            oa_models = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"] if api_key.startswith("gsk_") else ["google/gemini-2.5-flash", "gpt-4o-mini"]
-            for m_name in oa_models:
+    for round_idx in range(3):
+        any_retryable = False
+        for k_idx, api_key in enumerate(all_keys):
+            for model_name in live_models:
+                if model_name in dead_models or (k_idx, model_name) in quota_exhausted:
+                    continue
                 try:
                     r = requests.post(
-                        oa_url,
-                        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-                        json={"model": m_name, "messages": [{"role": "user", "content": system_prompt}], "temperature": 0.92},
-                        timeout=16
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}",
+                        json={
+                            "contents": [{"parts": [{"text": system_prompt}]}],
+                            "generationConfig": {"temperature": 1.0, "topP": 0.95, "responseMimeType": "application/json"}
+                        },
+                        timeout=(12, 45)
                     )
-                    if r.status_code == 200:
-                        parsed = _parse_ai_json(r.json()["choices"][0]["message"]["content"])
-                        if parsed:
-                            parsed.setdefault("include_meera", default_needs_meera)
-                            parsed.setdefault("meera_outfit", assigned_meera_dress)
-                            parsed.setdefault("hashtags", daily_tags)
-                            return parsed
-                except Exception:
-                    pass
-            continue
+                    if r.status_code != 200:
+                        msg_s = ""
+                        try:
+                            msg_s = ((r.json().get("error") or {}).get("message") or "")[:65]
+                        except Exception:
+                            msg_s = r.text[:65]
+                        summary_by_model[model_name] = f"HTTP {r.status_code} ({msg_s})"
+                        if r.status_code in (400, 404):
+                            dead_models.add(model_name)
+                        elif r.status_code == 429:
+                            quota_exhausted.add((k_idx, model_name))
+                        else:
+                            any_retryable = True
+                        continue
 
-        for model_name in ordered_models:
-            try:
-                url = f"{base_host}/v1beta/models/{model_name}:generateContent?key={api_key}"
-                gen_cfg = {"temperature": 0.92}
-                if "gemini" in model_name.lower():
-                    gen_cfg["responseMimeType"] = "application/json"
-                payload = {"contents": [{"parts": [{"text": system_prompt}]}], "generationConfig": gen_cfg}
-                r = requests.post(url, json=payload, timeout=18)
-                if r.status_code == 200:
-                    parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                    cand_txt = "".join([p.get("text", "") for p in parts if "text" in p])
-                    parsed = _parse_ai_json(cand_txt)
-                    if parsed:
-                        print(f"✅ [Viral AI Showrunner] Veo-Safe Script composed using model: {model_name}")
-                        parsed.setdefault("include_meera", default_needs_meera)
-                        parsed.setdefault("meera_outfit", assigned_meera_dress)
-                        parsed.setdefault("hashtags", daily_tags)
-                        return parsed
-            except Exception:
-                pass
+                    j = r.json()
+                    cand = (j.get("candidates") or [{}])[0]
+                    txt = ((cand.get("content") or {}).get("parts") or [{}])[0].get("text", "")
+                    if not txt:
+                        summary_by_model[model_name] = f"empty({cand.get('finishReason','')})"
+                        any_retryable = True
+                        continue
 
-    return {
-        "episode_title": f"Part {ep_num}: Subah Ki Chai Aur Fauji Swag",
-        "include_meera": default_needs_meera,
-        "meera_outfit": assigned_meera_dress,
-        "opening_hook_3s": "Close-up of the smiling cadet lifting a steaming steel cup of masala chai in golden sunrise light.",
-        "visual_scene_description": "Stylized 3D animated vertical scene on a sunny mountain courtyard. The cheerful young man in an olive-green uniform laughs warmly with expressive eyes while holding a steaming steel mug of tea.",
-        "dialogue_hinglish": (
-            "Oye meri kuchu puchu, tu bas muskurati reh jaan, tere fauji ki har subah tere naam hai!"
-            if default_needs_meera else
-            "Ustad ji, subah char baje ki daud aur garam chai, asli maza toh isi zindagi mein hai!"
-        ),
-        "shayari_hindi": "Vardi ka junoon aur dil mein apno ka pyaar, isi se banta hai har fauji ka sansaar!",
-        "song_lyrics_cue": "Warm acoustic morning folk melody",
-        "bgm_mood_direction": "emotional" if default_needs_meera else "patriotic",
-        "hashtags": daily_tags
-    }
+                    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip())
+                    data = json.loads(txt)
+                    if isinstance(data, dict) and data.get("visual_scene_description") and data.get("dialogue_hinglish"):
+                        data["include_meera"] = bool(include_meera)
+                        if not include_meera:
+                            data["meera_outfit"] = "N/A"
+                        print(f"✅ [Dynamic Gemini Director v18] Fresh script via {model_name} | SoloMale={not include_meera}")
+                        return data
+                    summary_by_model[model_name] = "missing_json_keys"
+                    any_retryable = True
+                except Exception as _ge:
+                    summary_by_model[model_name] = f"timeout/net ({str(_ge)[:55]})"
+                    any_retryable = True
+                    continue
+
+        if not any_retryable:
+            break
+        wait_s = 3.0 * (round_idx + 1)
+        print(f"⏳ [Gemini High-Demand Retry {round_idx+1}/3] Waiting {wait_s:.0f}s...")
+        time.sleep(wait_s)
+
+    summary_str = " | ".join(f"{m}: {s}" for m, s in summary_by_model.items())
+    raise RuntimeError(f"Gemini dynamic script failed across fast models -> {summary_str}")
+
+
+
+
 
 
 
@@ -639,8 +755,8 @@ def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_ide
     safe_diag = _sanitize_veo_safe_prompt(dialogue_line)
     # Keep dialogue crisp so it fits comfortably inside an 8-second Veo clip
     diag_words = safe_diag.split()
-    if len(diag_words) > 22:
-        safe_diag = " ".join(diag_words[:22]).rstrip(",;:") + "!"
+    if len(diag_words) > 32:
+        safe_diag = " ".join(diag_words[:32]).rstrip(",;:") + "!"
 
     if include_meera:
         char_instruction = (
@@ -649,14 +765,15 @@ def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_ide
         )
     else:
         char_instruction = (
-            f"Generate a 9:16 vertical stylized 3D animated video featuring the cheerful young man in plain olive-green uniform "
-            f"from the uploaded reference image alongside his friendly coach or hostel friends. "
+            f"Generate a 9:16 vertical high-detail stylized 3D animated video featuring ONLY the young Indian Army soldier "
+            f"from the uploaded reference image (plain olive-green uniform, strictly no shoulder stars) alongside whichever male "
+            f"Indian Army characters the scene requires. STRICT: ZERO female characters in the video. "
         )
 
     gemini_video_prompt = _sanitize_veo_safe_prompt(
         f"{char_instruction}"
         f"Scene: {safe_hook} {safe_scene} "
-        f"Spoken Hindi dialogue with natural lip-sync and warm Indian accent: \"{safe_diag}\" "
+        f"Spoken raw Hindi/Haryanvi dialogue with sharp expressive facial acting, realistic actions/reactions, and crisp lip-sync: \"{safe_diag}\" "
         f"Style: High-detail 3D animated feature film lighting, smooth expressive acting, clean 9:16 portrait framing, no on-screen text."
     )
 
@@ -2621,3 +2738,152 @@ def auto_approve_aged_pending_videos(max_age_sec=None):
             print(f"⚠️ [Auto-Approve 1h] Note for {vf}: {_ae}")
 
     return auto_scheduled
+
+
+# === V18_PERMANENT_11_MODES ===
+_V18_CLEAN_MODES = {
+    "chm_bhm_clash": {
+        "id": "chm_bhm_clash",
+        "name": "CHM / BHM Se Ladai & Mazak",
+        "badge": "CHM/BHM Clash & Roast",
+        "characters": ["Makra", "CHM / BHM", "Army Buddies"],
+        "theme_brief": "Unfiltered Indian Army clashes, funny arguments, baat na manna, roasting strict CHM/BHM behind their back, savage Haryanvi comebacks & tense-funny senior-junior face-offs. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "senior_mimicry": {
+        "id": "senior_mimicry",
+        "name": "Seniors & Ustad Ki Mimicry",
+        "badge": "Senior Mimicry Comedy",
+        "characters": ["Makra", "Army Buddies", "Senior Ustad / Havildar"],
+        "theme_brief": "Hilarious barracks mimicry of strict Ustad, BHM, CHM, or Senior Havildars — voice acting, funny walk/gesture imitation, squad dying laughing, and sudden surprise twists. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "dosto_ki_backchodi": {
+        "id": "dosto_ki_backchodi",
+        "name": "Dosto Ki Backchodi & Army Fun",
+        "badge": "Barracks Backchodi",
+        "characters": ["Makra", "Barracks Buddies", "Duty Havildar"],
+        "theme_brief": "Wild, relatable Indian Army friends backchodi, pranks, mess/canteen/barracks mischief, lazy excuses, raw desi slang, unstoppable humor and army fun. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "training_ustad": {
+        "id": "training_ustad",
+        "name": "Agniveer Training & Discipline",
+        "badge": "Training & Discipline",
+        "characters": ["Makra", "Drill Ustad", "Recruit Squad"],
+        "theme_brief": "Raw high-energy Indian Army academy training, discipline drills, morning inspections, physical grit, sharp Ustad banter and recruit brotherhood. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "unit_ragda": {
+        "id": "unit_ragda",
+        "name": "Ustad Ka Ragda & Punishment",
+        "badge": "Ragda & Punishment",
+        "characters": ["Makra", "Strict Ustad", "Batchmates"],
+        "theme_brief": "Hardcore yet funny Indian Army punishments ('Ragda'), physical penalties, getting caught breaking rules, sweat, dark humor and savage desi comebacks. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "firing_ops_reality": {
+        "id": "firing_ops_reality",
+        "name": "Firing Drill, Ops & Hard Conditions",
+        "badge": "Ops & Real Conditions",
+        "characters": ["Makra", "Post Commander", "Squad Jawans"],
+        "theme_brief": "Gritty realistic Indian Army field operations, tactical drills, target-range focus, extreme heat/monsoon/mud/night vigilance and raw real-life army conditions (strictly Veo-safe cinematic visuals). 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "duty_fatigue": {
+        "id": "duty_fatigue",
+        "name": "Duty Pressure, Fatigue & Pareshani",
+        "badge": "Work Pressure & Reality",
+        "characters": ["Makra", "Tired Unit Jawans", "Senior Havildar"],
+        "theme_brief": "Raw behind-the-scenes Army working pressure, endless fatigue duties, sleepless guards, sudden orders, real everyday pareshaniyan and honest dark humor. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "fauji_emotions": {
+        "id": "fauji_emotions",
+        "name": "Fauji Emotions, Dosti & Pride",
+        "badge": "Emotions & Brotherhood",
+        "characters": ["Makra", "Best Fauji Buddy", "Civilians / Elders"],
+        "theme_brief": "Goosebumps Indian Army emotions, unbreakable soldier brotherhood, silent sacrifices, festivals on duty, train journeys, civil vs fauji truth and pure uniform pride. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "fauji_shayari_chutkule": {
+        "id": "fauji_shayari_chutkule",
+        "name": "Shayari, Desi Songs & Chutkule",
+        "badge": "Shayari, Songs & Jokes",
+        "characters": ["Makra", "Barracks Squad"],
+        "theme_brief": "Dedicated Fauji entertainment mode: Gemini freely invents fresh viral Haryanvi/Hindi Fauji Shayari, desi Army song jam moments, OR hilarious Indian Army Chutkule (jokes) with lively squad reactions! 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "agniveer_reality": {
+        "id": "agniveer_reality",
+        "name": "Agniveer Reality & Desi Swag",
+        "badge": "Agniveer Real Life",
+        "characters": ["Agniveer Makra", "Agniveer Batchmates", "Civilians"],
+        "theme_brief": "Unfiltered Agniveer life truth, pride, struggle, fearless Haryanvi swag, first salary emotions and savage comebacks to critics. 100% MALE ARMY CAST. ZERO female characters."
+    },
+    "love_meera": {
+        "id": "love_meera",
+        "name": "Foji Love, Meera & Maa",
+        "badge": "Love, Meera & Maa",
+        "characters": ["Makra", "Fojan Meera", "Mother (Maa)"],
+        "theme_brief": "THE ONLY FAMILY & LOVE MODE: Deeply relatable Indian Army home/love moments with Fojan Meera and Maa — leave homecomings, video call nok-jhok, mother's pride and long-distance emotions."
+    }
+}
+
+try:
+    _v18_tmpl = dict(next(iter(FOJI_UNIVERSE_TRACKS.values())))
+    for _tk18, _tv18 in _V18_CLEAN_MODES.items():
+        _m18 = dict(_v18_tmpl)
+        _m18.update(_tv18)
+        FOJI_UNIVERSE_TRACKS[_tk18] = _m18
+
+    TRACK_ORDER[:] = [
+        "chm_bhm_clash",
+        "senior_mimicry",
+        "dosto_ki_backchodi",
+        "training_ustad",
+        "unit_ragda",
+        "firing_ops_reality",
+        "duty_fatigue",
+        "fauji_emotions",
+        "fauji_shayari_chutkule",
+        "agniveer_reality",
+        "love_meera"
+    ]
+    _V15_COUPLE_TRACKS = {"love_meera"}
+except Exception as _v18_e:
+    print(f"⚠️ v18 modes init note: {_v18_e}")
+
+
+_V18_ORIG_GET_EP_TRACKER = get_episode_tracker
+
+
+def get_episode_tracker():
+    """Returns ONLY the exact 11 active categories in TRACK_ORDER with clean step-wise parts."""
+    raw = _V18_ORIG_GET_EP_TRACKER() or {}
+    clean = {}
+    for tk in TRACK_ORDER:
+        cur = raw.get(tk) if isinstance(raw.get(tk), dict) else {}
+        done = int(cur.get("completed_part") or 0)
+        nxt = max(done + 1, int(cur.get("next_part") or (done + 1)))
+        clean[tk] = {"completed_part": done, "next_part": nxt}
+    return clean
+
+
+_V18_BASE_BUILDER = globals().get("_ORIG_BUILD_REAL_FOJI_PKG") or build_real_foji_universe_package
+
+
+def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_idea="", is_preview=False):
+    clean_idea = (custom_idea or "").strip()
+    if force_track_id and force_track_id not in TRACK_ORDER:
+        force_track_id = None
+    pkg = _V18_BASE_BUILDER(
+        video_id=video_id,
+        force_track_id=force_track_id,
+        custom_idea=clean_idea,
+        is_preview=is_preview
+    )
+    if isinstance(pkg, dict):
+        tk = str(pkg.get("track_id") or "").strip().lower()
+        idea_low = clean_idea.lower()
+        allow_female = (tk == "love_meera") or any(w in idea_low for w in ("meera", "fojan", "girlfriend", "wife", "maa", "love story"))
+        pkg["include_meera"] = bool(allow_female)
+        if not allow_female:
+            pkg["meera_outfit"] = "N/A (Solo Army Mode)"
+        if not is_preview and "_record_used_story_hook" in globals():
+            try:
+                _record_used_story_hook(pkg)
+            except Exception:
+                pass
+    return pkg

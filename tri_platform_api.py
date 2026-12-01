@@ -605,7 +605,16 @@ STRICT RULES:
 
 Return ONLY valid raw JSON with keys: title, description, tags, hashtags."""
 
-    for model_name in ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-lite-latest"):
+    try:
+        import foji_universe_director as _fud_m
+        _yt_models = _fud_m._discover_live_gemini_text_models(api_key)
+    except Exception:
+        _yt_models = (
+            "gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3-flash-preview",
+            "gemini-flash-lite-latest", "gemini-flash-latest",
+            "gemini-2.5-flash-lite", "gemini-2.5-flash"
+        )
+    for model_name in _yt_models:
         try:
             r = requests.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}",

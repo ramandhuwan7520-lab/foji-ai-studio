@@ -1904,6 +1904,23 @@ def _background_master_scheduler_daemon():
       4) If upload fails for any reason -> Automatically shifts the failed post to the NEXT time slot
          (`force_shift_video_file=vfile`) and domino-cascades all subsequent scheduled videos forward by 1 slot!
     """
+    # V18_DAEMON_SINGLETON_LOCK: Prevent duplicate Gunicorn workers from running 2 daemons & causing Render 503!
+    global _V18_DAEMON_LOCK_FD, _V18_DAEMON_STARTED_LOCAL
+    if globals().get('_V18_DAEMON_STARTED_LOCAL'):
+        return
+    try:
+        import fcntl as _v18_fcntl
+        _lfd = open('/tmp/foji_master_scheduler_daemon.lock', 'w')
+        _v18_fcntl.flock(_lfd.fileno(), _v18_fcntl.LOCK_EX | _v18_fcntl.LOCK_NB)
+        _lfd.write(str(os.getpid()))
+        _lfd.flush()
+        _V18_DAEMON_LOCK_FD = _lfd
+    except ImportError:
+        pass
+    except Exception:
+        print(f'🛡️ [Singleton Lock] Worker PID {os.getpid()} skipped duplicate scheduler daemon.')
+        return
+    _V18_DAEMON_STARTED_LOCAL = True
     global _CACHED_UNIVERSE_TS
     # Mark current 5-hour bucket as seen on boot so importing/restarting server doesn't surprise-launch local Chrome immediately
     try:
@@ -2126,6 +2143,9 @@ def api_universe_status():
             _t_copy['next_part'] = int(_ti.get('next_part') or (_t_copy['completed_part'] + 1))
             _v16_tracks.append(_t_copy)
         _v16_out['tracks'] = _v16_tracks
+        _v18_dstate = _fud.get_director_state() if hasattr(_fud, 'get_director_state') else {}
+        _v16_out['auto_rotate'] = bool(_v18_dstate.get('auto_rotate', True))
+        _v16_out['active_track_id'] = str(_v18_dstate.get('active_track_id') or _v18_dstate.get('selected_track') or '')
     return jsonify(_v16_out)
 
 

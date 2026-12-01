@@ -13,5 +13,8 @@
   ],
   "night_batch_time": "02:30",
   "night_batch_count": 3,
-  "updated_epoch": 1796104570.7420144
+  "updated_epoch": 1796104570.7420144,
+  "auto_rotate": true,
+  "selected_track": "",
+  "active_track_id": ""
 }
