@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
-      "video_file": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
-      "title": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply",
-      "track_id": "firing_ops_reality",
-      "part_number": 1,
-      "dialogue": "Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!",
-      "shayari": "Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!",
-      "caption": "🎖️ Part 1: Midnight Mud Drill & Savage Reply | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!\"\n\n🔥 Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!\n\n🎵 Vibe: Instrumental high-tempo Haryanvi Phonk beat with heavy bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #muddrill #faujijazba",
-      "created_at": "01 Dec 2026, 09:32 PM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
@@ -2333,6 +2320,27 @@
       "scheduled_iso": "2027-01-06T06:30:00+05:30",
       "scheduled_for": "2027-01-06 06:30:00",
       "scheduled_full_badge": "06 Jan 2027 • 06:30 AM IST"
+    },
+    {
+      "id": "vid_Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
+      "video_file": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
+      "title": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply",
+      "track_id": "firing_ops_reality",
+      "part_number": 1,
+      "dialogue": "Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!",
+      "shayari": "Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!",
+      "caption": "🎖️ Part 1: Midnight Mud Drill & Savage Reply | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!\"\n\n🔥 Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!\n\n🎵 Vibe: Instrumental high-tempo Haryanvi Phonk beat with heavy bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #muddrill #faujijazba",
+      "created_at": "01 Dec 2026, 09:32 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-06_12:30",
+      "scheduled_epoch": 1799218800.0,
+      "scheduled_display": "06 Jan 2027 at 12:30 PM IST",
+      "date_label": "06 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-06T12:30:00+05:30",
+      "scheduled_for": "2027-01-06 12:30:00",
+      "scheduled_full_badge": "06 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3212,7 +3220,7 @@
       "ig_media_pk": "4042554569928015953"
     }
   ],
-  "updated_epoch": 1796143835.162578,
+  "updated_epoch": 1796144395.3672526,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
