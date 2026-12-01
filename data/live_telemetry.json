@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
-  "sub_detail": "Gemini Veo rendering Video_180_FunnyFauji_Part_09_1201_062709.mp4... (50s elapsed)",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 59s \u2014 hovering & downloading Video_180_FunnyFauji_Part_09_1201_062709.mp4...",
   "status": "active",
-  "progress": 77,
-  "updated_at": "06:29:17 AM",
-  "epoch": 1796086757.3519728
+  "progress": 86,
+  "updated_at": "06:29:26 AM",
+  "epoch": 1796086766.7061143
 }
