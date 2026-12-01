@@ -2550,5 +2550,27 @@
     "scheduled_for": "2027-01-04 06:30:00",
     "scheduled_full_badge": "04 Jan 2027 • 06:30 AM IST",
     "locked_at": 1796107830.993908
+  },
+  "Video_181_AgniveerReality_Part_09_1201_112315.mp4": {
+    "id": "vid_Video_181_AgniveerReality_Part_09_1201_112315.mp4",
+    "video_file": "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
+    "title": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu",
+    "track_id": "agniveer_reality",
+    "part_number": 9,
+    "dialogue": "Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!",
+    "shayari": "Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.",
+    "caption": "🎖️ Part 9: Safar, Swag aur Mess ka Laddu | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!\"\n\n🔥 Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.\n\n🎵 Vibe: Mitti ki khushbu, vardi ka junoon, maa ka aashirwad...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #factcheck",
+    "created_at": "01 Dec 2026, 11:25 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-04_12:30",
+    "scheduled_epoch": 1799046000.0,
+    "scheduled_display": "04 Jan 2027 at 12:30 PM IST",
+    "date_label": "04 Jan 2027",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2027-01-04T12:30:00+05:30",
+    "scheduled_for": "2027-01-04 12:30:00",
+    "scheduled_full_badge": "04 Jan 2027 • 12:30 PM IST",
+    "locked_at": 1796108004.3529644
   }
 }
