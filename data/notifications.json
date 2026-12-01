@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796122313455",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:21 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122313.4557204
+  },
+  {
     "id": "notif_1796122306454",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "06:00 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794227427.6721294
-  },
-  {
-    "id": "notif_1794208805887",
-    "type": "success",
-    "title": "📲 Scheduled Reel Posted to IG!",
-    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 1: Judai Ka Pehla Mod published on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "12:50 PM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794208805.887853
   }
 ]
