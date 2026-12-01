@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_078_BorderNightReality_Part_02_1122_112717.mp4",
-      "video_file": "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
-      "title": "LOC Border Raat Ki Asli Pehredari — Part 2: Trunk Ka Asli Raaz",
-      "track_id": "border_night_reality",
-      "part_number": 2,
-      "dialogue": "Bawli, afwahon pe dhyan mat de, is lohe ke trunk mein tera bheja hua asli pyaar aur sukoon hai!",
-      "shayari": "Tijori mein chahe heere-moti lakho rakhi ho,\nPar is fauji ke trunk mein toh teri yaad ka jaadu bas rahiya ho!",
-      "caption": "🎖️ Part 2: Trunk Ka Asli Raaz | LOC Border Raat Ki Asli Pehredari\n\n🗣️ \"Bawli, afwahon pe dhyan mat de, is lohe ke trunk mein tera bheja hua asli pyaar aur sukoon hai!\"\n\n🔥 Tijori mein chahe heere-moti lakho rakhi ho,\nPar is fauji ke trunk mein toh teri yaad ka jaadu bas rahiya ho!\n\n🎵 Vibe: Desh rangila rangila, des mera rangila...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujitrunk #indianarmy #fojifojan #armylife #viralreels #haryanvishayar #faujilove #deshbhakti",
-      "created_at": "22 Nov 2026, 11:30 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-01_18:30",
-      "scheduled_epoch": 1796130000.0,
-      "scheduled_display": "01 Dec 2026 at 06:30 PM IST",
-      "date_label": "01 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-01T18:30:00+05:30",
-      "scheduled_for": "2026-12-01 18:30:00",
-      "scheduled_full_badge": "01 Dec 2026 • 06:30 PM IST",
-      "locked_at": 1795352471.8353386
-    },
-    {
       "id": "vid_Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
       "video_file": "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
       "title": "Civil Duniya vs Fauji Asli Hakikat — Part 2: Civil vs Fauji: Gulab Jamun Ka Jhoot",
@@ -3189,7 +3167,7 @@
       "ig_media_pk": "4042373357028583619"
     }
   ],
-  "updated_epoch": 1796126086.7077882,
+  "updated_epoch": 1796130016.829278,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4117,6 +4095,7 @@
   ],
   "upload_claimed_files": [
     "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
-    "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4"
+    "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
+    "Video_078_BorderNightReality_Part_02_1122_112717.mp4"
   ]
 }
