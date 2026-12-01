@@ -1,23 +1,13 @@
 [
   {
-    "id": "notif_1796090238099",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_180_FunnyFauji_Part_09_1201_062709.mp4 -> 03 Jan 2027 at 12:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090238.099409
-  },
-  {
-    "id": "notif_1796090233970",
+    "id": "notif_1796090242914",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna locked for 03 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "07:27 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796090233.9709988
+    "timestamp": 1796090242.9148285
   },
   {
     "id": "notif_1796090054571",
@@ -798,5 +788,15 @@
     "time_str": "08:33 PM",
     "date_str": "08 Nov 2026",
     "timestamp": 1794150236.2292395
+  },
+  {
+    "id": "notif_1794150223639",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Frontend)!",
+    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 1: Judai Ka Pehla Mod locked for 09 Nov 2026 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "08:33 PM",
+    "date_str": "08 Nov 2026",
+    "timestamp": 1794150223.639533
   }
 ]
