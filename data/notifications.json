@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796140921996",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_188_FiringOpsReality_Part_01_1201_212949.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "09:32 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796140921.9966214
+  },
+  {
     "id": "notif_1796140867271",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "12:04 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292440.596269
-  },
-  {
-    "id": "notif_1794292438077",
-    "type": "error",
-    "title": "Gemini Screen Error (Video Nahi Bani)",
-    "message": "Screen par yeh aaya: I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "12:03 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292438.0776944
   }
 ]
