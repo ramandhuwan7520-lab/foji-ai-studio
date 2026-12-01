@@ -1,83 +1,93 @@
 [
   {
-    "id": "notif_1796155489207",
+    "id": "notif_1796155487384",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 -> 07 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "01:34 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796155487.3849914
+  },
+  {
+    "id": "notif_1796155483974",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise locked for 07 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "01:34 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796155489.2075026
+    "timestamp": 1796155483.974425
   },
   {
-    "id": "notif_1796154646493",
+    "id": "notif_1796154665621",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_189_FaujiEmotions_Part_01_1202_002037.mp4 -> 06 Jan 2027 at 06:30 PM IST",
     "status": "schedule",
-    "time_str": "01:20 AM",
+    "time_str": "01:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796154646.493314
+    "timestamp": 1796154665.621236
   },
   {
-    "id": "notif_1796154642435",
+    "id": "notif_1796154661311",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein locked for 06 Jan 2027 at 06:30 PM IST!",
     "status": "success",
-    "time_str": "01:20 AM",
+    "time_str": "01:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796154642.435742
+    "timestamp": 1796154661.311195
   },
   {
-    "id": "notif_1796144402083",
+    "id": "notif_1796144531134",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4 -> 06 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
-    "time_str": "10:30 PM",
+    "time_str": "10:32 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144402.0833235
+    "timestamp": 1796144531.1340714
   },
   {
-    "id": "notif_1796144398324",
+    "id": "notif_1796144479356",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply locked for 06 Jan 2027 at 12:30 PM IST!",
     "status": "success",
-    "time_str": "10:29 PM",
+    "time_str": "10:31 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144398.3243384
+    "timestamp": 1796144479.3561034
   },
   {
-    "id": "notif_1796143842662",
+    "id": "notif_1796143828334",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4 -> 06 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143842.6629648
+    "timestamp": 1796143828.3347926
   },
   {
-    "id": "notif_1796143838516",
+    "id": "notif_1796143824012",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda locked for 06 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143838.5163693
+    "timestamp": 1796143824.0120823
   },
   {
-    "id": "notif_1796130123013",
+    "id": "notif_1796130112848",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
     "message": "Video_078_BorderNightReality_Part_02_1122_112717.mp4 is now LIVE on @ai_foji_lovelife!",
     "status": "success",
-    "time_str": "06:32 PM",
+    "time_str": "06:31 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796130123.0131528
+    "timestamp": 1796130112.8487253
   },
   {
     "id": "notif_1796126096910",
@@ -788,15 +798,5 @@
     "time_str": "08:43 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280432.8954308
-  },
-  {
-    "id": "notif_1794280232747",
-    "type": "info",
-    "title": "📥 Step 7: Video Rendered! Downloading...",
-    "message": "Downloading raw_video_1110_083746_p4.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "08:40 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280232.7476995
   }
 ]
