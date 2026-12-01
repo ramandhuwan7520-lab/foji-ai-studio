@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "video_file": "Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "title": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna",
-      "track_id": "funny_fauji",
-      "part_number": 9,
-      "dialogue": "Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!",
-      "shayari": "Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.",
-      "caption": "🎖️ Part 9: Pehli Pagaar Aur Maayi Ka Gehna | Fauji Masti, Bakwas & Comedy\n\n🗣️ \"Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!\"\n\n🔥 Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.\n\n🎵 Vibe: Maa meri pyaari maa, tera laadla fauji ban gaya...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 06:30 AM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
@@ -2188,6 +2175,27 @@
       "scheduled_iso": "2027-01-03T06:30:00+05:30",
       "scheduled_for": "2027-01-03 06:30:00",
       "scheduled_full_badge": "03 Jan 2027 • 06:30 AM IST"
+    },
+    {
+      "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
+      "video_file": "Video_180_FunnyFauji_Part_09_1201_062709.mp4",
+      "title": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna",
+      "track_id": "funny_fauji",
+      "part_number": 9,
+      "dialogue": "Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!",
+      "shayari": "Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.",
+      "caption": "🎖️ Part 9: Pehli Pagaar Aur Maayi Ka Gehna | Fauji Masti, Bakwas & Comedy\n\n🗣️ \"Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!\"\n\n🔥 Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.\n\n🎵 Vibe: Maa meri pyaari maa, tera laadla fauji ban gaya...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "created_at": "01 Dec 2026, 06:30 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-03_12:30",
+      "scheduled_epoch": 1798959600.0,
+      "scheduled_display": "03 Jan 2027 at 12:30 PM IST",
+      "date_label": "03 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-03T12:30:00+05:30",
+      "scheduled_for": "2027-01-03 12:30:00",
+      "scheduled_full_badge": "03 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3045,7 +3053,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796090046.9675553,
+  "updated_epoch": 1796090230.8639731,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
