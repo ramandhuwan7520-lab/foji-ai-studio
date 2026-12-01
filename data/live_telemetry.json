@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_180_FunnyFauji_Part_09_1201_062709.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_180_FunnyFauji_Part_09_1201_062709.mp4... (50s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "06:28:25 AM",
-  "epoch": 1796086705.919111
+  "progress": 77,
+  "updated_at": "06:29:17 AM",
+  "epoch": 1796086757.3519728
 }
