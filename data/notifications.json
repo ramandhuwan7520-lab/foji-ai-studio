@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796141257226",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Maafi vs Fauji Mardaangi | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:37 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796141257.2261138
+  },
+  {
     "id": "notif_1796141075941",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #2)",
@@ -788,15 +798,5 @@
     "time_str": "08:39 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280172.038288
-  },
-  {
-    "id": "notif_1794280068862",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: 🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "08:37 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280068.8620715
   }
 ]
