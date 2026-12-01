@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796151039325",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151039.3255181
+  },
+  {
     "id": "notif_1796144531134",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "08:37 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280068.8620715
-  },
-  {
-    "id": "notif_1794272588979",
-    "type": "success",
-    "title": "📲 Scheduled Reel Posted to IG!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 2: Palti Ka Bhooth & Dhool Ka Swad published on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:33 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794272588.9800148
   }
 ]
