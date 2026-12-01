@@ -2616,5 +2616,27 @@
     "scheduled_for": "2027-01-05 12:30:00",
     "scheduled_full_badge": "05 Jan 2027 • 12:30 PM IST",
     "locked_at": 1796126048.329214
+  },
+  "Video_184_SeniorMimicry_Part_01_1201_162416.mp4": {
+    "id": "vid_Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
+    "video_file": "Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
+    "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi",
+    "track_id": "senior_mimicry",
+    "part_number": 1,
+    "dialogue": "Makra: 'Oye dhakkan! Chhaati nikaal! PT mein memna banta hai?' Ustad: 'Makra! Sher main hoon, tu abhi memna ban ke 50 pushups laga!'",
+    "shayari": "Ustad ki mimicry pad gayi bhari,\nAb ragde mein nikalegi saari hoshiyari!",
+    "caption": "🎖️ Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! Chhaati nikaal! PT mein memna banta hai?' Ustad: 'Makra! Sher main hoon, tu abhi memna ban ke 50 pushups laga!'\"\n\n🔥 Ustad ki mimicry pad gayi bhari,\nAb ragde mein nikalegi saari hoshiyari!\n\n🎵 Vibe: Haryanvi Instrumental Tumbi Hook (Upbeat & Funny)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #mimicry #armycomedy",
+    "created_at": "01 Dec 2026, 04:27 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-05_18:30",
+    "scheduled_epoch": 1799154000.0,
+    "scheduled_display": "05 Jan 2027 at 06:30 PM IST",
+    "date_label": "05 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-05T18:30:00+05:30",
+    "scheduled_for": "2027-01-05 18:30:00",
+    "scheduled_full_badge": "05 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1796126088.0821095
   }
 }
