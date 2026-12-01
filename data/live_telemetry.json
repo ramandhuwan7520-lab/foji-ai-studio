@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_188_FiringOpsReality_Part_01_1201_212444.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (4.3 min)",
+  "sub_detail": "Gemini Veo rendering Video_187_DostoKiBackchodi_Part_01_1201_212035.mp4... (260s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "09:26:15 PM",
-  "epoch": 1796140575.3810918
+  "progress": 89,
+  "updated_at": "09:26:45 PM",
+  "epoch": 1796140605.1020231
 }
