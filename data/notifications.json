@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796154665621",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_189_FaujiEmotions_Part_01_1202_002037.mp4 -> 06 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "01:21 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796154665.621236
+  },
+  {
     "id": "notif_1796154661311",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "08:39 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280172.038288
-  },
-  {
-    "id": "notif_1794280068862",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: 🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "08:37 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280068.8620715
   }
 ]
