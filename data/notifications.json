@@ -1,133 +1,13 @@
 [
   {
-    "id": "notif_1796125834475",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4 -> 05 Jan 2027 at 06:30 AM IST",
-    "status": "schedule",
-    "time_str": "05:20 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796125834.4752676
-  },
-  {
-    "id": "notif_1796125830612",
+    "id": "notif_1796125838766",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update locked for 05 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "05:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796125830.6125731
-  },
-  {
-    "id": "notif_1796122732261",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 1: Laddu Ka Lallach aur Raju Ka Chamatkar is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:28 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122732.261368
-  },
-  {
-    "id": "notif_1796122669128",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 1: Laddu Ka Lallach aur Raju Ka Chamatkar | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:27 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122669.1285431
-  },
-  {
-    "id": "notif_1796122644302",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi (Video_184_SeniorMimicry_Part_01_1201_162416.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "04:27 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122644.3026214
-  },
-  {
-    "id": "notif_1796122612816",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_184_SeniorMimicry_Part_01_1201_162416.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "04:26 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122612.8167293
-  },
-  {
-    "id": "notif_1796122521652",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:25 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122521.6528184
-  },
-  {
-    "id": "notif_1796122460290",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:24 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122460.290793
-  },
-  {
-    "id": "notif_1796122313455",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122313.4557204
-  },
-  {
-    "id": "notif_1796122306454",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122306.4547791
-  },
-  {
-    "id": "notif_1796122304118",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122304.1188366
-  },
-  {
-    "id": "notif_1796122273132",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122273.1325657
-  },
-  {
-    "id": "notif_1796122201168",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:20 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122201.1680984
+    "timestamp": 1796125838.7667763
   },
   {
     "id": "notif_1796108511215",
@@ -798,5 +678,125 @@
     "time_str": "06:01 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794270678.4390924
+  },
+  {
+    "id": "notif_1794258685591",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "🏔️ LOC Border Patrol & Maa KaPyar — Part 1: Barfani LOC Ki Pehli Raat (raw_video_1110_023120_p1.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "02:41 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794258685.5916972
+  },
+  {
+    "id": "notif_1794258489331",
+    "type": "info",
+    "title": "📥 Step 7: Video Rendered! Downloading...",
+    "message": "Downloading raw_video_1110_023120_p1.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "02:38 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794258489.331982
+  },
+  {
+    "id": "notif_1794258183568",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "🏔️ LOC Border Patrol & Maa KaPyar — Part 1: Barfani LOC Ki Pehli Raat is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "02:33 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794258183.5688787
+  },
+  {
+    "id": "notif_1794258083456",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: 🏔️ LOC Border Patrol & Maa KaPyar — Part 1: Barfani LOC Ki Pehli Raat | Cast: Makra + Meera (Pastel Peach & Mint Chikankari Anarkal...)",
+    "status": "info",
+    "time_str": "02:31 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794258083.4567761
+  },
+  {
+    "id": "notif_1794243992343",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Frontend)!",
+    "message": "Foji 3D Reel (raw_video_1109_023053_p1.mp4) locked for 11 Nov 2026 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "10:36 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794243992.3435688
+  },
+  {
+    "id": "notif_1794229384996",
+    "type": "success",
+    "title": "📲 Scheduled Reel Posted to IG!",
+    "message": "😂 Barrack Masti, Mess & Brotherhood — Part 1: Mess Ka Gulab Jamun Chor published on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:33 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794229384.9968095
+  },
+  {
+    "id": "notif_1794229380267",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "raw_video_1108_053928_p1.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:33 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794229380.2673862
+  },
+  {
+    "id": "notif_1794227427672",
+    "type": "error",
+    "title": "Pipeline Failed",
+    "message": "'list' object has no attribute 'strip'",
+    "status": "error",
+    "time_str": "06:00 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794227427.6721294
+  },
+  {
+    "id": "notif_1794208805887",
+    "type": "success",
+    "title": "📲 Scheduled Reel Posted to IG!",
+    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 1: Judai Ka Pehla Mod published on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:50 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794208805.887853
+  },
+  {
+    "id": "notif_1794208800027",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "raw_video_1108_060049_p1.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:50 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794208800.0278046
+  },
+  {
+    "id": "notif_1794205859227",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: 🔥 Ustad Ka Ragda & Punishment — Part 3: Baarish, Keechad aur Ustad ki Seeti | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:00 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794205859.2271705
+  },
+  {
+    "id": "notif_1794193366642",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Frontend)!",
+    "message": "Foji 3D Reel (raw_video_1109_055706_p4.mp4) locked for 10 Nov 2026 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "08:32 AM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794193366.6425602
   }
 ]
