@@ -1,15 +1,5 @@
 [
   {
-    "id": "notif_1796126096910",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_184_SeniorMimicry_Part_01_1201_162416.mp4 -> 05 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "05:24 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796126096.9101355
-  },
-  {
     "id": "notif_1796126089805",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -798,5 +788,15 @@
     "time_str": "06:04 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794270870.8992653
+  },
+  {
+    "id": "notif_1794270865616",
+    "type": "warning",
+    "title": "?? 1st Account Limit -> Using 2nd Account!",
+    "message": "Account #1 Limit/Issue (Gemini Screen Reply: I seem to be encountering an error. Can I try something else for you?). Switching to 2nd Account Cookies automatically!",
+    "status": "success",
+    "time_str": "06:04 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794270865.6164289
   }
 ]
