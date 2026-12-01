@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796140460726",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda (Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "09:24 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796140460.7266784
+  },
+  {
     "id": "notif_1796140424194",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
@@ -788,15 +798,5 @@
     "time_str": "06:33 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794272588.9800148
-  },
-  {
-    "id": "notif_1794272584571",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1108_001301_p2.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:33 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794272584.5710704
   }
 ]
