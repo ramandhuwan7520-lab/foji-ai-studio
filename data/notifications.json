@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796086366077",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_177_TrainingUstad_Part_09_1201_062024.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "06:22 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796086366.0772765
+  },
+  {
     "id": "notif_1796086300553",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
