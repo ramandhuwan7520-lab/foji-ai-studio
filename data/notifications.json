@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796125843086",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4 -> 05 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "05:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796125843.0862327
+  },
+  {
     "id": "notif_1796125838766",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "12:00 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794205859.2271705
-  },
-  {
-    "id": "notif_1794193366642",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Frontend)!",
-    "message": "Foji 3D Reel (raw_video_1109_055706_p4.mp4) locked for 10 Nov 2026 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "08:32 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794193366.6425602
   }
 ]
