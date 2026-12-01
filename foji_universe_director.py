@@ -546,11 +546,14 @@ CREATIVE & VIRAL RULES (FOLLOW 100%):
 1. INVENT EVERYTHING FRESH FROM SCRATCH:
    - Invent a brand-new original everyday Indian Army situation, unique real-life location, fresh visual/camera style (documentary handheld, dramatic zoom, sudden whip-pan, comic freeze reaction, candid barracks angle), and an unforgettable twist/punchline.
    - NEVER recycle plots or repeat anything similar to the forbidden list above!
-2. DUMDAR MULTI-CHARACTER DIALOGUES, ACTIONS & REACTIONS:
-   - Do NOT make only Makra speak! Let CHM, BHM, Ustad, Seniors, or Buddies talk back and forth with Makra in sharp, punchy 2-speaker or 3-speaker banter whenever it fits the scene.
-   - Match EVERY dialogue with vivid physical actions, facial expressions, and comedy/emotional reactions.
-   - Use raw, natural, unfiltered desi Fauji/Haryanvi barracks attitude & everyday friendly slang where natural (abe oye, saale, kamine, bakchodi, gyan mat pel, teri bhains ki, band baj gayi, kutta bana diya, dhakkan, savage desi comebacks). Keep it authentic and viral without severe explicit abuse that triggers video refusal.
-   - Keep total spoken `dialogue_hinglish` crisp (14-28 words max) so it fits cleanly inside an 8-second reel with crisp lip-sync.
+2. 10-SECOND AAG-LAGANE WALE MULTI-CHARACTER DIALOGUES (STRICT 15-21 WORDS TOTAL):
+   - NEVER make Makra speak alone! Every scene MUST be a sharp, high-voltage 2-speaker exchange (CHM vs Makra, Ustad vs Makra, Senior vs Makra, Buddy Raju/Sonu vs Makra, or Meera/Maa vs Makra).
+   - 2-BEAT 10-SECOND PACING (SO EVERY WORD COMPLETES CLEANLY WITHOUT CUTTING OFF):
+     * Beat 1 (0s-4s): Speaker 1 throws a sharp taunt, order, or provocation (7-10 words).
+     * Beat 2 (4s-9s): Speaker 2 (Makra or partner) fires back an explosive, goosebumps, or hilarious savage Haryanvi/Hindi punchline (8-11 words) that hits like fire!
+   - HARD LENGTH LIMIT: Total `dialogue_hinglish` MUST be 15 to 21 spoken words MAX (excluding speaker names) so all dialogues finish completely inside 9 seconds with a 1-second killer reaction hold!
+   - Match EVERY dialogue with razor-sharp facial expressions, eye-rolls, chest-puff swagger, shock freeze, or comedy reactions.
+   - Use raw, unfiltered desi Fauji/Haryanvi barracks attitude & natural slang where fitting (abe oye, saale, kamine, bakchodi, gyan mat pel, teri bhains ki, band baj gayi, kutta bana diya, dhakkan, savage desi comebacks) while staying safe from AI video refusal.
 3. SAFE CINEMATIC VISUALS (SO ZERO VIDEOS FAIL):
    - In `visual_scene_description`, avoid depicting firearms, violence, injuries, or trademarked studio names.
    - For tactical/field-ops/hard-condition modes, describe intense realistic grit (muddy obstacle crawl in monsoon rain, dusty outdoor tactical stance & target-range focus, scorching desert march, misty 2 AM outpost watch with walkie-talkie & intense eyes).
@@ -562,7 +565,7 @@ Return ONLY valid raw JSON with these exact keys:
   "episode_title": "Punchy 4-7 word Hinglish title",
   "opening_hook_3s": "Fresh 2-second visual/camera hook that stops scrolling instantly",
   "visual_scene_description": "Vivid original 3D cinematic scene with setting, lighting, camera style, character actions, and sharp facial reactions (clean English)",
-  "dialogue_hinglish": "Brand-new dumdar Hindi/Haryanvi spoken dialogue (14-28 words, multi-character where fitting)",
+  "dialogue_hinglish": "High-voltage 2-speaker Hindi/Haryanvi dialogue (STRICT 15-21 spoken words total so it finishes completely inside 10s with fire punchline)",
   "shayari_hindi": "Fresh 2-line Hindi/Haryanvi shayari or viral punchline matching this reel",
   "song_lyrics_cue": "Matching Bollywood/Haryanvi/Patriotic BGM vibe",
   "bgm_mood_direction": "Exact BGM & SFX direction matching the scene mood",
@@ -755,8 +758,8 @@ def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_ide
     safe_diag = _sanitize_veo_safe_prompt(dialogue_line)
     # Keep dialogue crisp so it fits comfortably inside an 8-second Veo clip
     diag_words = safe_diag.split()
-    if len(diag_words) > 32:
-        safe_diag = " ".join(diag_words[:32]).rstrip(",;:") + "!"
+    if len(diag_words) > 23:
+        safe_diag = " ".join(diag_words[:23]).rstrip(",;:") + "!"
 
     if include_meera:
         char_instruction = (
@@ -773,7 +776,7 @@ def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_ide
     gemini_video_prompt = _sanitize_veo_safe_prompt(
         f"{char_instruction}"
         f"Scene: {safe_hook} {safe_scene} "
-        f"Spoken raw Hindi/Haryanvi dialogue with sharp expressive facial acting, realistic actions/reactions, and crisp lip-sync: \"{safe_diag}\" "
+        f"Fast-paced crisp natural Hindi/Haryanvi 2-speaker dialogue finishing completely within 8.5 seconds with a punchy 1.5-second reaction hold at the end: \"{safe_diag}\" "
         f"Style: High-detail 3D animated feature film lighting, smooth expressive acting, clean 9:16 portrait framing, no on-screen text."
     )
 
@@ -1072,6 +1075,11 @@ def save_scheduled_queue(q_data, sync_cloud=True, allow_unschedule=False):
                         unapp_map[vf] = x
 
                 q_data["published_posts"] = list(pub_map.values())[:150]
+                _merged_claims = list(dict.fromkeys(
+                    [os.path.basename(str(c)) for c in (rem_q.get("upload_claimed_files") or []) if c] +
+                    [os.path.basename(str(c)) for c in (q_data.get("upload_claimed_files") or []) if c]
+                ))[-200:]
+                q_data["upload_claimed_files"] = _merged_claims
                 q_data["scheduled_posts"] = sorted(sched_map.values(), key=lambda x: float(x.get("scheduled_epoch", 0)))
                 q_data["unapproved_videos"] = list(unapp_map.values())
     except Exception as _me:

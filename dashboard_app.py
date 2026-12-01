@@ -1706,6 +1706,20 @@ def _publish_specific_video_to_ig(video_file, custom_caption="", allow_repost=Fa
             if vname in loc_claimed or any(p.get("video_file") == vname for p in loc_pub):
                 raise RuntimeError(f"Duplicate Guard: {vname} is ALREADY claimed/published locally!")
 
+            # V19_DISTRIBUTED_GITHUB_ATOMIC_LOCK: Create-only GitHub file lock (PUT without sha -> 201 for 1st, 422 for 2nd!)
+            _gh_tok_lk = (os.getenv("GITHUB_PAT") or os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or "").strip()
+            _gh_rep_lk = os.getenv("GITHUB_REPO", "ramandhuwan7520-lab/foji-ai-studio").strip()
+            if _gh_tok_lk:
+                _lk_api = f"https://api.github.com/repos/{_gh_rep_lk}/contents/data/upload_claims/{vname}.lock"
+                _lk_hdr = {"Authorization": f"Bearer {_gh_tok_lk}", "Accept": "application/vnd.github+json"}
+                _lk_body = {
+                    "message": f"Claim upload lock {vname} [skip render] [skip ci]",
+                    "content": base64.b64encode(f"pid={os.getpid()}|ts={time.time()}".encode("utf-8")).decode("utf-8"),
+                    "branch": "main"
+                }
+                _lk_resp = requests.put(_lk_api, headers=_lk_hdr, json=_lk_body, timeout=12)
+                if _lk_resp.status_code != 201:
+                    raise RuntimeError(f"Distributed Atomic Lock: {vname} already claimed (HTTP {_lk_resp.status_code})!")
             # ATOMIC PRE-UPLOAD CLAIM: Remove from scheduled_posts & push to GitHub (BLOCKING) BEFORE calling Instagram!
             # Even if instagrapi throws a post-upload error or Render restarts 10 min later, this reel can NEVER double-post!
             q_chk["scheduled_posts"] = [p for p in (q_chk.get("scheduled_posts") or []) if p.get("video_file") != vname]
