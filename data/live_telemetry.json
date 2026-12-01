@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4... (49s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "12:35:50 AM",
-  "epoch": 1796151950.1095538
+  "progress": 77,
+  "updated_at": "12:36:41 AM",
+  "epoch": 1796152001.7417233
 }
