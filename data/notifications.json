@@ -1,13 +1,23 @@
 [
   {
-    "id": "notif_1796122224313",
+    "id": "notif_1796122273132",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "04:21 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122273.1325657
+  },
+  {
+    "id": "notif_1796122201168",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "04:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122224.313564
+    "timestamp": 1796122201.1680984
   },
   {
     "id": "notif_1796108511215",
@@ -788,15 +798,5 @@
     "time_str": "12:00 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794205859.2271705
-  },
-  {
-    "id": "notif_1794193366642",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Frontend)!",
-    "message": "Foji 3D Reel (raw_video_1109_055706_p4.mp4) locked for 10 Nov 2026 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "08:32 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794193366.6425602
   }
 ]
