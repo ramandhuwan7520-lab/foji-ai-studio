@@ -1,153 +1,63 @@
 [
   {
-    "id": "notif_1796152117497",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Khauf Aur Makra Ka Style | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:38 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796152117.4974093
-  },
-  {
-    "id": "notif_1796152084572",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise (Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4) is live on Telegram & Frontend Vault!",
+    "id": "notif_1796154642435",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein locked for 06 Jan 2027 at 06:30 PM IST!",
     "status": "success",
-    "time_str": "12:38 AM",
+    "time_str": "01:20 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796152084.5722134
+    "timestamp": 1796154642.435742
   },
   {
-    "id": "notif_1796152029410",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "12:37 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796152029.410245
-  },
-  {
-    "id": "notif_1796151939495",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "12:35 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151939.495926
-  },
-  {
-    "id": "notif_1796151873544",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:34 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151873.5445056
-  },
-  {
-    "id": "notif_1796151252052",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:24 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151252.0523908
-  },
-  {
-    "id": "notif_1796151247248",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (106s): I'm sorry, I'm experiencing unusually high traffic right n) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "12:24 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151247.2485402
-  },
-  {
-    "id": "notif_1796151244438",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (106s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
-    "status": "error",
-    "time_str": "12:24 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151244.4382117
-  },
-  {
-    "id": "notif_1796151119534",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "12:21 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151119.5343533
-  },
-  {
-    "id": "notif_1796151039325",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:20 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151039.3255181
-  },
-  {
-    "id": "notif_1796144531134",
+    "id": "notif_1796144402083",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4 -> 06 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
-    "time_str": "10:32 PM",
+    "time_str": "10:30 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144531.1340714
+    "timestamp": 1796144402.0833235
   },
   {
-    "id": "notif_1796144479356",
+    "id": "notif_1796144398324",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply locked for 06 Jan 2027 at 12:30 PM IST!",
     "status": "success",
-    "time_str": "10:31 PM",
+    "time_str": "10:29 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144479.3561034
+    "timestamp": 1796144398.3243384
   },
   {
-    "id": "notif_1796143828334",
+    "id": "notif_1796143842662",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4 -> 06 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143828.3347926
+    "timestamp": 1796143842.6629648
   },
   {
-    "id": "notif_1796143824012",
+    "id": "notif_1796143838516",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda locked for 06 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143824.0120823
+    "timestamp": 1796143838.5163693
   },
   {
-    "id": "notif_1796130112848",
+    "id": "notif_1796130123013",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
     "message": "Video_078_BorderNightReality_Part_02_1122_112717.mp4 is now LIVE on @ai_foji_lovelife!",
     "status": "success",
-    "time_str": "06:31 PM",
+    "time_str": "06:32 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796130112.8487253
+    "timestamp": 1796130123.0131528
   },
   {
     "id": "notif_1796126096910",
@@ -798,5 +708,95 @@
     "time_str": "12:04 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292473.1908922
+  },
+  {
+    "id": "notif_1794292445296",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: 😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:04 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292445.2961502
+  },
+  {
+    "id": "notif_1794292440596",
+    "type": "warning",
+    "title": "?? 1st Account Limit -> Using 2nd Account!",
+    "message": "Account #1 Limit/Issue (Gemini Screen Reply: I seem to be encountering an error. Can I try something else for you?). Switching to 2nd Account Cookies automatically!",
+    "status": "success",
+    "time_str": "12:04 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292440.596269
+  },
+  {
+    "id": "notif_1794292438077",
+    "type": "error",
+    "title": "Gemini Screen Error (Video Nahi Bani)",
+    "message": "Screen par yeh aaya: I seem to be encountering an error. Can I try something else for you?",
+    "status": "error",
+    "time_str": "12:03 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292438.0776944
+  },
+  {
+    "id": "notif_1794292362343",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "12:02 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292362.3433685
+  },
+  {
+    "id": "notif_1794292258694",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: 😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:00 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292258.6947553
+  },
+  {
+    "id": "notif_1794280432895",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal (raw_video_1110_083746_p4.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "08:43 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794280432.8954308
+  },
+  {
+    "id": "notif_1794280232747",
+    "type": "info",
+    "title": "📥 Step 7: Video Rendered! Downloading...",
+    "message": "Downloading raw_video_1110_083746_p4.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "08:40 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794280232.7476995
+  },
+  {
+    "id": "notif_1794280172038",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "08:39 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794280172.038288
+  },
+  {
+    "id": "notif_1794280068862",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: 🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "08:37 AM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794280068.8620715
   }
 ]
