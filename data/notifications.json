@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796089846980",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa locked for 02 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796089846.980047
+  },
+  {
     "id": "notif_1796086818213",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
