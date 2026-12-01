@@ -1,53 +1,63 @@
 [
   {
-    "id": "notif_1796151252052",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:24 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796151252.0523908
-  },
-  {
-    "id": "notif_1796151247248",
+    "id": "notif_1796151781313",
     "type": "warning",
     "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (106s): I'm sorry, I'm experiencing unusually high traffic right n) — switching to Account #2!",
+    "message": "Account #1 limit/error (Could not verify Gemini login within timeout.) — switching to Account #2!",
     "status": "warning",
-    "time_str": "12:24 AM",
+    "time_str": "12:33 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151247.2485402
+    "timestamp": 1796151781.3134398
   },
   {
-    "id": "notif_1796151244438",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (106s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
-    "status": "error",
-    "time_str": "12:24 AM",
+    "id": "notif_1796151215704",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Shayari, Desi Songs & Chutkule — Part 1: Makra Ka Bulletproof Pet | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:23 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151244.4382117
+    "timestamp": 1796151215.7041698
   },
   {
-    "id": "notif_1796151119534",
+    "id": "notif_1796151191247",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein (Video_189_FaujiEmotions_Part_01_1202_002037.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "12:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151191.2471201
+  },
+  {
+    "id": "notif_1796151162708",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_189_FaujiEmotions_Part_01_1202_002037.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "12:22 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151162.7087698
+  },
+  {
+    "id": "notif_1796151116673",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal is now rendering in Gemini!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein is now rendering in Gemini!",
     "status": "info",
     "time_str": "12:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151119.5343533
+    "timestamp": 1796151116.6734798
   },
   {
-    "id": "notif_1796151039325",
+    "id": "notif_1796151045088",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "12:20 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151039.3255181
+    "timestamp": 1796151045.0882869
   },
   {
     "id": "notif_1796144531134",
@@ -788,15 +798,5 @@
     "time_str": "12:02 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292362.3433685
-  },
-  {
-    "id": "notif_1794292258694",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: 😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:00 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292258.6947553
   }
 ]
