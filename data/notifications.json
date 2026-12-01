@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796108025948",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad locked for 04 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "12:23 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796108025.9482603
+  },
+  {
     "id": "notif_1796108006813",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "06:31 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794186097.9531915
-  },
-  {
-    "id": "notif_1794186093007",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1108_202515_p2.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:31 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794186093.0076008
   }
 ]
