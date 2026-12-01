@@ -1,63 +1,63 @@
 [
   {
-    "id": "notif_1796122460290",
+    "id": "notif_1796122483486",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand is now rendering in Gemini!",
     "status": "info",
     "time_str": "04:24 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122460.290793
+    "timestamp": 1796122483.486419
   },
   {
-    "id": "notif_1796122313455",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122313.4557204
-  },
-  {
-    "id": "notif_1796122306454",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122306.4547791
-  },
-  {
-    "id": "notif_1796122304118",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122304.1188366
-  },
-  {
-    "id": "notif_1796122273132",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122273.1325657
-  },
-  {
-    "id": "notif_1796122201168",
+    "id": "notif_1796122422825",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:23 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122422.8252897
+  },
+  {
+    "id": "notif_1796122399752",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update (Video_184_ChmBhmClash_Part_01_1201_162019.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "04:23 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122399.7521317
+  },
+  {
+    "id": "notif_1796122352749",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_184_ChmBhmClash_Part_01_1201_162019.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "04:22 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122352.749822
+  },
+  {
+    "id": "notif_1796122296074",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "04:21 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122296.0750241
+  },
+  {
+    "id": "notif_1796122224313",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "04:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122201.1680984
+    "timestamp": 1796122224.313564
   },
   {
     "id": "notif_1796108511215",
