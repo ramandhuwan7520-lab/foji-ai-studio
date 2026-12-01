@@ -167,24 +167,14 @@
   ],
   "published_posts": [
     {
-      "id": "vid_raw_video_1109_010404_p1.mp4",
+      "id": "pub_1796084849320",
       "video_file": "raw_video_1109_010404_p1.mp4",
-      "title": "⚔️ Agniveer Training Center & Drill — Part 1: 4 AM Ki Whistle Aur Pehla Ragda",
-      "track_id": "training_ustad",
-      "part_number": 1,
-      "dialogue": "Ustad ji, gaon mein toh suraj humein jagata tha, par yahan toh aapki seeti ne neend ke saath saath saare veham bhi uda diye, ab toh bas ragda hi sahara hai!",
-      "shayari": "Nind ko tyaga hai ab sapno ko paane ke liye,\nYe vardi ki chamak kafi hai zamane ko dikhane ke liye.",
+      "title": "Foji 3D Reel (raw_video_1109_010404_p1.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
       "caption": "🎖️ Part 1: 4 AM Ki Whistle Aur Pehla Ragda | ⚔️ Agniveer Training Center & Drill\n\n🗣️ \"Ustad ji, gaon mein toh suraj humein jagata tha, par yahan toh aapki seeti ne neend ke saath saath saare veham bhi uda diye, ab toh bas ragda hi sahara hai!\"\n\n🔥 Nind ko tyaga hai ab sapno ko paane ke liye,\nYe vardi ki chamak kafi hai zamane ko dikhane ke liye.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#AgniveerLife #ArmyTraining #FojiMakra #IndianArmy #DesiHumor #JaiHind",
-      "created_at": "09 Nov 2026, 01:10 AM IST",
       "status": "published",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-11-10_18:30",
-      "scheduled_epoch": 1794315600.0,
-      "scheduled_display": "10 Nov 2026 at 06:30 PM IST",
-      "date_label": "10 Nov 2026",
-      "time_label": "06:30 PM",
       "published_at": "01 Dec 2026, 05:57 AM IST",
-      "ig_media_pk": "4042174896211523197"
+      "ig_media_pk": "LIVE"
     },
     {
       "id": "pub_1794272587203",
@@ -271,7 +261,7 @@
       "ig_media_pk": "LIVE"
     }
   ],
-  "updated_epoch": 1796084842.5807538,
+  "updated_epoch": 1796084849.320086,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
