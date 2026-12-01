@@ -1,83 +1,93 @@
 [
   {
-    "id": "notif_1796104558846",
+    "id": "notif_1796104576946",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Foji & Fojan Desi Nok-Jhok — Part 9: Hilltop Signal Aur Asli Chai | Cast: Makra + Meera (Lavender Purple Contemporary Kurti wit...)",
+    "status": "info",
+    "time_str": "11:26 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104576.9466052
+  },
+  {
+    "id": "notif_1796104543119",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
-    "message": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu (Video_181_AgniveerReality_Part_09_1201_112315.mp4) is live on Telegram & Frontend Vault!",
+    "message": "Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad (Video_182_AgniveerReality_Part_09_1201_112323.mp4) is live on Telegram & Frontend Vault!",
     "status": "success",
     "time_str": "11:25 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104558.8465772
+    "timestamp": 1796104543.1197278
   },
   {
-    "id": "notif_1796104526407",
+    "id": "notif_1796104518940",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_181_AgniveerReality_Part_09_1201_112315.mp4 from Gemini...",
+    "message": "Downloading Video_182_AgniveerReality_Part_09_1201_112323.mp4 from Gemini...",
     "status": "info",
     "time_str": "11:25 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104526.4070482
+    "timestamp": 1796104518.9404683
   },
   {
-    "id": "notif_1796104466357",
+    "id": "notif_1796104472430",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu is now rendering in Gemini!",
+    "message": "Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:24 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104466.3578908
+    "timestamp": 1796104472.4308577
   },
   {
-    "id": "notif_1796104400359",
+    "id": "notif_1796104407038",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:23 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104400.3592007
+    "timestamp": 1796104407.038264
   },
   {
-    "id": "notif_1796104367980",
+    "id": "notif_1796104382631",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
-    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty (Video_180_DutyFatigue_Part_09_1201_112001.mp4) is live on Telegram & Frontend Vault!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda (Video_180_DutyFatigue_Part_09_1201_111957.mp4) is live on Telegram & Frontend Vault!",
     "status": "success",
-    "time_str": "11:22 AM",
+    "time_str": "11:23 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104367.9803832
+    "timestamp": 1796104382.6318204
   },
   {
-    "id": "notif_1796104337697",
+    "id": "notif_1796104352553",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_112001.mp4 from Gemini...",
+    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_111957.mp4 from Gemini...",
     "status": "info",
     "time_str": "11:22 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104337.6970704
+    "timestamp": 1796104352.5534651
   },
   {
-    "id": "notif_1796104282253",
+    "id": "notif_1796104271448",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty is now rendering in Gemini!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:21 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104282.253492
+    "timestamp": 1796104271.4489098
   },
   {
-    "id": "notif_1796104206787",
+    "id": "notif_1796104200816",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:20 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104206.7872248
+    "timestamp": 1796104200.816292
   },
   {
     "id": "notif_1796090247507",
@@ -788,15 +798,5 @@
     "time_str": "02:37 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794172025.8396878
-  },
-  {
-    "id": "notif_1794171770252",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 3: Chithhi Ka Intezaar Aur Pyaar is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "02:32 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794171770.2523198
   }
 ]
