@@ -1,5 +1,12 @@
 {
+  "active_mode": "auto_rotate",
+  "selected_track_id": "chm_bhm_clash",
+  "last_rotated_index": -1,
+  "custom_idea": "",
+  "bgm_volume": 20,
+  "dialog_volume": 100,
   "auto_rotate": true,
   "selected_track": "",
-  "active_track_id": ""
+  "active_track_id": "",
+  "updated_epoch": 1796122183.71101
 }
