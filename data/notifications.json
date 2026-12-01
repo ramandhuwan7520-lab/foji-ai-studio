@@ -1,53 +1,33 @@
 [
   {
-    "id": "notif_1796122313455",
+    "id": "notif_1796122352749",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_184_ChmBhmClash_Part_01_1201_162019.mp4 from Gemini...",
     "status": "info",
-    "time_str": "04:21 PM",
+    "time_str": "04:22 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122313.4557204
+    "timestamp": 1796122352.749822
   },
   {
-    "id": "notif_1796122306454",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122306.4547791
-  },
-  {
-    "id": "notif_1796122304118",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122304.1188366
-  },
-  {
-    "id": "notif_1796122273132",
+    "id": "notif_1796122296074",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update is now rendering in Gemini!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update is now rendering in Gemini!",
     "status": "info",
     "time_str": "04:21 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122273.1325657
+    "timestamp": 1796122296.0750241
   },
   {
-    "id": "notif_1796122201168",
+    "id": "notif_1796122224313",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "04:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796122201.1680984
+    "timestamp": 1796122224.313564
   },
   {
     "id": "notif_1796108511215",
@@ -798,5 +778,25 @@
     "time_str": "06:00 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794227427.6721294
+  },
+  {
+    "id": "notif_1794208805887",
+    "type": "success",
+    "title": "📲 Scheduled Reel Posted to IG!",
+    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 1: Judai Ka Pehla Mod published on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:50 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794208805.887853
+  },
+  {
+    "id": "notif_1794208800027",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "raw_video_1108_060049_p1.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:50 PM",
+    "date_str": "09 Nov 2026",
+    "timestamp": 1794208800.0278046
   }
 ]
