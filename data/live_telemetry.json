@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
-  "sub_detail": "Gemini Veo rendering Video_188_FiringOpsReality_Part_01_1201_212444.mp4... (50s elapsed)",
-  "status": "active",
-  "progress": 77,
-  "updated_at": "09:27:07 PM",
-  "epoch": 1796140627.18279
+  "step_num": 1,
+  "step_title": "Warning: Gemini Screen Error (Video Nahi Bani)",
+  "sub_detail": "Screen par yeh aaya: I encountered an error doing what you asked. Could you try again?",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "09:27:16 PM",
+  "epoch": 1796140636.999412
 }
