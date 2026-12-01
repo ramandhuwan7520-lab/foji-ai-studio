@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_184_ChmBhmClash_Part_01_1201_161956.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 62,
-  "updated_at": "04:21:22 PM",
-  "epoch": 1796122282.0618901
+  "progress": 75,
+  "updated_at": "04:21:23 PM",
+  "epoch": 1796122283.9214633
 }
