@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796104200816",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104200.816292
+  },
+  {
     "id": "notif_1796090247507",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "08:34 PM",
     "date_str": "08 Nov 2026",
     "timestamp": 1794150249.2944403
-  },
-  {
-    "id": "notif_1794150236229",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Frontend)!",
-    "message": "😂 Barrack Masti, Mess & Brotherhood — Part 1: Mess Ka Gulab Jamun Chor locked for 09 Nov 2026 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "08:33 PM",
-    "date_str": "08 Nov 2026",
-    "timestamp": 1794150236.2292395
   }
 ]
