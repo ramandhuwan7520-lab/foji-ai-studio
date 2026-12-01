@@ -2462,5 +2462,27 @@
     "scheduled_for": "2027-01-02 18:30:00",
     "scheduled_full_badge": "02 Jan 2027 • 06:30 PM IST",
     "locked_at": 1796089847.7773013
+  },
+  "Video_179_UnitRagda_Part_09_1201_062349.mp4": {
+    "id": "vid_Video_179_UnitRagda_Part_09_1201_062349.mp4",
+    "video_file": "Video_179_UnitRagda_Part_09_1201_062349.mp4",
+    "title": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda",
+    "track_id": "unit_ragda",
+    "part_number": 9,
+    "dialogue": "Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!",
+    "shayari": "Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!",
+    "caption": "🎖️ Part 9: Signal Ka Sannata Aur Mess Ka Ragda | Ustad Ka Ragda & Punishment\n\n🗣️ \"Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!\"\n\n🔥 Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!\n\n🎵 Vibe: Soulful Haryanvi melody with a hard-hitting dholak transition.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+    "created_at": "01 Dec 2026, 06:26 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-03_06:30",
+    "scheduled_epoch": 1798938000.0,
+    "scheduled_display": "03 Jan 2027 at 06:30 AM IST",
+    "date_label": "03 Jan 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-01-03T06:30:00+05:30",
+    "scheduled_for": "2027-01-03 06:30:00",
+    "scheduled_full_badge": "03 Jan 2027 • 06:30 AM IST",
+    "locked_at": 1796090035.931306
   }
 }
