@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796141075941",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 1: Mess Chori Aur Makra Ka Jugad | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:34 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796141075.9418051
+  },
+  {
     "id": "notif_1796141071000",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "08:37 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280068.8620715
-  },
-  {
-    "id": "notif_1794272588979",
-    "type": "success",
-    "title": "📲 Scheduled Reel Posted to IG!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 2: Palti Ka Bhooth & Dhool Ka Swad published on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:33 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794272588.9800148
   }
 ]
