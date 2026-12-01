@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796151252052",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:24 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151252.0523908
+  },
+  {
     "id": "notif_1796151247248",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "12:00 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292258.6947553
-  },
-  {
-    "id": "notif_1794280432895",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal (raw_video_1110_083746_p4.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "08:43 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280432.8954308
   }
 ]
