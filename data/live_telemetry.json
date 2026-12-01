@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_184_SeniorMimicry_Part_01_1201_162416.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_185_SeniorMimicry_Part_01_1201_162339.mp4... (49s elapsed)",
   "status": "active",
-  "progress": 75,
-  "updated_at": "04:25:30 PM",
-  "epoch": 1796122530.329756
+  "progress": 77,
+  "updated_at": "04:25:45 PM",
+  "epoch": 1796122545.6570213
 }
