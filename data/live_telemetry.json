@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Stage 5: Prompt Sent -> Rendering Started!",
-  "sub_detail": "Gemini Veo is rendering Video_185_SeniorMimicry_Part_01_1201_162339.mp4...",
+  "step_num": 3,
+  "step_title": "Stage 3: Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 68,
-  "updated_at": "04:24:42 PM",
-  "epoch": 1796122482.380036
+  "progress": 45,
+  "updated_at": "04:24:48 PM",
+  "epoch": 1796122488.5139694
 }
