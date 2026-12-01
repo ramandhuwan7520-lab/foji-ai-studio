@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Stage 2: Cookie Sign-In (Account #2)",
-  "sub_detail": "Logging into Gemini & preparing Makra + Meera (Lavender Purple Contemporary Kurti wit...)...",
-  "status": "active",
-  "progress": 25,
-  "updated_at": "11:27:10 AM",
-  "epoch": 1796104630.616021
+  "step_num": 3,
+  "step_title": "Limit Reached (Account #1)",
+  "sub_detail": "Create Video Not Active on Account #1 \u2014 Create video composer ('Describe your video') did not activate (Limit Full)",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "11:27:14 AM",
+  "epoch": 1796104634.2545106
 }
