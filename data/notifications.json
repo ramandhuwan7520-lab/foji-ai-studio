@@ -1,23 +1,33 @@
 [
   {
-    "id": "notif_1796140330168",
+    "id": "notif_1796140424194",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 1: Mess Chori Aur Makra Ka Jugad is now rendering in Gemini!",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4 from Gemini...",
     "status": "info",
-    "time_str": "09:22 PM",
+    "time_str": "09:23 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796140330.1685243
+    "timestamp": 1796140424.1945007
   },
   {
-    "id": "notif_1796140244515",
+    "id": "notif_1796140310027",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "09:21 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796140310.0271962
+  },
+  {
+    "id": "notif_1796140221879",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 1: Mess Chori Aur Makra Ka Jugad | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "09:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796140244.515953
+    "timestamp": 1796140221.879497
   },
   {
     "id": "notif_1796130123013",
@@ -788,15 +798,5 @@
     "time_str": "06:33 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794272584.5710704
-  },
-  {
-    "id": "notif_1794270975189",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 4: Digital Ishq Aur Border Ka Pehra (raw_video_1110_060115_p4.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:06 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794270975.1897357
   }
 ]
