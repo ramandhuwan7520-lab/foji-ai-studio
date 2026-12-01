@@ -1,6 +1,6 @@
 {
   "active_mode": "auto_rotate",
-  "selected_track_id": "fauji_shayari_chutkule",
+  "selected_track_id": "chm_bhm_clash",
   "last_rotated_index": -1,
   "custom_idea": "",
   "bgm_volume": 20,
@@ -8,5 +8,5 @@
   "auto_rotate": true,
   "selected_track": "",
   "active_track_id": "",
-  "updated_epoch": 1796151847.2227316
+  "updated_epoch": 1796152096.006976
 }
