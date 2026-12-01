@@ -2594,5 +2594,27 @@
     "scheduled_for": "2027-01-05 06:30:00",
     "scheduled_full_badge": "05 Jan 2027 • 06:30 AM IST",
     "locked_at": 1796125839.757064
+  },
+  "Video_185_SeniorMimicry_Part_01_1201_162339.mp4": {
+    "id": "vid_Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
+    "video_file": "Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
+    "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand",
+    "track_id": "senior_mimicry",
+    "part_number": 1,
+    "dialogue": "Makra: 'Oye dhakkan! Chhaati nikaal, pet andar! Main Ustad hoon, tera chacha nahi!' Ustad: 'Makra! Nakal toh top hai... ab 50 pushups bhi top hi maarna!'",
+    "shayari": "Ustad ki nakal mein maza toh bada aata hai, par jab peeche Ustad khada ho, toh paseena chhoot jaata hai!",
+    "caption": "🎖️ Part 1: Ustad Ki Carbon Copy Ka Kaand | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! Chhaati nikaal, pet andar! Main Ustad hoon, tera chacha nahi!' Ustad: 'Makra! Nakal toh top hai... ab 50 pushups bhi top hi maarna!'\"\n\n🔥 Ustad ki nakal mein maza toh bada aata hai, par jab peeche Ustad khada ho, toh paseena chhoot jaata hai!\n\n🎵 Vibe: Funny Haryanvi dhol beat with a sudden 'thud' sound effect\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #mimicrycomedy #barrackslife",
+    "created_at": "01 Dec 2026, 04:26 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-05_12:30",
+    "scheduled_epoch": 1799132400.0,
+    "scheduled_display": "05 Jan 2027 at 12:30 PM IST",
+    "date_label": "05 Jan 2027",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2027-01-05T12:30:00+05:30",
+    "scheduled_for": "2027-01-05 12:30:00",
+    "scheduled_full_badge": "05 Jan 2027 • 12:30 PM IST",
+    "locked_at": 1796126047.673336
   }
 }
