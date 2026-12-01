@@ -1,23 +1,33 @@
 [
   {
-    "id": "notif_1796151119534",
+    "id": "notif_1796151162708",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_189_FaujiEmotions_Part_01_1202_002037.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "12:22 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151162.7087698
+  },
+  {
+    "id": "notif_1796151116673",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal is now rendering in Gemini!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein is now rendering in Gemini!",
     "status": "info",
     "time_str": "12:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151119.5343533
+    "timestamp": 1796151116.6734798
   },
   {
-    "id": "notif_1796151039325",
+    "id": "notif_1796151045088",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "12:20 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796151039.3255181
+    "timestamp": 1796151045.0882869
   },
   {
     "id": "notif_1796144531134",
@@ -788,15 +798,5 @@
     "time_str": "08:40 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280232.7476995
-  },
-  {
-    "id": "notif_1794280172038",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "08:39 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280172.038288
   }
 ]
