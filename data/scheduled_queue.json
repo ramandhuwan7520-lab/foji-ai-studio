@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
-      "video_file": "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
-      "title": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 2: Station Ki Baarish Aur Maa Ki Call",
-      "track_id": "fauji_dosti_barracks",
-      "part_number": 2,
-      "dialogue": "Bawli, duniya BTS pe nache, par mere liye teri chai aur maa ki call hi asli sukoon hai!",
-      "shayari": "Vardi ki shaan aur ghar ki yaad saath chalti hai,\nJab baarish mein maa ki call aur yaar ki chai milti hai.",
-      "caption": "🎖️ Part 2: Station Ki Baarish Aur Maa Ki Call | Fauji Dosti & Barracks Ki Asli Zindagi\n\n🗣️ \"Bawli, duniya BTS pe nache, par mere liye teri chai aur maa ki call hi asli sukoon hai!\"\n\n🔥 Vardi ki shaan aur ghar ki yaad saath chalti hai,\nJab baarish mein maa ki call aur yaar ki chai milti hai.\n\n🎵 Vibe: O ghar aaja pardesi tera des bulaye re...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujihomecoming #stationdiaries #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos",
-      "created_at": "22 Nov 2026, 11:26 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-01_12:30",
-      "scheduled_epoch": 1796108400.0,
-      "scheduled_display": "01 Dec 2026 at 12:30 PM IST",
-      "date_label": "01 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-01T12:30:00+05:30",
-      "scheduled_for": "2026-12-01 12:30:00",
-      "scheduled_full_badge": "01 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1795352471.835332
-    },
-    {
       "id": "vid_Video_078_BorderNightReality_Part_02_1122_112717.mp4",
       "video_file": "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
       "title": "LOC Border Raat Ki Asli Pehredari — Part 2: Trunk Ka Asli Raaz",
@@ -3137,7 +3115,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796108034.8462963,
+  "updated_epoch": 1796108414.9804494,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4053,6 +4031,7 @@
     }
   ],
   "upload_claimed_files": [
-    "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4"
+    "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
+    "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4"
   ]
 }
