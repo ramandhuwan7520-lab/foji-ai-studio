@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796122306454",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I seem to be encountering an error. Can I try something else) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "04:21 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122306.4547791
+  },
+  {
     "id": "notif_1796122304118",
     "type": "error",
     "title": "⚠️ Gemini Video Error",
@@ -788,15 +798,5 @@
     "time_str": "12:50 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794208805.887853
-  },
-  {
-    "id": "notif_1794208800027",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1108_060049_p1.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "12:50 PM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794208800.0278046
   }
 ]
