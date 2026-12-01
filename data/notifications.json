@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796151785826",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Shayari, Desi Songs & Chutkule — Part 1: Makra Ka Bulletproof Pet | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "12:33 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151785.8264341
+  },
+  {
     "id": "notif_1796151781313",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "12:03 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292438.0776944
-  },
-  {
-    "id": "notif_1794292362343",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "12:02 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292362.3433685
   }
 ]
