@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796151247248",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (106s): I'm sorry, I'm experiencing unusually high traffic right n) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "12:24 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796151247.2485402
+  },
+  {
     "id": "notif_1796151244438",
     "type": "error",
     "title": "⚠️ Gemini Video Error",
@@ -788,15 +798,5 @@
     "time_str": "08:43 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794280432.8954308
-  },
-  {
-    "id": "notif_1794280232747",
-    "type": "info",
-    "title": "📥 Step 7: Video Rendered! Downloading...",
-    "message": "Downloading raw_video_1110_083746_p4.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "08:40 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280232.7476995
   }
 ]
