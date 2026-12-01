@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_189_FaujiEmotions_Part_01_1202_002034.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 28s \u2014 hovering & downloading Video_189_FaujiEmotions_Part_01_1202_002037.mp4...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "12:22:08 AM",
-  "epoch": 1796151128.9501052
+  "progress": 86,
+  "updated_at": "12:22:38 AM",
+  "epoch": 1796151158.1753414
 }
