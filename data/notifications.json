@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796125834475",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4 -> 05 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "05:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796125834.4752676
+  },
+  {
     "id": "notif_1796125830612",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:01 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794270678.4390924
-  },
-  {
-    "id": "notif_1794258685591",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "🏔️ LOC Border Patrol & Maa KaPyar — Part 1: Barfani LOC Ki Pehli Raat (raw_video_1110_023120_p1.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "02:41 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794258685.5916972
   }
 ]
