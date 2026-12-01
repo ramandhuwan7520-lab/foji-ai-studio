@@ -1,18 +1,6 @@
 {
   "unapproved_videos": [
     {
-      "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "video_file": "Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "title": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna",
-      "track_id": "funny_fauji",
-      "part_number": 9,
-      "dialogue": "Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!",
-      "shayari": "Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.",
-      "caption": "🎖️ Part 9: Pehli Pagaar Aur Maayi Ka Gehna | Fauji Masti, Bakwas & Comedy\n\n🗣️ \"Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!\"\n\n🔥 Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.\n\n🎵 Vibe: Maa meri pyaari maa, tera laadla fauji ban gaya...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 06:30 AM IST",
-      "status": "awaiting_approval"
-    },
-    {
       "id": "vid_Video_179_UnitRagda_Part_09_1201_062349.mp4",
       "video_file": "Video_179_UnitRagda_Part_09_1201_062349.mp4",
       "title": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda",
@@ -38,28 +26,6 @@
     }
   ],
   "scheduled_posts": [
-    {
-      "id": "vid_Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
-      "video_file": "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
-      "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 2: Subah Ka Pehla Kadam",
-      "track_id": "chhutti_ghar_wapsi",
-      "part_number": 2,
-      "dialogue": "Bawli, gaon ki mitti ki khushbu aur maa ke pairon ki dhool ne saari thakaan mita di!",
-      "shayari": "Bhaari trunk utha ke jab aangan mein aya, Maa ki aankh ka paani dekh ke dil bhar aaya!",
-      "caption": "🎖️ Part 2: Subah Ka Pehla Kadam | Chhutti, Maa-Baap & Ghar Ki Yaadein\n\n🗣️ \"Bawli, gaon ki mitti ki khushbu aur maa ke pairon ki dhool ne saari thakaan mita di!\"\n\n🔥 Bhaari trunk utha ke jab aangan mein aya, Maa ki aankh ka paani dekh ke dil bhar aaya!\n\n🎵 Vibe: Maa ke haath ki chai aur ghar ka sukoon...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujihomecoming #villagecourtyard #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos",
-      "created_at": "22 Nov 2026, 11:23 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-01_06:30",
-      "scheduled_epoch": 1796086800.0,
-      "scheduled_display": "01 Dec 2026 at 06:30 AM IST",
-      "date_label": "01 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-01T06:30:00+05:30",
-      "scheduled_for": "2026-12-01 06:30:00",
-      "scheduled_full_badge": "01 Dec 2026 • 06:30 AM IST",
-      "locked_at": 1795352471.8353314
-    },
     {
       "id": "vid_Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
       "video_file": "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
@@ -3049,7 +3015,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796086813.5057523,
+  "updated_epoch": 1796086811.783832,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3964,5 +3930,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "upload_claimed_files": []
+  "upload_claimed_files": [
+    "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4"
+  ]
 }
