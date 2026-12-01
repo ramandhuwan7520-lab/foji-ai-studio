@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Stage 5: Prompt Sent -> Rendering Started!",
-  "sub_detail": "Gemini Veo is rendering Video_179_UnitRagda_Part_09_1201_062349.mp4...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_179_UnitRagda_Part_09_1201_062349.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 68,
-  "updated_at": "06:24:59 AM",
-  "epoch": 1796086499.3626425
+  "progress": 75,
+  "updated_at": "06:25:09 AM",
+  "epoch": 1796086509.822268
 }
