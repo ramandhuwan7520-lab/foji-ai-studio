@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796122399752",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update (Video_184_ChmBhmClash_Part_01_1201_162019.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "04:23 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122399.7521317
+  },
+  {
     "id": "notif_1796122352749",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
@@ -788,15 +798,5 @@
     "time_str": "12:50 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794208805.887853
-  },
-  {
-    "id": "notif_1794208800027",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1108_060049_p1.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "12:50 PM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794208800.0278046
   }
 ]
