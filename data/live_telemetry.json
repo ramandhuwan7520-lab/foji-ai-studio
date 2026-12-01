@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (10.2 min)",
-  "sub_detail": "Gemini Veo rendering Video_187_DostoKiBackchodi_Part_01_1201_162745.mp4... (609s elapsed)",
+  "step_num": 1,
+  "step_title": "Step 1: Launching Cloud Studio (3x)",
+  "sub_detail": "Auto Session: Night Session (09:19 PM IST) \u2014 Dispatching 3 video(s) to GitHub Actions...",
   "status": "active",
-  "progress": 92,
-  "updated_at": "04:39:12 PM",
-  "epoch": 1796123352.1710963
+  "progress": 15,
+  "updated_at": "09:19:13 PM",
+  "epoch": 1796140153.4842796
 }
