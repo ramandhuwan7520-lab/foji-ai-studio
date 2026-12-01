@@ -1,9 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Warning: Gemini Screen Error (Video Nahi Bani)",
-  "sub_detail": "Screen par yeh aaya: I encountered an error doing what you asked. Could you try again?",
-  "status": "error",
-  "progress": 0,
-  "updated_at": "09:27:16 PM",
-  "epoch": 1796140636.999412
+  "step_num": 2,
+  "step_title": "Switching to Account #2",
+  "sub_detail": "Account #1 limit/error (Gemini Screen Reply: I encountered an error doing what you asked. Could you try again?) \u2014 switching to Account #2!",
+  "status": "active",
+  "progress": 22,
+  "updated_at": "09:27:21 PM",
+  "epoch": 1796140641.7896452
 }
