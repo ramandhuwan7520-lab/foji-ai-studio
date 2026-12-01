@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_num": 4,
+  "step_title": "Step 4: Cast & 9:16 (Acc #1)",
+  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
   "status": "active",
-  "progress": 74,
-  "updated_at": "04:28:26 PM",
-  "epoch": 1796122706.910646
+  "progress": 48,
+  "updated_at": "04:28:28 PM",
+  "epoch": 1796122708.614009
 }
