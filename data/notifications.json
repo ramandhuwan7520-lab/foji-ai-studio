@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796090038656",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_179_UnitRagda_Part_09_1201_062349.mp4 -> 03 Jan 2027 at 06:30 AM IST",
-    "status": "schedule",
-    "time_str": "07:23 AM",
+    "id": "notif_1796090050069",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda locked for 03 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:24 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796090038.6560462
+    "timestamp": 1796090050.06903
   },
   {
     "id": "notif_1796089850363",
