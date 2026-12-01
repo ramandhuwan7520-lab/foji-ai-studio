@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796126045172",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand locked for 05 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "05:24 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796126045.172759
+  },
+  {
     "id": "notif_1796125843086",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:50 PM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794208800.0278046
-  },
-  {
-    "id": "notif_1794205859227",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: 🔥 Ustad Ka Ragda & Punishment — Part 3: Baarish, Keechad aur Ustad ki Seeti | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "12:00 PM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794205859.2271705
   }
 ]
