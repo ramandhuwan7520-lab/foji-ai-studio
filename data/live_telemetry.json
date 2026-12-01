@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Batch Video 2/3",
-  "sub_detail": "Starting fresh 3D story 2 of 3...",
+  "step_num": 1,
+  "step_title": "Stage 1: AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 20,
-  "updated_at": "09:24:30 PM",
-  "epoch": 1796140470.4509652
+  "progress": 12,
+  "updated_at": "09:24:47 PM",
+  "epoch": 1796140487.072165
 }
