@@ -1,33 +1,43 @@
 [
   {
-    "id": "notif_1796104352553",
+    "id": "notif_1796104367980",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty (Video_180_DutyFatigue_Part_09_1201_112001.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "11:22 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104367.9803832
+  },
+  {
+    "id": "notif_1796104337697",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_111957.mp4 from Gemini...",
+    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_112001.mp4 from Gemini...",
     "status": "info",
     "time_str": "11:22 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104352.5534651
+    "timestamp": 1796104337.6970704
   },
   {
-    "id": "notif_1796104271448",
+    "id": "notif_1796104282253",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda is now rendering in Gemini!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:21 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104271.4489098
+    "timestamp": 1796104282.253492
   },
   {
-    "id": "notif_1796104200816",
+    "id": "notif_1796104206787",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:20 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104200.816292
+    "timestamp": 1796104206.7872248
   },
   {
     "id": "notif_1796090247507",
@@ -788,15 +798,5 @@
     "time_str": "01:06 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794166609.2013514
-  },
-  {
-    "id": "notif_1794166550284",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "⚔️ Agniveer Training Center & Drill — Part 1: 4 AM Ki Whistle Aur Pehla Ragda is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "01:05 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794166550.2846546
   }
 ]
