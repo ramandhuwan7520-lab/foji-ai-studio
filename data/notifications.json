@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796086565786",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_179_UnitRagda_Part_09_1201_062349.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "06:26 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796086565.786203
+  },
+  {
     "id": "notif_1796086500621",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
