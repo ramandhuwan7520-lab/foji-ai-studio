@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796107834321",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_180_DutyFatigue_Part_09_1201_112001.mp4 -> 04 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796107834.3214905
+  },
+  {
     "id": "notif_1796107829668",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:04 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794184461.7441952
-  },
-  {
-    "id": "notif_1794184393143",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "⚔️ Agniveer Training Center & Drill — Part 2: Mud Crawl Aur Maidan-e-Jung is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "06:03 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794184393.1432242
   }
 ]
