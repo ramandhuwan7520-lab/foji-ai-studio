@@ -2572,5 +2572,27 @@
     "scheduled_for": "2027-01-04 18:30:00",
     "scheduled_full_badge": "04 Jan 2027 • 06:30 PM IST",
     "locked_at": 1796108039.6730773
+  },
+  "Video_184_ChmBhmClash_Part_01_1201_162019.mp4": {
+    "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
+    "video_file": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
+    "title": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update",
+    "track_id": "chm_bhm_clash",
+    "part_number": 1,
+    "dialogue": "BHM: Oye Makra! Ab sab digital hai, tere gande joote is iPad mein save ho gaye! Makra (Whisper): BHM saab, iPad seedha pakadlo, varna photo mein meri boots upar aur aapki akal neeche dikhegi!",
+    "shayari": "Digital zamana hai par rob wahi purana hai, BHM saab ko iPad se jyada, humein thokane ka bahana hai!",
+    "caption": "🎖️ Part 1: BHM Ka Digital Ragda Update | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"BHM: Oye Makra! Ab sab digital hai, tere gande joote is iPad mein save ho gaye! Makra (Whisper): BHM saab, iPad seedha pakadlo, varna photo mein meri boots upar aur aapki akal neeche dikhegi!\"\n\n🔥 Digital zamana hai par rob wahi purana hai, BHM saab ko iPad se jyada, humein thokane ka bahana hai!\n\n🎵 Vibe: Funny Haryanvi instrumental with a sudden record scratch beat drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujicomedy #desifauji",
+    "created_at": "01 Dec 2026, 04:23 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-05_06:30",
+    "scheduled_epoch": 1799110800.0,
+    "scheduled_display": "05 Jan 2027 at 06:30 AM IST",
+    "date_label": "05 Jan 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-01-05T06:30:00+05:30",
+    "scheduled_for": "2027-01-05 06:30:00",
+    "scheduled_full_badge": "05 Jan 2027 • 06:30 AM IST",
+    "locked_at": 1796125832.0955527
   }
 }
