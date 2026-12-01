@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "\u23f1\ufe0f 15-Min Timeout -> Moving to Next Video",
-  "sub_detail": "6-Minute Smart Render Timeout (12.1 min) reached for Video_187_DostoKiBackchodi_Part_01_1201_212035.mp4. Stopping this attempt to start the next video \u2014 Part #1 will be built next run!",
-  "status": "warning",
-  "progress": 0,
-  "updated_at": "09:34:25 PM",
-  "epoch": 1796141065.5673263
+  "step_num": 2,
+  "step_title": "Switching to Account #2",
+  "sub_detail": "Account #1 limit/error (6-Minute Smart Render Timeout (12.1 min) reached for Video_187_DostoKiBackchodi_Part_01_1201_21) \u2014 switching to Account #2!",
+  "status": "active",
+  "progress": 22,
+  "updated_at": "09:34:29 PM",
+  "epoch": 1796141069.4091287
 }
