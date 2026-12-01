@@ -2506,5 +2506,27 @@
     "scheduled_for": "2027-01-03 12:30:00",
     "scheduled_full_badge": "03 Jan 2027 • 12:30 PM IST",
     "locked_at": 1796090244.4299498
+  },
+  "Video_180_DutyFatigue_Part_09_1201_111957.mp4": {
+    "id": "vid_Video_180_DutyFatigue_Part_09_1201_111957.mp4",
+    "video_file": "Video_180_DutyFatigue_Part_09_1201_111957.mp4",
+    "title": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda",
+    "track_id": "duty_fatigue",
+    "part_number": 9,
+    "dialogue": "Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!",
+    "shayari": "Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.",
+    "caption": "🎖️ Part 9: Gen Z Swag Aur Duty Ka Ragda | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!\"\n\n🔥 Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.\n\n🎵 Vibe: Ae watan... mere watan... tera mera pyar nirala hai.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+    "created_at": "01 Dec 2026, 11:22 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-03_18:30",
+    "scheduled_epoch": 1798981200.0,
+    "scheduled_display": "03 Jan 2027 at 06:30 PM IST",
+    "date_label": "03 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-03T18:30:00+05:30",
+    "scheduled_for": "2027-01-03 18:30:00",
+    "scheduled_full_badge": "03 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1796107821.1784084
   }
 }
