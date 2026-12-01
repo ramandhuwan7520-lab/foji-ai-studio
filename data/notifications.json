@@ -1,13 +1,23 @@
 [
   {
-    "id": "notif_1796104206787",
+    "id": "notif_1796104271448",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "11:21 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104271.4489098
+  },
+  {
+    "id": "notif_1796104200816",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:20 AM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796104206.7872248
+    "timestamp": 1796104200.816292
   },
   {
     "id": "notif_1796090247507",
@@ -788,15 +798,5 @@
     "time_str": "01:04 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794166446.939502
-  },
-  {
-    "id": "notif_1794150249294",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Frontend)!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 2: Palti Ka Bhooth & Dhool Ka Swad locked for 10 Nov 2026 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "08:34 PM",
-    "date_str": "08 Nov 2026",
-    "timestamp": 1794150249.2944403
   }
 ]
