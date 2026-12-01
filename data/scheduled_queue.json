@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_182_AgniveerReality_Part_09_1201_112323.mp4",
-      "video_file": "Video_182_AgniveerReality_Part_09_1201_112323.mp4",
-      "title": "Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad",
-      "track_id": "agniveer_reality",
-      "part_number": 9,
-      "dialogue": "Ustad ji, Gen-Z chhoro, mhara yo tatta gulab jamun hi asli 'baap kaun hai' wala swag se!",
-      "shayari": "Duniya kahe Gen-Z nakhre dikhave se,\nPar mhara sher tatta gulab jamun bhi has ke khave se!",
-      "caption": "🎖️ Part 9: Gen-Z Swag aur Mess ka Swad | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, Gen-Z chhoro, mhara yo tatta gulab jamun hi asli 'baap kaun hai' wala swag se!\"\n\n🔥 Duniya kahe Gen-Z nakhre dikhave se,\nPar mhara sher tatta gulab jamun bhi has ke khave se!\n\n🎵 Vibe: Haryanvi Mashup (High Bass Mood)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 11:25 AM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
@@ -2272,6 +2259,27 @@
       "scheduled_iso": "2027-01-04T12:30:00+05:30",
       "scheduled_for": "2027-01-04 12:30:00",
       "scheduled_full_badge": "04 Jan 2027 • 12:30 PM IST"
+    },
+    {
+      "id": "vid_Video_182_AgniveerReality_Part_09_1201_112323.mp4",
+      "video_file": "Video_182_AgniveerReality_Part_09_1201_112323.mp4",
+      "title": "Agniveer Reality & Pride — Part 9: Gen-Z Swag aur Mess ka Swad",
+      "track_id": "agniveer_reality",
+      "part_number": 9,
+      "dialogue": "Ustad ji, Gen-Z chhoro, mhara yo tatta gulab jamun hi asli 'baap kaun hai' wala swag se!",
+      "shayari": "Duniya kahe Gen-Z nakhre dikhave se,\nPar mhara sher tatta gulab jamun bhi has ke khave se!",
+      "caption": "🎖️ Part 9: Gen-Z Swag aur Mess ka Swad | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, Gen-Z chhoro, mhara yo tatta gulab jamun hi asli 'baap kaun hai' wala swag se!\"\n\n🔥 Duniya kahe Gen-Z nakhre dikhave se,\nPar mhara sher tatta gulab jamun bhi has ke khave se!\n\n🎵 Vibe: Haryanvi Mashup (High Bass Mood)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "created_at": "01 Dec 2026, 11:25 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-04_18:30",
+      "scheduled_epoch": 1799067600.0,
+      "scheduled_display": "04 Jan 2027 at 06:30 PM IST",
+      "date_label": "04 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-04T18:30:00+05:30",
+      "scheduled_for": "2027-01-04 18:30:00",
+      "scheduled_full_badge": "04 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3129,7 +3137,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796107998.7590044,
+  "updated_epoch": 1796108021.8516836,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
