@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796104337697",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_112001.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "11:22 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104337.6970704
+  },
+  {
     "id": "notif_1796104282253",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "01:05 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794166550.2846546
-  },
-  {
-    "id": "notif_1794166446939",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: ⚔️ Agniveer Training Center & Drill — Part 1: 4 AM Ki Whistle Aur Pehla Ragda | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "01:04 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794166446.939502
   }
 ]
