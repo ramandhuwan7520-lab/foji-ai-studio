@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796125830612",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update locked for 05 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796125830.6125731
+  },
+  {
     "id": "notif_1796122732261",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "02:41 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794258685.5916972
-  },
-  {
-    "id": "notif_1794258489331",
-    "type": "info",
-    "title": "📥 Step 7: Video Rendered! Downloading...",
-    "message": "Downloading raw_video_1110_023120_p1.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "02:38 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794258489.331982
   }
 ]
