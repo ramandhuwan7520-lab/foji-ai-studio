@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796140221879",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796140221.879497
+  },
+  {
     "id": "notif_1796130123013",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "06:05 AM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794270956.7044673
-  },
-  {
-    "id": "notif_1794270899904",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "❤️ Foji Makra & Fojan Meera Love Story — Part 4: Digital Ishq Aur Border Ka Pehra is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "06:04 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794270899.9044423
   }
 ]
