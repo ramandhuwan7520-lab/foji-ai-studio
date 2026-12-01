@@ -23,18 +23,6 @@
       "caption": "🎖️ Part 9: Gen-Z Swag aur Mess ka Swad | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, Gen-Z chhoro, mhara yo tatta gulab jamun hi asli 'baap kaun hai' wala swag se!\"\n\n🔥 Duniya kahe Gen-Z nakhre dikhave se,\nPar mhara sher tatta gulab jamun bhi has ke khave se!\n\n🎵 Vibe: Haryanvi Mashup (High Bass Mood)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
       "created_at": "01 Dec 2026, 11:25 AM IST",
       "status": "awaiting_approval"
-    },
-    {
-      "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
-      "video_file": "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
-      "title": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty",
-      "track_id": "duty_fatigue",
-      "part_number": 9,
-      "dialogue": "Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!",
-      "shayari": "Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.",
-      "caption": "🎖️ Part 9: Fake Afwah vs Asli Duty | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!\"\n\n🔥 Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.\n\n🎵 Vibe: Tu Chahiye - slowed and reverb background hum\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 11:22 AM IST",
-      "status": "awaiting_approval"
     }
   ],
   "scheduled_posts": [
@@ -2254,6 +2242,27 @@
       "scheduled_iso": "2027-01-03T18:30:00+05:30",
       "scheduled_for": "2027-01-03 18:30:00",
       "scheduled_full_badge": "03 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
+      "video_file": "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
+      "title": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty",
+      "track_id": "duty_fatigue",
+      "part_number": 9,
+      "dialogue": "Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!",
+      "shayari": "Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.",
+      "caption": "🎖️ Part 9: Fake Afwah vs Asli Duty | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!\"\n\n🔥 Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.\n\n🎵 Vibe: Tu Chahiye - slowed and reverb background hum\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "created_at": "01 Dec 2026, 11:22 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-04_06:30",
+      "scheduled_epoch": 1799024400.0,
+      "scheduled_display": "04 Jan 2027 at 06:30 AM IST",
+      "date_label": "04 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-04T06:30:00+05:30",
+      "scheduled_for": "2027-01-04 06:30:00",
+      "scheduled_full_badge": "04 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3111,7 +3120,7 @@
       "ig_media_pk": "4041648544161068720"
     }
   ],
-  "updated_epoch": 1796107817.0758123,
+  "updated_epoch": 1796107826.1754558,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
