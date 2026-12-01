@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796108006813",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_181_AgniveerReality_Part_09_1201_112315.mp4 -> 04 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:23 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796108006.8140326
+  },
+  {
     "id": "notif_1796108003433",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:31 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794186093.0076008
-  },
-  {
-    "id": "notif_1794184657962",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "⚔️ Agniveer Training Center & Drill — Part 2: Mud Crawl Aur Maidan-e-Jung (raw_video_1109_060126_p2.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:07 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794184657.9629152
   }
 ]
