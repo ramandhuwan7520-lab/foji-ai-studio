@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796152029410",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "12:37 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796152029.410245
+  },
+  {
     "id": "notif_1796151939495",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "12:04 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292440.596269
-  },
-  {
-    "id": "notif_1794292438077",
-    "type": "error",
-    "title": "Gemini Screen Error (Video Nahi Bani)",
-    "message": "Screen par yeh aaya: I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "12:03 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292438.0776944
   }
 ]
