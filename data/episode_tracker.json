@@ -1,4 +1,16 @@
 {
+  "chm_bhm_clash": {
+    "completed_part": 0,
+    "next_part": 1
+  },
+  "senior_mimicry": {
+    "completed_part": 0,
+    "next_part": 1
+  },
+  "dosto_ki_backchodi": {
+    "completed_part": 0,
+    "next_part": 1
+  },
   "training_ustad": {
     "completed_part": 9,
     "next_part": 10
@@ -7,47 +19,27 @@
     "completed_part": 9,
     "next_part": 10
   },
-  "funny_fauji": {
-    "completed_part": 9,
-    "next_part": 10
+  "firing_ops_reality": {
+    "completed_part": 0,
+    "next_part": 1
   },
   "duty_fatigue": {
     "completed_part": 9,
     "next_part": 10
+  },
+  "fauji_emotions": {
+    "completed_part": 0,
+    "next_part": 1
+  },
+  "fauji_shayari_chutkule": {
+    "completed_part": 0,
+    "next_part": 1
   },
   "agniveer_reality": {
     "completed_part": 9,
     "next_part": 10
   },
   "love_meera": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "chhutti_ghar_wapsi": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "fauji_dosti_barracks": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "border_night_reality": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "civil_vs_fauji": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "video_call_network": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "festival_on_duty": {
-    "completed_part": 8,
-    "next_part": 9
-  },
-  "fauji_safar_train": {
     "completed_part": 8,
     "next_part": 9
   }
