@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_179_UnitRagda_Part_09_1201_062349.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 49s \u2014 hovering & downloading Video_179_UnitRagda_Part_09_1201_062349.mp4...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "06:25:09 AM",
-  "epoch": 1796086509.822268
+  "progress": 86,
+  "updated_at": "06:26:00 AM",
+  "epoch": 1796086560.929111
 }
