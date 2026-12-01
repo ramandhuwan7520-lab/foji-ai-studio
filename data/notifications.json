@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796122201168",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796122201.1680984
+  },
+  {
     "id": "notif_1796108511215",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "08:32 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794193366.6425602
-  },
-  {
-    "id": "notif_1794192007662_919",
-    "type": "stopped",
-    "title": "Generation Stopped",
-    "message": "Video generation cancelled by user.",
-    "status": "warning",
-    "time_str": "08:10 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794192007.6627579
   }
 ]
