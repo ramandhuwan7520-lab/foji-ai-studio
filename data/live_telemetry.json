@@ -1,9 +1,9 @@
 {
-  "step_num": 3,
-  "step_title": "Stage 3: Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_185_SeniorMimicry_Part_01_1201_162339.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 45,
-  "updated_at": "04:24:48 PM",
-  "epoch": 1796122488.5139694
+  "progress": 75,
+  "updated_at": "04:24:54 PM",
+  "epoch": 1796122494.650302
 }
