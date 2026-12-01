@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796107824118",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_180_DutyFatigue_Part_09_1201_111957.mp4 -> 03 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796107824.118248
+  },
+  {
     "id": "notif_1796107820776",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:01 AM",
     "date_str": "09 Nov 2026",
     "timestamp": 1794184288.785833
-  },
-  {
-    "id": "notif_1794184183702",
-    "type": "info",
-    "title": "📥 Step 7: Video Rendered! Downloading...",
-    "message": "Downloading raw_video_1109_055706_p4.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "05:59 AM",
-    "date_str": "09 Nov 2026",
-    "timestamp": 1794184183.7023456
   }
 ]
