@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
-      "video_file": "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
-      "title": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise",
-      "track_id": "fauji_shayari_chutkule",
-      "part_number": 1,
-      "dialogue": "Ustad: Makra! Itna muskura kyun raha hai? Kya chhutti mil gayi? Makra: Nahi Ustad, aaj mess mein paneer hai, wahi meri jannat hai!",
-      "shayari": "Paneer ki khushbu aur vardi ki shaan,\nFauji ki plate mein basti hai jaan!",
-      "caption": "🎖️ Part 1: Paneer vs Chhutti: Makra's Paradise | Shayari, Desi Songs & Chutkule\n\n🗣️ \"Ustad: Makra! Itna muskura kyun raha hai? Kya chhutti mil gayi? Makra: Nahi Ustad, aaj mess mein paneer hai, wahi meri jannat hai!\"\n\n🔥 Paneer ki khushbu aur vardi ki shaan,\nFauji ki plate mein basti hai jaan!\n\n🎵 Vibe: High-energy Haryanvi Dhol beat with a funny flute whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#fojifojan #faujilove #indianarmy #faujimasti #armyhumor #messkafood #desifauji #faujivideo #haryanafauji #explorepage",
-      "created_at": "02 Dec 2026, 12:37 AM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
@@ -2375,6 +2362,27 @@
       "scheduled_iso": "2027-01-06T18:30:00+05:30",
       "scheduled_for": "2027-01-06 18:30:00",
       "scheduled_full_badge": "06 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
+      "video_file": "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
+      "title": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise",
+      "track_id": "fauji_shayari_chutkule",
+      "part_number": 1,
+      "dialogue": "Ustad: Makra! Itna muskura kyun raha hai? Kya chhutti mil gayi? Makra: Nahi Ustad, aaj mess mein paneer hai, wahi meri jannat hai!",
+      "shayari": "Paneer ki khushbu aur vardi ki shaan,\nFauji ki plate mein basti hai jaan!",
+      "caption": "🎖️ Part 1: Paneer vs Chhutti: Makra's Paradise | Shayari, Desi Songs & Chutkule\n\n🗣️ \"Ustad: Makra! Itna muskura kyun raha hai? Kya chhutti mil gayi? Makra: Nahi Ustad, aaj mess mein paneer hai, wahi meri jannat hai!\"\n\n🔥 Paneer ki khushbu aur vardi ki shaan,\nFauji ki plate mein basti hai jaan!\n\n🎵 Vibe: High-energy Haryanvi Dhol beat with a funny flute whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#fojifojan #faujilove #indianarmy #faujimasti #armyhumor #messkafood #desifauji #faujivideo #haryanafauji #explorepage",
+      "created_at": "02 Dec 2026, 12:37 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-07_06:30",
+      "scheduled_epoch": 1799283600.0,
+      "scheduled_display": "07 Jan 2027 at 06:30 AM IST",
+      "date_label": "07 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-07T06:30:00+05:30",
+      "scheduled_for": "2027-01-07 06:30:00",
+      "scheduled_full_badge": "07 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3254,7 +3262,7 @@
       "ig_media_pk": "4042554569928015953"
     }
   ],
-  "updated_epoch": 1796154658.3472335,
+  "updated_epoch": 1796155480.7466462,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
