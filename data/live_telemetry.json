@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
-  "sub_detail": "Gemini Veo rendering Video_180_DutyFatigue_Part_09_1201_111957.mp4... (49s elapsed)",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 64s \u2014 hovering & downloading Video_180_DutyFatigue_Part_09_1201_111957.mp4...",
   "status": "active",
-  "progress": 77,
-  "updated_at": "11:22:13 AM",
-  "epoch": 1796104333.1200936
+  "progress": 86,
+  "updated_at": "11:22:27 AM",
+  "epoch": 1796104347.939613
 }
