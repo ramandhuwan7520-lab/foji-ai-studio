@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796227107791",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:28 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796227107.7915986
+  },
+  {
     "id": "notif_1796227008787",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
@@ -788,15 +798,5 @@
     "time_str": "11:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104641.6251543
-  },
-  {
-    "id": "notif_1796104638219",
-    "type": "error",
-    "title": "Create Video Limit (Account #1)",
-    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
-    "status": "error",
-    "time_str": "11:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104638.2191234
   }
 ]
