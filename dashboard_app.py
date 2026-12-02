@@ -1557,18 +1557,46 @@ def build_fresh_prompt_package(track=None, next_part=1, new_id=1, used_lines=Non
 def _execute_single_or_batch_generation(count=1, reason_label="Manual Trigger", custom_idea="", track_id=""):
     def _worker():
         import gemini_bot
+        import multi_scene_director as _msd
         gh_pat = (os.getenv("GITHUB_PAT") or os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN") or "").strip()
         repo = os.getenv("GITHUB_REPO", "ramandhuwan7520-lab/foji-ai-studio").strip()
-        safe_cnt = max(1, min(10, int(count or 1)))
+        safe_cnt = max(1, min(2, int(count or 1)))
+        clips_n = _msd.get_story_clips_count(default=3)
+        dur_lbl = f"{clips_n * 10}s"
 
+        def _write_boot_tel(step_n, title, detail, status="active", pct=10, stage="director", logs=None):
+            payload = {
+                "step_num": int(step_n),
+                "step_title": str(title),
+                "sub_detail": str(detail),
+                "step_name": str(title),
+                "detail": str(detail),
+                "status": str(status),
+                "progress": int(pct),
+                "pro_master": True,
+                "stage_key": str(stage),
+                "clips_total": int(clips_n),
+                "clips_done": 0,
+                "account_slot": 1,
+                "story_title": "",
+                "qa_badge": "",
+                "started_epoch": time.time(),
+                "live_logs": list(logs or [f"[{datetime.now(_fud.IST).strftime('%I:%M:%S %p')}] {title} — {detail}"]),
+                "epoch": time.time(),
+                "updated_at": datetime.now(_fud.IST).strftime("%I:%M:%S %p IST")
+            }
+            with open("data/live_telemetry.json", "w", encoding="utf-8") as wf:
+                json.dump(payload, wf, indent=2, ensure_ascii=False)
+            return payload
+
+        # 1) CLOUD RENDER MODE -> Dispatch GitHub Actions Pro Master 20s/30s Worker
         if (os.environ.get("RENDER") or os.name != "nt") and gh_pat:
             try:
-                gemini_bot.update_3d_telemetry(
+                _write_boot_tel(
                     1,
-                    f"Step 1: Launching Cloud Studio ({safe_cnt}x)",
-                    f"{reason_label} — Dispatching {safe_cnt} video(s) to GitHub Actions...",
-                    "active",
-                    15
+                    f"Launching Pro Master ({clips_n}-Clip / {dur_lbl})",
+                    f"{reason_label} — Starting GitHub Cloud Worker for 1 complete {dur_lbl} story...",
+                    "active", 8, "director"
                 )
                 headers = {"Authorization": f"Bearer {gh_pat}", "Accept": "application/vnd.github+json"}
                 wf_url = f"https://api.github.com/repos/{repo}/actions/workflows/cloud_video_engine.yml/dispatches"
@@ -1582,36 +1610,42 @@ def _execute_single_or_batch_generation(count=1, reason_label="Manual Trigger", 
                 }
                 r = requests.post(wf_url, headers=headers, json=payload, timeout=15)
                 if r.status_code in (200, 201, 204):
-                    gemini_bot.update_3d_telemetry(
-                        2,
-                        f"Step 2: Cloud Batch Running ({safe_cnt}x)",
-                        f"GitHub Actions generating {safe_cnt} fresh 3D video(s)...",
-                        "active",
-                        24
+                    _write_boot_tel(
+                        1,
+                        f"Cloud Worker Booting ({clips_n}-Clip / {dur_lbl})",
+                        "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+                        "active", 12, "director",
+                        logs=[
+                            f"[{datetime.now(_fud.IST).strftime('%I:%M:%S %p')}] Dispatched Pro Master {dur_lbl} job to GitHub Actions",
+                            f"[{datetime.now(_fud.IST).strftime('%I:%M:%S %p')}] Waiting for cloud runner to start Director & Clip 1/{clips_n}..."
+                        ]
                     )
-                    gemini_bot.sync_file_to_github("data/live_telemetry.json", f"Start {safe_cnt}x batch telemetry [skip render] [skip ci]")
+                    gemini_bot.sync_file_to_github(
+                        "data/live_telemetry.json",
+                        f"Start Pro Master {dur_lbl} telemetry [skip render] [skip ci]"
+                    )
                     return
                 raise RuntimeError(f"GitHub Dispatch HTTP {r.status_code}: {r.text[:160]}")
             except Exception as _ce:
-                gemini_bot.update_3d_telemetry(0, "Dispatch Error", str(_ce)[:180], "error", 0)
+                _write_boot_tel(0, "Cloud Dispatch Error", str(_ce)[:180], "error", 0, "error")
                 print(f"❌ [Cloud Dispatch Error] {_ce}")
                 return
 
-        # Local Windows execution fallback
+        # 2) LOCAL WINDOWS MODE -> Run 100% Pro Master 20s/30s Multi-Clip Pipeline directly!
         try:
+            import multi_clip_orchestrator as _mco
             for idx in range(safe_cnt):
-                pkg = _fud.build_real_foji_universe_package(
+                _mco.run_pro_master_video_pipeline(
                     force_track_id=(track_id or None),
                     custom_idea=(custom_idea if idx == 0 else ""),
-                    is_preview=False
+                    num_clips=clips_n
                 )
-                gemini_bot.generate_video_in_gemini(pending_pkg=pkg)
-            gemini_bot.update_3d_telemetry(8, "Mission Complete!", f"{safe_cnt} video(s) ready in Review Queue!", "completed", 100)
         except Exception as _le:
-            gemini_bot.update_3d_telemetry(0, "Generation Error", str(_le)[:180], "error", 0)
-            print(f"❌ [Local Batch Error] {_le}")
+            _write_boot_tel(0, "Pro Master Local Error", str(_le)[:180], "error", 0, "error")
+            print(f"❌ [Pro Master Local Error] {_le}")
 
     threading.Thread(target=_worker, daemon=True).start()
+
 
 
 
@@ -2172,6 +2206,25 @@ def api_universe_status():
             _v16_out['learning_summary'] = _la_st.get_learning_summary()
         except Exception:
             _v16_out['learning_summary'] = {}
+            try:
+                _pm_c = globals().setdefault('_PM_LIVE_TEL_CACHE', {'ts': 0.0, 'data': None})
+                if (time.time() - float(_pm_c.get('ts', 0))) >= 8.0:
+                    _rem_t = _fud._fetch_github_json_zero_cache('data/live_telemetry.json')
+                    _pm_c['ts'] = time.time()
+                    if isinstance(_rem_t, dict):
+                        _pm_c['data'] = _rem_t
+                _rt = _pm_c.get('data')
+                if isinstance(_rt, dict):
+                    _lt = _v16_out.get('telemetry') if isinstance(_v16_out.get('telemetry'), dict) else {}
+                    if float(_rt.get('epoch') or 0) >= float(_lt.get('epoch') or 0):
+                        _v16_out['telemetry'] = _rt
+                        try:
+                            with open('data/live_telemetry.json', 'w', encoding='utf-8') as _wt:
+                                json.dump(_rt, _wt, indent=2, ensure_ascii=False)
+                        except Exception:
+                            pass
+            except Exception:
+                pass
     return jsonify(_v16_out)
 
 
