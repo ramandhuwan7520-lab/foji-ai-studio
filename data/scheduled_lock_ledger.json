@@ -2704,5 +2704,27 @@
     "scheduled_for": "2027-01-07 12:30:00",
     "scheduled_full_badge": "07 Jan 2027 • 12:30 PM IST",
     "locked_at": 1796176237.6563559
+  },
+  "Video_191_ChmBhmClash_Part_02_1202_062113.mp4": {
+    "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
+    "video_file": "Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
+    "title": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab",
+    "track_id": "chm_bhm_clash",
+    "part_number": 2,
+    "dialogue": "BHM: Makra! Muh mein extra laddoo daba ke kahan bhaag raha hai? Makra: Saheb, ye laddoo nahi, aapki baaton ka meetha swaad daba rakha hai!",
+    "shayari": "CHM ho ya BHM, inka khauf hai bada tagda, Par Makra ke jugad ka, koi nahi hai todda!",
+    "caption": "🎖️ Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"BHM: Makra! Muh mein extra laddoo daba ke kahan bhaag raha hai? Makra: Saheb, ye laddoo nahi, aapki baaton ka meetha swaad daba rakha hai!\"\n\n🔥 CHM ho ya BHM, inka khauf hai bada tagda, Par Makra ke jugad ka, koi nahi hai todda!\n\n🎵 Vibe: Funny Haryanvi instrumental with a heavy dhol and sudden comic whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #indianarmy #chmbhmclash #armyhumor #haryanvisavage #barracksdiaries #faujistyle #reelsindia #armycomedy",
+    "created_at": "02 Dec 2026, 06:24 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-07_18:30",
+    "scheduled_epoch": 1799326800.0,
+    "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
+    "date_label": "07 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-07T18:30:00+05:30",
+    "scheduled_for": "2027-01-07 18:30:00",
+    "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1796176277.851234
   }
 }
