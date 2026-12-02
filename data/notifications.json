@@ -1,23 +1,43 @@
 [
   {
-    "id": "notif_1796194445592",
+    "id": "notif_1796194499415",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein locked for 10 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "12:24 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194499.4155817
+  },
+  {
+    "id": "notif_1796194440338",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_198_FaujiEmotions_Part_02_1202_112339.mp4 -> 10 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "12:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796194445.5925827
+    "timestamp": 1796194440.3380408
   },
   {
-    "id": "notif_1796194441990",
+    "id": "notif_1796194436133",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba locked for 10 Jan 2027 at 06:30 AM IST!",
     "status": "success",
-    "time_str": "12:24 PM",
+    "time_str": "12:23 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796194441.990721
+    "timestamp": 1796194436.1332316
+  },
+  {
+    "id": "notif_1796194273492",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112104.mp4 -> 09 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194273.4929516
   },
   {
     "id": "notif_1796194269202",
@@ -778,25 +798,5 @@
     "time_str": "06:23 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086436.9525769
-  },
-  {
-    "id": "notif_1796086412361",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa (Video_177_TrainingUstad_Part_09_1201_062024.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:23 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086412.3617618
-  },
-  {
-    "id": "notif_1796086366077",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_177_TrainingUstad_Part_09_1201_062024.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:22 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086366.0772765
   }
 ]
