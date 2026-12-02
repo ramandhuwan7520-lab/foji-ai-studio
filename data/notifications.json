@@ -1,23 +1,93 @@
 [
   {
-    "id": "notif_1796212477555",
+    "id": "notif_1796212635606",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad locked for 11 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "05:27 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796212635.6063306
+  },
+  {
+    "id": "notif_1796212472303",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_202_ChmBhmClash_Part_03_1202_162420.mp4 -> 11 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "05:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212477.5555804
+    "timestamp": 1796212472.3035858
   },
   {
-    "id": "notif_1796212473362",
+    "id": "notif_1796212467110",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag locked for 11 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "05:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212473.362415
+    "timestamp": 1796212467.1103613
+  },
+  {
+    "id": "notif_1796209724424",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Makra Ka Balti-Goa Jugaad | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:38 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796209724.424883
+  },
+  {
+    "id": "notif_1796209085333",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:28 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796209085.3339202
+  },
+  {
+    "id": "notif_1796209080389",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right n) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "04:28 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796209080.3899806
+  },
+  {
+    "id": "notif_1796209075099",
+    "type": "error",
+    "title": "⚠️ Gemini Video Error",
+    "message": "Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+    "status": "error",
+    "time_str": "04:27 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796209075.1000164
+  },
+  {
+    "id": "notif_1796208769119",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "04:22 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208769.1195476
+  },
+  {
+    "id": "notif_1796208696811",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208696.8117158
   },
   {
     "id": "notif_1796194885042",
@@ -728,75 +798,5 @@
     "time_str": "07:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796090247.5071986
-  },
-  {
-    "id": "notif_1796090242914",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna locked for 03 Jan 2027 at 12:30 PM IST!",
-    "status": "success",
-    "time_str": "07:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090242.9148285
-  },
-  {
-    "id": "notif_1796090054571",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_179_UnitRagda_Part_09_1201_062349.mp4 -> 03 Jan 2027 at 06:30 AM IST",
-    "status": "schedule",
-    "time_str": "07:24 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090054.5716302
-  },
-  {
-    "id": "notif_1796090050069",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda locked for 03 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "07:24 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090050.06903
-  },
-  {
-    "id": "notif_1796089850363",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_177_TrainingUstad_Part_09_1201_062024.mp4 -> 02 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:20 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796089850.363061
-  },
-  {
-    "id": "notif_1796089846980",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa locked for 02 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "07:20 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796089846.980047
-  },
-  {
-    "id": "notif_1796086818213",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna (Video_180_FunnyFauji_Part_09_1201_062709.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:30 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086818.2132099
-  },
-  {
-    "id": "notif_1796086771817",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_FunnyFauji_Part_09_1201_062709.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:29 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086771.817585
   }
 ]
