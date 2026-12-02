@@ -1,9 +1,9 @@
 {
-  "step_num": 4,
-  "step_title": "Step 4: Cast & 9:16 (Acc #1)",
-  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
-  "status": "active",
-  "progress": 48,
-  "updated_at": "04:27:47 PM",
-  "epoch": 1796209067.3892014
+  "step_num": 6,
+  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
+  "sub_detail": "Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "04:27:53 PM",
+  "epoch": 1796209073.5278234
 }
