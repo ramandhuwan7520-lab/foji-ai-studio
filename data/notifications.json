@@ -1,93 +1,103 @@
 [
   {
-    "id": "notif_1796173063802",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "06:27 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796173063.8021073
-  },
-  {
-    "id": "notif_1796173034535",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal (Video_193_SeniorMimicry_Part_02_1202_062446.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:27 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796173034.5359201
-  },
-  {
-    "id": "notif_1796173003937",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_193_SeniorMimicry_Part_02_1202_062446.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:26 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796173003.9378045
-  },
-  {
-    "id": "notif_1796172956063",
+    "id": "notif_1796173116284",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal is now rendering in Gemini!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "06:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796173116.2847397
+  },
+  {
+    "id": "notif_1796173050254",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "06:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796173050.25482
+  },
+  {
+    "id": "notif_1796172978656",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal (Video_192_SeniorMimicry_Part_02_1202_062339.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "06:26 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796172978.6567063
+  },
+  {
+    "id": "notif_1796172946319",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_192_SeniorMimicry_Part_02_1202_062339.mp4 from Gemini...",
     "status": "info",
     "time_str": "06:25 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172956.0634775
+    "timestamp": 1796172946.3199892
   },
   {
-    "id": "notif_1796172890981",
+    "id": "notif_1796172894571",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal is now rendering in Gemini!",
     "status": "info",
     "time_str": "06:24 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172890.981268
+    "timestamp": 1796172894.5711992
   },
   {
-    "id": "notif_1796172851227",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab (Video_191_ChmBhmClash_Part_02_1202_062113.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:24 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796172851.227549
-  },
-  {
-    "id": "notif_1796172821370",
+    "id": "notif_1796172826261",
     "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_191_ChmBhmClash_Part_02_1202_062113.mp4 from Gemini...",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "06:23 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172821.3706565
+    "timestamp": 1796172826.2612574
   },
   {
-    "id": "notif_1796172755543",
+    "id": "notif_1796172780904",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock (Video_191_ChmBhmClash_Part_02_1202_062021.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "06:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796172780.9041107
+  },
+  {
+    "id": "notif_1796172747030",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab is now rendering in Gemini!",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_191_ChmBhmClash_Part_02_1202_062021.mp4 from Gemini...",
     "status": "info",
     "time_str": "06:22 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172755.5439243
+    "timestamp": 1796172747.0307574
   },
   {
-    "id": "notif_1796172678045",
+    "id": "notif_1796172696951",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock is now rendering in Gemini!",
     "status": "info",
     "time_str": "06:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172678.0456583
+    "timestamp": 1796172696.9510517
+  },
+  {
+    "id": "notif_1796172626004",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "06:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796172626.0048578
   },
   {
     "id": "notif_1796155493813",
@@ -788,15 +798,5 @@
     "time_str": "12:40 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294653.695024
-  },
-  {
-    "id": "notif_1794294553787_910",
-    "type": "stopped",
-    "title": "Generation Stopped",
-    "message": "Video generation cancelled by user.",
-    "status": "warning",
-    "time_str": "12:39 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794294553.7873352
   }
 ]
