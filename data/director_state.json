@@ -1,6 +1,6 @@
 {
   "active_mode": "auto_rotate",
-  "selected_track_id": "firing_ops_reality",
+  "selected_track_id": "fauji_emotions",
   "last_rotated_index": -1,
   "custom_idea": "",
   "bgm_volume": 20,
@@ -8,5 +8,5 @@
   "auto_rotate": true,
   "selected_track": "",
   "active_track_id": "",
-  "updated_epoch": 1796190612.4419847
+  "updated_epoch": 1796190803.7156944
 }
