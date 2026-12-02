@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796209026820",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:27 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796209026.8203976
+  },
+  {
     "id": "notif_1796208997365",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
@@ -788,15 +798,5 @@
     "time_str": "11:20 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104206.7872248
-  },
-  {
-    "id": "notif_1796090247507",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_180_FunnyFauji_Part_09_1201_062709.mp4 -> 03 Jan 2027 at 12:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090247.5071986
   }
 ]
