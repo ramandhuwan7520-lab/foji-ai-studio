@@ -1,73 +1,103 @@
 [
   {
-    "id": "notif_1796191076085",
+    "id": "notif_1796191106196",
     "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_199_FaujiEmotions_Part_02_1202_112444.mp4 from Gemini...",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Shayari, Desi Songs & Chutkule — Part 2: Samosa Chor Ki Gen-Z Maafi is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "11:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796191106.196246
+  },
+  {
+    "id": "notif_1796191038960",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Shayari, Desi Songs & Chutkule — Part 2: Samosa Chor Ki Gen-Z Maafi | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:27 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796191076.0859628
+    "timestamp": 1796191038.9607294
   },
   {
-    "id": "notif_1796190951447",
+    "id": "notif_1796190969245",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba (Video_198_FaujiEmotions_Part_02_1202_112339.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "11:26 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190969.2453036
+  },
+  {
+    "id": "notif_1796190934364",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein is now rendering in Gemini!",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_198_FaujiEmotions_Part_02_1202_112339.mp4 from Gemini...",
     "status": "info",
     "time_str": "11:25 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190951.447475
+    "timestamp": 1796190934.3649743
   },
   {
-    "id": "notif_1796190888448",
+    "id": "notif_1796190892523",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:24 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190888.4483387
+    "timestamp": 1796190892.523169
   },
   {
-    "id": "notif_1796190839486",
+    "id": "notif_1796190824075",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190824.0757022
+  },
+  {
+    "id": "notif_1796190792880",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus (Video_197_FiringOpsReality_Part_02_1202_112104.mp4) is live on Telegram & Frontend Vault!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar (Video_197_FiringOpsReality_Part_02_1202_112027.mp4) is live on Telegram & Frontend Vault!",
     "status": "success",
     "time_str": "11:23 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190839.4866478
+    "timestamp": 1796190792.8803205
   },
   {
-    "id": "notif_1796190802547",
+    "id": "notif_1796190762348",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_197_FiringOpsReality_Part_02_1202_112104.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "11:23 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796190802.5473266
-  },
-  {
-    "id": "notif_1796190748783",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus is now rendering in Gemini!",
+    "message": "Downloading Video_197_FiringOpsReality_Part_02_1202_112027.mp4 from Gemini...",
     "status": "info",
     "time_str": "11:22 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190748.783852
+    "timestamp": 1796190762.3483956
   },
   {
-    "id": "notif_1796190671533",
+    "id": "notif_1796190701622",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190671.5332713
+    "timestamp": 1796190701.622303
+  },
+  {
+    "id": "notif_1796190631815",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190631.8157127
   },
   {
     "id": "notif_1796176693075",
@@ -768,35 +798,5 @@
     "time_str": "06:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086633.6628425
-  },
-  {
-    "id": "notif_1796086609532",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda (Video_179_UnitRagda_Part_09_1201_062349.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:26 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086609.532258
-  },
-  {
-    "id": "notif_1796086565786",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_179_UnitRagda_Part_09_1201_062349.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:26 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086565.786203
-  },
-  {
-    "id": "notif_1796086500621",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "06:25 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086500.621922
   }
 ]
