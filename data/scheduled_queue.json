@@ -63,28 +63,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
-      "video_file": "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
-      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 2: Civil vs Fauji: Gulab Jamun Ka Jhoot",
-      "track_id": "civil_vs_fauji",
-      "part_number": 2,
-      "dialogue": "Bawli, yahan toh 5-star buffet hai, tu fikar mat kar, bas ye jamun thoda garam hai!",
-      "shayari": "Duniya nache BTS ke 'Namaste' pe, humara sukoon toh mess ke garam jamun mein hai.\nThakaan bhale hi mitti mein ho, par vardi ki chamak dil ke sukoon mein hai.",
-      "caption": "🎖️ Part 2: Civil vs Fauji: Gulab Jamun Ka Jhoot | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Bawli, yahan toh 5-star buffet hai, tu fikar mat kar, bas ye jamun thoda garam hai!\"\n\n🔥 Duniya nache BTS ke 'Namaste' pe, humara sukoon toh mess ke garam jamun mein hai.\nThakaan bhale hi mitti mein ho, par vardi ki chamak dil ke sukoon mein hai.\n\n🎵 Vibe: O maahi ve... (Arijit Singh - Soulful mood)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujimess #civilvsfauji #indianarmy #faujistatus #armyreels #haryanvishayar #realhakikat #viralreels",
-      "created_at": "22 Nov 2026, 04:22 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-02_06:30",
-      "scheduled_epoch": 1796173200.0,
-      "scheduled_display": "02 Dec 2026 at 06:30 AM IST",
-      "date_label": "02 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-02T06:30:00+05:30",
-      "scheduled_for": "2026-12-02 06:30:00",
-      "scheduled_full_badge": "02 Dec 2026 • 06:30 AM IST",
-      "locked_at": 1795352471.8353393
-    },
-    {
       "id": "vid_Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
       "video_file": "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
       "title": "1-Bar Network & Fauji Video Call — Part 2: Signal Ka Asli Asar",
@@ -3323,7 +3301,7 @@
       "ig_media_pk": "4042554569928015953"
     }
   ],
-  "updated_epoch": 1796173184.529346,
+  "updated_epoch": 1796173205.371095,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4263,6 +4241,7 @@
   "upload_claimed_files": [
     "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
     "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
-    "Video_078_BorderNightReality_Part_02_1122_112717.mp4"
+    "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
+    "Video_079_CivilVsFauji_Part_02_1122_162000.mp4"
   ]
 }
