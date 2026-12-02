@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796227239403",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (50s): I'm sorry, I'm experiencing unusually high traffic right no) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "09:30 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796227239.4035585
+  },
+  {
     "id": "notif_1796227235733",
     "type": "error",
     "title": "⚠️ Gemini Video Error",
@@ -788,15 +798,5 @@
     "time_str": "12:20 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796107824.118248
-  },
-  {
-    "id": "notif_1796107820776",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda locked for 03 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "12:20 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796107820.776129
   }
 ]
