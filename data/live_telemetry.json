@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Stage 2: Cookie Sign-In (Account #2)",
-  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_num": 6,
+  "step_title": "Stage 6: Rendering 3D Video (5.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (351s elapsed)",
   "status": "active",
-  "progress": 25,
-  "updated_at": "09:30:43 PM",
-  "epoch": 1796227243.8192847
+  "progress": 92,
+  "updated_at": "09:30:53 PM",
+  "epoch": 1796227253.6154146
 }
