@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #2): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/2 (Acc #2): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/2 (Acc #2): Cookie Sign-In (Account #2)",
+  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_name": "Clip 1/2 (Acc #2): Cookie Sign-In (Account #2)",
+  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
   "status": "active",
-  "progress": 17,
+  "progress": 21,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796237415.0366395,
   "live_logs": [
-    "[12:22:00 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[12:22:12 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:22:21 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[12:22:28 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:22:34 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[12:22:40 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[12:34:46 AM] Failover switched Clip 1/2 to Account #2",
-    "[12:34:48 AM] Clip 1/2: AI Episodic Script"
+    "[12:34:48 AM] Clip 1/2: AI Episodic Script",
+    "[12:34:49 AM] Clip 1/2: Cookie Sign-In (Account #2)"
   ],
-  "epoch": 1796238288.2196383,
-  "updated_at": "12:34:48 AM IST"
+  "epoch": 1796238289.602762,
+  "updated_at": "12:34:49 AM IST"
 }
