@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796173034535",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal (Video_193_SeniorMimicry_Part_02_1202_062446.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "06:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796173034.5359201
+  },
+  {
     "id": "notif_1796173003937",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
@@ -788,15 +798,5 @@
     "time_str": "12:05 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292546.895257
-  },
-  {
-    "id": "notif_1794292529019",
-    "type": "info",
-    "title": "📥 Step 7: Video Rendered! Downloading...",
-    "message": "Downloading raw_video_1110_120055_p2.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "12:05 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292529.0195463
   }
 ]
