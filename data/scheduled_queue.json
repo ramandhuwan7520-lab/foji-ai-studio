@@ -1,6 +1,18 @@
 {
   "unapproved_videos": [
     {
+      "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
+      "video_file": "Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
+      "title": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus",
+      "track_id": "firing_ops_reality",
+      "part_number": 2,
+      "dialogue": "Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!",
+      "shayari": "Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.",
+      "caption": "🎖️ Part 2: Desert Heat and Tactical Focus | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!\"\n\n🔥 Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.\n\n🎵 Vibe: Deep thumping bass, metallic percussion with a high-tempo Haryanvi folk beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #tacticaldrill #desertops #fauji #jaihind #armyregiment #combatready #haryana #fauji_attitude #viral",
+      "created_at": "02 Dec 2026, 11:23 AM IST",
+      "status": "awaiting_approval"
+    },
+    {
       "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
       "video_file": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
       "title": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar",
@@ -3390,7 +3402,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796190789.6226304,
+  "updated_epoch": 1796190835.3845682,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
