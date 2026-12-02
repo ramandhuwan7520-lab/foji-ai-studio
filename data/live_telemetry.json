@@ -1,9 +1,9 @@
 {
-  "step_num": 8,
-  "step_title": "Mission Complete! 3D Reel Ready",
-  "sub_detail": "2/3 new 3D video(s) ready in Review Queue!",
-  "status": "completed",
-  "progress": 100,
-  "updated_at": "09:32:40 PM",
-  "epoch": 1796227360.4493895
+  "step_num": 6,
+  "step_title": "Stage 6: Rendering 3D Video (8.4 min)",
+  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (503s elapsed)",
+  "status": "active",
+  "progress": 92,
+  "updated_at": "09:33:26 PM",
+  "epoch": 1796227406.1395373
 }
