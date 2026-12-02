@@ -2792,5 +2792,27 @@
     "scheduled_for": "2027-01-08 12:30:00",
     "scheduled_full_badge": "08 Jan 2027 • 12:30 PM IST",
     "locked_at": 1796176509.8570707
+  },
+  "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4": {
+    "id": "vid_Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
+    "video_file": "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
+    "title": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad",
+    "track_id": "dosto_ki_backchodi",
+    "part_number": 2,
+    "dialogue": "Sonu: Garam parathe se vardi press kar raha hai dhakkan? Makra: Abe oye! Isse vardi par crease bhi aati hai aur khushboo bhi!",
+    "shayari": "Jugad ki dukaan hain hum, fauji humara naam,\nParathe se vardi iron karein, crisp bane sab kaam!",
+    "caption": "🎖️ Part 2: Paratha Press Aur Makra Ka Jugad | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Sonu: Garam parathe se vardi press kar raha hai dhakkan? Makra: Abe oye! Isse vardi par crease bhi aati hai aur khushboo bhi!\"\n\n🔥 Jugad ki dukaan hain hum, fauji humara naam,\nParathe se vardi iron karein, crisp bane sab kaam!\n\n🎵 Vibe: Upbeat funny Haryanvi dholak beats with sudden comical whistle pop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #barracksbackchodi #faujijugad #armyfun #fojimasti #desicomedychallenge #3danimation #viralreels",
+    "created_at": "02 Dec 2026, 06:29 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-08_18:30",
+    "scheduled_epoch": 1799413200.0,
+    "scheduled_display": "08 Jan 2027 at 06:30 PM IST",
+    "date_label": "08 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-08T18:30:00+05:30",
+    "scheduled_for": "2027-01-08 18:30:00",
+    "scheduled_full_badge": "08 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1796176653.8665175
   }
 }
