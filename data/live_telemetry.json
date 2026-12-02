@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (5.0 min)",
-  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (297s elapsed)",
-  "status": "active",
-  "progress": 91,
-  "updated_at": "09:30:00 PM",
-  "epoch": 1796227200.4650567
+  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
+  "sub_detail": "Gemini refused/errored early (50s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+  "status": "error",
+  "progress": 0,
+  "updated_at": "09:30:33 PM",
+  "epoch": 1796227233.9848087
 }
