@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "\u26a0\ufe0f Gemini Video Refused/Error",
-  "sub_detail": "Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
-  "status": "error",
-  "progress": 0,
-  "updated_at": "04:27:53 PM",
-  "epoch": 1796209073.5278234
+  "step_num": 5,
+  "step_title": "Step 5: Directing Scene (Acc #1)",
+  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "status": "active",
+  "progress": 62,
+  "updated_at": "04:27:56 PM",
+  "epoch": 1796209076.420033
 }
