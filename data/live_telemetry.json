@@ -1,29 +1,29 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): ⏱️ 15-Min Timeout -> Moving to Next Video",
-  "sub_detail": "6-Minute Smart Render Timeout (12.1 min) reached for _TMP_CLIP1_1796237479_fauji_emotions.mp4. Stopping this attempt to start the next video — Part #3 will be built next run!",
-  "step_name": "Clip 1/2 (Acc #1): ⏱️ 15-Min Timeout -> Moving to Next Video",
-  "detail": "6-Minute Smart Render Timeout (12.1 min) reached for _TMP_CLIP1_1796237479_fauji_emotions.mp4. Stopping this attempt to start the next video — Part #3 will be built next run!",
+  "step_title": "Clip 1/2 Failover -> Acc #2",
+  "sub_detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
+  "step_name": "Clip 1/2 Failover -> Acc #2",
+  "detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
   "status": "active",
-  "progress": 35,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
-  "account_slot": 1,
+  "account_slot": 2,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Duty Aur Sardi Ka Kaal",
   "qa_badge": "",
   "started_epoch": 1796237415.0366395,
   "live_logs": [
-    "[12:21:20 AM] Clip 1/2: AI Episodic Script",
     "[12:21:21 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[12:22:00 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[12:22:12 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:22:21 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[12:22:28 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:22:34 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
-    "[12:22:40 AM] Clip 1/2: 3D Video Rendering (0.1 min)"
+    "[12:22:40 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
+    "[12:34:46 AM] Failover switched Clip 1/2 to Account #2"
   ],
-  "epoch": 1796238285.1031048,
-  "updated_at": "12:34:45 AM IST"
+  "epoch": 1796238286.7767496,
+  "updated_at": "12:34:46 AM IST"
 }
