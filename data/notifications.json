@@ -1,23 +1,63 @@
 [
   {
-    "id": "notif_1796208769119",
+    "id": "notif_1796208865100",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang is now rendering in Gemini!",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:24 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208865.1005692
+  },
+  {
+    "id": "notif_1796208724435",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "04:22 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796208769.1195476
+    "timestamp": 1796208724.4350772
   },
   {
-    "id": "notif_1796208696811",
+    "id": "notif_1796208720481",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I'm sorry, I'm experiencing unusually high traffic right now) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "04:22 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208720.4817727
+  },
+  {
+    "id": "notif_1796208717817",
+    "type": "error",
+    "title": "⚠️ Gemini Video Error",
+    "message": "Gemini refused/errored early (4s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+    "status": "error",
+    "time_str": "04:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208717.8176625
+  },
+  {
+    "id": "notif_1796208699384",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab is now rendering in Gemini!",
     "status": "info",
     "time_str": "04:21 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796208696.8117158
+    "timestamp": 1796208699.3846126
+  },
+  {
+    "id": "notif_1796208626905",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "04:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208626.9054894
   },
   {
     "id": "notif_1796194885042",
@@ -758,45 +798,5 @@
     "time_str": "07:24 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796090050.06903
-  },
-  {
-    "id": "notif_1796089850363",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_177_TrainingUstad_Part_09_1201_062024.mp4 -> 02 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:20 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796089850.363061
-  },
-  {
-    "id": "notif_1796089846980",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa locked for 02 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "07:20 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796089846.980047
-  },
-  {
-    "id": "notif_1796086818213",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna (Video_180_FunnyFauji_Part_09_1201_062709.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:30 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086818.2132099
-  },
-  {
-    "id": "notif_1796086771817",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_FunnyFauji_Part_09_1201_062709.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:29 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086771.817585
   }
 ]
