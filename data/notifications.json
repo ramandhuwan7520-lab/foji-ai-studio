@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796212477555",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_202_ChmBhmClash_Part_03_1202_162420.mp4 -> 11 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "05:24 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796212477.5555804
+  },
+  {
     "id": "notif_1796212473362",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:29 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086771.817585
-  },
-  {
-    "id": "notif_1796086696731",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "06:28 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086696.7312858
   }
 ]
