@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796191134857",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Shayari, Desi Songs & Chutkule — Part 2: Ragda Ya Loha: Fauji Swagger | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796191134.8572931
+  },
+  {
     "id": "notif_1796191108539",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
@@ -788,15 +798,5 @@
     "time_str": "06:26 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086609.532258
-  },
-  {
-    "id": "notif_1796086565786",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_179_UnitRagda_Part_09_1201_062349.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:26 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086565.786203
   }
 ]
