@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
-  "step_name": "Clip 2/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
-  "detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_title": "Clip 2/2 (Acc #1): Prompt Sent -> Rendering Started!",
+  "sub_detail": "Gemini Veo is rendering _TMP_CLIP2_1796237879_fauji_emotions.mp4...",
+  "step_name": "Clip 2/2 (Acc #1): Prompt Sent -> Rendering Started!",
+  "detail": "Gemini Veo is rendering _TMP_CLIP2_1796237879_fauji_emotions.mp4...",
   "status": "active",
-  "progress": 64,
+  "progress": 61,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796237407.5225117,
   "live_logs": [
-    "[12:27:53 AM] Clip 1/2 downloaded OK (3.4 MB)",
     "[12:27:57 AM] Clip 2/2 launching Veo on Account #1",
     "[12:27:59 AM] Clip 2/2: AI Episodic Script",
     "[12:28:00 AM] Clip 2/2: Cookie Sign-In (Account #1)",
     "[12:28:29 AM] Clip 2/2: Create Video & 9:16 Portrait",
     "[12:28:41 AM] Clip 2/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:28:50 AM] Clip 2/2: Step 5: Directing Scene (Acc #1)",
-    "[12:28:56 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)"
+    "[12:28:56 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[12:29:04 AM] Clip 2/2: Prompt Sent -> Rendering Started!"
   ],
-  "epoch": 1796237936.9541085,
-  "updated_at": "12:28:56 AM IST"
+  "epoch": 1796237944.7605286,
+  "updated_at": "12:29:04 AM IST"
 }
