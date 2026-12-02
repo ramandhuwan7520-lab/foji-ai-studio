@@ -1,29 +1,29 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "status": "active",
-  "progress": 82,
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
+  "step_name": "Pro Master Standby",
+  "detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
+  "status": "error",
+  "progress": 0,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "error",
   "clips_total": 2,
-  "clips_done": 2,
+  "clips_done": 0,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Train Ke Sannate Mein Fauji Yaadein",
   "qa_badge": "",
   "started_epoch": 1796238017.6279945,
   "live_logs": [
-    "[12:35:31 AM] Clip 2/2: Step 5: Directing Scene (Acc #1)",
     "[12:35:40 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:35:47 AM] Clip 2/2: Prompt Sent -> Rendering Started!",
     "[12:35:53 AM] Clip 2/2: 3D Video Rendering (0.1 min)",
     "[12:36:52 AM] Clip 2/2: 🎉 Video Ready! Downloading HD Reel...",
     "[12:37:25 AM] Clip 2/2: Video Ready on Telegram & Frontend!",
     "[12:37:27 AM] Clip 2/2 downloaded OK (3.2 MB)",
-    "[12:37:27 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+    "[12:37:27 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
+    "[12:37:28 AM] Pro Master Standby — FFmpeg not found in PATH! Please ensure FFmpeg is installed."
   ],
-  "epoch": 1796238447.1654627,
-  "updated_at": "12:37:27 AM IST"
+  "epoch": 1796238448.688362,
+  "updated_at": "12:37:28 AM IST"
 }
