@@ -1,9 +1,9 @@
 {
-  "step_num": 8,
-  "step_title": "Mission Complete! 3D Reel Ready",
-  "sub_detail": "3/3 new 3D video(s) ready in Review Queue!",
-  "status": "completed",
-  "progress": 100,
+  "step_num": 6,
+  "step_title": "Stage 6: Rendering 3D Video (0.8 min)",
+  "sub_detail": "Gemini Veo rendering Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4... (49s elapsed)",
+  "status": "active",
+  "progress": 77,
   "updated_at": "06:29:52 AM",
-  "epoch": 1796173192.0118647
+  "epoch": 1796173192.8563986
 }
