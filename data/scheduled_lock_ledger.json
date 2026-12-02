@@ -2748,5 +2748,27 @@
     "scheduled_for": "2026-11-28 12:30:00",
     "scheduled_full_badge": "28 Nov 2026 • 12:30 PM IST",
     "locked_at": 1795352471.8353393
+  },
+  "Video_192_SeniorMimicry_Part_02_1202_062339.mp4": {
+    "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
+    "video_file": "Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
+    "title": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal",
+    "track_id": "senior_mimicry",
+    "part_number": 2,
+    "dialogue": "Makra: 'Aye namoone! Chhaati bahar nikaal, BHM sahab ka rob dekh!' BHM: 'Rob dekh liya Makra, ab sau push-up karke stamina dikha!'",
+    "shayari": "उस्ताद की चाल चुराई तो लगा हम बन गए सिकंदर,\nपीछे मुड़कर देखा तो साक्षात खड़े थे खौफ के समंदर!",
+    "caption": "🎖️ Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Aye namoone! Chhaati bahar nikaal, BHM sahab ka rob dekh!' BHM: 'Rob dekh liya Makra, ab sau push-up karke stamina dikha!'\"\n\n🔥 उस्ताद की चाल चुराई तो लगा हम बन गए सिकंदर,\nपीछे मुड़कर देखा तो साक्षात खड़े थे खौफ के समंदर!\n\n🎵 Vibe: Funny comedic military brass tuba slide dropping into sudden high-voltage bass thump and viral record-scratch freeze\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #seniormimicry #faujicomedy #ustad #barrackslife #bhm #armymemes #comedyreels #faujilove #explorepage",
+    "created_at": "02 Dec 2026, 06:26 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-08_06:30",
+    "scheduled_epoch": 1799370000.0,
+    "scheduled_display": "08 Jan 2027 at 06:30 AM IST",
+    "date_label": "08 Jan 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-01-08T06:30:00+05:30",
+    "scheduled_for": "2027-01-08 06:30:00",
+    "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST",
+    "locked_at": 1796176440.7167797
   }
 }
