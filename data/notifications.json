@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796190631815",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190631.8157127
+  },
+  {
     "id": "notif_1796176693075",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:57 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796084851.4759674
-  },
-  {
-    "id": "notif_1796084846773",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1109_010404_p1.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "05:57 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796084846.7733042
   }
 ]
