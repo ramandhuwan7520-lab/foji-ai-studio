@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
-  "step_name": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_title": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 21,
+  "progress": 24,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -19,8 +19,9 @@
     "[12:41:04 AM] Script Ready: Makra Aur Raju Ka Border Jazba | Hook: BORDAR PE YAADEIN TAAZA",
     "[12:41:04 AM] Clip 1/2 launching Veo on Account #1",
     "[12:41:05 AM] Clip 1/2: AI Episodic Script",
-    "[12:41:07 AM] Clip 1/2: Cookie Sign-In (Account #1)"
+    "[12:41:07 AM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[12:41:36 AM] Clip 1/2: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796238667.3953066,
-  "updated_at": "12:41:07 AM IST"
+  "epoch": 1796238696.6077402,
+  "updated_at": "12:41:36 AM IST"
 }
