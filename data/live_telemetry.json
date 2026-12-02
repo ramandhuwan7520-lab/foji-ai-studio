@@ -1,27 +1,28 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
-  "step_name": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
-  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_title": "Clip 1/2 (Acc #1): Step 4: Cast & 9:16 (Acc #1)",
+  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
+  "step_name": "Clip 1/2 (Acc #1): Step 4: Cast & 9:16 (Acc #1)",
+  "detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
   "status": "active",
-  "progress": 24,
+  "progress": 28,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Duty Aur Sardi Ka Kaal",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur CHM Ka Boot Polish",
   "qa_badge": "",
-  "started_epoch": 1796237415.0366395,
+  "started_epoch": 1796237407.5225117,
   "live_logs": [
-    "[12:20:15 AM] Director started 2-Clip (20s) story on Account #1",
-    "[12:21:18 AM] Script Ready: Makra Ki Duty Aur Sardi Ka Kaal | Hook: MAKRA KI SARDI MEIN KAAND",
-    "[12:21:18 AM] Clip 1/2 launching Veo on Account #1",
-    "[12:21:20 AM] Clip 1/2: AI Episodic Script",
-    "[12:21:21 AM] Clip 1/2: Cookie Sign-In (Account #1)",
-    "[12:22:00 AM] Clip 1/2: Create Video & 9:16 Portrait"
+    "[12:20:07 AM] Director started 2-Clip (20s) story on Account #1",
+    "[12:21:07 AM] Script Ready: Makra Aur CHM Ka Boot Polish | Hook: CHM NE POLISH PAKDA",
+    "[12:21:07 AM] Clip 1/2 launching Veo on Account #1",
+    "[12:21:08 AM] Clip 1/2: AI Episodic Script",
+    "[12:21:10 AM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[12:21:54 AM] Clip 1/2: Create Video & 9:16 Portrait",
+    "[12:22:06 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)"
   ],
-  "epoch": 1796237520.9543703,
-  "updated_at": "12:22:00 AM IST"
+  "epoch": 1796237526.1489904,
+  "updated_at": "12:22:06 AM IST"
 }
