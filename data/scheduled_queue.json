@@ -11,18 +11,6 @@
       "caption": "🎖️ Part 3: Tapti Ret aur Fauji Tevar | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"CHM: Makra! Tapti ret mein tera Gen-Z wala attitude pighal gaya? Makra: Ustad! Loha bhatti mein banta hai, hum kache fauji nahi!\"\n\n🔥 Suraj tapta hai taaki loha faulaad ban sake, Fauji ladta hai taaki desh chain se so sake.\n\n🎵 Vibe: Ziddi Dil - Mary Kom theme high energy BGM\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#faujilife #indianarmy #desertops #indianarmyvideo #faujistatus #harddrill #desifauji #faujiattitude #armyresilience #viralreels",
       "created_at": "02 Dec 2026, 09:26 PM IST",
       "status": "awaiting_approval"
-    },
-    {
-      "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
-      "video_file": "Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
-      "title": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad",
-      "track_id": "dosto_ki_backchodi",
-      "part_number": 3,
-      "dialogue": "Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!",
-      "shayari": "Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!",
-      "caption": "🎖️ Part 3: Mess Ki Maggi Aur Billa Ka Jugaad | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!\"\n\n🔥 Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!\n\n🎵 Vibe: Suspenseful heist whistle mixed with desi dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#faujilife #indianarmy #barracksbackchodi #faujifriends #messlife #desiromance #armyhumor #viralreels #explorepage",
-      "created_at": "02 Dec 2026, 09:22 PM IST",
-      "status": "awaiting_approval"
     }
   ],
   "scheduled_posts": [
@@ -2636,6 +2624,32 @@
       "scheduled_iso": "2027-01-11T18:30:00+05:30",
       "scheduled_for": "2027-01-11 18:30:00",
       "scheduled_full_badge": "11 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
+      "video_file": "Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
+      "title": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad",
+      "track_id": "dosto_ki_backchodi",
+      "part_number": 3,
+      "dialogue": "Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!",
+      "shayari": "Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!",
+      "caption": "🎖️ Part 3: Mess Ki Maggi Aur Billa Ka Jugaad | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!\"\n\n🔥 Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!\n\n🎵 Vibe: Suspenseful heist whistle mixed with desi dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#faujilife #indianarmy #barracksbackchodi #faujifriends #messlife #desiromance #armyhumor #viralreels #explorepage",
+      "created_at": "02 Dec 2026, 09:22 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-12_12:30",
+      "scheduled_epoch": 1799737200.0,
+      "scheduled_display": "12 Jan 2027 at 12:30 PM IST",
+      "date_label": "12 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-12T12:30:00+05:30",
+      "scheduled_for": "2027-01-12 12:30:00",
+      "scheduled_full_badge": "12 Jan 2027 • 12:30 PM IST",
+      "locked_at": 1796230239.0085635,
+      "vault_status": "scheduled",
+      "status_badge": "📅 SCHEDULED (12 Jan 2027 at 06:30 AM IST)",
+      "video_number": 186,
+      "clean_video_code": "Video_204_DostoKiBackchodi_Part_03_1202_212019"
     }
   ],
   "published_posts": [
@@ -3548,7 +3562,7 @@
       "ig_media_pk": "4043279123562401669"
     }
   ],
-  "updated_epoch": 1796230242.4667869,
+  "updated_epoch": 1796230252.3619213,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
