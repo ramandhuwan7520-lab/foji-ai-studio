@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_num": 2,
+  "step_title": "Switching to Account #2",
+  "sub_detail": "Account #1 limit/error (Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right n) \u2014 switching to Account #2!",
   "status": "active",
-  "progress": 62,
+  "progress": 22,
   "updated_at": "04:27:56 PM",
-  "epoch": 1796209076.420033
+  "epoch": 1796209076.5566986
 }
