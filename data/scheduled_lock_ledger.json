@@ -2683,28 +2683,6 @@
     "scheduled_full_badge": "07 Jan 2027 • 06:30 AM IST",
     "locked_at": 1796155490.9431612
   },
-  "Video_079_CivilVsFauji_Part_02_1122_162000.mp4": {
-    "id": "vid_Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
-    "video_file": "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
-    "title": "Civil Duniya vs Fauji Asli Hakikat — Part 2: Civil vs Fauji: Gulab Jamun Ka Jhoot",
-    "track_id": "civil_vs_fauji",
-    "part_number": 2,
-    "dialogue": "Bawli, yahan toh 5-star buffet hai, tu fikar mat kar, bas ye jamun thoda garam hai!",
-    "shayari": "Duniya nache BTS ke 'Namaste' pe, humara sukoon toh mess ke garam jamun mein hai.\nThakaan bhale hi mitti mein ho, par vardi ki chamak dil ke sukoon mein hai.",
-    "caption": "🎖️ Part 2: Civil vs Fauji: Gulab Jamun Ka Jhoot | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Bawli, yahan toh 5-star buffet hai, tu fikar mat kar, bas ye jamun thoda garam hai!\"\n\n🔥 Duniya nache BTS ke 'Namaste' pe, humara sukoon toh mess ke garam jamun mein hai.\nThakaan bhale hi mitti mein ho, par vardi ki chamak dil ke sukoon mein hai.\n\n🎵 Vibe: O maahi ve... (Arijit Singh - Soulful mood)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujimess #civilvsfauji #indianarmy #faujistatus #armyreels #haryanvishayar #realhakikat #viralreels",
-    "created_at": "22 Nov 2026, 04:22 PM IST",
-    "status": "scheduled",
-    "scheduled_by": "Frontend",
-    "scheduled_slot_key": "2026-11-28_12:30",
-    "scheduled_epoch": 1795849200.0,
-    "scheduled_display": "28 Nov 2026 at 12:30 PM IST",
-    "date_label": "28 Nov 2026",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2026-11-28T12:30:00+05:30",
-    "scheduled_for": "2026-11-28 12:30:00",
-    "scheduled_full_badge": "28 Nov 2026 • 12:30 PM IST",
-    "locked_at": 1795352471.8353393
-  },
   "Video_191_ChmBhmClash_Part_02_1202_062021.mp4": {
     "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
     "video_file": "Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
@@ -2725,6 +2703,6 @@
     "scheduled_iso": "2027-01-07T12:30:00+05:30",
     "scheduled_for": "2027-01-07 12:30:00",
     "scheduled_full_badge": "07 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1796176233.339894
+    "locked_at": 1796176237.6563559
   }
 }
