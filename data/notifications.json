@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796227235733",
+    "type": "error",
+    "title": "⚠️ Gemini Video Error",
+    "message": "Gemini refused/errored early (50s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+    "status": "error",
+    "time_str": "09:30 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796227235.7335157
+  },
+  {
     "id": "notif_1796227170107",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "12:20 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796107820.776129
-  },
-  {
-    "id": "notif_1796104646720",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: Foji & Fojan Desi Nok-Jhok — Part 9: Chhutti Cancel Aur Vardi Ka Farz | Cast: Makra + Meera (Lavender Purple Contemporary Kurti wit...)",
-    "status": "info",
-    "time_str": "11:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104646.7210085
   }
 ]
