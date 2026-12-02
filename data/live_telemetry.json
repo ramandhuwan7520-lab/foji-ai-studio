@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (2.5 min)",
-  "sub_detail": "Gemini Veo rendering Video_202_ChmBhmClash_Part_03_1202_162131.mp4... (152s elapsed)",
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_202_ChmBhmClash_Part_03_1202_162420.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 83,
-  "updated_at": "04:25:31 PM",
-  "epoch": 1796208931.828868
+  "progress": 75,
+  "updated_at": "04:25:37 PM",
+  "epoch": 1796208937.290069
 }
