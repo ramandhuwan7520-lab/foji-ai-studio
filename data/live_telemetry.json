@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): 🎉 Video Ready! Downloading HD Reel...",
-  "sub_detail": "Rendered in 55s — hovering & downloading _TMP_CLIP2_1796238279_fauji_emotions.mp4...",
-  "step_name": "Clip 2/2 (Acc #1): 🎉 Video Ready! Downloading HD Reel...",
-  "detail": "Rendered in 55s — hovering & downloading _TMP_CLIP2_1796238279_fauji_emotions.mp4...",
+  "step_title": "Clip 2/2 (Acc #1): Video Ready on Telegram & Frontend!",
+  "sub_detail": "_TMP_CLIP2_1796238279_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_name": "Clip 2/2 (Acc #1): Video Ready on Telegram & Frontend!",
+  "detail": "_TMP_CLIP2_1796238279_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
   "status": "active",
-  "progress": 68,
+  "progress": 69,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796238017.6279945,
   "live_logs": [
-    "[12:34:40 AM] Clip 2/2: Cookie Sign-In (Account #1)",
     "[12:35:09 AM] Clip 2/2: Create Video & 9:16 Portrait",
     "[12:35:21 AM] Clip 2/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:35:31 AM] Clip 2/2: Step 5: Directing Scene (Acc #1)",
     "[12:35:40 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:35:47 AM] Clip 2/2: Prompt Sent -> Rendering Started!",
     "[12:35:53 AM] Clip 2/2: 3D Video Rendering (0.1 min)",
-    "[12:36:52 AM] Clip 2/2: 🎉 Video Ready! Downloading HD Reel..."
+    "[12:36:52 AM] Clip 2/2: 🎉 Video Ready! Downloading HD Reel...",
+    "[12:37:25 AM] Clip 2/2: Video Ready on Telegram & Frontend!"
   ],
-  "epoch": 1796238412.846558,
-  "updated_at": "12:36:52 AM IST"
+  "epoch": 1796238445.3494997,
+  "updated_at": "12:37:25 AM IST"
 }
