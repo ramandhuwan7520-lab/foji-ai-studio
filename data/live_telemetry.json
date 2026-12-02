@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering _TMP_CLIP1_1796238665_fauji_emotions.mp4 in Gemini (Zero Timeout)...",
-  "step_name": "Clip 1/2 (Acc #1): 3D Video Rendering (0.1 min)",
-  "detail": "Rendering _TMP_CLIP1_1796238665_fauji_emotions.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Clip 1/2 (Acc #1): 🎉 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 36s — hovering & downloading _TMP_CLIP1_1796238665_fauji_emotions.mp4...",
+  "step_name": "Clip 1/2 (Acc #1): 🎉 Video Ready! Downloading HD Reel...",
+  "detail": "Rendered in 36s — hovering & downloading _TMP_CLIP1_1796238665_fauji_emotions.mp4...",
   "status": "active",
-  "progress": 35,
+  "progress": 39,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796238533.3955622,
   "live_logs": [
-    "[12:41:05 AM] Clip 1/2: AI Episodic Script",
     "[12:41:07 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[12:41:36 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[12:41:48 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:41:57 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[12:42:04 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:42:10 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
-    "[12:42:16 AM] Clip 1/2: 3D Video Rendering (0.1 min)"
+    "[12:42:16 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
+    "[12:42:54 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel..."
   ],
-  "epoch": 1796238736.32716,
-  "updated_at": "12:42:16 AM IST"
+  "epoch": 1796238774.185345,
+  "updated_at": "12:42:54 AM IST"
 }
