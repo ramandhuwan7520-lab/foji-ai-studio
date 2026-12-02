@@ -1,103 +1,33 @@
 [
   {
-    "id": "notif_1796209026820",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:27 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796209026.8203976
-  },
-  {
-    "id": "notif_1796208997365",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag (Video_202_ChmBhmClash_Part_03_1202_162420.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "04:26 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208997.3659484
-  },
-  {
-    "id": "notif_1796208971285",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_202_ChmBhmClash_Part_03_1202_162420.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "04:26 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208971.2856593
-  },
-  {
-    "id": "notif_1796208928892",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:25 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208928.8923306
-  },
-  {
-    "id": "notif_1796208865100",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:24 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208865.1005692
-  },
-  {
-    "id": "notif_1796208724435",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:22 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208724.4350772
-  },
-  {
-    "id": "notif_1796208720481",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (4s): I'm sorry, I'm experiencing unusually high traffic right now) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "04:22 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208720.4817727
-  },
-  {
-    "id": "notif_1796208717817",
+    "id": "notif_1796209075099",
     "type": "error",
     "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (4s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+    "message": "Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
     "status": "error",
-    "time_str": "04:21 PM",
+    "time_str": "04:27 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796208717.8176625
+    "timestamp": 1796209075.1000164
   },
   {
-    "id": "notif_1796208699384",
+    "id": "notif_1796208769119",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab is now rendering in Gemini!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "04:22 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208769.1195476
+  },
+  {
+    "id": "notif_1796208696811",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "04:21 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796208699.3846126
-  },
-  {
-    "id": "notif_1796208626905",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Inspection Aur Makra Ka Jawab | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:20 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208626.9054894
+    "timestamp": 1796208696.8117158
   },
   {
     "id": "notif_1796194885042",
@@ -798,5 +728,75 @@
     "time_str": "11:20 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104206.7872248
+  },
+  {
+    "id": "notif_1796090247507",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_180_FunnyFauji_Part_09_1201_062709.mp4 -> 03 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090247.5071986
+  },
+  {
+    "id": "notif_1796090242914",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna locked for 03 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090242.9148285
+  },
+  {
+    "id": "notif_1796090054571",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_179_UnitRagda_Part_09_1201_062349.mp4 -> 03 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "07:24 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090054.5716302
+  },
+  {
+    "id": "notif_1796090050069",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda locked for 03 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:24 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090050.06903
+  },
+  {
+    "id": "notif_1796089850363",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_177_TrainingUstad_Part_09_1201_062024.mp4 -> 02 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796089850.363061
+  },
+  {
+    "id": "notif_1796089846980",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa locked for 02 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796089846.980047
+  },
+  {
+    "id": "notif_1796086818213",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna (Video_180_FunnyFauji_Part_09_1201_062709.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "06:30 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796086818.2132099
   }
 ]
