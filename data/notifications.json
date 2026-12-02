@@ -1,33 +1,23 @@
 [
   {
-    "id": "notif_1796172747030",
+    "id": "notif_1796172755543",
     "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_191_ChmBhmClash_Part_02_1202_062021.mp4 from Gemini...",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab is now rendering in Gemini!",
     "status": "info",
     "time_str": "06:22 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172747.0307574
+    "timestamp": 1796172755.5439243
   },
   {
-    "id": "notif_1796172696951",
+    "id": "notif_1796172678045",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock is now rendering in Gemini!",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "06:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796172696.9510517
-  },
-  {
-    "id": "notif_1796172626004",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "06:20 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796172626.0048578
+    "timestamp": 1796172678.0456583
   },
   {
     "id": "notif_1796155493813",
@@ -798,5 +788,15 @@
     "time_str": "12:03 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292438.0776944
+  },
+  {
+    "id": "notif_1794292362343",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "😂 Barrack Masti, Mess & Brotherhood — Part 2: Peti Inspection Ka Kaand is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "12:02 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794292362.3433685
   }
 ]
