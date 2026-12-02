@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
-      "video_file": "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
-      "title": "1-Bar Network & Fauji Video Call — Part 2: Signal Ka Asli Asar",
-      "track_id": "video_call_network",
-      "part_number": 2,
-      "dialogue": "Bawli, Gen Z maafi maange hai, par yo signal ib bhi nakhre dikha raha, thoda mukhda toh dikha!",
-      "shayari": "Ek dandi signal khatir pahad chadh gaya tera yo yaar,\nMukhda dikha de Laado, ib ho gaya ghana intezar.",
-      "caption": "🎖️ Part 2: Signal Ka Asli Asar | 1-Bar Network & Fauji Video Call\n\n🗣️ \"Bawli, Gen Z maafi maange hai, par yo signal ib bhi nakhre dikha raha, thoda mukhda toh dikha!\"\n\n🔥 Ek dandi signal khatir pahad chadh gaya tera yo yaar,\nMukhda dikha de Laado, ib ho gaya ghana intezar.\n\n🎵 Vibe: O thoda thoda pyaar hua tumse... slow and soulful.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujihomecoming #1barrealsignal #indianarmy #fojifojan #networkstruggle #armylife #proudindian #viralreels",
-      "created_at": "22 Nov 2026, 04:25 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-02_12:30",
-      "scheduled_epoch": 1796194800.0,
-      "scheduled_display": "02 Dec 2026 at 12:30 PM IST",
-      "date_label": "02 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-02T12:30:00+05:30",
-      "scheduled_for": "2026-12-02 12:30:00",
-      "scheduled_full_badge": "02 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1795352471.83534
-    },
-    {
       "id": "vid_Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
       "video_file": "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
       "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 2: Holi Ka Asli Ragda",
@@ -3482,7 +3460,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796194643.267796,
+  "updated_epoch": 1796194807.939013,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4434,6 +4412,7 @@
     "Video_076_ChhuttiGharWapsi_Part_02_1122_112025.mp4",
     "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
     "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
-    "Video_079_CivilVsFauji_Part_02_1122_162000.mp4"
+    "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
+    "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4"
   ]
 }
