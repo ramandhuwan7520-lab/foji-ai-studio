@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 74,
-  "updated_at": "06:28:44 AM",
-  "epoch": 1796173124.1084955
+  "progress": 75,
+  "updated_at": "06:28:45 AM",
+  "epoch": 1796173125.3580344
 }
