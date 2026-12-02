@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796208928892",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "04:25 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208928.8923306
+  },
+  {
     "id": "notif_1796208865100",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
@@ -788,15 +798,5 @@
     "time_str": "07:24 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796090054.5716302
-  },
-  {
-    "id": "notif_1796090050069",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda locked for 03 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "07:24 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090050.06903
   }
 ]
