@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796208997365",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag (Video_202_ChmBhmClash_Part_03_1202_162420.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "04:26 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208997.3659484
+  },
+  {
     "id": "notif_1796208971285",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
@@ -788,15 +798,5 @@
     "time_str": "07:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796090247.5071986
-  },
-  {
-    "id": "notif_1796090242914",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna locked for 03 Jan 2027 at 12:30 PM IST!",
-    "status": "success",
-    "time_str": "07:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090242.9148285
   }
 ]
