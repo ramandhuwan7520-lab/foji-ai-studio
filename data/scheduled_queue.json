@@ -1,18 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-      "video_file": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-      "title": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi",
-      "track_id": "dosto_ki_backchodi",
-      "part_number": 2,
-      "dialogue": "Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!",
-      "shayari": "Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!",
-      "caption": "🎖️ Part 2: Mess Ki Kheer Aur Gen-Z Maafi | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!\"\n\n🔥 Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!\n\n🎵 Vibe: Funny Haryanvi folk beat with a sharp 'Oops' record scratch SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #indianarmy #armybackchodi #faujilife #genzarmy #indianarmyvideo #faujicomedy #explorepage #faujistatus #armyhumor",
-      "created_at": "02 Dec 2026, 06:31 AM IST",
-      "status": "awaiting_approval"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
@@ -2479,6 +2466,27 @@
       "scheduled_iso": "2027-01-08T18:30:00+05:30",
       "scheduled_for": "2027-01-08 18:30:00",
       "scheduled_full_badge": "08 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
+      "video_file": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
+      "title": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi",
+      "track_id": "dosto_ki_backchodi",
+      "part_number": 2,
+      "dialogue": "Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!",
+      "shayari": "Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!",
+      "caption": "🎖️ Part 2: Mess Ki Kheer Aur Gen-Z Maafi | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!\"\n\n🔥 Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!\n\n🎵 Vibe: Funny Haryanvi folk beat with a sharp 'Oops' record scratch SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #indianarmy #armybackchodi #faujilife #genzarmy #indianarmyvideo #faujicomedy #explorepage #faujistatus #armyhumor",
+      "created_at": "02 Dec 2026, 06:31 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-09_06:30",
+      "scheduled_epoch": 1799456400.0,
+      "scheduled_display": "09 Jan 2027 at 06:30 AM IST",
+      "date_label": "09 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-09T06:30:00+05:30",
+      "scheduled_for": "2027-01-09 06:30:00",
+      "scheduled_full_badge": "09 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3369,7 +3377,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796176671.0514388,
+  "updated_epoch": 1796176680.8494098,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
