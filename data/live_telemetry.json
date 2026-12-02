@@ -1,9 +1,9 @@
 {
-  "step_num": 3,
-  "step_title": "Stage 3: Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 45,
-  "updated_at": "09:24:55 PM",
-  "epoch": 1796226895.283086
+  "progress": 75,
+  "updated_at": "09:25:01 PM",
+  "epoch": 1796226901.0772483
 }
