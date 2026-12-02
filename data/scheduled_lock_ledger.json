@@ -2902,5 +2902,27 @@
     "scheduled_for": "2027-01-10 06:30:00",
     "scheduled_full_badge": "10 Jan 2027 • 06:30 AM IST",
     "locked_at": 1796194442.7477808
+  },
+  "Video_199_FaujiEmotions_Part_02_1202_112444.mp4": {
+    "id": "vid_Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
+    "video_file": "Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
+    "title": "Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein",
+    "track_id": "fauji_emotions",
+    "part_number": 2,
+    "dialogue": "Raju: Oye Makra, is minus 40 degree mein ghar ki garmi bhool gaya kya? Makra: Ghar ki yaad toh dil mein hai bhai, ye chai bas shareer ko zinda rakhti hai.",
+    "shayari": "Barf ki chadar odh kar soye hain hum, Watan ki hifazat mein sab kuch khoye hain hum.",
+    "caption": "🎖️ Part 2: Siachen ki chai aur barfeeli yaadein | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Oye Makra, is minus 40 degree mein ghar ki garmi bhool gaya kya? Makra: Ghar ki yaad toh dil mein hai bhai, ye chai bas shareer ko zinda rakhti hai.\"\n\n🔥 Barf ki chadar odh kar soye hain hum, Watan ki hifazat mein sab kuch khoye hain hum.\n\n🎵 Vibe: Instrumental flute version of 'Sandese Aate Hain' with heavy wind howling SFX.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #siachen #fauji #brotherhood #soldierlife #deshbhakti #faujidiaries #reelsindia #armypride #himalayas",
+    "created_at": "02 Dec 2026, 11:28 AM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-10_12:30",
+    "scheduled_epoch": 1799564400.0,
+    "scheduled_display": "10 Jan 2027 at 12:30 PM IST",
+    "date_label": "10 Jan 2027",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2027-01-10T12:30:00+05:30",
+    "scheduled_for": "2027-01-10 12:30:00",
+    "scheduled_full_badge": "10 Jan 2027 • 12:30 PM IST",
+    "locked_at": 1796194500.4559884
   }
 }
