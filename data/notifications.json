@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796194238232",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 -> 09 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194238.2322905
+  },
+  {
     "id": "notif_1796194234185",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "05:57 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796084851.4759674
-  },
-  {
-    "id": "notif_1796084846773",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "raw_video_1109_010404_p1.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "05:57 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796084846.7733042
   }
 ]
