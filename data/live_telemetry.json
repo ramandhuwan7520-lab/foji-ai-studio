@@ -1,26 +1,24 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
-  "step_name": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_title": "Clip 1/2 Starting (Acc #1)",
+  "sub_detail": "Scene 1 (Hook & Setup): Makra: Oye Raju! Ye kya kar raha hai? BHM aa gaya toh teri duty khatam aur ",
+  "step_name": "Clip 1/2 Starting (Acc #1)",
+  "detail": "Scene 1 (Hook & Setup): Makra: Oye Raju! Ye kya kar raha hai? BHM aa gaya toh teri duty khatam aur ",
   "status": "active",
-  "progress": 21,
+  "progress": 14,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur CHM Ka Boot Polish",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Duty Aur Sardi Ka Kaal",
   "qa_badge": "",
-  "started_epoch": 1796237407.5225117,
+  "started_epoch": 1796237415.0366395,
   "live_logs": [
-    "[12:20:07 AM] Director started 2-Clip (20s) story on Account #1",
-    "[12:21:07 AM] Script Ready: Makra Aur CHM Ka Boot Polish | Hook: CHM NE POLISH PAKDA",
-    "[12:21:07 AM] Clip 1/2 launching Veo on Account #1",
-    "[12:21:08 AM] Clip 1/2: AI Episodic Script",
-    "[12:21:10 AM] Clip 1/2: Cookie Sign-In (Account #1)"
+    "[12:20:15 AM] Director started 2-Clip (20s) story on Account #1",
+    "[12:21:18 AM] Script Ready: Makra Ki Duty Aur Sardi Ka Kaal | Hook: MAKRA KI SARDI MEIN KAAND",
+    "[12:21:18 AM] Clip 1/2 launching Veo on Account #1"
   ],
-  "epoch": 1796237470.5734196,
-  "updated_at": "12:21:10 AM IST"
+  "epoch": 1796237478.6424284,
+  "updated_at": "12:21:18 AM IST"
 }
