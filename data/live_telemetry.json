@@ -1,9 +1,9 @@
 {
-  "step_num": 7,
-  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
-  "sub_detail": "Rendered in 45s \u2014 hovering & downloading Video_197_FiringOpsReality_Part_02_1202_112027.mp4...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_197_FiringOpsReality_Part_02_1202_112104.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 86,
+  "progress": 75,
   "updated_at": "11:22:37 AM",
-  "epoch": 1796190757.0967903
+  "epoch": 1796190757.8746488
 }
