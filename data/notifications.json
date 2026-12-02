@@ -1,203 +1,53 @@
 [
   {
-    "id": "notif_1796227635571",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret Aur Fauji Jigar | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "09:37 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227635.5714781
-  },
-  {
-    "id": "notif_1796227630973",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (6-Minute Smart Render Timeout (12.1 min) reached for Video_205_FiringOpsReality_Part_03_1202_21) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "09:37 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227630.9737778
-  },
-  {
-    "id": "notif_1796227627820",
-    "type": "warning",
-    "title": "⏱️ 6-Minute Smart Timeout (Part Saved for Next Run)",
-    "message": "6-Minute Smart Render Timeout (12.1 min) reached for Video_205_FiringOpsReality_Part_03_1202_212344.mp4. Stopping this attempt to start the next video — Part #3 will be built next run!",
-    "status": "warning",
-    "time_str": "09:37 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227627.8206687
-  },
-  {
-    "id": "notif_1796226892255",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret Aur Fauji Jigar is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "09:24 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226892.255821
-  },
-  {
-    "id": "notif_1796226829413",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret Aur Fauji Jigar | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "09:23 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226829.4132288
-  },
-  {
-    "id": "notif_1796226789515",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad (Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4) is live on Telegram & Frontend Vault!",
+    "id": "notif_1796230227629",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Barracks Ka Chai Scam aur Makra locked for 11 Jan 2027 at 06:30 PM IST!",
     "status": "success",
-    "time_str": "09:23 PM",
+    "time_str": "10:20 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226789.5155432
+    "timestamp": 1796230227.6295388
   },
   {
-    "id": "notif_1796226750537",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "09:22 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226750.5370314
-  },
-  {
-    "id": "notif_1796226705853",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "09:21 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226705.8534636
-  },
-  {
-    "id": "notif_1796226630927",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "09:20 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226630.927787
-  },
-  {
-    "id": "notif_1796216487054",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:31 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796216487.0547078
-  },
-  {
-    "id": "notif_1796212640201",
+    "id": "notif_1796212646874",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4 -> 11 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
     "time_str": "05:27 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212640.20171
+    "timestamp": 1796212646.874968
   },
   {
-    "id": "notif_1796212635606",
+    "id": "notif_1796212642037",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad locked for 11 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "05:27 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212635.6063306
+    "timestamp": 1796212642.0374806
   },
   {
-    "id": "notif_1796212472303",
+    "id": "notif_1796212477555",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_202_ChmBhmClash_Part_03_1202_162420.mp4 -> 11 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "05:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212472.3035858
+    "timestamp": 1796212477.5555804
   },
   {
-    "id": "notif_1796212467110",
+    "id": "notif_1796212473362",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag locked for 11 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "05:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796212467.1103613
-  },
-  {
-    "id": "notif_1796209724424",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Makra Ka Balti-Goa Jugaad | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:38 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796209724.424883
-  },
-  {
-    "id": "notif_1796209085333",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:28 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796209085.3339202
-  },
-  {
-    "id": "notif_1796209080389",
-    "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right n) — switching to Account #2!",
-    "status": "warning",
-    "time_str": "04:28 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796209080.3899806
-  },
-  {
-    "id": "notif_1796209075099",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (290s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
-    "status": "error",
-    "time_str": "04:27 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796209075.1000164
-  },
-  {
-    "id": "notif_1796208769119",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "04:22 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208769.1195476
-  },
-  {
-    "id": "notif_1796208696811",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 3: Makra Ka Digital System Hang | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796208696.8117158
+    "timestamp": 1796212473.362415
   },
   {
     "id": "notif_1796194885042",
@@ -798,5 +648,155 @@
     "time_str": "11:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104641.6251543
+  },
+  {
+    "id": "notif_1796104638219",
+    "type": "error",
+    "title": "Create Video Limit (Account #1)",
+    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
+    "status": "error",
+    "time_str": "11:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104638.2191234
+  },
+  {
+    "id": "notif_1796104584117",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Foji & Fojan Desi Nok-Jhok — Part 9: Chhutti Cancel Aur Vardi Ka Farz | Cast: Makra + Meera (Lavender Purple Contemporary Kurti wit...)",
+    "status": "info",
+    "time_str": "11:26 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104584.117538
+  },
+  {
+    "id": "notif_1796104558846",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu (Video_181_AgniveerReality_Part_09_1201_112315.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "11:25 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104558.8465772
+  },
+  {
+    "id": "notif_1796104526407",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_181_AgniveerReality_Part_09_1201_112315.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "11:25 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104526.4070482
+  },
+  {
+    "id": "notif_1796104466357",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "11:24 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104466.3578908
+  },
+  {
+    "id": "notif_1796104400359",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:23 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104400.3592007
+  },
+  {
+    "id": "notif_1796104367980",
+    "type": "success",
+    "title": "🎉 New 3D Reel Ready!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty (Video_180_DutyFatigue_Part_09_1201_112001.mp4) is live on Telegram & Frontend Vault!",
+    "status": "success",
+    "time_str": "11:22 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104367.9803832
+  },
+  {
+    "id": "notif_1796104337697",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_112001.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "11:22 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104337.6970704
+  },
+  {
+    "id": "notif_1796104282253",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "11:21 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104282.253492
+  },
+  {
+    "id": "notif_1796104206787",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104206.7872248
+  },
+  {
+    "id": "notif_1796090247507",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_180_FunnyFauji_Part_09_1201_062709.mp4 -> 03 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090247.5071986
+  },
+  {
+    "id": "notif_1796090242914",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna locked for 03 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090242.9148285
+  },
+  {
+    "id": "notif_1796090054571",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_179_UnitRagda_Part_09_1201_062349.mp4 -> 03 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "07:24 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090054.5716302
+  },
+  {
+    "id": "notif_1796090050069",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda locked for 03 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:24 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796090050.06903
+  },
+  {
+    "id": "notif_1796089850363",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_177_TrainingUstad_Part_09_1201_062024.mp4 -> 02 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:20 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796089850.363061
   }
 ]
