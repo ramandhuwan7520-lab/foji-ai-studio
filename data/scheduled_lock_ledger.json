@@ -2968,5 +2968,27 @@
     "scheduled_for": "2027-01-11 06:30:00",
     "scheduled_full_badge": "11 Jan 2027 • 06:30 AM IST",
     "locked_at": 1796212474.6829016
+  },
+  "Video_203_SeniorMimicry_Part_03_1202_162702.mp4": {
+    "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
+    "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
+    "title": "Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad",
+    "track_id": "senior_mimicry",
+    "part_number": 3,
+    "dialogue": "Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'",
+    "shayari": "Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!",
+    "caption": "🎖️ Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'\"\n\n🔥 Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!\n\n🎵 Vibe: Funny Haryanvi instrumental 'Danda-Danda' beat with sudden dramatic horn SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fojifojan #faujilove #indianarmy #seniorreels #armylife #faujimimicry #comedyreels #desisavage #explorepage #faujijoke",
+    "created_at": "02 Dec 2026, 04:29 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-01-11_12:30",
+    "scheduled_epoch": 1799650800.0,
+    "scheduled_display": "11 Jan 2027 at 12:30 PM IST",
+    "date_label": "11 Jan 2027",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2027-01-11T12:30:00+05:30",
+    "scheduled_for": "2027-01-11 12:30:00",
+    "scheduled_full_badge": "11 Jan 2027 • 12:30 PM IST",
+    "locked_at": 1796212636.933919
   }
 }
