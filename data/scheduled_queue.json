@@ -49,18 +49,6 @@
       "status": "awaiting_approval"
     },
     {
-      "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
-      "video_file": "Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
-      "title": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock",
-      "track_id": "chm_bhm_clash",
-      "part_number": 2,
-      "dialogue": "CHM: Re Makra! Ye pet hai ya halwai ki dukaan? Saavdhan! Makra: Ustad ji, ye dushman ki goliyaan jhelne ka buffer stock hai!",
-      "shayari": "Vardi ki shaan mein hum apna dum dikhaate hain, Aur CHM ke gusse ko hum chai mein dubaate hain!",
-      "caption": "🎖️ Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"CHM: Re Makra! Ye pet hai ya halwai ki dukaan? Saavdhan! Makra: Ustad ji, ye dushman ki goliyaan jhelne ka buffer stock hai!\"\n\n🔥 Vardi ki shaan mein hum apna dum dikhaate hain, Aur CHM ke gusse ko hum chai mein dubaate hain!\n\n🎵 Vibe: High-bass Haryanvi instrumental with a heavy 'Dhak' beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #chmvsfauji #haryanviculture",
-      "created_at": "02 Dec 2026, 06:22 AM IST",
-      "status": "awaiting_approval"
-    },
-    {
       "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
       "video_file": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
       "title": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi",
@@ -2434,6 +2422,27 @@
       "scheduled_iso": "2027-01-07T06:30:00+05:30",
       "scheduled_for": "2027-01-07 06:30:00",
       "scheduled_full_badge": "07 Jan 2027 • 06:30 AM IST"
+    },
+    {
+      "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
+      "video_file": "Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
+      "title": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock",
+      "track_id": "chm_bhm_clash",
+      "part_number": 2,
+      "dialogue": "CHM: Re Makra! Ye pet hai ya halwai ki dukaan? Saavdhan! Makra: Ustad ji, ye dushman ki goliyaan jhelne ka buffer stock hai!",
+      "shayari": "Vardi ki shaan mein hum apna dum dikhaate hain, Aur CHM ke gusse ko hum chai mein dubaate hain!",
+      "caption": "🎖️ Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"CHM: Re Makra! Ye pet hai ya halwai ki dukaan? Saavdhan! Makra: Ustad ji, ye dushman ki goliyaan jhelne ka buffer stock hai!\"\n\n🔥 Vardi ki shaan mein hum apna dum dikhaate hain, Aur CHM ke gusse ko hum chai mein dubaate hain!\n\n🎵 Vibe: High-bass Haryanvi instrumental with a heavy 'Dhak' beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #chmvsfauji #haryanviculture",
+      "created_at": "02 Dec 2026, 06:22 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-07_12:30",
+      "scheduled_epoch": 1799305200.0,
+      "scheduled_display": "07 Jan 2027 at 12:30 PM IST",
+      "date_label": "07 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-07T12:30:00+05:30",
+      "scheduled_for": "2027-01-07 12:30:00",
+      "scheduled_full_badge": "07 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3324,7 +3333,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796173289.9611335,
+  "updated_epoch": 1796176229.237119,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
