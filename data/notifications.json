@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796172626004",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "06:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796172626.0048578
+  },
+  {
     "id": "notif_1796155493813",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:00 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292258.6947553
-  },
-  {
-    "id": "notif_1794280432895",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "🔥 Ustad Ka Ragda & Punishment — Part 4: Raat Ka Ragda & Haathi-Chaal (raw_video_1110_083746_p4.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "08:43 AM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794280432.8954308
   }
 ]
