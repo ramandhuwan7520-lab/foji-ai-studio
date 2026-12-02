@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796208971285",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_202_ChmBhmClash_Part_03_1202_162420.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "04:26 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208971.2856593
+  },
+  {
     "id": "notif_1796208928892",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "07:27 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796090242.9148285
-  },
-  {
-    "id": "notif_1796090054571",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_179_UnitRagda_Part_09_1201_062349.mp4 -> 03 Jan 2027 at 06:30 AM IST",
-    "status": "schedule",
-    "time_str": "07:24 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796090054.5716302
   }
 ]
