@@ -307,28 +307,6 @@
     "scheduled_full_badge": "27 Nov 2026 • 12:30 PM IST",
     "locked_at": 1795352471.8353314
   },
-  "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4": {
-    "id": "vid_Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
-    "video_file": "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
-    "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 2: Holi Ka Asli Ragda",
-    "track_id": "festival_on_duty",
-    "part_number": 2,
-    "dialogue": "Bawle, shehar aale toh razai mein sove hain, par mhare gaam ke chhore Holi bhi pasine mein manave hain!",
-    "shayari": "Duty ke rang mein ranga yo tyohar bawli,\nvardi pe gulal hi mera asli shringar bawli.",
-    "caption": "🎖️ Part 2: Holi Ka Asli Ragda | Tyohar Duty Par (Diwali, Holi & Rakhi)\n\n🗣️ \"Bawle, shehar aale toh razai mein sove hain, par mhare gaam ke chhore Holi bhi pasine mein manave hain!\"\n\n🔥 Duty ke rang mein ranga yo tyohar bawli,\nvardi pe gulal hi mera asli shringar bawli.\n\n🎵 Vibe: Holi ke din dil khil jaate hain, par fauji duty pe rang jamate hain.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujiholi #4ammotivation #haryanviswag #indianarmy #fitnessmotivation #dutyfirst #desidrill #paratraining",
-    "created_at": "22 Nov 2026, 04:28 PM IST",
-    "status": "scheduled",
-    "scheduled_by": "Frontend",
-    "scheduled_slot_key": "2026-11-29_06:30",
-    "scheduled_epoch": 1795914000.0,
-    "scheduled_display": "29 Nov 2026 at 06:30 AM IST",
-    "date_label": "29 Nov 2026",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2026-11-29T06:30:00+05:30",
-    "scheduled_for": "2026-11-29 06:30:00",
-    "scheduled_full_badge": "29 Nov 2026 • 06:30 AM IST",
-    "locked_at": 1795352471.8353405
-  },
   "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4": {
     "id": "vid_Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
     "video_file": "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
@@ -2989,6 +2967,6 @@
     "scheduled_iso": "2027-01-11T12:30:00+05:30",
     "scheduled_for": "2027-01-11 12:30:00",
     "scheduled_full_badge": "11 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1796212642.8940115
+    "locked_at": 1796212636.933919
   }
 }
