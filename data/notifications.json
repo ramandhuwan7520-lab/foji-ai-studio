@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796194436133",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba locked for 10 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "12:23 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194436.1332316
+  },
+  {
     "id": "notif_1796194273492",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "06:22 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086366.0772765
-  },
-  {
-    "id": "notif_1796086300553",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "06:21 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086300.5530844
   }
 ]
