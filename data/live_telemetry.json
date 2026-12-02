@@ -1,29 +1,29 @@
 {
-  "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "sub_detail": "_TMP_CLIP1_1796238665_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
-  "step_name": "Clip 1/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "detail": "_TMP_CLIP1_1796238665_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_num": 3,
+  "step_title": "Clip 2/2 Starting (Acc #1)",
+  "sub_detail": "Scene 2 (Climax & Punchline): Raju: Sach bata, dil nahi bharta? Makra: Bhai, ghar ki yaad toh chhod, yaha",
+  "step_name": "Clip 2/2 Starting (Acc #1)",
+  "detail": "Scene 2 (Climax & Punchline): Raju: Sach bata, dil nahi bharta? Makra: Bhai, ghar ki yaad toh chhod, yaha",
   "status": "active",
-  "progress": 40,
+  "progress": 42,
   "pro_master": true,
-  "stage_key": "clip_1",
+  "stage_key": "clip_2",
   "clips_total": 2,
-  "clips_done": 0,
+  "clips_done": 1,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Raju Ka Border Jazba",
   "qa_badge": "",
   "started_epoch": 1796238533.3955622,
   "live_logs": [
-    "[12:41:36 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[12:41:48 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[12:41:57 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[12:42:04 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:42:10 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[12:42:16 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[12:42:54 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel...",
-    "[12:43:18 AM] Clip 1/2: Video Ready on Telegram & Frontend!"
+    "[12:43:18 AM] Clip 1/2: Video Ready on Telegram & Frontend!",
+    "[12:43:20 AM] Clip 1/2 downloaded OK (2.4 MB)",
+    "[12:43:24 AM] Clip 2/2 launching Veo on Account #1"
   ],
-  "epoch": 1796238798.9106972,
-  "updated_at": "12:43:18 AM IST"
+  "epoch": 1796238804.6539116,
+  "updated_at": "12:43:24 AM IST"
 }
