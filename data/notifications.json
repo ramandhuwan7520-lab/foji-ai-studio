@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796208717817",
+    "type": "error",
+    "title": "⚠️ Gemini Video Error",
+    "message": "Gemini refused/errored early (4s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
+    "status": "error",
+    "time_str": "04:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796208717.8176625
+  },
+  {
     "id": "notif_1796208699384",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "06:30 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086818.2132099
-  },
-  {
-    "id": "notif_1796086771817",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_FunnyFauji_Part_09_1201_062709.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:29 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086771.817585
   }
 ]
