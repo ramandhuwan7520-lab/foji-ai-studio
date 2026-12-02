@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176683959",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi locked for 09 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176683.9591203
+  },
+  {
     "id": "notif_1796176678772",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:41 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294707.5615885
-  },
-  {
-    "id": "notif_1794294653694_265",
-    "type": "stopped",
-    "title": "Generation Stopped",
-    "message": "Video generation cancelled by user.",
-    "status": "warning",
-    "time_str": "12:40 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794294653.695024
   }
 ]
