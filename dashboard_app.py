@@ -1694,6 +1694,11 @@ def _publish_specific_video_to_ig(video_file, custom_caption="", allow_repost=Fa
                     rem_claimed = set(rem_q.get("upload_claimed_files") or [])
                     if vname in rem_claimed or any(p.get("video_file") == vname for p in rem_pub):
                         _fud.mark_video_as_published_in_vault(vname, custom_caption, media_pk="ALREADY_LIVE")
+                        try:
+                            import learning_agent as _la_pb
+                            _la_pb.mark_episode_published(vname, sync_cloud=True)
+                        except Exception:
+                            pass
                         raise RuntimeError(f"Duplicate Guard: {vname} is ALREADY claimed/published on Cloud!")
             except RuntimeError:
                 raise
@@ -2160,6 +2165,13 @@ def api_universe_status():
         _v18_dstate = _fud.get_director_state() if hasattr(_fud, 'get_director_state') else {}
         _v16_out['auto_rotate'] = bool(_v18_dstate.get('auto_rotate', True))
         _v16_out['active_track_id'] = str(_v18_dstate.get('active_track_id') or _v18_dstate.get('selected_track') or '')
+        _v16_out['story_clips'] = 2 if int(_v18_dstate.get('story_clips', 3)) == 2 else 3
+        _v16_out['acc2_rotation_enabled'] = bool(_v18_dstate.get('acc2_rotation_enabled', False))
+        try:
+            import learning_agent as _la_st
+            _v16_out['learning_summary'] = _la_st.get_learning_summary()
+        except Exception:
+            _v16_out['learning_summary'] = {}
     return jsonify(_v16_out)
 
 
@@ -3399,6 +3411,21 @@ def auth_instagram_unified_callback():
 def api_fast_health_ping():
     from flask import jsonify
     return jsonify({"ok": True, "service": "foji-studio", "ts": int(time.time())}), 200
+
+@app.route("/api/universe/story_clips", methods=["GET", "POST"])
+def api_set_story_clips_mode():
+    from flask import request, jsonify
+    import multi_scene_director as _msd
+    if request.method == "POST":
+        body = request.get_json(silent=True) or {}
+        n = _msd.set_story_clips_count(body.get("story_clips", 3), sync_cloud=True)
+        global _CACHED_UNIVERSE_TS
+        _CACHED_UNIVERSE_TS = 0
+        return jsonify({"ok": True, "story_clips": n, "duration_sec": n * 10}), 200
+    n = _msd.get_story_clips_count(default=3)
+    return jsonify({"ok": True, "story_clips": n, "duration_sec": n * 10}), 200
+
+
 
 
 

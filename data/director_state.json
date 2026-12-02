@@ -1,12 +1,8 @@
 {
-  "active_mode": "auto_rotate",
-  "selected_track_id": "fauji_emotions",
-  "last_rotated_index": -1,
-  "custom_idea": "",
-  "bgm_volume": 20,
-  "dialog_volume": 100,
   "auto_rotate": true,
   "selected_track": "",
   "active_track_id": "",
-  "updated_epoch": 1796227759.0108619
+  "story_clips": 3,
+  "next_account_slot": 1,
+  "acc2_rotation_enabled": false
 }

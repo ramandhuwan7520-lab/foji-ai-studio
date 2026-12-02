@@ -1,130 +1,86 @@
-
-def send_completed_reel_to_telegram(res_pkg):
-    """Sends the newly generated reel (.mp4) + notification straight to Telegram!"""
-    try:
-        import requests
-        tok = (os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
-        cid = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
-        if os.path.exists("data/telegram_config.json"):
-            try:
-                cfg = json.load(open("data/telegram_config.json", "r", encoding="utf-8"))
-                tok = str(cfg.get("bot_token") or tok).strip()
-                cid = str(cfg.get("chat_id") or cid).strip()
-            except Exception:
-                pass
-        if not tok or not cid:
-            return
-        v_file = ""
-        title = "Foji AI Reel"
-        sched_disp = "Scheduled in Queue"
-        if isinstance(res_pkg, dict):
-            v_file = res_pkg.get("video_path") or res_pkg.get("video_file") or ""
-            title = res_pkg.get("title") or res_pkg.get("topic") or title
-            sched_disp = res_pkg.get("scheduled_display") or res_pkg.get("scheduled_for") or sched_disp
-        elif isinstance(res_pkg, str):
-            v_file = res_pkg
-
-        if v_file and not os.path.exists(v_file):
-            cand = os.path.join("output", os.path.basename(v_file))
-            if os.path.exists(cand):
-                v_file = cand
-
-        caption = (
-            f"🎬 *Foji AI Studio — New Reel Generated!*\n\n"
-            f"📌 *Title:* `{title}`\n"
-            f"📁 *File:* `{os.path.basename(v_file) if v_file else 'Reel.mp4'}`\n"
-            f"⏰ *Schedule:* `{sched_disp}`\n"
-            f"✅ *Status:* Saved to Studio Vault & Synced!"
-        )
-        if v_file and os.path.exists(v_file) and os.path.getsize(v_file) > 50000:
-            with open(v_file, "rb") as vf:
-                r = requests.post(
-                    f"https://api.telegram.org/bot{tok}/sendVideo",
-                    data={"chat_id": cid, "caption": caption[:950]},
-                    files={"video": vf},
-                    timeout=90
-                )
-            print(f"📲 [Telegram Video Sent] Delivered '{os.path.basename(v_file)}' to Telegram (HTTP {r.status_code})!")
-        else:
-            requests.post(
-                f"https://api.telegram.org/bot{tok}/sendMessage",
-                data={"chat_id": cid, "text": caption},
-                timeout=15
-            )
-            print("📲 [Telegram Success Message Sent]!")
-    except Exception as e:
-        print(f"⚠️ Telegram video delivery note: {e}")
-
+# -*- coding: utf-8 -*-
+"""
+FOJI AI STUDIO — PRO MASTER v2 CLOUD RUNNER (GitHub Actions + Local Trigger)
+============================================================================
+- Scheduled Runs: Strictly generates 1 complete 20s/30s Pro Master video per session
+  (5 sessions/day = 5 solid reels/day -> stays comfortably inside GitHub free minutes!).
+- Uses `multi_clip_orchestrator.run_pro_master_video_pipeline()` so ONLY the single final
+  stitched 20s/30s MP4 + Vision QA score reaches Dashboard, GitHub, and Telegram!
+- Zero changes to locked 13-step Veo core inside `gemini_bot.py`.
+"""
 
 import os
 import sys
 import time
+import json
+
 if os.path.dirname(os.path.abspath(__file__)) not in sys.path:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import foji_universe_director as fud
 import gemini_bot
+import multi_clip_orchestrator as mco
+
 
 if __name__ == "__main__":
-    cnt_str = (os.getenv("BATCH_COUNT", "1") or "1").strip()
-    cnt = max(1, min(5, int(cnt_str) if cnt_str.isdigit() else 1))
+    event_name = (os.getenv("GITHUB_EVENT_NAME", "") or "").strip().lower()
+    raw_cnt = (os.getenv("BATCH_COUNT", "1") or "1").strip()
+    cnt = max(1, min(2, int(raw_cnt) if raw_cnt.isdigit() else 1))
+
+    # STRICT GITHUB MINUTES PROTECTION:
+    # Scheduled runs ALWAYS produce 1 complete Pro Master 20s/30s reel (5 sessions/day = 5 solid reels/day)
+    if event_name == "schedule":
+        cnt = 1
+
     tid = (os.getenv("FORCE_TRACK_ID", "") or "").strip() or None
     idea = (os.getenv("CUSTOM_IDEA", "") or "").strip()
+    clips_env = (os.getenv("STORY_CLIPS", "") or "").strip()
+    num_clips = int(clips_env) if clips_env in ("2", "3") else None
 
     completed_videos = 0
+    last_err_msg = ""
+
     for i in range(cnt):
-        print(f"\n=======================================================")
-        print(f"🎬 [BATCH ENGINE] Starting Video {i+1} of {cnt}...")
+        print(f"\n======================================================================")
+        print(f"🎬 [PRO MASTER RUNNER] Starting Complete Multi-Scene Story {i + 1}/{cnt}...")
+        print(f"======================================================================")
         try:
-            gemini_bot.update_3d_telemetry(2, f"Batch Video {i+1}/{cnt}", f"Starting fresh 3D story {i+1} of {cnt}...", "active", 20)
-        except Exception:
-            pass
-        print(f"=======================================================")
-        success_this_slot = False
-        for attempt in range(1, 2):
-            try:
-                # Pull latest part tracker before each video so Part numbers & Equal-Part Balancer are 100% accurate!
-                pkg = fud.build_real_foji_universe_package(
-                    force_track_id=tid,
-                    custom_idea=(idea if i == 0 else ""),
-                    is_preview=False
+            res = mco.run_pro_master_video_pipeline(
+                force_track_id=tid,
+                custom_idea=(idea if i == 0 else ""),
+                num_clips=num_clips
+            )
+            if res and res.get("ok") and os.path.isfile(res.get("video_path", "")):
+                completed_videos += 1
+                print(
+                    f"✅ [PRO MASTER {i + 1}/{cnt}] SUCCESS: {res['video_file']} "
+                    f"({res['duration_sec']}s | {res['qa_badge']})"
                 )
-                out_vid = gemini_bot.generate_video_in_gemini(pending_pkg=pkg)
-                if out_vid and os.path.exists(out_vid):
-                    completed_videos += 1
-                    success_this_slot = True
-                    print(f"✅ [BATCH {i+1}/{cnt}] Completed: {os.path.basename(out_vid)}")
-                    break
-            except Exception as e:
-                last_err_msg = str(e)
-                print(f"⚠️ [BATCH {i+1}/{cnt} - Attempt {attempt}/1] Error: {e}")
-                time.sleep(5)
+        except Exception as e:
+            last_err_msg = str(e)
+            print(f"⚠️ [PRO MASTER {i + 1}/{cnt}] Error: {e}")
 
         if i < cnt - 1:
-            print("⏳ Cooling down 8s before starting next video in batch...")
-            time.sleep(8)
+            time.sleep(6)
 
-    # FINALIZE TELEMETRY SO 3D COMMANDO IMMEDIATELY RESTS & CELEBRATES ON FRONTEND!
+    # Finalize telemetry & keep repo lightweight (all with [skip render] [skip ci])
     try:
-        if completed_videos > 0:
-            gemini_bot.update_3d_telemetry(
-                8,
-                "Mission Complete! 3D Reel Ready",
-                f"{completed_videos}/{cnt} new 3D video(s) ready in Review Queue!",
-                "completed",
-                100
-            )
-        else:
-            gemini_bot.update_3d_telemetry(
+        if completed_videos == 0:
+            mco._emit_pro_telemetry(
                 0,
-                "Batch Ended — Standby",
-                (last_err_msg[:120] if last_err_msg else "No video generated in this run."),
+                "Pro Master Standby",
+                (last_err_msg[:130] if last_err_msg else "No video generated in this run."),
                 "error",
-                0
+                0,
+                stage_key="error"
             )
-        gemini_bot.sync_file_to_github("data/live_telemetry.json", "Finalize batch telemetry status [skip render] [skip ci]")
         fud.prune_old_posted_mp4s_keep_repo_light(max_age_days=7)
-    except Exception as _te:
-        print(f"ℹ️ Telemetry finalize note: {_te}")
+    except Exception as te:
+        print(f"ℹ️ Finalize note: {te}")
 
-    print(f"\n🎉 BATCH FINISHED: {completed_videos}/{cnt} videos generated & synced to Studio!")
+    print(f"\n🎉 PRO MASTER RUNNER FINISHED: {completed_videos}/{cnt} complete 20s/30s reel(s) synced!")

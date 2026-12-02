@@ -2895,3 +2895,174 @@ def build_real_foji_universe_package(video_id=1, force_track_id=None, custom_ide
             except Exception:
                 pass
     return pkg
+
+
+# === PRO_MASTER_V2_EVENING_PRIORITY_SCHEDULER ===
+def _is_pro_master_long_video(video_file="", item=None):
+    """Identifies 20s/30s Pro Master videos by filename (`_PRO2C_` / `_PRO3C_`) or metadata."""
+    vf = os.path.basename(str(video_file or (item.get("video_file") if isinstance(item, dict) else "") or ""))
+    if "_PRO2C_" in vf or "_PRO3C_" in vf or "_PRO_" in vf:
+        return True
+    if isinstance(item, dict):
+        if item.get("is_pro_master") or item.get("priority_evening_slot"):
+            return True
+        if int(item.get("story_clips") or 0) >= 2:
+            return True
+    return False
+
+
+def _is_evening_1830_slot(item):
+    """Checks whether a scheduled item currently occupies an evening 18:30 (6:30 PM IST) slot."""
+    if not isinstance(item, dict):
+        return False
+    skey = str(item.get("scheduled_slot_key") or "").strip()
+    if skey.endswith("_18:30"):
+        return True
+    ep = _parse_item_slot_epoch(item)
+    if ep > 0:
+        dt = datetime.fromtimestamp(ep, IST)
+        return (dt.hour == 18 and dt.minute == 30)
+    return False
+
+
+def _find_next_available_evening_1830_slot(scheduled_posts, now_dt=None):
+    """
+    Finds the earliest future `18:30` (6:30 PM IST) date (>= 10 min from now)
+    that is NOT already occupied by another Pro Master 20s/30s video!
+    """
+    now_ist = now_dt or datetime.now(IST)
+    pro_evening_keys = set()
+    for p in (scheduled_posts or []):
+        if p.get("status") != "scheduled":
+            continue
+        if _is_pro_master_long_video(item=p) and _is_evening_1830_slot(p):
+            skey = str(p.get("scheduled_slot_key") or "").strip()
+            if not skey:
+                ep = _parse_item_slot_epoch(p)
+                if ep > 0:
+                    skey = datetime.fromtimestamp(ep, IST).strftime("%Y-%m-%d_%H:%M")
+            if skey:
+                pro_evening_keys.add(skey)
+
+    cur_date = now_ist.date()
+    for day_offset in range(0, 730):
+        d = cur_date + timedelta(days=day_offset)
+        cand_dt = datetime(d.year, d.month, d.day, 18, 30, 0, tzinfo=IST)
+        if cand_dt.timestamp() < (now_ist.timestamp() + 600):
+            continue
+        skey = cand_dt.strftime("%Y-%m-%d_18:30")
+        if skey not in pro_evening_keys:
+            return cand_dt, skey
+
+    fallback_dt = datetime(cur_date.year, cur_date.month, cur_date.day, 18, 30, 0, tzinfo=IST) + timedelta(days=1)
+    return fallback_dt, fallback_dt.strftime("%Y-%m-%d_18:30")
+
+
+_PMV2_PREV_APPROVE_SCHED = approve_and_schedule_video_item
+
+
+def approve_and_schedule_video_item(video_file=None, custom_caption="", source_label="Frontend"):
+    """
+    PRO MASTER v2 6:30 PM EVENING PRIORITY SCHEDULER:
+    - For legacy 10s videos -> uses existing sequential scheduling unchanged.
+    - For Pro Master 20s/30s videos (manual OR 1-hour auto-approve):
+        1) Claims the earliest future `6:30 PM IST` (`18:30`) slot not yet taken by a Pro Master video.
+        2) If an existing old 10s video occupies that `6:30 PM` slot, safely shifts that old 10s video
+           to the next open slot at the end of the queue (ZERO videos lost, lock ledger updated cleanly!).
+        3) Permanently locks the Pro Master 20s/30s video into `6:30 PM IST`!
+    """
+    vb_req = os.path.basename(str(video_file or "")).strip()
+    q_pre = get_scheduled_queue()
+    pending_match = None
+    for u in (q_pre.get("unapproved_videos") or []):
+        if os.path.basename(str(u.get("video_file") or "")) == vb_req:
+            pending_match = u
+            break
+
+    is_pro = _is_pro_master_long_video(video_file=vb_req, item=pending_match)
+    item = _PMV2_PREV_APPROVE_SCHED(
+        video_file=video_file,
+        custom_caption=custom_caption,
+        source_label=source_label
+    )
+    if not is_pro or not isinstance(item, dict) or not item.get("video_file"):
+        return item
+
+    vb = os.path.basename(str(item["video_file"]))
+    q = get_scheduled_queue()
+    sched = list(q.get("scheduled_posts") or [])
+
+    # Ensure Pro Master metadata tags survive on the scheduled item
+    target_idx = -1
+    for idx, sp in enumerate(sched):
+        if os.path.basename(str(sp.get("video_file") or "")) == vb:
+            target_idx = idx
+            sp["is_pro_master"] = True
+            sp["priority_evening_slot"] = True
+            if isinstance(pending_match, dict):
+                for mk in ("story_clips", "duration_sec", "qa_score", "qa_status", "qa_badge", "viral_hook_banner"):
+                    if mk in pending_match and mk not in sp:
+                        sp[mk] = pending_match[mk]
+            break
+
+    if target_idx == -1:
+        return item
+
+    # Calculate earliest future 18:30 IST slot not occupied by another Pro Master video
+    other_sched = [sp for idx, sp in enumerate(sched) if idx != target_idx]
+    ev_dt, ev_key = _find_next_available_evening_1830_slot(other_sched)
+
+    # Check if an old 10s video currently occupies that exact 18:30 slot -> shift it cleanly forward!
+    displaced_items = []
+    max_ep = datetime.now(IST).timestamp()
+    for sp in sched:
+        if sp.get("status") == "scheduled":
+            ep = _parse_item_slot_epoch(sp)
+            if ep > max_ep:
+                max_ep = ep
+
+    for idx, sp in enumerate(sched):
+        if idx == target_idx or sp.get("status") != "scheduled":
+            continue
+        sp_key = str(sp.get("scheduled_slot_key") or "").strip()
+        if not sp_key:
+            ep = _parse_item_slot_epoch(sp)
+            if ep > 0:
+                sp_key = datetime.fromtimestamp(ep, IST).strftime("%Y-%m-%d_%H:%M")
+        if sp_key == ev_key and not _is_pro_master_long_video(item=sp):
+            next_free_dt = _get_next_valid_slot_after(max_ep)
+            max_ep = next_free_dt.timestamp()
+            _stamp_slot_fields_on_item(sp, next_free_dt)
+            sp["shifted_for_pro_master"] = True
+            displaced_items.append(sp)
+            print(
+                f"↪️ [6:30 PM Priority Shift] Shifted legacy 10s '{sp.get('video_file')}' "
+                f"from {ev_key} -> {sp.get('scheduled_display')}"
+            )
+
+    # Stamp the Pro Master 20s/30s video directly into the 6:30 PM IST prime slot!
+    pro_sp = sched[target_idx]
+    _stamp_slot_fields_on_item(pro_sp, ev_dt)
+    pro_sp["is_pro_master"] = True
+    pro_sp["priority_evening_slot"] = True
+
+    # Keep queue cleanly sorted chronologically
+    sched.sort(key=lambda x: _parse_item_slot_epoch(x))
+    q["scheduled_posts"] = sched
+    q["updated_epoch"] = time.time()
+
+    # Update Permanent Lock Ledger for BOTH the Pro Master video AND any shifted legacy video!
+    led = _v15_load_lock_ledger(fetch_remote=True)
+    for upd in [pro_sp] + displaced_items:
+        uvb = os.path.basename(str(upd.get("video_file") or ""))
+        if uvb:
+            ent = dict(upd)
+            ent["video_file"] = uvb
+            ent["status"] = "scheduled"
+            ent["locked_at"] = time.time()
+            led[uvb] = ent
+    _v15_save_lock_ledger(led, sync_cloud=True)
+    save_scheduled_queue(q, sync_cloud=True)
+
+    print(f"🌟 [6:30 PM Prime Slot Locked] Pro Master '{vb}' -> {pro_sp.get('scheduled_display')}")
+    return pro_sp

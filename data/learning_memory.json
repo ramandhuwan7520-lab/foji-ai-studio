@@ -1,0 +1,25 @@
+{
+  "version": "pro_master_v2",
+  "updated_at": "02 Dec 2026, 11:15 PM IST",
+  "updated_epoch": 1796233532.7260938,
+  "total_recorded": 0,
+  "episodes_log": [],
+  "hit_patterns": [
+    {
+      "track_id": "",
+      "hook": "CHM / Ustad sudden entry twist",
+      "lesson": "Start within 1.5s with direct clash or caught-red-handed shock, followed by fast 2-speaker Haryanvi banter and a savage final comeback.",
+      "score": 95,
+      "added_at": "02 Dec 2026"
+    }
+  ],
+  "flop_lessons": [
+    {
+      "track_id": "",
+      "reason": "Slow setup or monologue",
+      "lesson": "Never waste the first 3 seconds on slow walking or solo monologue without conflict; never repeat stale plots or cram over 22 words into a 10s scene.",
+      "added_at": "02 Dec 2026"
+    }
+  ],
+  "mode_stats": {}
+}

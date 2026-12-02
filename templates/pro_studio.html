@@ -557,7 +557,7 @@
         <div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;">
           <!-- Dynamic Generate <-> Stop Button -->
           <button id="primary-gen-btn" class="btn3d gold" onclick="handlePrimaryGenOrStop()">Generate Video</button>
-          <button id="batch-gen-btn" class="btn3d cyan" onclick="triggerGenerate(3)">Batch (3)</button>
+          <button id="clip-mode-btn" class="btn3d cyan" onclick="toggleStoryClipsMode()" title="Switch 2-Clip (20s) / 3-Clip (30s) Pro Story">3-Clip (30s)</button>
           <button class="btn3d" onclick="openLiveCam()" title="Live Screen">Live View</button>
           <button id="sound-toggle-btn" class="btn3d" onclick="toggleSound()" title="Toggle Studio Sound">Sound On</button>
         </div>
@@ -566,7 +566,29 @@
       <!-- =============================================================
            VIEW 1: STUDIO
            ============================================================= -->
-      <section id="view-studio" class="view active">
+            <section id="view-studio" class="view active">
+        <!-- PRO MASTER v2 LIVE PIPELINE STRIP -->
+        <div id="pro-pipeline-bar" style="background:rgba(15,23,42,0.78);border:1px solid rgba(56,189,248,0.22);border-radius:14px;padding:12px 14px;margin-bottom:14px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:9px;">
+            <div style="font-size:12px;font-weight:800;color:#f8fafc;letter-spacing:0.2px;">⚡ Pro Master Live Pipeline <span id="pm-mode-tag" style="color:#38bdf8;font-weight:800;margin-left:6px;">3-Clip (30s) • 6:30 PM Priority</span></div>
+            <div id="pm-brain-tag" style="font-size:11px;color:#94a3b8;font-weight:600;">Vision QA + Learning Brain Ready</div>
+          </div>
+          <div id="pm-steps-row" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;font-weight:700;">
+            <span class="pm-pill" data-stage="director" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Director</span>
+            <span style="color:#475569;">→</span>
+            <span class="pm-pill" data-stage="clip_1" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Clip 1/3</span>
+            <span style="color:#475569;">→</span>
+            <span class="pm-pill" data-stage="clip_2" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Clip 2/3</span>
+            <span id="pm-arrow-c3" style="color:#475569;">→</span>
+            <span id="pm-pill-c3" class="pm-pill" data-stage="clip_3" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Clip 3/3</span>
+            <span style="color:#475569;">→</span>
+            <span class="pm-pill" data-stage="ffmpeg" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">FFmpeg Stitch</span>
+            <span style="color:#475569;">→</span>
+            <span class="pm-pill" data-stage="qa" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Vision QA</span>
+            <span style="color:#475569;">→</span>
+            <span class="pm-pill" data-stage="telegram" style="padding:4px 9px;border-radius:999px;background:rgba(30,41,59,0.9);color:#94a3b8;border:1px solid rgba(148,163,184,0.2);">Telegram Approval</span>
+          </div>
+        </div>
         <div class="kpi-row">
           <div class="kpi" onclick="switchView('vault','pending')">
             <div class="kpi-lbl">Pending Review</div>
@@ -1138,6 +1160,7 @@
         document.getElementById('vc-all').textContent = vault.length;
 
         updateCommandoRunway(d.telemetry || {});
+        updateProMasterUI(d);
         renderTracks(d);
         renderAlerts(d.notifications || []);
         renderVault();
@@ -1845,6 +1868,104 @@
     setInterval(pollStatus, 4000);
     setInterval(pollActiveSession, 20000);
     setInterval(() => refreshTri(false), 60000);
+  
+    // === PRO MASTER v2 LIVE PIPELINE & 2-CLIP/3-CLIP SWITCH ===
+    let PM_STORY_CLIPS = 3;
+
+    function updateProMasterUI(d) {
+      try {
+        const clips = Number(d.story_clips || 3) === 2 ? 2 : 3;
+        PM_STORY_CLIPS = clips;
+        const cBtn = document.getElementById('clip-mode-btn');
+        if (cBtn) cBtn.textContent = clips === 2 ? '2-Clip (20s)' : '3-Clip (30s)';
+        const mTag = document.getElementById('pm-mode-tag');
+        if (mTag) mTag.textContent = `${clips}-Clip (${clips * 10}s) • 6:30 PM Priority`;
+
+        const pC3 = document.getElementById('pm-pill-c3');
+        const aC3 = document.getElementById('pm-arrow-c3');
+        if (pC3) pC3.style.display = clips === 2 ? 'none' : 'inline-block';
+        if (aC3) aC3.style.display = clips === 2 ? 'none' : 'inline-block';
+
+        const pills = document.querySelectorAll('#pm-steps-row .pm-pill');
+        const tel = d.telemetry || {};
+        const step = Number(tel.step_num || 0);
+        const st = String(tel.status || 'idle').toLowerCase();
+        const isDone = (step >= 8 || st === 'completed' || st === 'done');
+        const isActive = (!isDone && (st === 'active' || st === 'running'));
+        const stageOrder = ['director', 'clip_1', 'clip_2', 'clip_3', 'ffmpeg', 'qa', 'telegram'];
+        const curKey = String(tel.stage_key || '');
+        let activeIdx = curKey ? stageOrder.indexOf(curKey) : -1;
+        if (activeIdx === -1 && isActive && step >= 1) {
+          activeIdx = Math.min(stageOrder.length - 1, Math.max(0, step - 1));
+        }
+
+        const baseLabels = {
+          director: 'Director',
+          clip_1: `Clip 1/${clips}`,
+          clip_2: `Clip 2/${clips}`,
+          clip_3: `Clip 3/${clips}`,
+          ffmpeg: 'FFmpeg Stitch',
+          qa: 'Vision QA',
+          telegram: 'Telegram Approval'
+        };
+
+        pills.forEach(el => {
+          const sk = el.getAttribute('data-stage');
+          const idx = stageOrder.indexOf(sk);
+          const lbl = baseLabels[sk] || sk;
+          if (isDone) {
+            el.textContent = lbl + ' ✓';
+            el.style.background = 'rgba(16,185,129,0.18)';
+            el.style.color = '#34d399';
+            el.style.borderColor = 'rgba(52,211,153,0.45)';
+          } else if (isActive && activeIdx >= 0 && idx < activeIdx) {
+            el.textContent = lbl + ' ✓';
+            el.style.background = 'rgba(16,185,129,0.18)';
+            el.style.color = '#34d399';
+            el.style.borderColor = 'rgba(52,211,153,0.45)';
+          } else if (isActive && idx === activeIdx) {
+            el.textContent = '● ' + lbl;
+            el.style.background = 'rgba(56,189,248,0.22)';
+            el.style.color = '#7dd3fc';
+            el.style.borderColor = 'rgba(56,189,248,0.75)';
+          } else {
+            el.textContent = lbl;
+            el.style.background = 'rgba(30,41,59,0.9)';
+            el.style.color = '#94a3b8';
+            el.style.borderColor = 'rgba(148,163,184,0.2)';
+          }
+        });
+
+        const bTag = document.getElementById('pm-brain-tag');
+        if (bTag) {
+          const ls = d.learning_summary || {};
+          const qaB = tel.qa_badge ? ` • ${tel.qa_badge}` : '';
+          const rec = Number(ls.total_recorded || 0);
+          const hits = Number(ls.hit_patterns_count || 0);
+          bTag.textContent = `Brain: ${rec} Reels / ${hits} Hits${qaB}`;
+        }
+      } catch (e) {}
+    }
+
+    async function toggleStoryClipsMode() {
+      const nextClips = (PM_STORY_CLIPS === 3) ? 2 : 3;
+      try {
+        const r = await fetch('/api/universe/story_clips', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({story_clips: nextClips})
+        });
+        const j = await r.json();
+        if (j && j.ok) {
+          PM_STORY_CLIPS = j.story_clips;
+          showToast(`🎬 Pro Master switched to ${j.story_clips}-Clip (${j.duration_sec}s) Mode!`);
+          pollStatus();
+        }
+      } catch (e) {
+        showToast('⚠️ Could not switch clip mode');
+      }
+    }
+
   </script>
 </body>
 </html>
