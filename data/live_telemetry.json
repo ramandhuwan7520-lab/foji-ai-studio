@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 28s \u2014 hovering & downloading Video_204_DostoKiBackchodi_Part_03_1202_212017.mp4...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "09:21:55 PM",
-  "epoch": 1796226715.0068176
+  "progress": 86,
+  "updated_at": "09:22:19 PM",
+  "epoch": 1796226739.5093262
 }
