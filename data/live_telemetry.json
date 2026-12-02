@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Batch Video 3/3",
-  "sub_detail": "Starting fresh 3D story 3 of 3...",
+  "step_num": 1,
+  "step_title": "Step 1: Launching Cloud Studio (3x)",
+  "sub_detail": "Auto Session: Midnight Session (12:19 AM IST) \u2014 Dispatching 3 video(s) to GitHub Actions...",
   "status": "active",
-  "progress": 20,
-  "updated_at": "09:39:17 PM",
-  "epoch": 1796227757.433338
+  "progress": 15,
+  "updated_at": "12:19:02 AM",
+  "epoch": 1796237342.0711603
 }
