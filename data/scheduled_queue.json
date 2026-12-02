@@ -23,18 +23,6 @@
       "caption": "🎖️ Part 2: Siachen ki chai aur barfeeli yaadein | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Oye Makra, is minus 40 degree mein ghar ki garmi bhool gaya kya? Makra: Ghar ki yaad toh dil mein hai bhai, ye chai bas shareer ko zinda rakhti hai.\"\n\n🔥 Barf ki chadar odh kar soye hain hum, Watan ki hifazat mein sab kuch khoye hain hum.\n\n🎵 Vibe: Instrumental flute version of 'Sandese Aate Hain' with heavy wind howling SFX.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #siachen #fauji #brotherhood #soldierlife #deshbhakti #faujidiaries #reelsindia #armypride #himalayas",
       "created_at": "02 Dec 2026, 11:28 AM IST",
       "status": "awaiting_approval"
-    },
-    {
-      "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
-      "video_file": "Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
-      "title": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba",
-      "track_id": "fauji_emotions",
-      "part_number": 2,
-      "dialogue": "Raju: Makra, kab tak is baarish mein ghar ko yaad karte rahenge? Makra: Jab tak tiranga uncha hai, tab tak har mausam hamara tyohar hai!",
-      "shayari": "Ghar ki deewaron se bada ye vatan ka maan hai, \nHamari har dhadkan sirf is mitti ka samman hai!",
-      "caption": "🎖️ Part 2: Border Ki Baarish Aur Fauji Jazba | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Makra, kab tak is baarish mein ghar ko yaad karte rahenge? Makra: Jab tak tiranga uncha hai, tab tak har mausam hamara tyohar hai!\"\n\n🔥 Ghar ki deewaron se bada ye vatan ka maan hai, \nHamari har dhadkan sirf is mitti ka samman hai!\n\n🎵 Vibe: Sandese Aate Hain (Slow emotional flute version) transitioning into a heavy bass 'Vande Mataram' beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #faujiess #deshjabtak #faujidosti #indianarmyreels #brotherhood #borderlife #uniformpride #fojilovers #valour",
-      "created_at": "02 Dec 2026, 11:25 AM IST",
-      "status": "awaiting_approval"
     }
   ],
   "scheduled_posts": [
@@ -2566,6 +2554,27 @@
       "scheduled_iso": "2027-01-09T18:30:00+05:30",
       "scheduled_for": "2027-01-09 18:30:00",
       "scheduled_full_badge": "09 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
+      "video_file": "Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
+      "title": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba",
+      "track_id": "fauji_emotions",
+      "part_number": 2,
+      "dialogue": "Raju: Makra, kab tak is baarish mein ghar ko yaad karte rahenge? Makra: Jab tak tiranga uncha hai, tab tak har mausam hamara tyohar hai!",
+      "shayari": "Ghar ki deewaron se bada ye vatan ka maan hai, \nHamari har dhadkan sirf is mitti ka samman hai!",
+      "caption": "🎖️ Part 2: Border Ki Baarish Aur Fauji Jazba | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Makra, kab tak is baarish mein ghar ko yaad karte rahenge? Makra: Jab tak tiranga uncha hai, tab tak har mausam hamara tyohar hai!\"\n\n🔥 Ghar ki deewaron se bada ye vatan ka maan hai, \nHamari har dhadkan sirf is mitti ka samman hai!\n\n🎵 Vibe: Sandese Aate Hain (Slow emotional flute version) transitioning into a heavy bass 'Vande Mataram' beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #faujiess #deshjabtak #faujidosti #indianarmyreels #brotherhood #borderlife #uniformpride #fojilovers #valour",
+      "created_at": "02 Dec 2026, 11:25 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-10_06:30",
+      "scheduled_epoch": 1799542800.0,
+      "scheduled_display": "10 Jan 2027 at 06:30 AM IST",
+      "date_label": "10 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-10T06:30:00+05:30",
+      "scheduled_for": "2027-01-10 06:30:00",
+      "scheduled_full_badge": "10 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3456,7 +3465,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796194265.5480335,
+  "updated_epoch": 1796194433.142818,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
