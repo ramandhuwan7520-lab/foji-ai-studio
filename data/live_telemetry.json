@@ -1,9 +1,9 @@
 {
   "step_num": 6,
-  "step_title": "Stage 6: Rendering 3D Video (11.8 min)",
-  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (710s elapsed)",
-  "status": "active",
-  "progress": 92,
-  "updated_at": "09:36:53 PM",
-  "epoch": 1796227613.1158552
+  "step_title": "\u23f1\ufe0f 15-Min Timeout -> Moving to Next Video",
+  "sub_detail": "6-Minute Smart Render Timeout (12.1 min) reached for Video_205_FiringOpsReality_Part_03_1202_212344.mp4. Stopping this attempt to start the next video \u2014 Part #3 will be built next run!",
+  "status": "warning",
+  "progress": 0,
+  "updated_at": "09:37:06 PM",
+  "epoch": 1796227626.4656668
 }
