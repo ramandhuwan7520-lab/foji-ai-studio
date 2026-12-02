@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176653158",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad locked for 08 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176653.1582503
+  },
+  {
     "id": "notif_1796176516068",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:40 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294653.695024
-  },
-  {
-    "id": "notif_1794294553787_910",
-    "type": "stopped",
-    "title": "Generation Stopped",
-    "message": "Video generation cancelled by user.",
-    "status": "warning",
-    "time_str": "12:39 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794294553.7873352
   }
 ]
