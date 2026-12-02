@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write
-    timeout-minutes: 20
+    timeout-minutes: 25
 
     steps:
       - name: Checkout Repository
@@ -68,7 +68,7 @@ jobs:
         run: |
           pip install --upgrade pip -q
           if [ -f requirements.txt ]; then pip install -r requirements.txt -q; fi
-          pip install requests selenium python-dotenv instagrapi imageio-ffmpeg flask yt-dlp -q
+          pip install requests selenium python-dotenv instagrapi imageio-ffmpeg flask yt-dlp Pillow -q
 
       - name: Run 13-Step Gemini 3D Video Pipeline Inside Virtual Display
         if: steps.session_gate.outputs.SHOULD_RUN == 'true'
@@ -86,7 +86,7 @@ jobs:
           IG_USERNAME: ${{ secrets.IG_USERNAME }}
           IG_PASSWORD: ${{ secrets.IG_PASSWORD }}
           IG_SESSION_JSON: ${{ secrets.IG_SESSION_JSON }}
-          BATCH_COUNT: ${{ github.event_name == 'schedule' && '3' || github.event.inputs.batch_count || '1' }}
+          BATCH_COUNT: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.batch_count || '1' }}
           FORCE_TRACK_ID: ${{ github.event.inputs.track_id || '' }}
           CUSTOM_IDEA: ${{ github.event.inputs.custom_idea || '' }}
         run: |
