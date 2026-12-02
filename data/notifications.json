@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796191187391",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not a) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "11:29 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796191187.3912086
+  },
+  {
     "id": "notif_1796191184408",
     "type": "error",
     "title": "Create Video Limit (Account #1)",
@@ -788,15 +798,5 @@
     "time_str": "06:28 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086696.7312858
-  },
-  {
-    "id": "notif_1796086633662",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "06:27 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086633.6628425
   }
 ]
