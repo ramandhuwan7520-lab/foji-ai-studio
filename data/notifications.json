@@ -1,203 +1,183 @@
 [
   {
-    "id": "notif_1796176657113",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4 -> 08 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:27 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796176657.1133602
-  },
-  {
-    "id": "notif_1796176653158",
+    "id": "notif_1796176674351",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad locked for 08 Jan 2027 at 06:30 PM IST!",
     "status": "success",
     "time_str": "07:27 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176653.1582503
+    "timestamp": 1796176674.3515797
   },
   {
-    "id": "notif_1796176516068",
+    "id": "notif_1796176508921",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_193_SeniorMimicry_Part_02_1202_062446.mp4 -> 08 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
     "time_str": "07:25 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176516.0682511
+    "timestamp": 1796176508.9215527
   },
   {
-    "id": "notif_1796176507879",
+    "id": "notif_1796176504080",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal locked for 08 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "07:25 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176507.8793097
+    "timestamp": 1796176504.080962
   },
   {
-    "id": "notif_1796176446861",
+    "id": "notif_1796176443239",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_192_SeniorMimicry_Part_02_1202_062339.mp4 -> 08 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "07:24 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176446.8618822
+    "timestamp": 1796176443.2393785
   },
   {
-    "id": "notif_1796176442436",
+    "id": "notif_1796176439365",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal locked for 08 Jan 2027 at 06:30 AM IST!",
     "status": "success",
-    "time_str": "07:24 AM",
+    "time_str": "07:23 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176442.4360392
+    "timestamp": 1796176439.3654141
   },
   {
-    "id": "notif_1796176280428",
+    "id": "notif_1796176302557",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_191_ChmBhmClash_Part_02_1202_062113.mp4 -> 07 Jan 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "07:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176280.428655
+    "timestamp": 1796176302.5573454
   },
   {
-    "id": "notif_1796176276543",
+    "id": "notif_1796176297935",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab locked for 07 Jan 2027 at 06:30 PM IST!",
     "status": "success",
     "time_str": "07:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176276.543119
+    "timestamp": 1796176297.9353373
   },
   {
-    "id": "notif_1796176245182",
+    "id": "notif_1796176239895",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_191_ChmBhmClash_Part_02_1202_062021.mp4 -> 07 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
     "time_str": "07:20 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176245.1827288
+    "timestamp": 1796176239.8959498
   },
   {
-    "id": "notif_1796176236007",
+    "id": "notif_1796176232037",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock locked for 07 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "07:20 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796176236.0077755
+    "timestamp": 1796176232.0374537
   },
   {
-    "id": "notif_1796173293269",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_079_CivilVsFauji_Part_02_1122_162000.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:31 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796173293.2691238
-  },
-  {
-    "id": "notif_1796155493813",
+    "id": "notif_1796155487384",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 -> 07 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "01:34 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796155493.8139353
+    "timestamp": 1796155487.3849914
   },
   {
-    "id": "notif_1796155489207",
+    "id": "notif_1796155483974",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise locked for 07 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "01:34 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796155489.2075026
+    "timestamp": 1796155483.974425
   },
   {
-    "id": "notif_1796154646493",
+    "id": "notif_1796154665621",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_189_FaujiEmotions_Part_01_1202_002037.mp4 -> 06 Jan 2027 at 06:30 PM IST",
     "status": "schedule",
-    "time_str": "01:20 AM",
+    "time_str": "01:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796154646.493314
+    "timestamp": 1796154665.621236
   },
   {
-    "id": "notif_1796154642435",
+    "id": "notif_1796154661311",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein locked for 06 Jan 2027 at 06:30 PM IST!",
     "status": "success",
-    "time_str": "01:20 AM",
+    "time_str": "01:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796154642.435742
+    "timestamp": 1796154661.311195
   },
   {
-    "id": "notif_1796144402083",
+    "id": "notif_1796144531134",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4 -> 06 Jan 2027 at 12:30 PM IST",
     "status": "schedule",
-    "time_str": "10:30 PM",
+    "time_str": "10:32 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144402.0833235
+    "timestamp": 1796144531.1340714
   },
   {
-    "id": "notif_1796144398324",
+    "id": "notif_1796144479356",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply locked for 06 Jan 2027 at 12:30 PM IST!",
     "status": "success",
-    "time_str": "10:29 PM",
+    "time_str": "10:31 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796144398.3243384
+    "timestamp": 1796144479.3561034
   },
   {
-    "id": "notif_1796143842662",
+    "id": "notif_1796143828334",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4 -> 06 Jan 2027 at 06:30 AM IST",
     "status": "schedule",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143842.6629648
+    "timestamp": 1796143828.3347926
   },
   {
-    "id": "notif_1796143838516",
+    "id": "notif_1796143824012",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Dosto Ki Backchodi & Army Fun — Part 1: Gen-Z Reel vs BHM Ka Ragda locked for 06 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "10:20 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796143838.5163693
+    "timestamp": 1796143824.0120823
   },
   {
-    "id": "notif_1796130123013",
+    "id": "notif_1796130112848",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
     "message": "Video_078_BorderNightReality_Part_02_1122_112717.mp4 is now LIVE on @ai_foji_lovelife!",
     "status": "success",
-    "time_str": "06:32 PM",
+    "time_str": "06:31 PM",
     "date_str": "01 Dec 2026",
-    "timestamp": 1796130123.0131528
+    "timestamp": 1796130112.8487253
   },
   {
     "id": "notif_1796126096910",
@@ -798,5 +778,25 @@
     "time_str": "12:41 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294707.5615885
+  },
+  {
+    "id": "notif_1794294653694_265",
+    "type": "stopped",
+    "title": "Generation Stopped",
+    "message": "Video generation cancelled by user.",
+    "status": "warning",
+    "time_str": "12:40 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794294653.695024
+  },
+  {
+    "id": "notif_1794294553787_910",
+    "type": "stopped",
+    "title": "Generation Stopped",
+    "message": "Video generation cancelled by user.",
+    "status": "warning",
+    "time_str": "12:39 PM",
+    "date_str": "10 Nov 2026",
+    "timestamp": 1794294553.7873352
   }
 ]
