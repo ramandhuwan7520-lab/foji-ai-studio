@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176276543",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab locked for 07 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:21 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176276.543119
+  },
+  {
     "id": "notif_1796176245182",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:04 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292440.596269
-  },
-  {
-    "id": "notif_1794292438077",
-    "type": "error",
-    "title": "Gemini Screen Error (Video Nahi Bani)",
-    "message": "Screen par yeh aaya: I seem to be encountering an error. Can I try something else for you?",
-    "status": "error",
-    "time_str": "12:03 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292438.0776944
   }
 ]
