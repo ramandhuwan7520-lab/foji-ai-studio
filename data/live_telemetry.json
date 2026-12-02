@@ -1,9 +1,9 @@
 {
-  "step_num": 4,
-  "step_title": "Step 4: Cast & 9:16 (Acc #1)",
-  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
+  "step_num": 6,
+  "step_title": "Stage 6: Rendering 3D Video (4.1 min)",
+  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (248s elapsed)",
   "status": "active",
-  "progress": 48,
-  "updated_at": "09:29:08 PM",
-  "epoch": 1796227148.1169097
+  "progress": 88,
+  "updated_at": "09:29:10 PM",
+  "epoch": 1796227150.6668007
 }
