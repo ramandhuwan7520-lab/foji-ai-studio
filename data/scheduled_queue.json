@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
-      "video_file": "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
-      "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 2: Holi Ka Asli Ragda",
-      "track_id": "festival_on_duty",
-      "part_number": 2,
-      "dialogue": "Bawle, shehar aale toh razai mein sove hain, par mhare gaam ke chhore Holi bhi pasine mein manave hain!",
-      "shayari": "Duty ke rang mein ranga yo tyohar bawli,\nvardi pe gulal hi mera asli shringar bawli.",
-      "caption": "🎖️ Part 2: Holi Ka Asli Ragda | Tyohar Duty Par (Diwali, Holi & Rakhi)\n\n🗣️ \"Bawle, shehar aale toh razai mein sove hain, par mhare gaam ke chhore Holi bhi pasine mein manave hain!\"\n\n🔥 Duty ke rang mein ranga yo tyohar bawli,\nvardi pe gulal hi mera asli shringar bawli.\n\n🎵 Vibe: Holi ke din dil khil jaate hain, par fauji duty pe rang jamate hain.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujiholi #4ammotivation #haryanviswag #indianarmy #fitnessmotivation #dutyfirst #desidrill #paratraining",
-      "created_at": "22 Nov 2026, 04:28 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-02_18:30",
-      "scheduled_epoch": 1796216400.0,
-      "scheduled_display": "02 Dec 2026 at 06:30 PM IST",
-      "date_label": "02 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-02T18:30:00+05:30",
-      "scheduled_for": "2026-12-02 18:30:00",
-      "scheduled_full_badge": "02 Dec 2026 • 06:30 PM IST",
-      "locked_at": 1795352471.8353405
-    },
-    {
       "id": "vid_Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
       "video_file": "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
       "title": "Fauji Safar: Train, Trunk & Posting — Part 2: Platform Ka Sabak",
@@ -3513,7 +3491,7 @@
       "ig_media_pk": "4043097937615593205"
     }
   ],
-  "updated_epoch": 1796212638.2499,
+  "updated_epoch": 1796216402.3815608,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4477,6 +4455,7 @@
     "Video_077_FaujiDostiBarracks_Part_02_1122_112334.mp4",
     "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
     "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
-    "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4"
+    "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
+    "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4"
   ]
 }
