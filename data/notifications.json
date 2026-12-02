@@ -1,13 +1,23 @@
 [
   {
-    "id": "notif_1796190671533",
+    "id": "notif_1796190701622",
     "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus | Cast: Makra Only (Solo Army Scene)",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190671.5332713
+    "timestamp": 1796190701.622303
+  },
+  {
+    "id": "notif_1796190631815",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190631.8157127
   },
   {
     "id": "notif_1796176693075",
@@ -788,15 +798,5 @@
     "time_str": "06:20 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086228.9485087
-  },
-  {
-    "id": "notif_1796084851475",
-    "type": "success",
-    "title": "📲 Scheduled Reel Posted to IG!",
-    "message": "⚔️ Agniveer Training Center & Drill — Part 1: 4 AM Ki Whistle Aur Pehla Ragda published on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "05:57 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796084851.4759674
   }
 ]
