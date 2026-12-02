@@ -1,5 +1,18 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
+      "video_file": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
+      "title": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar",
+      "track_id": "firing_ops_reality",
+      "part_number": 2,
+      "dialogue": "Ustad: Makra! Is tapti dhoop mein Gen-Z ki tarah maafi mangega? Makra: Ustad, Fauji ke naseeb mein sirf paseena hota hai, maafi nahi!",
+      "shayari": "Garmi toh jism jalaati hai, par vardi rooh ko thandak deti hai, \nHum mitti ke wo sher hain, jinke naseeb mein sirf vijay hoti hai.",
+      "caption": "🎖️ Part 2: Tapti Ret aur Fauji Tevar | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Ustad: Makra! Is tapti dhoop mein Gen-Z ki tarah maafi mangega? Makra: Ustad, Fauji ke naseeb mein sirf paseena hota hai, maafi nahi!\"\n\n🔥 Garmi toh jism jalaati hai, par vardi rooh ko thandak deti hai, \nHum mitti ke wo sher hain, jinke naseeb mein sirf vijay hoti hai.\n\n🎵 Vibe: High-energy cinematic percussion with a deep bass sub-thump.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #desertops #faujiattitude #agniveer #armyready #grit #militarism #hindustan #savagearmy #fauji",
+      "created_at": "02 Dec 2026, 11:23 AM IST",
+      "status": "awaiting_approval"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
@@ -3377,7 +3390,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796176685.3671699,
+  "updated_epoch": 1796190789.6226304,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
