@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796190888448",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "11:24 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190888.4483387
+  },
+  {
     "id": "notif_1796190839486",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
@@ -788,15 +798,5 @@
     "time_str": "06:23 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086412.3617618
-  },
-  {
-    "id": "notif_1796086366077",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_177_TrainingUstad_Part_09_1201_062024.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "06:22 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086366.0772765
   }
 ]
