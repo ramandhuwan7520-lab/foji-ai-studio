@@ -1,9 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Batch Video 3/3",
-  "sub_detail": "Starting fresh 3D story 3 of 3...",
+  "step_num": 6,
+  "step_title": "Stage 6: Rendering 3D Video (2.5 min)",
+  "sub_detail": "Gemini Veo rendering Video_205_FiringOpsReality_Part_03_1202_212344.mp4... (153s elapsed)",
   "status": "active",
-  "progress": 20,
-  "updated_at": "09:26:58 PM",
-  "epoch": 1796227018.2374012
+  "progress": 83,
+  "updated_at": "09:27:35 PM",
+  "epoch": 1796227055.8199697
 }
