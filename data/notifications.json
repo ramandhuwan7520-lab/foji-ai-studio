@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176678772",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4 -> 08 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176678.7721815
+  },
+  {
     "id": "notif_1796176674351",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "12:40 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294653.695024
-  },
-  {
-    "id": "notif_1794294553787_910",
-    "type": "stopped",
-    "title": "Generation Stopped",
-    "message": "Video generation cancelled by user.",
-    "status": "warning",
-    "time_str": "12:39 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794294553.7873352
   }
 ]
