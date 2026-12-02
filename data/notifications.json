@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176688178",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4 -> 09 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "07:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176688.178899
+  },
+  {
     "id": "notif_1796176683959",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "12:42 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794294736.8935785
-  },
-  {
-    "id": "notif_1794294707561",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Frontend)!",
-    "message": "⚔️ Agniveer Training Center & Drill — Part 1: 4 AM Ki Whistle Aur Pehla Ragda locked for 10 Nov 2026 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "12:41 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794294707.5615885
   }
 ]
