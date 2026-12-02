@@ -1,9 +1,9 @@
 {
-  "step_num": 5,
-  "step_title": "Stage 5: Prompt Sent -> Rendering Started!",
-  "sub_detail": "Gemini Veo is rendering Video_207_FaujiEmotions_Part_03_1202_212823.mp4...",
+  "step_num": 6,
+  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
+  "sub_detail": "Rendering Video_207_FaujiEmotions_Part_03_1202_212823.mp4 in Gemini (Zero Timeout)...",
   "status": "active",
-  "progress": 68,
-  "updated_at": "09:29:28 PM",
-  "epoch": 1796227168.9964216
+  "progress": 75,
+  "updated_at": "09:29:38 PM",
+  "epoch": 1796227178.8363438
 }
