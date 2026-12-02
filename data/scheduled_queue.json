@@ -13,18 +13,6 @@
       "status": "awaiting_approval"
     },
     {
-      "id": "vid_Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
-      "video_file": "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
-      "title": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal",
-      "track_id": "senior_mimicry",
-      "part_number": 2,
-      "dialogue": "Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'",
-      "shayari": "उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!",
-      "caption": "🎖️ Part 2: CHM Ki Chaal Aur Makra Ka Bawaal | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'\"\n\n🔥 उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!\n\n🎵 Vibe: Upbeat desi Haryanvi comic horn roll dropping into a heavy ragda march beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #armymimicry #ragdatime",
-      "created_at": "02 Dec 2026, 06:27 AM IST",
-      "status": "awaiting_approval"
-    },
-    {
       "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
       "video_file": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
       "title": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi",
@@ -2461,6 +2449,27 @@
       "scheduled_iso": "2027-01-08T06:30:00+05:30",
       "scheduled_for": "2027-01-08 06:30:00",
       "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST"
+    },
+    {
+      "id": "vid_Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
+      "video_file": "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
+      "title": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal",
+      "track_id": "senior_mimicry",
+      "part_number": 2,
+      "dialogue": "Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'",
+      "shayari": "उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!",
+      "caption": "🎖️ Part 2: CHM Ki Chaal Aur Makra Ka Bawaal | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'\"\n\n🔥 उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!\n\n🎵 Vibe: Upbeat desi Haryanvi comic horn roll dropping into a heavy ragda march beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #armymimicry #ragdatime",
+      "created_at": "02 Dec 2026, 06:27 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-08_12:30",
+      "scheduled_epoch": 1799391600.0,
+      "scheduled_display": "08 Jan 2027 at 12:30 PM IST",
+      "date_label": "08 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-08T12:30:00+05:30",
+      "scheduled_for": "2027-01-08 12:30:00",
+      "scheduled_full_badge": "08 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3351,7 +3360,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796176439.5678096,
+  "updated_epoch": 1796176500.648982,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
