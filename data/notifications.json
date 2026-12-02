@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796176439365",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal locked for 08 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176439.3654141
+  },
+  {
     "id": "notif_1796176302557",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:04 PM",
     "date_str": "10 Nov 2026",
     "timestamp": 1794292445.2961502
-  },
-  {
-    "id": "notif_1794292440596",
-    "type": "warning",
-    "title": "?? 1st Account Limit -> Using 2nd Account!",
-    "message": "Account #1 Limit/Issue (Gemini Screen Reply: I seem to be encountering an error. Can I try something else for you?). Switching to 2nd Account Cookies automatically!",
-    "status": "success",
-    "time_str": "12:04 PM",
-    "date_str": "10 Nov 2026",
-    "timestamp": 1794292440.596269
   }
 ]
