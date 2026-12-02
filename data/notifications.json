@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796194251265",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 -> 09 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194251.2654672
+  },
+  {
     "id": "notif_1796194246964",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "07:20 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796089846.980047
-  },
-  {
-    "id": "notif_1796086818213",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna (Video_180_FunnyFauji_Part_09_1201_062709.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "06:30 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796086818.2132099
   }
 ]
