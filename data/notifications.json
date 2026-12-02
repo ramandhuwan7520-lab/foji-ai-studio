@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796226622066",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Barracks Ka Chai Scam aur Makra | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796226622.0662024
+  },
+  {
     "id": "notif_1796216487054",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "11:22 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104337.6970704
-  },
-  {
-    "id": "notif_1796104282253",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "11:21 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104282.253492
   }
 ]
