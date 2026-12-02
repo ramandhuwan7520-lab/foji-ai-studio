@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796227246021",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:30 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796227246.0217702
+  },
+  {
     "id": "notif_1796227239403",
     "type": "warning",
     "title": "Switching to Account #2",
@@ -788,15 +798,5 @@
     "time_str": "12:20 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796107829.6685169
-  },
-  {
-    "id": "notif_1796107824118",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_180_DutyFatigue_Part_09_1201_111957.mp4 -> 03 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "12:20 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796107824.118248
   }
 ]
