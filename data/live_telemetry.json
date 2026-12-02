@@ -1,9 +1,9 @@
 {
-  "step_num": 8,
-  "step_title": "Mission Complete! 3D Reel Ready",
-  "sub_detail": "2/3 new 3D video(s) ready in Review Queue!",
-  "status": "completed",
-  "progress": 100,
-  "updated_at": "04:29:40 PM",
-  "epoch": 1796209180.0643384
+  "step_num": 2,
+  "step_title": "Batch Video 2/3",
+  "sub_detail": "Starting fresh 3D story 2 of 3...",
+  "status": "active",
+  "progress": 20,
+  "updated_at": "04:38:06 PM",
+  "epoch": 1796209686.7964022
 }
