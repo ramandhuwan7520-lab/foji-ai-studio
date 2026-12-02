@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796230480121",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_206_FiringOpsReality_Part_03_1202_212422.mp4 -> 12 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "10:24 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796230480.1218858
+  },
+  {
     "id": "notif_1796230475985",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "11:25 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104558.8465772
-  },
-  {
-    "id": "notif_1796104526407",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_181_AgniveerReality_Part_09_1201_112315.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "11:25 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104526.4070482
   }
 ]
