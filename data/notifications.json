@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796226979621",
+    "type": "info",
+    "title": "📥 Step 7: Downloading Reel",
+    "message": "Downloading Video_206_FiringOpsReality_Part_03_1202_212422.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "09:26 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796226979.6218023
+  },
+  {
     "id": "notif_1796226929119",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
@@ -788,15 +798,5 @@
     "time_str": "11:26 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104584.117538
-  },
-  {
-    "id": "notif_1796104558846",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu (Video_181_AgniveerReality_Part_09_1201_112315.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "11:25 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104558.8465772
   }
 ]
