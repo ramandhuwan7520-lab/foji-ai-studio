@@ -1,133 +1,73 @@
 [
   {
-    "id": "notif_1796227246021",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "09:30 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227246.0217702
-  },
-  {
-    "id": "notif_1796227239403",
+    "id": "notif_1796227627820",
     "type": "warning",
-    "title": "Switching to Account #2",
-    "message": "Account #1 limit/error (Gemini refused/errored early (50s): I'm sorry, I'm experiencing unusually high traffic right no) — switching to Account #2!",
+    "title": "⏱️ 6-Minute Smart Timeout (Part Saved for Next Run)",
+    "message": "6-Minute Smart Render Timeout (12.1 min) reached for Video_205_FiringOpsReality_Part_03_1202_212344.mp4. Stopping this attempt to start the next video — Part #3 will be built next run!",
     "status": "warning",
-    "time_str": "09:30 PM",
+    "time_str": "09:37 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796227239.4035585
+    "timestamp": 1796227627.8206687
   },
   {
-    "id": "notif_1796227235733",
-    "type": "error",
-    "title": "⚠️ Gemini Video Error",
-    "message": "Gemini refused/errored early (50s): I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.",
-    "status": "error",
-    "time_str": "09:30 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227235.7335157
-  },
-  {
-    "id": "notif_1796227170107",
+    "id": "notif_1796226892255",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "09:29 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227170.1078932
-  },
-  {
-    "id": "notif_1796227107791",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "09:28 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227107.7915986
-  },
-  {
-    "id": "notif_1796227008787",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret aur Fauji Tevar (Video_206_FiringOpsReality_Part_03_1202_212422.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "09:26 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796227008.7872863
-  },
-  {
-    "id": "notif_1796226979621",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_206_FiringOpsReality_Part_03_1202_212422.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "09:26 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226979.6218023
-  },
-  {
-    "id": "notif_1796226929119",
-    "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret aur Fauji Tevar is now rendering in Gemini!",
-    "status": "info",
-    "time_str": "09:25 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796226929.1194193
-  },
-  {
-    "id": "notif_1796226866783",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret aur Fauji Tevar | Cast: Makra Only (Solo Army Scene)",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret Aur Fauji Jigar is now rendering in Gemini!",
     "status": "info",
     "time_str": "09:24 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226866.7837968
+    "timestamp": 1796226892.255821
   },
   {
-    "id": "notif_1796226810027",
+    "id": "notif_1796226829413",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret Aur Fauji Jigar | Cast: Makra Only (Solo Army Scene)",
+    "status": "info",
+    "time_str": "09:23 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796226829.4132288
+  },
+  {
+    "id": "notif_1796226789515",
     "type": "success",
     "title": "🎉 New 3D Reel Ready!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Barracks Ka Chai Scam aur Makra (Video_204_DostoKiBackchodi_Part_03_1202_212017.mp4) is live on Telegram & Frontend Vault!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad (Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4) is live on Telegram & Frontend Vault!",
     "status": "success",
     "time_str": "09:23 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226810.027058
+    "timestamp": 1796226789.5155432
   },
   {
-    "id": "notif_1796226745051",
+    "id": "notif_1796226750537",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_204_DostoKiBackchodi_Part_03_1202_212017.mp4 from Gemini...",
+    "message": "Downloading Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4 from Gemini...",
     "status": "info",
     "time_str": "09:22 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226745.0516124
+    "timestamp": 1796226750.5370314
   },
   {
-    "id": "notif_1796226701469",
+    "id": "notif_1796226705853",
     "type": "info",
     "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Barracks Ka Chai Scam aur Makra is now rendering in Gemini!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad is now rendering in Gemini!",
     "status": "info",
     "time_str": "09:21 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226701.4692912
+    "timestamp": 1796226705.8534636
   },
   {
-    "id": "notif_1796226622066",
+    "id": "notif_1796226630927",
     "type": "info",
     "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Barracks Ka Chai Scam aur Makra | Cast: Makra Only (Solo Army Scene)",
+    "message": "Episode: Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "09:20 PM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796226622.0662024
+    "timestamp": 1796226630.927787
   },
   {
     "id": "notif_1796216487054",
@@ -798,5 +738,65 @@
     "time_str": "12:20 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796107829.6685169
+  },
+  {
+    "id": "notif_1796107824118",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_180_DutyFatigue_Part_09_1201_111957.mp4 -> 03 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796107824.118248
+  },
+  {
+    "id": "notif_1796107820776",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda locked for 03 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "12:20 PM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796107820.776129
+  },
+  {
+    "id": "notif_1796104646720",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #2)",
+    "message": "Episode: Foji & Fojan Desi Nok-Jhok — Part 9: Chhutti Cancel Aur Vardi Ka Farz | Cast: Makra + Meera (Lavender Purple Contemporary Kurti wit...)",
+    "status": "info",
+    "time_str": "11:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104646.7210085
+  },
+  {
+    "id": "notif_1796104641625",
+    "type": "warning",
+    "title": "Switching to Account #2",
+    "message": "Account #1 limit/error (Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not a) — switching to Account #2!",
+    "status": "warning",
+    "time_str": "11:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104641.6251543
+  },
+  {
+    "id": "notif_1796104638219",
+    "type": "error",
+    "title": "Create Video Limit (Account #1)",
+    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
+    "status": "error",
+    "time_str": "11:27 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104638.2191234
+  },
+  {
+    "id": "notif_1796104584117",
+    "type": "info",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Foji & Fojan Desi Nok-Jhok — Part 9: Chhutti Cancel Aur Vardi Ka Farz | Cast: Makra + Meera (Lavender Purple Contemporary Kurti wit...)",
+    "status": "info",
+    "time_str": "11:26 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796104584.117538
   }
 ]
