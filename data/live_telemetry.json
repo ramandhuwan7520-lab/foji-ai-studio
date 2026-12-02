@@ -1,9 +1,9 @@
 {
-  "step_num": 6,
-  "step_title": "Stage 6: 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering Video_202_ChmBhmClash_Part_03_1202_162420.mp4 in Gemini (Zero Timeout)...",
+  "step_num": 7,
+  "step_title": "\ud83c\udf89 Video Ready! Downloading HD Reel...",
+  "sub_detail": "Rendered in 28s \u2014 hovering & downloading Video_202_ChmBhmClash_Part_03_1202_162420.mp4...",
   "status": "active",
-  "progress": 75,
-  "updated_at": "04:25:37 PM",
-  "epoch": 1796208937.290069
+  "progress": 86,
+  "updated_at": "04:26:06 PM",
+  "epoch": 1796208966.69911
 }
