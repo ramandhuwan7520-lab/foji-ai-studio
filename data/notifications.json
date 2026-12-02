@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796230250645",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_204_DostoKiBackchodi_Part_03_1202_212017.mp4 -> 11 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "10:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796230250.6457658
+  },
+  {
     "id": "notif_1796230246422",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "11:22 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104367.9803832
-  },
-  {
-    "id": "notif_1796104337697",
-    "type": "info",
-    "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_180_DutyFatigue_Part_09_1201_112001.mp4 from Gemini...",
-    "status": "info",
-    "time_str": "11:22 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104337.6970704
   }
 ]
