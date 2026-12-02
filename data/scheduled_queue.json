@@ -35,18 +35,6 @@
       "caption": "🎖️ Part 2: Border Ki Baarish Aur Fauji Jazba | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Makra, kab tak is baarish mein ghar ko yaad karte rahenge? Makra: Jab tak tiranga uncha hai, tab tak har mausam hamara tyohar hai!\"\n\n🔥 Ghar ki deewaron se bada ye vatan ka maan hai, \nHamari har dhadkan sirf is mitti ka samman hai!\n\n🎵 Vibe: Sandese Aate Hain (Slow emotional flute version) transitioning into a heavy bass 'Vande Mataram' beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #faujiess #deshjabtak #faujidosti #indianarmyreels #brotherhood #borderlife #uniformpride #fojilovers #valour",
       "created_at": "02 Dec 2026, 11:25 AM IST",
       "status": "awaiting_approval"
-    },
-    {
-      "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
-      "video_file": "Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
-      "title": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus",
-      "track_id": "firing_ops_reality",
-      "part_number": 2,
-      "dialogue": "Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!",
-      "shayari": "Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.",
-      "caption": "🎖️ Part 2: Desert Heat and Tactical Focus | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!\"\n\n🔥 Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.\n\n🎵 Vibe: Deep thumping bass, metallic percussion with a high-tempo Haryanvi folk beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #tacticaldrill #desertops #fauji #jaihind #armyregiment #combatready #haryana #fauji_attitude #viral",
-      "created_at": "02 Dec 2026, 11:23 AM IST",
-      "status": "awaiting_approval"
     }
   ],
   "scheduled_posts": [
@@ -2557,6 +2545,27 @@
       "scheduled_iso": "2027-01-09T12:30:00+05:30",
       "scheduled_for": "2027-01-09 12:30:00",
       "scheduled_full_badge": "09 Jan 2027 • 12:30 PM IST"
+    },
+    {
+      "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
+      "video_file": "Video_197_FiringOpsReality_Part_02_1202_112104.mp4",
+      "title": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus",
+      "track_id": "firing_ops_reality",
+      "part_number": 2,
+      "dialogue": "Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!",
+      "shayari": "Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.",
+      "caption": "🎖️ Part 2: Desert Heat and Tactical Focus | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Senior Havildar: Makra, ret ki garmi mein nishana chook gaya toh saari tactical practice dhool mein mil jayegi. Makra: Ustad, ye ret hai ya tawa, par dushman ki aankh mein dhool jhonkna humein achhe se aata hai!\"\n\n🔥 Suraj ki tapish se hum darrte nahi, vardi ke dum par hi hum ladte hain, Ret mein bhi hum mard ban ke khade hain.\n\n🎵 Vibe: Deep thumping bass, metallic percussion with a high-tempo Haryanvi folk beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #tacticaldrill #desertops #fauji #jaihind #armyregiment #combatready #haryana #fauji_attitude #viral",
+      "created_at": "02 Dec 2026, 11:23 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-09_18:30",
+      "scheduled_epoch": 1799499600.0,
+      "scheduled_display": "09 Jan 2027 at 06:30 PM IST",
+      "date_label": "09 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-09T18:30:00+05:30",
+      "scheduled_for": "2027-01-09 18:30:00",
+      "scheduled_full_badge": "09 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3447,7 +3456,7 @@
       "ig_media_pk": "4042916797772486518"
     }
   ],
-  "updated_epoch": 1796194243.0685894,
+  "updated_epoch": 1796194265.5480335,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
