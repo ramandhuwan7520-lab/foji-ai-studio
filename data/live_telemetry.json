@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 2/2 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 2/2 (Acc #1): Cookie Sign-In (Account #1)",
+  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_name": "Clip 2/2 (Acc #1): Cookie Sign-In (Account #1)",
+  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
   "status": "active",
-  "progress": 46,
+  "progress": 50,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796237407.5225117,
   "live_logs": [
-    "[12:22:22 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[12:22:31 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[12:22:36 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[12:27:27 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel...",
     "[12:27:52 AM] Clip 1/2: Video Ready on Telegram & Frontend!",
     "[12:27:53 AM] Clip 1/2 downloaded OK (3.4 MB)",
     "[12:27:57 AM] Clip 2/2 launching Veo on Account #1",
-    "[12:27:59 AM] Clip 2/2: AI Episodic Script"
+    "[12:27:59 AM] Clip 2/2: AI Episodic Script",
+    "[12:28:00 AM] Clip 2/2: Cookie Sign-In (Account #1)"
   ],
-  "epoch": 1796237879.0894754,
-  "updated_at": "12:27:59 AM IST"
+  "epoch": 1796237880.4039416,
+  "updated_at": "12:28:00 AM IST"
 }
