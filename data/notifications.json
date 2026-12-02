@@ -1,43 +1,33 @@
 [
   {
-    "id": "notif_1796190792880",
-    "type": "success",
-    "title": "🎉 New 3D Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar (Video_197_FiringOpsReality_Part_02_1202_112027.mp4) is live on Telegram & Frontend Vault!",
-    "status": "success",
-    "time_str": "11:23 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796190792.8803205
-  },
-  {
-    "id": "notif_1796190762348",
+    "id": "notif_1796190802547",
     "type": "info",
     "title": "📥 Step 7: Downloading Reel",
-    "message": "Downloading Video_197_FiringOpsReality_Part_02_1202_112027.mp4 from Gemini...",
+    "message": "Downloading Video_197_FiringOpsReality_Part_02_1202_112104.mp4 from Gemini...",
+    "status": "info",
+    "time_str": "11:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796190802.5473266
+  },
+  {
+    "id": "notif_1796190748783",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus is now rendering in Gemini!",
     "status": "info",
     "time_str": "11:22 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190762.3483956
+    "timestamp": 1796190748.783852
   },
   {
-    "id": "notif_1796190701622",
+    "id": "notif_1796190671533",
     "type": "info",
-    "title": "🚀 Step 5: 3D Video Rendering Started!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar is now rendering in Gemini!",
+    "title": "🎬 Step 2: Gemini Login (Acc #1)",
+    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus | Cast: Makra Only (Solo Army Scene)",
     "status": "info",
     "time_str": "11:21 AM",
     "date_str": "02 Dec 2026",
-    "timestamp": 1796190701.622303
-  },
-  {
-    "id": "notif_1796190631815",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "11:20 AM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796190631.8157127
+    "timestamp": 1796190671.5332713
   },
   {
     "id": "notif_1796176693075",
@@ -798,5 +788,15 @@
     "time_str": "06:22 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796086366.0772765
+  },
+  {
+    "id": "notif_1796086300553",
+    "type": "info",
+    "title": "🚀 Step 5: 3D Video Rendering Started!",
+    "message": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa is now rendering in Gemini!",
+    "status": "info",
+    "time_str": "06:21 AM",
+    "date_str": "01 Dec 2026",
+    "timestamp": 1796086300.5530844
   }
 ]
