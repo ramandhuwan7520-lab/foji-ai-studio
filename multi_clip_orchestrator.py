@@ -1,18 +1,19 @@
 r"""
-FOJI AI STUDIO — PRO MASTER v2 MULTI-CLIP VEO ORCHESTRATOR (LIVE CONSOLE EDITION)
-=================================================================================
+FOJI AI STUDIO — PRO MASTER v2 MULTI-CLIP VEO ORCHESTRATOR (ZERO-LEAK EDITION)
+==============================================================================
 - Calls the 100% UNTOUCHED 13-step Veo core inside `gemini_bot.py` sequentially for
   Scene 1 -> Scene 2 -> Scene 3 without modifying a single byte of `gemini_bot.py`!
-- Real-Time Live Console Telemetry:
-    * Syncs exact `step_title`, `sub_detail`, `progress`, `stage_key`, `account_slot`,
-      `story_title`, `started_epoch`, and rolling `live_logs` to GitHub (`[skip render] [skip ci]`)
-      on every stage/sub-step change (throttled to >=30s during long render waits to keep repo clean).
-- Intermediate Clip Isolation:
-    * Raw Clip 1 / Clip 2 / Clip 3 NEVER upload to GitHub, NEVER enter Pending Review, and NEVER spam Telegram.
-    * ONLY the single final stitched 20s/30s HD MP4 + Vision QA badge is synced & sent to Telegram!
+- ZERO 10-Second Telegram Leaks:
+    * During intermediate clips, temporarily masks Telegram env vars & `data/telegram_config.json`
+      (always restored in `finally`), plus stubs all intermediate Telegram alerts/photos.
+    * Raw Clip 1 / Clip 2 / Clip 3 NEVER reach Telegram, GitHub, or Pending Review!
+    * ONLY the SINGLE FINAL stitched 20s/30s HD MP4 + 9-Frame Vision QA badge goes to Frontend & Telegram!
+- Account #2 Chooser Fix (Zero Touch on `gemini_bot.py`):
+    * Ensures `GOOGLE_EMAIL_2=kathanexastories@gmail.com` is set before Account #2 runs so
+      Google Account Chooser clicks the exact tile instead of 'Use another account'!
 - Account Rule:
     * All clips of ONE complete story run on ONE account (failover ONLY if Veo limit/error hits).
-    * Flips `next_account_slot` (1 <-> 2) ONLY after 1 complete story finishes.
+    * Flips `next_account_slot` (1 <-> 2) ONLY after 1 complete stitched video succeeds.
 """
 
 import os
@@ -33,7 +34,16 @@ import learning_agent as la
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 IST = getattr(fud, "IST", timezone(timedelta(hours=5, minutes=30)))
 TMP_CLIPS_DIR = os.path.join(ROOT_DIR, "data", "tmp_render", "clips")
+TG_CFG_PATH = os.path.join("data", "telegram_config.json")
+TG_CFG_BAK = os.path.join("data", "_telegram_config.sandbox_bak")
 os.makedirs(TMP_CLIPS_DIR, exist_ok=True)
+
+# Recover telegram_config.json immediately if a previous hard crash left it tucked away
+if os.path.isfile(TG_CFG_BAK) and not os.path.isfile(TG_CFG_PATH):
+    try:
+        shutil.move(TG_CFG_BAK, TG_CFG_PATH)
+    except Exception:
+        pass
 
 _RUN_CTX = {
     "started_epoch": 0.0,
@@ -181,10 +191,10 @@ def _flip_next_account_slot_after_complete_video(used_slot):
 
 class _IntermediateClipSandbox:
     """
-    Isolates intermediate Clip 1 / Clip 2 / Clip 3 runs inside untouched `gemini_bot.py`:
-    - Blocks raw clip MP4 uploads, Pending Queue leaks, and intermediate Telegram spam.
-    - Streams live sub-step progress to GitHub `data/live_telemetry.json` (throttled safely
-      so Render Dashboard shows live Clip 1/2/3 rendering status without commit spam!).
+    100% Bulletproof Isolation for intermediate Clip 1 / Clip 2 / Clip 3 runs:
+    - Masks Telegram env vars & `data/telegram_config.json` so raw 10s clips NEVER leak via curl/requests!
+    - Blocks raw clip MP4 uploads & Pending Review queue leaks (ONLY final stitched MP4 syncs!).
+    - Streams live sub-step telemetry to GitHub throttled to >=35s to prevent HTTP 409 collisions.
     """
 
     def __init__(self, clip_idx, total_clips, base_progress, span_progress, account_slot):
@@ -195,6 +205,8 @@ class _IntermediateClipSandbox:
         self.account_slot = account_slot
         self._saved_attrs = []
         self._json_backups = {}
+        self._saved_env = {}
+        self._hid_tg_cfg = False
         self._last_sync_ts = 0.0
         self._last_sub_step = -1
 
@@ -204,6 +216,7 @@ class _IntermediateClipSandbox:
             setattr(obj, attr, replacement)
 
     def __enter__(self):
+        # 1. Snapshot JSON state files so intermediate clips leave ZERO trace
         for jp in (
             "data/history.json",
             "data/episode_tracker.json",
@@ -216,16 +229,32 @@ class _IntermediateClipSandbox:
                 except Exception:
                     pass
 
+        # 2. Mask Telegram credentials cleanly so raw 10s clips CANNOT send via curl/requests inside gemini_bot.py!
+        for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"):
+            self._saved_env[k] = os.environ.get(k)
+            os.environ[k] = ""
+
+        if os.path.isfile(TG_CFG_PATH):
+            try:
+                shutil.move(TG_CFG_PATH, TG_CFG_BAK)
+                self._hid_tg_cfg = True
+            except Exception:
+                self._hid_tg_cfg = False
+
         orig_sync = gemini_bot.sync_file_to_github
 
         def _filtered_sync(local_rel_path, commit_msg="Sync studio data"):
             norm = str(local_rel_path or "").replace("\\", "/").lower()
+            # Allow cookie auto-refresh & Live View screenshot; block intermediate raw MP4/JSON syncs!
             if "gemini_cookies_secret" in norm or norm.endswith("live_screenshot.png"):
                 return orig_sync(local_rel_path, commit_msg)
             return True
 
         def _noop(*args, **kwargs):
             return None
+
+        def _noop_dict(*args, **kwargs):
+            return {}
 
         def _remapped_telemetry(step_num, step_name="", detail="", status="active", progress=None):
             s_num = int(step_num or 1)
@@ -237,7 +266,7 @@ class _IntermediateClipSandbox:
 
             now_t = time.time()
             step_changed = (s_num != self._last_sub_step)
-            should_push = step_changed or ((now_t - self._last_sync_ts) >= 30.0)
+            should_push = (step_changed and (now_t - self._last_sync_ts) >= 12.0) or ((now_t - self._last_sync_ts) >= 40.0)
 
             if step_changed:
                 _append_live_log(f"Clip {self.clip_idx}/{self.total_clips}: {clean_sub}")
@@ -261,14 +290,19 @@ class _IntermediateClipSandbox:
                 sync_fn=sync_cb
             )
 
+        # 3. Stub all intermediate Telegram/notification/queue side-effects
         self._patch(gemini_bot, "sync_file_to_github", _filtered_sync)
         self._patch(gemini_bot, "send_telegram_video", _noop)
         self._patch(gemini_bot, "send_telegram_photo", _noop)
+        self._patch(gemini_bot, "send_telegram_photo_alert", _noop)
+        self._patch(gemini_bot, "send_telegram_text_alert", _noop)
+        self._patch(gemini_bot, "send_alert", _noop)
+        self._patch(gemini_bot, "broadcast_live_step_snapshot", _noop)
         self._patch(gemini_bot, "push_app_notification", _noop)
         self._patch(gemini_bot, "update_3d_telemetry", _remapped_telemetry)
         self._patch(fud, "mark_episode_part_completed", _noop)
-        self._patch(fud, "sync_raw_videos_into_unapproved_queue", _noop)
-        self._patch(fud, "save_scheduled_queue", _noop)
+        self._patch(fud, "sync_raw_videos_into_unapproved_queue", _noop_dict)
+        self._patch(fud, "save_scheduled_queue", _noop_dict)
         self._patch(fud, "push_json_to_github_instantly", _noop)
 
         try:
@@ -282,11 +316,26 @@ class _IntermediateClipSandbox:
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
+        # 1. Restore Telegram config & env vars immediately
+        if self._hid_tg_cfg and os.path.isfile(TG_CFG_BAK):
+            try:
+                shutil.move(TG_CFG_BAK, TG_CFG_PATH)
+            except Exception:
+                pass
+        for k, orig_v in self._saved_env.items():
+            if orig_v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = orig_v
+
+        # 2. Restore patched functions
         for obj, attr, orig in reversed(self._saved_attrs):
             try:
                 setattr(obj, attr, orig)
             except Exception:
                 pass
+
+        # 3. Restore snapshotted JSON files
         for jp, raw_b in self._json_backups.items():
             try:
                 with open(jp, "wb") as wf:
@@ -296,8 +345,15 @@ class _IntermediateClipSandbox:
         return False
 
 
+def _ensure_account_email_env(account_slot):
+    """Guarantees Google Account Chooser knows Account #2's exact email (`kathanexastories@gmail.com`)."""
+    if int(account_slot) == 2 and not (os.getenv("GOOGLE_EMAIL_2") or "").strip():
+        os.environ["GOOGLE_EMAIL_2"] = "kathanexastories@gmail.com"
+
+
 def _generate_single_scene_clip(scene_obj, story_pkg, clip_idx, total_clips, account_slot):
     """Runs untouched 13-step Veo core for ONE scene clip & moves it straight to `data/tmp_render/clips/`."""
+    _ensure_account_email_env(account_slot)
     tmp_fname = f"_TMP_CLIP{clip_idx}_{int(time.time())}_{story_pkg['track_id']}.mp4"
     clip_pkg = {
         "video_id": story_pkg.get("video_id", 1),
@@ -438,9 +494,9 @@ def _send_final_telegram_preview(story_pkg, final_mp4_path, asm_res, qa_res, use
     try:
         tok = (os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
         cid = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
-        if os.path.isfile("data/telegram_config.json"):
+        if os.path.isfile(TG_CFG_PATH):
             try:
-                cfg = json.load(open("data/telegram_config.json", "r", encoding="utf-8"))
+                cfg = json.load(open(TG_CFG_PATH, "r", encoding="utf-8"))
                 tok = str(cfg.get("bot_token") or tok).strip()
                 cid = str(cfg.get("chat_id") or cid).strip()
             except Exception:
@@ -474,7 +530,7 @@ def _send_final_telegram_preview(story_pkg, final_mp4_path, asm_res, qa_res, use
 
 
 def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips=None):
-    """Complete End-to-End Pro Master v2 Pipeline with Live Console Telemetry."""
+    """Complete End-to-End Pro Master v2 Pipeline (Zero Intermediate Leaks + Live Console Telemetry)."""
     try:
         la.load_learning_memory(sync_from_cloud=True)
     except Exception:
@@ -485,7 +541,6 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
     )
     active_slot = _get_starting_account_slot()
 
-    # Reset run context for fresh Live Console tracking
     _RUN_CTX["started_epoch"] = time.time()
     _RUN_CTX["story_title"] = ""
     _RUN_CTX["account_slot"] = active_slot

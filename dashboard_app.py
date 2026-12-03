@@ -1608,6 +1608,16 @@ def _execute_single_or_batch_generation(count=1, reason_label="Manual Trigger", 
                         "custom_idea": str(custom_idea or "")
                     }
                 }
+                # PMV2_ACTIVE_WORKER_GUARD: Never dispatch a 2nd parallel cloud worker while one is already running!
+                try:
+                    _chk = requests.get(f'https://api.github.com/repos/{repo}/actions/workflows/cloud_video_engine.yml/runs?per_page=3', headers=headers, timeout=10)
+                    if _chk.status_code == 200:
+                        for _ar in (_chk.json().get('workflow_runs') or []):
+                            if str(_ar.get('status') or '').lower() in ('queued', 'in_progress'):
+                                print(f'🛡️ [Active Worker Guard] Run {_ar.get("id")} already running -> skipped duplicate dispatch!')
+                                return
+                except Exception:
+                    pass
                 r = requests.post(wf_url, headers=headers, json=payload, timeout=15)
                 if r.status_code in (200, 201, 204):
                     _write_boot_tel(
@@ -3288,6 +3298,23 @@ def _start_exact_ist_session_dispatcher():
     _EXACT_SESSION_DISPATCHER_STARTED = True
 
     def _dispatcher_loop():
+        # PMV2_DISPATCHER_SINGLETON_LOCK: Only 1 Gunicorn worker can ever dispatch IST auto-sessions!
+        global _PMV2_DISP_LOCK_FD, _PMV2_DISP_STARTED
+        if globals().get('_PMV2_DISP_STARTED'):
+            return
+        try:
+            import fcntl as _pm_fcntl
+            _dfd = open('/tmp/foji_ist_session_dispatcher.lock', 'w')
+            _pm_fcntl.flock(_dfd.fileno(), _pm_fcntl.LOCK_EX | _pm_fcntl.LOCK_NB)
+            _dfd.write(str(os.getpid()))
+            _dfd.flush()
+            _PMV2_DISP_LOCK_FD = _dfd
+        except ImportError:
+            pass
+        except Exception:
+            print(f'🛡️ [Dispatcher Singleton] Worker PID {os.getpid()} skipped duplicate IST session loop.')
+            return
+        _PMV2_DISP_STARTED = True
         time.sleep(12)
         while True:
             try:
@@ -3340,10 +3367,29 @@ def _start_exact_ist_session_dispatcher():
                                 except Exception:
                                     pass
                                 print(f"⚡ [Exact IST Auto-Session] Dispatching {s.get('label')} ({s.get('display')} IST) -> {vid_cnt} Videos!")
-                                _execute_single_or_batch_generation(
-                                    count=vid_cnt,
-                                    reason_label=f"Auto Session: {s.get('label')} ({s.get('display')} IST)"
-                                )
+                                # PMV2_DISTRIBUTED_SESSION_LOCK: Create-only GitHub lock so an IST session NEVER double-fires!
+                                _gh_sl_tok = (os.getenv('GITHUB_PAT') or os.getenv('GH_TOKEN') or os.getenv('GITHUB_TOKEN') or '').strip()
+                                _gh_sl_rep = os.getenv('GITHUB_REPO', 'ramandhuwan7520-lab/foji-ai-studio').strip()
+                                _sl_ok = True
+                                if _gh_sl_tok:
+                                    try:
+                                        _sl_name = f"{today_str}_{s.get('id', 'sess')}.lock"
+                                        _sl_r = requests.put(
+                                            f'https://api.github.com/repos/{_gh_sl_rep}/contents/data/session_locks/{_sl_name}',
+                                            headers={'Authorization': f'Bearer {_gh_sl_tok}', 'Accept': 'application/vnd.github+json'},
+                                            json={'message': f'Lock IST session {_sl_name} [skip render] [skip ci]', 'content': base64.b64encode(f'pid={os.getpid()}|ts={time.time()}'.encode()).decode(), 'branch': 'main'},
+                                            timeout=10
+                                        )
+                                        if _sl_r.status_code != 201:
+                                            _sl_ok = False
+                                            print(f'🛡️ [Session Lock] {_sl_name} already claimed (HTTP {_sl_r.status_code}) -> skipping duplicate!')
+                                    except Exception:
+                                        pass
+                                if _sl_ok:
+                                    _execute_single_or_batch_generation(
+                                        count=1,
+                                        reason_label=f"Auto Session: {s.get('label')} ({s.get('display')} IST) [Pro 1x]"
+                                    )
                                 break
             except Exception as _de:
                 print(f"ℹ️ [Session Dispatcher Note] {_de}")
