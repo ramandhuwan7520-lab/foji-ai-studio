@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti ",
-  "step_name": "Clip 1/3 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti ",
+  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[06:53:24 PM] Director started 3-Clip (30s) story on Account #1",
     "[06:54:36 PM] Script Ready: Makra Aur Vardi Ka Saccha Asli Imtehan | Hook: VARDI KA ASLI IMTEHAN",
-    "[06:54:36 PM] Clip 1/3 launching Veo (788 chars) on Account #1"
+    "[06:54:36 PM] Clip 1/3 launching Veo (788 chars) on Account #1",
+    "[06:54:38 PM] Clip 1/3: AI Episodic Script"
   ],
-  "epoch": 1796304276.846682,
-  "updated_at": "06:54:36 PM IST"
+  "epoch": 1796304278.3264384,
+  "updated_at": "06:54:38 PM IST"
 }
