@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-21 19:21",
-    "track": "chhutti_ghar_wapsi",
-    "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 1: Ghar Ki Khushbu",
-    "loc": "",
-    "d1": "Bawli, vardi ki akad gate pe chhod aaya, ab bas tere haath ka bajra rot chahiye!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-21 19:30",
     "track": "chhutti_ghar_wapsi",
     "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 1: Ghar Ki Khushbu Aur Train Ka Safar",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Vardi Ka Saccha Asli Imtehan",
     "loc": "",
     "d1": "Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti cancel ho gayi kya?",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-03 21:20",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Savage Shayari",
+    "loc": "",
+    "d1": "Makra: Billa, aaj man mein bada dard hai, shayari sunega? Billa: Abe dhakkan, dard man mein nahi, kal wali basi!",
     "d2": ""
   }
 ]
