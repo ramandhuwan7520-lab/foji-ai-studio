@@ -1,22 +1,24 @@
 {
-  "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_num": 2,
+  "step_title": "Clip 1/3 Starting (Acc #1)",
+  "sub_detail": "Scene 1 (Hook & Setup): Billa: Oye Makra, shayari band kar! Teri aisi aawaz sun kar goli bhi khud w",
+  "step_name": "Clip 1/3 Starting (Acc #1)",
+  "detail": "Scene 1 (Hook & Setup): Billa: Oye Makra, shayari band kar! Teri aisi aawaz sun kar goli bhi khud w",
   "status": "active",
-  "progress": 10,
+  "progress": 14,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Foji Shayari Ka Tamasha",
   "qa_badge": "",
   "started_epoch": 1796323793.5346925,
   "live_logs": [
-    "[12:19:53 AM] Director started 3-Clip (30s) story on Account #1"
+    "[12:19:53 AM] Director started 3-Clip (30s) story on Account #1",
+    "[12:20:54 AM] Script Ready: Makra Ki Foji Shayari Ka Tamasha | Hook: FAUJI SHAYARI VS DESI JUGAD",
+    "[12:20:54 AM] Clip 1/3 launching Veo (834 chars) on Account #1"
   ],
-  "epoch": 1796323793.534754,
-  "updated_at": "12:19:53 AM IST"
+  "epoch": 1796323854.970263,
+  "updated_at": "12:20:54 AM IST"
 }
