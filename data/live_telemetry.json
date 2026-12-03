@@ -1,9 +1,9 @@
 {
   "step_num": 0,
   "step_title": "Pro Master Standby",
-  "sub_detail": "Clip 1/2 failed on available account(s) (completed 0 clips).",
+  "sub_detail": "Clip 2/2 failed on available account(s) (completed 1 clips).",
   "step_name": "Pro Master Standby",
-  "detail": "Clip 1/2 failed on available account(s) (completed 0 clips).",
+  "detail": "Clip 2/2 failed on available account(s) (completed 1 clips).",
   "status": "error",
   "progress": 0,
   "pro_master": true,
@@ -11,19 +11,19 @@
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 2,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Raat Ke Do Baje Wali Fauji Dosti",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Aur Maa Ka Swad",
   "qa_badge": "",
-  "started_epoch": 1796277326.5729408,
+  "started_epoch": 1796277278.5914655,
   "live_logs": [
-    "[11:26:00 AM] Clip 1/2 launching Veo on Account #1",
-    "[11:26:01 AM] Clip 1/2: AI Episodic Script",
-    "[11:26:02 AM] Clip 1/2: Cookie Sign-In (Account #1)",
-    "[11:26:31 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[11:26:56 AM] Failover switched Clip 1/2 to Account #2",
-    "[11:26:58 AM] Clip 1/2: AI Episodic Script",
-    "[11:26:59 AM] Clip 1/2: Cookie Sign-In (Account #2)",
-    "[11:28:51 AM] Pro Master Standby — Clip 1/2 failed on available account(s) (completed 0 clips)."
+    "[11:26:56 AM] Clip 2/2 launching Veo on Account #1",
+    "[11:27:04 AM] Clip 2/2: AI Episodic Script",
+    "[11:27:05 AM] Clip 2/2: Cookie Sign-In (Account #1)",
+    "[11:27:38 AM] Clip 2/2: Create Video & 9:16 Portrait",
+    "[11:27:57 AM] Failover switched Clip 2/2 to Account #2",
+    "[11:27:59 AM] Clip 2/2: AI Episodic Script",
+    "[11:28:00 AM] Clip 2/2: Cookie Sign-In (Account #2)",
+    "[11:29:55 AM] Pro Master Standby — Clip 2/2 failed on available account(s) (completed 1 clips)."
   ],
-  "epoch": 1796277531.0919685,
-  "updated_at": "11:28:51 AM IST"
+  "epoch": 1796277595.4170449,
+  "updated_at": "11:29:55 AM IST"
 }
