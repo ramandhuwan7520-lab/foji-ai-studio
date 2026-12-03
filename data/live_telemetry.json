@@ -1,23 +1,9 @@
 {
   "step_num": 1,
-  "step_title": "Cloud Worker Booting (2-Clip / 20s)",
-  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
-  "step_name": "Cloud Worker Booting (2-Clip / 20s)",
-  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_title": "Step 1: Launching Cloud Studio (3x)",
+  "sub_detail": "Auto Session: Midnight Session (12:19 AM IST) \u2014 Dispatching 3 video(s) to GitHub Actions...",
   "status": "active",
-  "progress": 12,
-  "pro_master": true,
-  "stage_key": "director",
-  "clips_total": 2,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "",
-  "qa_badge": "",
-  "started_epoch": 1796323751.3296888,
-  "live_logs": [
-    "[12:19:11 AM] Dispatched Pro Master 20s job to GitHub Actions",
-    "[12:19:11 AM] Waiting for cloud runner to start Director & Clip 1/2..."
-  ],
-  "epoch": 1796323751.3296893,
-  "updated_at": "12:19:11 AM IST"
+  "progress": 15,
+  "updated_at": "12:19:15 AM",
+  "epoch": 1796323755.1268296
 }
