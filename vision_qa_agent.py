@@ -37,7 +37,7 @@ def _extract_9_frame_contact_sheet(video_path, out_sheet_path):
     """
     from PIL import Image, ImageDraw, ImageStat
 
-    ffmpeg_bin = shutil.which("ffmpeg")
+    ffmpeg_bin, _ = pva._find_ffmpeg_binaries()
     if not ffmpeg_bin:
         raise RuntimeError("FFmpeg not found for Vision QA contact sheet!")
 

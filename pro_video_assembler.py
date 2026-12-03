@@ -30,9 +30,15 @@ os.makedirs(TMP_RENDER_DIR, exist_ok=True)
 
 def _find_ffmpeg_binaries():
     ffmpeg_bin = shutil.which("ffmpeg")
-    ffprobe_bin = shutil.which("ffprobe")
     if not ffmpeg_bin:
-        raise RuntimeError("FFmpeg not found in PATH! Please ensure FFmpeg is installed.")
+        try:
+            import imageio_ffmpeg
+            ffmpeg_bin = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            ffmpeg_bin = None
+    if not ffmpeg_bin or not os.path.exists(ffmpeg_bin):
+        raise RuntimeError("FFmpeg not found in PATH or imageio-ffmpeg!")
+    ffprobe_bin = shutil.which("ffprobe")
     if not ffprobe_bin:
         cand = os.path.join(os.path.dirname(ffmpeg_bin), "ffprobe.exe" if os.name == "nt" else "ffprobe")
         if os.path.exists(cand):
@@ -42,9 +48,21 @@ def _find_ffmpeg_binaries():
 
 def probe_media_info(filepath):
     """Returns dict: duration (float), width, height, has_audio (bool)."""
-    _, ffprobe_bin = _find_ffmpeg_binaries()
-    if not ffprobe_bin or not os.path.exists(filepath):
+    ffmpeg_bin, ffprobe_bin = _find_ffmpeg_binaries()
+    if not os.path.exists(filepath):
         return {"duration": 8.0, "width": 1080, "height": 1920, "has_audio": True}
+    if not ffprobe_bin:
+        try:
+            pr = subprocess.run([ffmpeg_bin, "-i", filepath], capture_output=True, text=True, timeout=15)
+            err = pr.stderr or ""
+            m_d = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", err)
+            dur = (int(m_d.group(1))*3600 + int(m_d.group(2))*60 + float(m_d.group(3))) if m_d else 8.0
+            m_wh = re.search(r"Video:.*?,\s*(\d{3,4})x(\d{3,4})", err)
+            w, h = (int(m_wh.group(1)), int(m_wh.group(2))) if m_wh else (1080, 1920)
+            has_a = bool(re.search(r"Stream #\d+:\d+.*Audio:", err))
+            return {"duration": dur, "width": w, "height": h, "has_audio": has_a}
+        except Exception:
+            return {"duration": 8.0, "width": 1080, "height": 1920, "has_audio": True}
     cmd = [
         ffprobe_bin, "-v", "error",
         "-show_entries", "format=duration:stream=codec_type,width,height",
