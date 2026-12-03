@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796295270_fauji_emotions.mp4... (36s elapsed)",
+  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796295270_fauji_emotions.mp4... (36s elapsed)",
   "status": "active",
-  "progress": 32,
+  "progress": 35,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796295225.6204245,
   "live_logs": [
-    "[04:23:45 PM] Director started 2-Clip (20s) story on Account #1",
-    "[04:24:28 PM] Script Ready: Diwali Night Duty Aur Fauji Dosti | Hook: DIWALI NIGHT DUTY KA JAZBA",
-    "[04:24:28 PM] Clip 1/2 launching Veo on Account #1",
     "[04:24:30 PM] Clip 1/2: AI Episodic Script",
     "[04:24:31 PM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[04:25:06 PM] Clip 1/2: Create Video & 9:16 Portrait",
     "[04:25:17 PM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
-    "[04:25:25 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)"
+    "[04:25:25 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
+    "[04:25:32 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[04:25:33 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
+    "[04:25:37 PM] Clip 1/2: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796295325.53264,
-  "updated_at": "04:25:25 PM IST"
+  "epoch": 1796295373.6246073,
+  "updated_at": "04:26:13 PM IST"
 }
