@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Step 4: Cast & 9:16 (Acc #1)",
-  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
-  "step_name": "Clip 1/2 (Acc #1): Step 4: Cast & 9:16 (Acc #1)",
-  "detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
+  "step_title": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_name": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
   "status": "active",
-  "progress": 28,
+  "progress": 32,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -21,8 +21,9 @@
     "[11:20:30 AM] Clip 1/2: AI Episodic Script",
     "[11:20:31 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[11:21:09 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[11:21:20 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)"
+    "[11:21:20 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
+    "[11:21:30 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)"
   ],
-  "epoch": 1796277080.865029,
-  "updated_at": "11:21:20 AM IST"
+  "epoch": 1796277090.1675417,
+  "updated_at": "11:21:30 AM IST"
 }
