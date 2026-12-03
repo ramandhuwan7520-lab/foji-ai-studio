@@ -1,11 +1,11 @@
 {
   "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP3_1796304661_fauji_emotions.mp4... (36s elapsed)",
-  "step_name": "Clip 3/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP3_1796304661_fauji_emotions.mp4... (36s elapsed)",
+  "step_title": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
+  "sub_detail": "_TMP_CLIP3_1796304661_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_name": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
+  "detail": "_TMP_CLIP3_1796304661_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
   "status": "active",
-  "progress": 66,
+  "progress": 69,
   "pro_master": true,
   "stage_key": "clip_3",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796304204.7794895,
   "live_logs": [
-    "[07:01:01 PM] Clip 3/3: AI Episodic Script",
-    "[07:01:02 PM] Clip 3/3: Cookie Sign-In (Account #1)",
     "[07:01:29 PM] Clip 3/3: Create Video & 9:16 Portrait",
     "[07:01:41 PM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[07:01:49 PM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[07:01:56 PM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[07:01:57 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
-    "[07:02:01 PM] Clip 3/3: 3D Video Rendering (0.1 min)"
+    "[07:02:01 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
+    "[07:02:50 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[07:02:56 PM] Clip 3/3: Video Ready on Telegram & Frontend!"
   ],
-  "epoch": 1796304757.6397598,
-  "updated_at": "07:02:37 PM IST"
+  "epoch": 1796304776.714867,
+  "updated_at": "07:02:56 PM IST"
 }
