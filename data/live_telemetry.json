@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Makra: Oye Raju! Ghar ki photo dekh ke pighal gaya ke? Chal, register pakda",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Makra: Oye Raju! Ghar ki photo dekh ke pighal gaya ke? Chal, register pakda",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[06:19:47 AM] Director started 2-Clip (20s) story on Account #1",
     "[06:20:16 AM] Script Ready: Vardi Ka Farz Aur Bhai Ka Pyar | Hook: 3 AM DUTY KA SACH",
-    "[06:20:16 AM] Clip 1/2 launching Veo on Account #1"
+    "[06:20:16 AM] Clip 1/2 launching Veo on Account #1",
+    "[06:20:18 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796259016.0627317,
-  "updated_at": "06:20:16 AM IST"
+  "epoch": 1796259018.4003375,
+  "updated_at": "06:20:18 AM IST"
 }
