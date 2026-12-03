@@ -1,29 +1,29 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (11.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (693s elapsed)",
-  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (11.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (693s elapsed)",
+  "step_title": "Clip 1/2 Failover -> Acc #2",
+  "sub_detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
+  "step_name": "Clip 1/2 Failover -> Acc #2",
+  "detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
   "status": "active",
-  "progress": 35,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
-  "account_slot": 1,
+  "account_slot": 2,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Maa Ki Roti Aur Fauji Yaari",
   "qa_badge": "",
   "started_epoch": 1796294279.4934368,
   "live_logs": [
-    "[04:08:16 PM] Clip 1/2: AI Episodic Script",
     "[04:08:18 PM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[04:08:54 PM] Clip 1/2: Create Video & 9:16 Portrait",
     "[04:09:05 PM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[04:09:13 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[04:09:20 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[04:09:21 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
-    "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)"
+    "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)",
+    "[04:21:28 PM] Failover switched Clip 1/2 to Account #2"
   ],
-  "epoch": 1796295059.2015722,
-  "updated_at": "04:20:59 PM IST"
+  "epoch": 1796295088.7118673,
+  "updated_at": "04:21:28 PM IST"
 }
