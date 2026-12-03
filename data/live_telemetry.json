@@ -1,9 +1,9 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (6.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (395s elapsed)",
-  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (6.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (395s elapsed)",
+  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (7.5 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (447s elapsed)",
+  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (7.5 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (447s elapsed)",
   "status": "active",
   "progress": 35,
   "pro_master": true,
@@ -24,6 +24,6 @@
     "[04:09:21 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796294761.1466863,
-  "updated_at": "04:16:01 PM IST"
+  "epoch": 1796294812.4131448,
+  "updated_at": "04:16:52 PM IST"
 }
