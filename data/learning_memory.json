@@ -1,9 +1,33 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "02 Dec 2026, 11:15 PM IST",
-  "updated_epoch": 1796233532.7260938,
-  "total_recorded": 0,
-  "episodes_log": [],
+  "updated_at": "03 Dec 2026, 07:03 PM IST",
+  "updated_epoch": 1796304826.406374,
+  "total_recorded": 1,
+  "episodes_log": [
+    {
+      "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 3,
+      "story_clips": 3,
+      "episode_title": "Makra Aur Vardi Ka Saccha Asli Imtehan",
+      "hook_banner": "VARDI KA ASLI IMTEHAN",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti cancel ho gayi kya? / Makra: Nahi Ustad! Maa ki chitti mili thi, unhone kaha border mat chhodna, tiranga ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796304826.4062905,
+      "created_at": "03 Dec 2026, 07:03 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
+    }
+  ],
   "hit_patterns": [
     {
       "track_id": "",
@@ -21,5 +45,12 @@
       "added_at": "02 Dec 2026"
     }
   ],
-  "mode_stats": {}
+  "mode_stats": {
+    "fauji_emotions": {
+      "generated": 1,
+      "hits": 0,
+      "flops": 0,
+      "avg_qa": 98.0
+    }
+  }
 }
