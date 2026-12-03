@@ -1,29 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "sub_detail": "_TMP_CLIP2_1796277148_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
-  "step_name": "Clip 2/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "detail": "_TMP_CLIP2_1796277148_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 69,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "ffmpeg",
   "clips_total": 2,
-  "clips_done": 1,
+  "clips_done": 2,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Farz Aur Yaari Ka Karz",
   "qa_badge": "",
   "started_epoch": 1796276991.7471972,
   "live_logs": [
-    "[11:22:58 AM] Clip 2/2: Create Video & 9:16 Portrait",
-    "[11:23:09 AM] Clip 2/2: Step 4: Cast & 9:16 (Acc #1)",
     "[11:23:18 AM] Clip 2/2: Step 5: Directing Scene (Acc #1)",
     "[11:23:25 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
     "[11:23:31 AM] Clip 2/2: Prompt Sent -> Rendering Started!",
     "[11:23:37 AM] Clip 2/2: 3D Video Rendering (0.1 min)",
     "[11:24:10 AM] Clip 2/2: 🎉 Video Ready! Downloading HD Reel...",
-    "[11:24:29 AM] Clip 2/2: Video Ready on Telegram & Frontend!"
+    "[11:24:29 AM] Clip 2/2: Video Ready on Telegram & Frontend!",
+    "[11:24:31 AM] Clip 2/2 downloaded OK (3.7 MB)",
+    "[11:24:31 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796277269.8663862,
-  "updated_at": "11:24:29 AM IST"
+  "epoch": 1796277271.2040489,
+  "updated_at": "11:24:31 AM IST"
 }
