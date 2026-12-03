@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-11-21 16:19",
-    "track": "funny_fauji",
-    "loc": "",
-    "d1": "Bawli, mooch dekh ke jal mat, vardi mein tera yo fauji tere saare hero te suthra laage!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-21 16:22",
     "track": "duty_fatigue",
     "loc": "",
@@ -793,6 +786,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Maa Ki Roti Aur Fauji Yaari",
     "loc": "",
     "d1": "Sonu: Oye Makra! Akela kya soongh raha hai? Laddoo chhupa raha hai kya? Makra: Laddoo nahi bhai, Maa ke hath ki thandi!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-03 16:24",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 3: Diwali Night Duty Aur Fauji Dosti",
+    "loc": "",
+    "d1": "Sonu: Oye Makra! Diwali duty roster dekh ke aankh bhar aayi kya? Makra: Na re bhai! Bas iss chhote diye ko hawa!",
     "d2": ""
   }
 ]
