@@ -1,9 +1,9 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): 3D Video Rendering (0.1 min)",
-  "sub_detail": "Rendering _TMP_CLIP1_1796259028_fauji_emotions.mp4 in Gemini (Zero Timeout)...",
-  "step_name": "Clip 1/2 (Acc #1): 3D Video Rendering (0.1 min)",
-  "detail": "Rendering _TMP_CLIP1_1796259028_fauji_emotions.mp4 in Gemini (Zero Timeout)...",
+  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796259018_fauji_emotions.mp4... (36s elapsed)",
+  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796259018_fauji_emotions.mp4... (36s elapsed)",
   "status": "active",
   "progress": 35,
   "pro_master": true,
@@ -11,19 +11,19 @@
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Ki Yaari Sabse Bhari",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Farz Aur Bhai Ka Pyar",
   "qa_badge": "",
-  "started_epoch": 1796259007.8817005,
+  "started_epoch": 1796258987.9763393,
   "live_logs": [
-    "[06:20:28 AM] Clip 1/2: AI Episodic Script",
-    "[06:20:30 AM] Clip 1/2: Cookie Sign-In (Account #1)",
-    "[06:21:06 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[06:21:18 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
-    "[06:21:27 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
-    "[06:21:37 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
-    "[06:21:44 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
-    "[06:21:50 AM] Clip 1/2: 3D Video Rendering (0.1 min)"
+    "[06:20:18 AM] Clip 1/2: AI Episodic Script",
+    "[06:20:20 AM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[06:20:50 AM] Clip 1/2: Create Video & 9:16 Portrait",
+    "[06:21:02 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
+    "[06:21:11 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
+    "[06:21:18 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[06:21:27 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
+    "[06:21:32 AM] Clip 1/2: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796259110.0044224,
-  "updated_at": "06:21:50 AM IST"
+  "epoch": 1796259130.2321239,
+  "updated_at": "06:22:10 AM IST"
 }
