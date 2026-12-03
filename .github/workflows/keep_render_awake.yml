@@ -1,8 +1,8 @@
-name: Keep Render Awake 24x7
+name: Keep Render Awake 24x7 (Manual Only - UptimeRobot Active)
 
+# 10-min schedule disabled to save ~4,320 GitHub free minutes/month!
+# UptimeRobot pings https://foji-ai-studio-mgs6.onrender.com/ping 24x7 for free.
 on:
-  schedule:
-    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 jobs:
@@ -11,12 +11,4 @@ jobs:
     steps:
       - name: Ping Foji Studio Health Endpoint
         run: |
-          for i in 1 2 3; do
-            CODE=$(curl -s -o /dev/null -w "%{http_code}" --max-time 25 "https://foji-ai-studio-mgs6.onrender.com/ping")
-            echo "Attempt $i -> /ping HTTP $CODE"
-            if [ "$CODE" = "200" ]; then
-              exit 0
-            fi
-            sleep 5
-          done
-          curl -s -o /dev/null -w "Fallback /api/active_session_info -> HTTP %{http_code}\n" --max-time 25 "https://foji-ai-studio-mgs6.onrender.com/api/active_session_info" || true
+          curl -s -o /dev/null -w "/ping -> HTTP %{http_code}\n" --max-time 25 "https://foji-ai-studio-mgs6.onrender.com/ping"
