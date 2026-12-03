@@ -1,29 +1,29 @@
 {
-  "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "sub_detail": "_TMP_CLIP1_1796259440_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
-  "step_name": "Clip 1/2 (Acc #1): Video Ready on Telegram & Frontend!",
-  "detail": "_TMP_CLIP1_1796259440_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_num": 3,
+  "step_title": "Clip 2/2 Starting (Acc #1)",
+  "sub_detail": "Scene 2 (Escalation & Climax): Makra: Ustad! Sonu ki jagah main jaunga duty pe. Iski behan ki shaadi hai! ",
+  "step_name": "Clip 2/2 Starting (Acc #1)",
+  "detail": "Scene 2 (Escalation & Climax): Makra: Ustad! Sonu ki jagah main jaunga duty pe. Iski behan ki shaadi hai! ",
   "status": "active",
-  "progress": 40,
+  "progress": 42,
   "pro_master": true,
-  "stage_key": "clip_1",
+  "stage_key": "clip_2",
   "clips_total": 2,
-  "clips_done": 0,
+  "clips_done": 1,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Yaari Ka Farz Aur Vardi Ka Maan",
   "qa_badge": "",
   "started_epoch": 1796259363.8550932,
   "live_logs": [
-    "[06:27:50 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[06:28:02 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[06:28:11 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[06:28:17 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[06:28:23 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[06:28:29 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[06:29:24 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel...",
-    "[06:29:48 AM] Clip 1/2: Video Ready on Telegram & Frontend!"
+    "[06:29:48 AM] Clip 1/2: Video Ready on Telegram & Frontend!",
+    "[06:29:50 AM] Clip 1/2 downloaded OK (3.2 MB)",
+    "[06:29:54 AM] Clip 2/2 launching Veo on Account #1"
   ],
-  "epoch": 1796259588.9644573,
-  "updated_at": "06:29:48 AM IST"
+  "epoch": 1796259594.7267876,
+  "updated_at": "06:29:54 AM IST"
 }
