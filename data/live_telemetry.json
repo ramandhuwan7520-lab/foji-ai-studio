@@ -1,22 +1,24 @@
 {
-  "step_num": 1,
-  "step_title": "Director: Writing 2-Clip (20s) Story",
-  "sub_detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
-  "step_name": "Director: Writing 2-Clip (20s) Story",
-  "detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "step_num": 2,
+  "step_title": "Clip 1/2 Starting (Acc #1)",
+  "sub_detail": "Scene 1 (Hook & Setup): Raju: Oye Makra, chutti par ja raha hai ya jung pe? Itni chinta kyun kar ra",
+  "step_name": "Clip 1/2 Starting (Acc #1)",
+  "detail": "Scene 1 (Hook & Setup): Raju: Oye Makra, chutti par ja raha hai ya jung pe? Itni chinta kyun kar ra",
   "status": "active",
-  "progress": 10,
+  "progress": 14,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Aur Maa Ka Swad",
   "qa_badge": "",
   "started_epoch": 1796277278.5914655,
   "live_logs": [
-    "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1"
+    "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1",
+    "[11:24:50 AM] Script Ready: Makra Ki Chutti Aur Maa Ka Swad | Hook: FAUJI KI AAKHRI CHUTTI",
+    "[11:24:50 AM] Clip 1/2 launching Veo on Account #1"
   ],
-  "epoch": 1796277278.5915189,
-  "updated_at": "11:24:38 AM IST"
+  "epoch": 1796277290.3607545,
+  "updated_at": "11:24:50 AM IST"
 }
