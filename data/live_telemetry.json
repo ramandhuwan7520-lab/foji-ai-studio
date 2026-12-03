@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 Starting (Acc #1)",
-  "sub_detail": "Scene 2 (Escalation & Climax): Makra: Maa ke hath ka khana hai Raju, border ki thand se zyada iski garmi s",
-  "step_name": "Clip 2/2 Starting (Acc #1)",
-  "detail": "Scene 2 (Escalation & Climax): Makra: Maa ke hath ka khana hai Raju, border ki thand se zyada iski garmi s",
+  "step_title": "Clip 2/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 2/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 42,
+  "progress": 46,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796277278.5914655,
   "live_logs": [
-    "[11:25:41 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[11:25:48 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[11:25:53 AM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[11:25:59 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[11:26:30 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel...",
     "[11:26:50 AM] Clip 1/2: Video Ready on Telegram & Frontend!",
     "[11:26:52 AM] Clip 1/2 downloaded OK (3.0 MB)",
-    "[11:26:56 AM] Clip 2/2 launching Veo on Account #1"
+    "[11:26:56 AM] Clip 2/2 launching Veo on Account #1",
+    "[11:27:04 AM] Clip 2/2: AI Episodic Script"
   ],
-  "epoch": 1796277416.0585058,
-  "updated_at": "11:26:56 AM IST"
+  "epoch": 1796277424.5493028,
+  "updated_at": "11:27:04 AM IST"
 }
