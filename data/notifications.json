@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796259693025",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:31 AM",
+    "date_str": "03 Dec 2026",
+    "timestamp": 1796259693.0258775
+  },
+  {
     "id": "notif_1796230489237",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "11:21 AM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796104282.253492
-  },
-  {
-    "id": "notif_1796104206787",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "11:20 AM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796104206.7872248
   }
 ]
