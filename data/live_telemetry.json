@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 17,
+  "progress": 24,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -18,8 +18,10 @@
     "[04:07:59 PM] Director started 2-Clip (20s) story on Account #1",
     "[04:08:15 PM] Script Ready: Maa Ki Roti Aur Fauji Yaari | Hook: MAA KE HATH KI ROTI",
     "[04:08:15 PM] Clip 1/2 launching Veo on Account #1",
-    "[04:08:16 PM] Clip 1/2: AI Episodic Script"
+    "[04:08:16 PM] Clip 1/2: AI Episodic Script",
+    "[04:08:18 PM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[04:08:54 PM] Clip 1/2: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796294296.7415614,
-  "updated_at": "04:08:16 PM IST"
+  "epoch": 1796294334.1290228,
+  "updated_at": "04:08:54 PM IST"
 }
