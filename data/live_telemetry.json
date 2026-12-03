@@ -1,22 +1,24 @@
 {
-  "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_num": 2,
+  "step_title": "Clip 1/3 Starting (Acc #1)",
+  "sub_detail": "Scene 1 (Hook & Setup): Senior: Oye Makra! Ye do-do duty belt kyu pehni? Makra: Sahab, Raju ki mumm",
+  "step_name": "Clip 1/3 Starting (Acc #1)",
+  "detail": "Scene 1 (Hook & Setup): Senior: Oye Makra! Ye do-do duty belt kyu pehni? Makra: Sahab, Raju ki mumm",
   "status": "active",
-  "progress": 10,
+  "progress": 14,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Dosti Aur Ma Ka Farz",
   "qa_badge": "",
   "started_epoch": 1796296197.0539746,
   "live_logs": [
-    "[04:39:57 PM] Director started 3-Clip (30s) story on Account #1"
+    "[04:39:57 PM] Director started 3-Clip (30s) story on Account #1",
+    "[04:40:13 PM] Script Ready: Fauji Dosti Aur Ma Ka Farz | Hook: FAUJI DOSTI KA JAZBA",
+    "[04:40:13 PM] Clip 1/3 launching Veo (835 chars) on Account #1"
   ],
-  "epoch": 1796296197.0540466,
-  "updated_at": "04:39:57 PM IST"
+  "epoch": 1796296213.7490327,
+  "updated_at": "04:40:13 PM IST"
 }
