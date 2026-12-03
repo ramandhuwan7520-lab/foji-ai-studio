@@ -1,29 +1,29 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/3 Failover -> Acc #2",
+  "sub_detail": "Switching Clip 1/3 to Account #2...",
+  "step_name": "Clip 1/3 Failover -> Acc #2",
+  "detail": "Switching Clip 1/3 to Account #2...",
   "status": "active",
-  "progress": 25,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
-  "account_slot": 1,
+  "account_slot": 2,
   "story_title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Savage Shayari",
   "qa_badge": "",
   "started_epoch": 1796313001.8686295,
   "live_logs": [
-    "[09:21:27 PM] Clip 1/3: Prompt Sent -> Rendering Started!",
-    "[09:21:31 PM] Clip 1/3: 3D Video Rendering (0.1 min)",
-    "[09:22:14 PM] Clip 1/3 transient stall -> retrying cleanly on Account #1",
-    "[09:22:19 PM] Clip 1/3: AI Episodic Script",
     "[09:22:20 PM] Clip 1/3: Cookie Sign-In (Account #1)",
     "[09:22:49 PM] Clip 1/3: Create Video & 9:16 Portrait",
     "[09:23:00 PM] Clip 1/3: Step 4: Cast & 9:16 (Acc #1)",
-    "[09:23:08 PM] Clip 1/3: Step 5: Directing Scene (Acc #1)"
+    "[09:23:08 PM] Clip 1/3: Step 5: Directing Scene (Acc #1)",
+    "[09:23:14 PM] Clip 1/3: Step 6: Rendering 3D Video (Acc #1)",
+    "[09:23:16 PM] Clip 1/3: Prompt Sent -> Rendering Started!",
+    "[09:23:20 PM] Clip 1/3: 3D Video Rendering (0.1 min)",
+    "[09:23:46 PM] Failover switched Clip 1/3 to Account #2"
   ],
-  "epoch": 1796313188.2020257,
-  "updated_at": "09:23:08 PM IST"
+  "epoch": 1796313226.1061006,
+  "updated_at": "09:23:46 PM IST"
 }
