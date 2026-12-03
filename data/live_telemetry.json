@@ -1,9 +1,29 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Cloud Batch Running (3x)",
-  "sub_detail": "GitHub Actions generating 3 fresh 3D video(s)...",
+  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (10.0 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (600s elapsed)",
+  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (10.0 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (600s elapsed)",
   "status": "active",
-  "progress": 24,
-  "updated_at": "04:19:13 PM",
-  "epoch": 1796294953.2901337
+  "progress": 35,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 2,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Maa Ki Roti Aur Fauji Yaari",
+  "qa_badge": "",
+  "started_epoch": 1796294279.4934368,
+  "live_logs": [
+    "[04:08:16 PM] Clip 1/2: AI Episodic Script",
+    "[04:08:18 PM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[04:08:54 PM] Clip 1/2: Create Video & 9:16 Portrait",
+    "[04:09:05 PM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
+    "[04:09:13 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
+    "[04:09:20 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[04:09:21 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
+    "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)"
+  ],
+  "epoch": 1796294966.305683,
+  "updated_at": "04:19:26 PM IST"
 }
