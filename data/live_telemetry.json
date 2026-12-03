@@ -1,29 +1,29 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "status": "active",
-  "progress": 82,
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
+  "step_name": "Pro Master Standby",
+  "detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
+  "status": "error",
+  "progress": 0,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "error",
   "clips_total": 3,
-  "clips_done": 3,
+  "clips_done": 0,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Ka Tyag",
   "qa_badge": "",
   "started_epoch": 1796297271.1969697,
   "live_logs": [
-    "[05:06:49 PM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[05:06:56 PM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[05:06:57 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[05:07:01 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
     "[05:07:55 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
     "[05:08:04 PM] Clip 3/3: Video Ready on Telegram & Frontend!",
     "[05:08:04 PM] Clip 3/3 downloaded OK (3.4 MB)",
-    "[05:08:04 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
+    "[05:08:04 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
+    "[05:08:05 PM] Pro Master Standby — FFmpeg not found in PATH! Please ensure FFmpeg is installed."
   ],
-  "epoch": 1796297884.04394,
-  "updated_at": "05:08:04 PM IST"
+  "epoch": 1796297885.3151395,
+  "updated_at": "05:08:05 PM IST"
 }
