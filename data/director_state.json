@@ -1,16 +1,10 @@
 {
-  "active_mode": "auto_rotate",
-  "selected_track_id": "love_meera",
-  "last_rotated_index": -1,
-  "custom_idea": "",
-  "bgm_volume": 20,
-  "dialog_volume": 100,
   "auto_rotate": true,
   "selected_track": "",
   "active_track_id": "",
-  "story_clips": 2,
+  "story_clips": 3,
   "next_account_slot": 1,
-  "acc2_rotation_enabled": true,
+  "acc2_rotation_enabled": false,
   "acc2_refreshed_at": "02 Dec 2026, 11:35 PM IST",
-  "updated_epoch": 1796234946.8278568
+  "updated_epoch": 1796296141.4559739
 }

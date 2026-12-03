@@ -1,13 +1,14 @@
-"""
-FOJI AI STUDIO — PRO MASTER v2 MULTI-SCENE STORY DIRECTOR
-=========================================================
+r"""
+FOJI AI STUDIO — PRO MASTER v2 MULTI-SCENE STORY DIRECTOR (FAST COMPACT VEO PROMPTS)
+====================================================================================
 - Generates 100% original 2-Clip (20s) or 3-Clip (30s) connected mini-movies via Gemini
   (`gemini-3.8-flash` #1 + fast flash backups). ZERO hardcoded scripts/scenarios.
+- Compact Veo Prompt Engine (~580-780 chars max, NEVER 1400+ chars) so Veo renders
+  fast in 2-4 minutes without hanging on `Generating: True`!
 - Strict Solo Male Cast Lock: 10 Army modes = 100% male army cast; Meera & Maa ONLY in `love_meera`.
-- Shared Continuity Bible (Character + Plain Uniform + Location + Lighting Lock) embedded in
-  EVERY scene prompt so fresh-chat Veo clips look like ONE continuous 3D movie.
-- Reads `data/learning_memory.json` (Hit Patterns & Flop Lessons) automatically when available.
-- Generates a punchy 3-second Top Viral Hook Banner (ZERO captions, ZERO end-card).
+- Shared Continuity Bible (Plain Uniform + Co-Characters + Location + Lighting Lock) embedded
+  cleanly across all scenes.
+- Top 3-second Viral Hook Banner ON | ZERO Captions | ZERO End-Card.
 """
 
 import os
@@ -24,14 +25,14 @@ IST = getattr(fud, "IST", timezone(timedelta(hours=5, minutes=30)))
 LEARNING_MEMORY_FILE = os.path.join("data", "learning_memory.json")
 
 
-def get_story_clips_count(default=3):
+def get_story_clips_count(default=2):
     """Returns configured clip count (2 or 3) from director_state.json."""
     try:
         ds = fud.get_director_state() or {}
         val = int(ds.get("story_clips", default))
         return 2 if val == 2 else 3
     except Exception:
-        return 3 if default != 2 else 2
+        return 2 if default == 2 else 3
 
 
 def set_story_clips_count(num_clips, sync_cloud=True):
@@ -56,25 +57,25 @@ def set_story_clips_count(num_clips, sync_cloud=True):
 def _load_learning_guidance(track_id):
     """Reads Hit Patterns & Flop Lessons from data/learning_memory.json (if available)."""
     if not os.path.exists(LEARNING_MEMORY_FILE):
-        return "No prior analytics lessons yet — maximize 0-2s visual shock, crisp barracks comedy/emotion, and killer final punch."
+        return "Maximize 0-2s visual shock, crisp barracks banter, and killer final punch."
     try:
         mem = json.load(open(LEARNING_MEMORY_FILE, "r", encoding="utf-8"))
         hits = mem.get("hit_patterns") or []
         flops = mem.get("flop_lessons") or []
-        track_hits = [h for h in hits if not h.get("track_id") or h.get("track_id") == track_id][-4:]
-        recent_flops = flops[-4:]
+        track_hits = [h for h in hits if not h.get("track_id") or h.get("track_id") == track_id][-3:]
+        recent_flops = flops[-3:]
         lines = []
         if track_hits:
-            lines.append("PROVEN HIT PATTERNS TO AMPLIFY:")
+            lines.append("HIT PATTERNS TO AMPLIFY:")
             for h in track_hits:
-                lines.append(f"  + {str(h.get('lesson') or h.get('hook') or '')[:140]}")
+                lines.append(f"  + {str(h.get('lesson') or h.get('hook') or '')[:120]}")
         if recent_flops:
-            lines.append("FLOP LESSONS TO STRICTLY AVOID:")
+            lines.append("FLOP LESSONS TO AVOID:")
             for fl in recent_flops:
-                lines.append(f"  - {str(fl.get('lesson') or fl.get('reason') or '')[:140]}")
-        return "\n".join(lines) if lines else "Focus on strong 2-second conflict hook and explosive payoff."
+                lines.append(f"  - {str(fl.get('lesson') or fl.get('reason') or '')[:120]}")
+        return "\n".join(lines) if lines else "Strong 2s conflict hook and explosive payoff."
     except Exception:
-        return "Focus on strong 2-second conflict hook and explosive payoff."
+        return "Strong 2s conflict hook and explosive payoff."
 
 
 def _pick_track_and_part(force_track_id=None):
@@ -93,7 +94,6 @@ def _pick_track_and_part(force_track_id=None):
             chosen_key = sel
 
     if not chosen_key:
-        # Balanced auto-rotate: pick track with lowest completed_part in TRACK_ORDER
         min_done = min(int((tracker.get(tk) or {}).get("completed_part", 0)) for tk in order)
         candidates = [tk for tk in order if int((tracker.get(tk) or {}).get("completed_part", 0)) == min_done]
         chosen_key = candidates[0] if candidates else order[0]
@@ -108,7 +108,6 @@ def _pick_track_and_part(force_track_id=None):
 def _clean_hook_banner_text(raw_hook, fallback="FAUJI BARRACKS KAAND!"):
     """Sanitizes top 3-second Viral Hook Banner text to crisp, high-impact Hinglish (max 6 words)."""
     txt = str(raw_hook or "").strip()
-    # Keep ASCII letters, digits, basic punctuation so Pillow renders 0 broken glyph boxes
     txt = re.sub(r"[^\x20-\x7E]", " ", txt)
     txt = re.sub(r"\s+", " ", txt).strip(" \"'|-:;")
     words = txt.split()
@@ -119,13 +118,21 @@ def _clean_hook_banner_text(raw_hook, fallback="FAUJI BARRACKS KAAND!"):
     return txt.upper()
 
 
-def _trim_dialogue_words(diag, max_words=22):
+def _trim_dialogue_words(diag, max_words=20):
     """Ensures every 10-second clip dialogue finishes cleanly inside 8.5s without cutting off."""
     clean = re.sub(r"\s+", " ", str(diag or "")).strip()
     words = clean.split()
     if len(words) <= max_words:
         return clean
     return " ".join(words[:max_words]).rstrip(",;:") + "!"
+
+
+def _clip_text(txt, max_chars):
+    s = re.sub(r"\s+", " ", str(txt or "")).strip()
+    if len(s) <= max_chars:
+        return s
+    cut = s[:max_chars].rsplit(" ", 1)[0].rstrip(",;:-")
+    return cut + "."
 
 
 def _build_scene_veo_prompt(
@@ -137,45 +144,45 @@ def _build_scene_veo_prompt(
     meera_outfit,
     prev_ending_visual=""
 ):
-    """Builds a rock-solid, Veo-safe, continuity-locked prompt for a single 10-second clip."""
-    main_lock = continuity_bible.get("main_character_lock") or (
-        "young athletic 23-year-old Haryanvi Indian Army soldier Makra in plain olive-green cotton army uniform strictly without any shoulder stars or rank badges"
-    )
-    co_lock = continuity_bible.get("co_characters_lock") or ""
-    loc_lock = continuity_bible.get("location_and_lighting_lock") or "sunlit Indian Army barracks courtyard, warm golden lighting"
-    style_lock = continuity_bible.get("camera_and_art_style_lock") or "high-detail 3D animated feature film look, expressive facial acting, sharp cinematic lighting"
+    """
+    Builds a CRISP, FAST-RENDERING Veo prompt (~580-780 chars max, hard cap 840 chars)
+    so Gemini Veo renders reliably in 2-4 minutes without stalling while keeping
+    identical character, plain uniform, and location continuity across all scenes!
+    """
+    co_lock = _clip_text(continuity_bible.get("co_characters_lock") or "his male army buddy and stern CHM", 95)
+    loc_lock = _clip_text(continuity_bible.get("location_and_lighting_lock") or "sunlit Indian Army barracks courtyard", 105)
+    cam_move = _clip_text(scene_obj.get("camera_direction") or "dynamic 3D medium close-up", 65)
+    visual_action = _clip_text(scene_obj.get("visual_scene") or "", 210)
+    raw_diag = _trim_dialogue_words(scene_obj.get("dialogue_hinglish") or "", max_words=20)
+    bridge = _clip_text(prev_ending_visual, 75) if (scene_idx > 1 and prev_ending_visual) else ""
 
     if include_meera:
-        cast_prefix = (
-            f"Generate a 9:16 vertical stylized 3D animated video featuring the two exact reference characters from the uploaded images: "
-            f"{main_lock}, and the young Indian woman Meera wearing {meera_outfit}. "
-            f"Keep faces, hair, and outfits 100% identical to the uploaded images. "
+        cast_part = (
+            f"9:16 vertical 3D animated film featuring the exact uploaded young Indian soldier (plain olive-green uniform, no shoulder stars) "
+            f"and Meera ({_clip_text(meera_outfit, 45)})."
         )
     else:
-        cast_prefix = (
-            f"Generate a 9:16 vertical stylized 3D animated video featuring the exact young Indian Army soldier from the uploaded reference image "
-            f"({main_lock}) alongside {co_lock or 'his male Indian Army buddies and stern moustached senior CHM/Ustad'}. "
-            f"STRICT CAST RULE: 100% MALE INDIAN ARMY CAST ONLY — ZERO female characters anywhere in frame. "
+        cast_part = (
+            f"9:16 vertical 3D animated film featuring the exact uploaded young Indian soldier (plain olive-green uniform, no shoulder stars) "
+            f"with {co_lock}. Strictly male cast only, zero female characters."
         )
 
-    bridge_txt = ""
-    if scene_idx > 1 and prev_ending_visual:
-        bridge_txt = f"Direct visual continuation from previous shot ({prev_ending_visual}). "
-
-    visual_action = str(scene_obj.get("visual_scene") or "").strip()
-    cam_move = str(scene_obj.get("camera_direction") or "").strip()
-    raw_diag = _trim_dialogue_words(scene_obj.get("dialogue_hinglish") or "", max_words=22)
+    cont_part = f" Same setting: {loc_lock}."
+    if bridge:
+        cont_part += f" Continues from: {bridge}"
 
     raw_prompt = (
-        f"{cast_prefix}"
-        f"CONTINUITY LOCK (Scene {scene_idx} of {total_scenes}): Setting & lighting MUST stay strictly in {loc_lock}. "
-        f"{bridge_txt}"
-        f"Camera & Action: {cam_move} {visual_action} "
-        f"Fast-paced crisp natural Hindi/Haryanvi 2-speaker spoken dialogue finishing completely within 8.5 seconds with a punchy 1.5-second reaction hold: \"{raw_diag}\" "
-        f"Visual Style: {style_lock}, clean 9:16 portrait framing. "
-        f"STRICT: ZERO on-screen text, ZERO captions, ZERO subtitles, ZERO watermarks."
+        f"{cast_part}{cont_part} "
+        f"{cam_move}. {visual_action} "
+        f"Crisp fast Hindi/Haryanvi 2-speaker dialogue finishing in 8.5s with 1.5s reaction hold: \"{raw_diag}\" "
+        f"Expressive 3D acting, cinematic lighting. No on-screen text, no captions, no watermarks."
     )
-    return fud._sanitize_veo_safe_prompt(raw_prompt)
+
+    safe_prompt = fud._sanitize_veo_safe_prompt(raw_prompt)
+    # Hard safety cap so prompt NEVER bloats to 1400+ chars and stalls Veo!
+    if len(safe_prompt) > 840:
+        safe_prompt = _clip_text(safe_prompt, 835)
+    return safe_prompt
 
 
 def _call_gemini_multi_scene_writer(
@@ -195,7 +202,6 @@ def _call_gemini_multi_scene_writer(
     if not all_keys:
         raise RuntimeError("No Gemini API key found in .env!")
 
-    # Load anti-repeat history (past + failed hooks)
     banned_items = []
     try:
         past_eps = fud._load_past_episodes_for_track(track_id) or []
@@ -203,7 +209,7 @@ def _call_gemini_multi_scene_writer(
             if isinstance(ep, dict):
                 d = ep.get("dialogue") or ep.get("dialogue_line_1_hinglish") or ep.get("title") or ""
                 if d:
-                    banned_items.append(str(d)[:130])
+                    banned_items.append(str(d)[:120])
     except Exception:
         pass
     try:
@@ -212,10 +218,10 @@ def _call_gemini_multi_scene_writer(
                 if isinstance(h, dict):
                     s = f"[{h.get('track','')}] {h.get('title','')} | {h.get('d1','')}"
                     if s.strip(" []|"):
-                        banned_items.append(s[:140])
+                        banned_items.append(s[:130])
     except Exception:
         pass
-    avoid_block = "\n".join(f"- {b}" for b in banned_items[-26:]) or "None yet."
+    avoid_block = "\n".join(f"- {b}" for b in banned_items[-24:]) or "None yet."
 
     learning_block = _load_learning_guidance(track_id)
     unique_seed = f"{datetime.now(IST).strftime('%Y%m%d-%H%M%S')}-{uuid.uuid4().hex[:8]}"
@@ -231,84 +237,76 @@ def _call_gemini_multi_scene_writer(
     if include_meera:
         cast_rule = (
             f"CAST MODE: FAMILY & LOVE — Young Haryanvi soldier Makra + Fojan Meera (wearing {meera_outfit}) "
-            f"and/or his Indian Mother (Maa). Keep exact same outfit & village/home setting across ALL {num_clips} scenes."
+            f"and/or his Indian Mother (Maa). Keep exact same outfit & setting across ALL {num_clips} scenes."
         )
     else:
         cast_rule = (
             f"CAST MODE: STRICT 100% MALE INDIAN ARMY CAST (ZERO FEMALE CHARACTERS IN ANY SCENE). "
-            f"Choose 2-3 male army characters for this mini-story: Makra + strict CHM / egoistic BHM / loud Ustad / "
-            f"Senior Havildar / Barracks Buddies (Raju, Sonu, Billa) / Mess Cook. "
-            f"Keep the EXACT SAME characters, exact same plain olive-green uniform (no shoulder stars), and exact same "
-            f"location across ALL {num_clips} scenes so they feel like ONE continuous movie!"
+            f"Pick 2-3 male army characters: Makra + strict CHM / egoistic BHM / loud Ustad / Senior Havildar / "
+            f"Barracks Buddies (Raju, Sonu, Billa) / Mess Cook. Keep exact same characters, plain olive-green uniform "
+            f"(no shoulder stars), and exact same location across ALL {num_clips} scenes!"
         )
 
     if num_clips == 2:
         arc_spec = """STORY ARC (2 CONNECTED 10-SECOND SCENES = 20-SECOND HIGH-RETENTION MINI-MOVIE):
-- Scene 1 (0-10s — VIRAL HOOK + CONFLICT SETUP): Scroll-stopping opening moment in first 2 seconds! Instant chaos, confrontation, prank, or emotional shock. Sharp 2-speaker opening banter that hooks viewers so they CANNOT scroll away.
-- Scene 2 (10-20s — ESCALATION + KILLER DESI PUNCHLINE / CLIMAX): Direct continuation 1 second later in the EXACT SAME location. Tension peaks and explodes into an unforgettable savage Haryanvi/Hindi punchline or goosebumps payoff with a 1.5s killer reaction hold!"""
+- Scene 1 (0-10s — VIRAL HOOK + CONFLICT SETUP): Instant 2-second visual shock/conflict + sharp 2-speaker opening banter.
+- Scene 2 (10-20s — ESCALATION + KILLER DESI PUNCHLINE / CLIMAX): Direct continuation in the EXACT SAME location delivering a fire savage Haryanvi/Hindi punchline or goosebumps climax + 1.5s reaction hold."""
     else:
         arc_spec = """STORY ARC (3 CONNECTED 10-SECOND SCENES = 30-SECOND HIGH-RETENTION MINI-MOVIE):
-- Scene 1 (0-10s — VIRAL HOOK + BARRACKS SETUP): Scroll-stopping opening action in first 2 seconds! Establish the hilarious/intense situation immediately with sharp 2-speaker opening banter.
-- Scene 2 (10-20s — COMEDY / TENSION ESCALATION): Direct continuation in the EXACT SAME location and lighting. Things escalate — twist deepens, senior catches on, buddy makes it worse, or emotional stakes rise with punchy 2-speaker banter.
-- Scene 3 (20-30s — KILLER DESI PUNCHLINE / EMOTIONAL CLIMAX): Direct payoff in the EXACT SAME location! Deliver a viral, laugh-out-loud or goosebumps knockout comeback/climax + 1.5s epic reaction freeze that makes viewers comment & share!"""
+- Scene 1 (0-10s — VIRAL HOOK + BARRACKS SETUP): Instant 2-second scroll-stopping hook + sharp 2-speaker banter.
+- Scene 2 (10-20s — COMEDY / TENSION ESCALATION): Direct continuation in the EXACT SAME location — twist escalates with sharp banter.
+- Scene 3 (20-30s — KILLER DESI PUNCHLINE / CLIMAX): Direct payoff in the EXACT SAME location with a knockout comeback/emotional punch + 1.5s reaction freeze."""
 
     system_prompt = f"""You are India's #1 Viral 3D Animated Indian Army Short-Film Director, Comedy Writer & Haryanvi Shayar.
-CREATIVE SEED (MUST BE 100% FRESH & ORIGINAL): {unique_seed}
+CREATIVE SEED (MUST BE 100% FRESH): {unique_seed}
 
 MODE: {track['name']} ({track['badge']})
 MODE BRIEF: {track['theme_brief']}
 PART NUMBER: Part #{ep_num}
-TOTAL CONNECTED SCENES TO WRITE: {num_clips} scenes ({num_clips * 10} seconds total)
+SCENES: {num_clips} connected scenes ({num_clips * 10}s total)
 {cast_rule}
 {user_dir}
 
 {arc_spec}
 
-SELF-LEARNING PERFORMANCE MEMORY:
+SELF-LEARNING MEMORY:
 {learning_block}
 
-RECENTLY USED / FORBIDDEN STORIES (NEVER REPEAT ANY IDEA OR DIALOGUE):
+FORBIDDEN / ALREADY USED STORIES (NEVER REPEAT):
 {avoid_block}
 
-PRO MASTER RETENTION & VEO RULES (MUST FOLLOW 100%):
-1. AUDIENCE RETENTION IS KING (20-30 SECONDS NON-STOP HOOK):
-   - Every single scene must end on an active visual/dialogue beat that pulls the viewer into the next scene!
-   - Write `viral_hook_banner` as 3 to 5 ULTRA-CATCHY HINGLISH WORDS (ASCII only, NO emojis) for the top 3-second banner (e.g., "CHM NE RANGEN HAATH PAKDA!", "USTAD KI MIMICRY MEIN FASA!", "3 BAJE RAAT KO KAAND!").
+PRO MASTER RULES (FOLLOW 100%):
+1. VIRAL HOOK BANNER: `viral_hook_banner` MUST be 3-5 ULTRA-CATCHY HINGLISH WORDS (ASCII only, NO emojis).
 2. MULTI-CHARACTER DUMDAR DIALOGUES (NEVER ONLY MAKRA):
-   - Every scene MUST be a sharp, fast 2-speaker exchange (e.g., CHM vs Makra, Ustad vs Makra, Raju vs Makra, BHM vs Squad, or Meera/Maa vs Makra).
-   - Use raw, authentic, viral desi Fauji/Haryanvi barracks attitude & natural slang where fitting (abe oye, saale, kamine, bakchodi, gyan mat pel, teri bhains ki, band baj gayi, kutta bana diya, dhakkan, savage comebacks) WITHOUT extreme explicit abuse that causes AI video refusal.
-   - STRICT 10-SECOND PACING PER SCENE: Each scene's `dialogue_hinglish` MUST be 14 to 20 spoken words MAX (excluding speaker labels) so all lines finish cleanly inside 8.5 seconds!
-3. ROCK-SOLID VISUAL CONTINUITY ACROSS ALL {num_clips} CLIPS:
-   - Lock ONE single consistent setting, time-of-day, lighting, uniform (plain olive-green cotton uniform strictly without shoulder stars), and co-character appearance inside `continuity_bible` — every scene MUST take place in that exact same world!
-   - Give each scene an `ending_visual_pose` (1 short English sentence) so the next clip picks up smoothly from the exact same moment.
-4. VEO SAFETY (ZERO REFUSALS):
-   - In English visual descriptions, NEVER depict firearms, shooting, weapons, blood, injuries, bombs, or trademarked studio names. For tactical/ops modes, use intense Veo-safe cinematic grit (monsoon mud obstacle crawl, dusty target-range tactical stance, scorching desert march, misty 2 AM watchtower walkie-talkie vigilance).
-5. BGM MOOD CHOICE:
-   - Choose `bgm_mood` strictly from: `"comedy"`, `"action"`, `"emotional"`, `"love"`.
+   - Every scene MUST be a sharp 2-speaker exchange (CHM vs Makra, Ustad vs Makra, Raju vs Makra, etc.) with raw, natural desi Fauji/Haryanvi attitude & friendly slang (abe oye, saale, kamine, bakchodi, gyan mat pel, teri bhains ki, band baj gayi, dhakkan, savage comebacks) — zero severe abuse that triggers AI video refusal.
+   - STRICT 10-SECOND FIT: Each scene's `dialogue_hinglish` MUST be 14 to 19 spoken words MAX so it finishes cleanly inside 8.5s!
+3. CONCISE VEO-FRIENDLY VISUAL DESCRIPTIONS (SO VEO RENDERS FAST):
+   - Keep `visual_scene` vivid and crisp in 1-2 short English sentences (max 35 words).
+   - Keep `location_and_lighting_lock` & `co_characters_lock` crisp (max 15 words each).
+   - NEVER depict firearms, shooting, weapons, blood, injuries, or studio brand names.
+4. BGM MOOD: Strictly one of `"comedy"`, `"action"`, `"emotional"`, `"love"`.
 
-Return ONLY valid raw JSON matching this exact schema:
+Return ONLY valid raw JSON:
 {{
   "episode_title": "Catchy 4-7 word Hinglish title",
-  "viral_hook_banner": "3-5 PUNCHY HINGLISH WORDS FOR TOP BANNER (ASCII ONLY)",
+  "viral_hook_banner": "3-5 PUNCHY HINGLISH WORDS (ASCII ONLY)",
   "bgm_mood": "comedy | action | emotional | love",
   "continuity_bible": {{
-    "main_character_lock": "Exact visual lock for Makra (23yo athletic Haryanvi soldier, plain olive-green uniform without shoulder stars)",
-    "co_characters_lock": "Exact consistent visual lock for the other 1-2 characters across all scenes",
-    "location_and_lighting_lock": "Exact single consistent Indian Army location, background props, and lighting across all scenes",
-    "camera_and_art_style_lock": "Consistent 3D animated cinematic style & color palette across all scenes"
+    "co_characters_lock": "Short 10-15 word visual description of co-character(s) across all scenes",
+    "location_and_lighting_lock": "Short 10-15 word single consistent Indian Army location & lighting"
   }},
   "scenes": [
     {{
       "scene_number": 1,
       "beat_role": "Hook & Setup",
-      "camera_direction": "Fast kinetic camera movement & framing",
-      "visual_scene": "Vivid 3D cinematic action, facial expressions, and physical reactions (clean Veo-safe English)",
-      "dialogue_hinglish": "Crisp 2-speaker Hindi/Haryanvi dialogue (STRICT 14-20 spoken words)",
-      "ending_visual_pose": "Exact visual state/pose at second 9.5 to bridge into next scene"
+      "camera_direction": "Short 6-10 word camera angle/movement",
+      "visual_scene": "Crisp 20-35 word Veo-safe English action & facial expression description",
+      "dialogue_hinglish": "High-voltage 2-speaker Hindi/Haryanvi dialogue (STRICT 14-19 spoken words)",
+      "ending_visual_pose": "Short 8-12 word ending pose to bridge into next scene"
     }}
   ],
-  "shayari_hindi": "Powerful 2-line Hindi/Haryanvi shayari matching this full story",
-  "song_lyrics_cue": "Trending desi/patriotic/Haryanvi vibe tag for caption",
+  "shayari_hindi": "Powerful 2-line Hindi/Haryanvi shayari matching this story",
+  "song_lyrics_cue": "Trending desi/patriotic/Haryanvi vibe tag",
   "hashtags": "8-10 high-reach hashtags including {daily_tags}"
 }}"""
 
@@ -334,7 +332,7 @@ Return ONLY valid raw JSON matching this exact schema:
                                 "responseMimeType": "application/json"
                             }
                         },
-                        timeout=(12, 50)
+                        timeout=(12, 45)
                     )
                     if r.status_code != 200:
                         msg_s = ""
@@ -400,13 +398,9 @@ def generate_multi_scene_story(
     num_clips=None,
     is_preview=False
 ):
-    """
-    Main entrypoint for Pro Master v2 Multi-Scene Director.
-    Returns a complete 2-Clip (20s) or 3-Clip (30s) production package ready for
-    the Multi-Clip Veo Orchestrator & Pro Master FFmpeg Video Assembler.
-    """
+    """Main entrypoint for Pro Master v2 Multi-Scene Director (2-Clip 20s or 3-Clip 30s)."""
     clips_n = 2 if (num_clips is not None and int(num_clips) == 2) else (
-        3 if (num_clips is not None and int(num_clips) == 3) else get_story_clips_count(default=3)
+        3 if (num_clips is not None and int(num_clips) == 3) else get_story_clips_count(default=2)
     )
     chosen_key, track, ep_num = _pick_track_and_part(force_track_id=force_track_id)
 
@@ -437,7 +431,6 @@ def generate_multi_scene_story(
     raw_scenes = ai_story.get("scenes") or []
     built_scenes = []
     prev_pose = ""
-    all_dialogues = []
 
     for idx, sc in enumerate(raw_scenes, start=1):
         veo_prompt = _build_scene_veo_prompt(
@@ -449,8 +442,7 @@ def generate_multi_scene_story(
             meera_outfit=meera_outfit,
             prev_ending_visual=prev_pose
         )
-        diag_clean = _trim_dialogue_words(sc.get("dialogue_hinglish") or "", max_words=22)
-        all_dialogues.append(f"S{idx}: {diag_clean}")
+        diag_clean = _trim_dialogue_words(sc.get("dialogue_hinglish") or "", max_words=20)
         built_scenes.append({
             "scene_number": idx,
             "beat_role": sc.get("beat_role") or f"Scene {idx}",
@@ -502,7 +494,6 @@ def generate_multi_scene_story(
         "bgm_mood": bgm_mood,
         "continuity_bible": cb,
         "scenes": built_scenes,
-        # Backwards-compatible summary fields for dashboard/telemetry/history
         "opening_hook_3s": hook_banner,
         "scene_summary": " | ".join(s["visual_scene"] for s in built_scenes),
         "dialogue_line_1_hinglish": combined_diag_preview,

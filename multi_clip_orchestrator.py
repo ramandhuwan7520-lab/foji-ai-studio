@@ -1,19 +1,16 @@
 r"""
-FOJI AI STUDIO — PRO MASTER v2 MULTI-CLIP VEO ORCHESTRATOR (ZERO-LEAK EDITION)
-==============================================================================
+FOJI AI STUDIO — PRO MASTER v2 MULTI-CLIP VEO ORCHESTRATOR (ZERO-LEAK & FAST-RETRY EDITION)
+===========================================================================================
 - Calls the 100% UNTOUCHED 13-step Veo core inside `gemini_bot.py` sequentially for
   Scene 1 -> Scene 2 -> Scene 3 without modifying a single byte of `gemini_bot.py`!
-- ZERO 10-Second Telegram Leaks:
-    * During intermediate clips, temporarily masks Telegram env vars & `data/telegram_config.json`
-      (always restored in `finally`), plus stubs all intermediate Telegram alerts/photos.
-    * Raw Clip 1 / Clip 2 / Clip 3 NEVER reach Telegram, GitHub, or Pending Review!
-    * ONLY the SINGLE FINAL stitched 20s/30s HD MP4 + 9-Frame Vision QA badge goes to Frontend & Telegram!
-- Account #2 Chooser Fix (Zero Touch on `gemini_bot.py`):
-    * Ensures `GOOGLE_EMAIL_2=kathanexastories@gmail.com` is set before Account #2 runs so
-      Google Account Chooser clicks the exact tile instead of 'Use another account'!
-- Account Rule:
-    * All clips of ONE complete story run on ONE account (failover ONLY if Veo limit/error hits).
-    * Flips `next_account_slot` (1 <-> 2) ONLY after 1 complete stitched video succeeds.
+- Throttles intermediate `gemini_cookies_secret` syncs to max 1 per 180s (eliminates 20x/clip
+  GitHub push spam & HTTP 409 telemetry conflicts!).
+- ZERO 10-Second Telegram Leaks (masks Telegram env & `telegram_config.json` during raw clips).
+- Smart Timeout Retry vs Limit Failover:
+    * If a clip hits a random Veo render timeout (NOT a 'Create Video Not Active' limit), retries
+      ONCE cleanly on the healthy active account before switching accounts!
+    * Only fails over to Account #2 when current account hits limit or fails retry.
+- Zero-Waste Guard: If Clip 3 fails after Clip 1 + Clip 2 succeeded -> stitches 2-clip (20s) reel!
 """
 
 import os
@@ -38,7 +35,6 @@ TG_CFG_PATH = os.path.join("data", "telegram_config.json")
 TG_CFG_BAK = os.path.join("data", "_telegram_config.sandbox_bak")
 os.makedirs(TMP_CLIPS_DIR, exist_ok=True)
 
-# Recover telegram_config.json immediately if a previous hard crash left it tucked away
 if os.path.isfile(TG_CFG_BAK) and not os.path.isfile(TG_CFG_PATH):
     try:
         shutil.move(TG_CFG_BAK, TG_CFG_PATH)
@@ -49,7 +45,7 @@ _RUN_CTX = {
     "started_epoch": 0.0,
     "story_title": "",
     "account_slot": 1,
-    "clips_total": 3,
+    "clips_total": 2,
     "live_logs": []
 }
 
@@ -79,7 +75,7 @@ def _write_telemetry_file(
     """Writes BOTH legacy (`step_title`/`sub_detail`) & Pro (`step_name`/`detail`/`live_logs`) keys."""
     try:
         os.makedirs("data", exist_ok=True)
-        c_tot = int(clips_total if clips_total is not None else _RUN_CTX.get("clips_total", 3))
+        c_tot = int(clips_total if clips_total is not None else _RUN_CTX.get("clips_total", 2))
         acc = int(account_slot if account_slot is not None else _RUN_CTX.get("account_slot", 1))
         now_ist = datetime.now(IST)
         payload = {
@@ -166,7 +162,7 @@ def _get_starting_account_slot():
 
 
 def _flip_next_account_slot_after_complete_video(used_slot):
-    """After 1 complete 20s/30s video succeeds, schedules the NEXT complete video on the other account."""
+    """After 1 complete 20s/30s video succeeds, schedules NEXT complete video on alternate account if enabled."""
     try:
         ds = fud.get_director_state() or {}
         if not bool(ds.get("acc2_rotation_enabled", False)) or not _has_account_2_available():
@@ -189,12 +185,25 @@ def _flip_next_account_slot_after_complete_video(used_slot):
         print(f"ℹ️ [Account Rotation] Save note: {e}")
 
 
+def _is_limit_or_auth_error(err_text):
+    low = str(err_text or "").lower()
+    return any(k in low for k in (
+        "create video not active",
+        "limit full",
+        "daily limit",
+        "quota",
+        "could not verify gemini login",
+        "captcha",
+        "sign in"
+    ))
+
+
 class _IntermediateClipSandbox:
     """
     100% Bulletproof Isolation for intermediate Clip 1 / Clip 2 / Clip 3 runs:
-    - Masks Telegram env vars & `data/telegram_config.json` so raw 10s clips NEVER leak via curl/requests!
-    - Blocks raw clip MP4 uploads & Pending Review queue leaks (ONLY final stitched MP4 syncs!).
-    - Streams live sub-step telemetry to GitHub throttled to >=35s to prevent HTTP 409 collisions.
+    - Masks Telegram env vars & `data/telegram_config.json` so raw 10s clips NEVER leak!
+    - Throttles cookie syncs to max 1 every 180s (stops 20x/clip GitHub push spam & HTTP 409!).
+    - Blocks intermediate raw MP4/JSON commits (ONLY final stitched MP4 syncs!).
     """
 
     def __init__(self, clip_idx, total_clips, base_progress, span_progress, account_slot):
@@ -208,6 +217,7 @@ class _IntermediateClipSandbox:
         self._saved_env = {}
         self._hid_tg_cfg = False
         self._last_sync_ts = 0.0
+        self._last_cookie_sync_ts = 0.0
         self._last_sub_step = -1
 
     def _patch(self, obj, attr, replacement):
@@ -216,7 +226,6 @@ class _IntermediateClipSandbox:
             setattr(obj, attr, replacement)
 
     def __enter__(self):
-        # 1. Snapshot JSON state files so intermediate clips leave ZERO trace
         for jp in (
             "data/history.json",
             "data/episode_tracker.json",
@@ -229,7 +238,6 @@ class _IntermediateClipSandbox:
                 except Exception:
                     pass
 
-        # 2. Mask Telegram credentials cleanly so raw 10s clips CANNOT send via curl/requests inside gemini_bot.py!
         for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"):
             self._saved_env[k] = os.environ.get(k)
             os.environ[k] = ""
@@ -245,8 +253,14 @@ class _IntermediateClipSandbox:
 
         def _filtered_sync(local_rel_path, commit_msg="Sync studio data"):
             norm = str(local_rel_path or "").replace("\\", "/").lower()
-            # Allow cookie auto-refresh & Live View screenshot; block intermediate raw MP4/JSON syncs!
-            if "gemini_cookies_secret" in norm or norm.endswith("live_screenshot.png"):
+            now_t = time.time()
+            # Throttle cookie pushes to max 1 every 180s so Veo render loop doesn't spam GitHub!
+            if "gemini_cookies_secret" in norm:
+                if (now_t - self._last_cookie_sync_ts) < 180.0:
+                    return True
+                self._last_cookie_sync_ts = now_t
+                return orig_sync(local_rel_path, commit_msg)
+            if norm.endswith("live_screenshot.png"):
                 return orig_sync(local_rel_path, commit_msg)
             return True
 
@@ -266,7 +280,7 @@ class _IntermediateClipSandbox:
 
             now_t = time.time()
             step_changed = (s_num != self._last_sub_step)
-            should_push = (step_changed and (now_t - self._last_sync_ts) >= 12.0) or ((now_t - self._last_sync_ts) >= 40.0)
+            should_push = (step_changed and (now_t - self._last_sync_ts) >= 15.0) or ((now_t - self._last_sync_ts) >= 45.0)
 
             if step_changed:
                 _append_live_log(f"Clip {self.clip_idx}/{self.total_clips}: {clean_sub}")
@@ -290,7 +304,6 @@ class _IntermediateClipSandbox:
                 sync_fn=sync_cb
             )
 
-        # 3. Stub all intermediate Telegram/notification/queue side-effects
         self._patch(gemini_bot, "sync_file_to_github", _filtered_sync)
         self._patch(gemini_bot, "send_telegram_video", _noop)
         self._patch(gemini_bot, "send_telegram_photo", _noop)
@@ -316,7 +329,6 @@ class _IntermediateClipSandbox:
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        # 1. Restore Telegram config & env vars immediately
         if self._hid_tg_cfg and os.path.isfile(TG_CFG_BAK):
             try:
                 shutil.move(TG_CFG_BAK, TG_CFG_PATH)
@@ -328,14 +340,12 @@ class _IntermediateClipSandbox:
             else:
                 os.environ[k] = orig_v
 
-        # 2. Restore patched functions
         for obj, attr, orig in reversed(self._saved_attrs):
             try:
                 setattr(obj, attr, orig)
             except Exception:
                 pass
 
-        # 3. Restore snapshotted JSON files
         for jp, raw_b in self._json_backups.items():
             try:
                 with open(jp, "wb") as wf:
@@ -346,7 +356,6 @@ class _IntermediateClipSandbox:
 
 
 def _ensure_account_email_env(account_slot):
-    """Guarantees Google Account Chooser knows Account #2's exact email (`kathanexastories@gmail.com`)."""
     if int(account_slot) == 2 and not (os.getenv("GOOGLE_EMAIL_2") or "").strip():
         os.environ["GOOGLE_EMAIL_2"] = "kathanexastories@gmail.com"
 
@@ -428,7 +437,7 @@ def _register_final_video_and_sync_cloud(story_pkg, final_mp4_path, asm_res, qa_
         idx_data[final_bname] = {
             "size_mb": asm_res.get("size_mb", 0),
             "duration_sec": asm_res.get("duration_sec", 0),
-            "clips": asm_res.get("clips_used", 3),
+            "clips": asm_res.get("clips_used", 2),
             "qa_badge": qa_res.get("badge", ""),
             "created_epoch": time.time()
         }
@@ -451,7 +460,7 @@ def _register_final_video_and_sync_cloud(story_pkg, final_mp4_path, asm_res, qa_
         "viral_hook_banner": story_pkg.get("viral_hook_banner", ""),
         "is_pro_master": True,
         "priority_evening_slot": True,
-        "story_clips": int(asm_res.get("clips_used") or story_pkg.get("story_clips") or 3),
+        "story_clips": int(asm_res.get("clips_used") or story_pkg.get("story_clips") or 2),
         "duration_sec": float(asm_res.get("duration_sec") or 0),
         "qa_score": int(qa_res.get("score") or 0),
         "qa_status": str(qa_res.get("status") or "CLEAN"),
@@ -473,7 +482,7 @@ def _register_final_video_and_sync_cloud(story_pkg, final_mp4_path, asm_res, qa_
     try:
         story_pkg_for_brain = dict(story_pkg)
         story_pkg_for_brain["video_file"] = final_bname
-        story_pkg_for_brain["story_clips"] = int(asm_res.get("clips_used") or 3)
+        story_pkg_for_brain["story_clips"] = int(asm_res.get("clips_used") or 2)
         la.record_generated_episode(story_pkg_for_brain, qa_result=qa_res, sync_cloud=True)
     except Exception as e:
         print(f"ℹ️ [Learning Brain] Record note: {e}")
@@ -530,14 +539,14 @@ def _send_final_telegram_preview(story_pkg, final_mp4_path, asm_res, qa_res, use
 
 
 def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips=None):
-    """Complete End-to-End Pro Master v2 Pipeline (Zero Intermediate Leaks + Live Console Telemetry)."""
+    """Complete End-to-End Pro Master v2 Pipeline (Compact Prompts + Throttled Sync + Smart Retry)."""
     try:
         la.load_learning_memory(sync_from_cloud=True)
     except Exception:
         pass
 
     target_clips = 2 if (num_clips is not None and int(num_clips) == 2) else (
-        3 if (num_clips is not None and int(num_clips) == 3) else msd.get_story_clips_count(default=3)
+        3 if (num_clips is not None and int(num_clips) == 3) else msd.get_story_clips_count(default=2)
     )
     active_slot = _get_starting_account_slot()
 
@@ -551,7 +560,7 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
     _emit_pro_telemetry(
         1,
         f"Director: Writing {target_clips}-Clip ({target_clips * 10}s) Story",
-        f"Reading Learning Brain & crafting fresh multi-character script (Account #{active_slot})...",
+        f"Reading Learning Brain & crafting crisp multi-character script (Account #{active_slot})...",
         "active", 10, stage_key="director", clips_total=target_clips, clips_done=0, account_slot=active_slot,
         log_line=f"Director started {target_clips}-Clip ({target_clips * 10}s) story on Account #{active_slot}"
     )
@@ -571,7 +580,7 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
     _RUN_CTX["clips_total"] = total_clips
     _append_live_log(f"Script Ready: {story_pkg['episode_title']} | Hook: {story_pkg['viral_hook_banner']}")
 
-    # STAGE 2: SEQUENTIAL MULTI-CLIP VEO GENERATION (SAME ACCOUNT FOR ALL CLIPS!)
+    # STAGE 2: SEQUENTIAL MULTI-CLIP VEO GENERATION
     alt_slot = 2 if active_slot == 1 else 1
     has_acc2 = _has_account_2_available()
     failed_slots = set()
@@ -582,6 +591,7 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
         f"🚀 [PRO MASTER ORCHESTRATOR] Starting {total_clips}-Clip ({total_clips * 10}s) Story on Account #{active_slot}\n"
         f"   Title : {story_pkg['emotion_name']}\n"
         f"   Hook  : {story_pkg['viral_hook_banner']} | SoloMale={not story_pkg['include_meera']}\n"
+        f"   Prompt Lengths: {[len(s['veo_prompt']) for s in scenes]} chars\n"
         f"======================================================================"
     )
 
@@ -598,25 +608,39 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
                 clips_total=total_clips,
                 clips_done=len(generated_clips),
                 account_slot=active_slot,
-                log_line=f"Clip {idx}/{total_clips} launching Veo on Account #{active_slot}"
+                log_line=f"Clip {idx}/{total_clips} launching Veo ({len(sc['veo_prompt'])} chars) on Account #{active_slot}"
             )
-            print(f"\n🎥 [Clip {idx}/{total_clips}] Generating on Account #{active_slot} | {sc.get('dialogue_hinglish')}")
+            print(f"\n🎥 [Clip {idx}/{total_clips}] Generating on Account #{active_slot} ({len(sc['veo_prompt'])} chars) | {sc.get('dialogue_hinglish')}")
 
             clip_path = None
+            last_err = ""
             try:
                 clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
             except Exception as ce:
-                print(f"⚠️ [Clip {idx}/{total_clips}] Account #{active_slot} error: {ce}")
+                last_err = str(ce)
+                print(f"⚠️ [Clip {idx}/{total_clips}] Account #{active_slot} error: {last_err}")
 
+            # Smart Retry on SAME healthy account if it was a transient Veo hang (NOT a limit/login error!)
+            if not clip_path and not _is_limit_or_auth_error(last_err):
+                print(f"🔁 [Smart Retry] Transient Veo hang on Account #{active_slot} (quota still active) -> 1 clean retry on Account #{active_slot}...")
+                _append_live_log(f"Clip {idx}/{total_clips} transient stall -> retrying cleanly on Account #{active_slot}")
+                time.sleep(5)
+                try:
+                    clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
+                except Exception as ce_r:
+                    last_err = str(ce_r)
+                    print(f"⚠️ [Clip {idx}/{total_clips}] Retry Account #{active_slot} error: {last_err}")
+
+            # Failover to alternate account ONLY if current account hit limit or failed retry
             if not clip_path and has_acc2 and alt_slot not in failed_slots:
                 failed_slots.add(active_slot)
-                print(f"🔁 [Account Failover] Account #{active_slot} limit/error on Clip {idx} -> Account #{alt_slot}!")
+                print(f"🔁 [Account Failover] Account #{active_slot} failed/limit on Clip {idx} -> Trying Account #{alt_slot}!")
                 active_slot, alt_slot = alt_slot, active_slot
                 _RUN_CTX["account_slot"] = active_slot
                 _emit_pro_telemetry(
                     1 + idx,
                     f"Clip {idx}/{total_clips} Failover -> Acc #{active_slot}",
-                    f"Previous account hit limit — retrying Clip {idx}/{total_clips} on Account #{active_slot}...",
+                    f"Switching Clip {idx}/{total_clips} to Account #{active_slot}...",
                     "active",
                     16 + (idx - 1) * (56 // total_clips),
                     stage_key=f"clip_{idx}",
