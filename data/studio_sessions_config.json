@@ -62,7 +62,8 @@
       "enabled": true,
       "skip_date": "",
       "videos_count": 1,
-      "count": 1
+      "count": 1,
+      "last_triggered_date": "2026-12-03"
     }
   ],
   "updated_at_ist": "19 Nov 2026, 10:07 PM IST"
