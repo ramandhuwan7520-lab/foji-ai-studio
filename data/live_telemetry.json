@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Senior: Oye Makra! Ye do-do duty belt kyu pehni? Makra: Sahab, Raju ki mumm",
-  "step_name": "Clip 1/3 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Senior: Oye Makra! Ye do-do duty belt kyu pehni? Makra: Sahab, Raju ki mumm",
+  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[04:39:57 PM] Director started 3-Clip (30s) story on Account #1",
     "[04:40:13 PM] Script Ready: Fauji Dosti Aur Ma Ka Farz | Hook: FAUJI DOSTI KA JAZBA",
-    "[04:40:13 PM] Clip 1/3 launching Veo (835 chars) on Account #1"
+    "[04:40:13 PM] Clip 1/3 launching Veo (835 chars) on Account #1",
+    "[04:40:15 PM] Clip 1/3: AI Episodic Script"
   ],
-  "epoch": 1796296213.7490327,
-  "updated_at": "04:40:13 PM IST"
+  "epoch": 1796296215.4239814,
+  "updated_at": "04:40:15 PM IST"
 }
