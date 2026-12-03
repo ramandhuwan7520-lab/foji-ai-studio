@@ -20,7 +20,7 @@
       "display": "12:19 AM",
       "enabled": true,
       "skip_date": "2026-11-20",
-      "last_triggered_date": "2026-12-02"
+      "last_triggered_date": "2026-12-03"
     },
     {
       "id": "S2",
@@ -38,7 +38,7 @@
       "display": "11:19 AM",
       "enabled": true,
       "skip_date": "",
-      "last_triggered_date": "2026-12-02"
+      "last_triggered_date": "2026-12-03"
     },
     {
       "id": "S4",
