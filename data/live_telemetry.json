@@ -1,29 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP3_1796297760_fauji_emotions.mp4...",
-  "step_name": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP3_1796297760_fauji_emotions.mp4...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 68,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_3",
+  "stage_key": "ffmpeg",
   "clips_total": 3,
-  "clips_done": 2,
+  "clips_done": 3,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Ka Tyag",
   "qa_badge": "",
   "started_epoch": 1796297271.1969697,
   "live_logs": [
-    "[05:06:01 PM] Clip 3/3: Cookie Sign-In (Account #1)",
-    "[05:06:30 PM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[05:06:41 PM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[05:06:49 PM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[05:06:56 PM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[05:06:57 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[05:07:01 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
-    "[05:07:55 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[05:07:55 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[05:08:04 PM] Clip 3/3: Video Ready on Telegram & Frontend!",
+    "[05:08:04 PM] Clip 3/3 downloaded OK (3.4 MB)",
+    "[05:08:04 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796297875.3926246,
-  "updated_at": "05:07:55 PM IST"
+  "epoch": 1796297884.04394,
+  "updated_at": "05:08:04 PM IST"
 }
