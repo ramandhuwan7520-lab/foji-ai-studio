@@ -1,29 +1,29 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
-  "step_name": "Clip 2/2 (Acc #1): Create Video & 9:16 Portrait",
-  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_title": "Clip 2/2 Failover -> Acc #2",
+  "sub_detail": "Previous account hit limit — retrying Clip 2/2 on Account #2...",
+  "step_name": "Clip 2/2 Failover -> Acc #2",
+  "detail": "Previous account hit limit — retrying Clip 2/2 on Account #2...",
   "status": "active",
-  "progress": 53,
+  "progress": 44,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
   "clips_done": 1,
-  "account_slot": 1,
+  "account_slot": 2,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Aur Maa Ka Swad",
   "qa_badge": "",
   "started_epoch": 1796277278.5914655,
   "live_logs": [
-    "[11:25:59 AM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[11:26:30 AM] Clip 1/2: 🎉 Video Ready! Downloading HD Reel...",
     "[11:26:50 AM] Clip 1/2: Video Ready on Telegram & Frontend!",
     "[11:26:52 AM] Clip 1/2 downloaded OK (3.0 MB)",
     "[11:26:56 AM] Clip 2/2 launching Veo on Account #1",
     "[11:27:04 AM] Clip 2/2: AI Episodic Script",
     "[11:27:05 AM] Clip 2/2: Cookie Sign-In (Account #1)",
-    "[11:27:38 AM] Clip 2/2: Create Video & 9:16 Portrait"
+    "[11:27:38 AM] Clip 2/2: Create Video & 9:16 Portrait",
+    "[11:27:57 AM] Failover switched Clip 2/2 to Account #2"
   ],
-  "epoch": 1796277458.3642728,
-  "updated_at": "11:27:38 AM IST"
+  "epoch": 1796277477.9474564,
+  "updated_at": "11:27:57 AM IST"
 }
