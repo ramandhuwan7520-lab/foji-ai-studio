@@ -1,27 +1,22 @@
 {
-  "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
-  "step_name": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
-  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_num": 1,
+  "step_title": "Director: Writing 2-Clip (20s) Story",
+  "sub_detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "step_name": "Director: Writing 2-Clip (20s) Story",
+  "detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
   "status": "active",
-  "progress": 24,
+  "progress": 10,
   "pro_master": true,
-  "stage_key": "clip_1",
+  "stage_key": "director",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Aur Maa Ka Swad",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796277278.5914655,
+  "started_epoch": 1796277326.5729408,
   "live_logs": [
-    "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1",
-    "[11:24:50 AM] Script Ready: Makra Ki Chutti Aur Maa Ka Swad | Hook: FAUJI KI AAKHRI CHUTTI",
-    "[11:24:50 AM] Clip 1/2 launching Veo on Account #1",
-    "[11:24:51 AM] Clip 1/2: AI Episodic Script",
-    "[11:24:53 AM] Clip 1/2: Cookie Sign-In (Account #1)",
-    "[11:25:21 AM] Clip 1/2: Create Video & 9:16 Portrait"
+    "[11:25:26 AM] Director started 2-Clip (20s) story on Account #1"
   ],
-  "epoch": 1796277321.66881,
-  "updated_at": "11:25:21 AM IST"
+  "epoch": 1796277326.5729818,
+  "updated_at": "11:25:26 AM IST"
 }
