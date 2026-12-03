@@ -1,29 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
-  "sub_detail": "_TMP_CLIP3_1796304661_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
-  "step_name": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
-  "detail": "_TMP_CLIP3_1796304661_fauji_emotions.mp4 delivered to Telegram & Studio Vault!",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 69,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_3",
+  "stage_key": "ffmpeg",
   "clips_total": 3,
-  "clips_done": 2,
+  "clips_done": 3,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Vardi Ka Saccha Asli Imtehan",
   "qa_badge": "",
   "started_epoch": 1796304204.7794895,
   "live_logs": [
-    "[07:01:29 PM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[07:01:41 PM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[07:01:49 PM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[07:01:56 PM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[07:01:57 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[07:02:01 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
     "[07:02:50 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
-    "[07:02:56 PM] Clip 3/3: Video Ready on Telegram & Frontend!"
+    "[07:02:56 PM] Clip 3/3: Video Ready on Telegram & Frontend!",
+    "[07:02:57 PM] Clip 3/3 downloaded OK (3.5 MB)",
+    "[07:02:57 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796304776.714867,
-  "updated_at": "07:02:56 PM IST"
+  "epoch": 1796304777.7994657,
+  "updated_at": "07:02:57 PM IST"
 }
