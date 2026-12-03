@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
-      "video_file": "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
-      "title": "Fauji Safar: Train, Trunk & Posting — Part 2: Platform Ka Sabak",
-      "track_id": "fauji_safar_train",
-      "part_number": 2,
-      "dialogue": "Ustad ji, internet aali maafi toh trend hai, par mhari vardi aur yo trunk hi asli hakikat hai!",
-      "shayari": "Internet ki maafi te dil konya bharta,\nAsli izzat toh yo safar aur vardi batave hai.",
-      "caption": "🎖️ Part 2: Platform Ka Sabak | Fauji Safar: Train, Trunk & Posting\n\n🗣️ \"Ustad ji, internet aali maafi toh trend hai, par mhari vardi aur yo trunk hi asli hakikat hai!\"\n\n🔥 Internet ki maafi te dil konya bharta,\nAsli izzat toh yo safar aur vardi batave hai.\n\n🎵 Vibe: Soulful train whistle fading into a deep Haryanvi instrumental beat.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#faujisafar #indianrailways #faujiidiary #haryanvi #armyvibe #genzvsfauji #viralshorts #indianarmy",
-      "created_at": "22 Nov 2026, 09:37 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Frontend",
-      "scheduled_slot_key": "2026-12-03_06:30",
-      "scheduled_epoch": 1796259600.0,
-      "scheduled_display": "03 Dec 2026 at 06:30 AM IST",
-      "date_label": "03 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-03T06:30:00+05:30",
-      "scheduled_for": "2026-12-03 06:30:00",
-      "scheduled_full_badge": "03 Dec 2026 • 06:30 AM IST",
-      "locked_at": 1795366077.7514575
-    },
-    {
       "id": "vid_Video_083_DutyFatigue_Part_03_1123_002058.mp4",
       "video_file": "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
       "title": "Duty, Fatigue & Working Reality — Part 3: Mitti, Mehenat aur Muskurahat",
@@ -3570,7 +3548,7 @@
       "ig_media_pk": "4043279123562401669"
     }
   ],
-  "updated_epoch": 1796230477.350587,
+  "updated_epoch": 1796259603.4218528,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4546,6 +4524,7 @@
     "Video_078_BorderNightReality_Part_02_1122_112717.mp4",
     "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
     "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
-    "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4"
+    "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
+    "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4"
   ]
 }
