@@ -1,28 +1,23 @@
 {
-  "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (2-Clip / 20s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (2-Clip / 20s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
   "status": "active",
-  "progress": 16,
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
+  "stage_key": "director",
+  "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Chutti Ka Bojh Aur Yaari",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796297059.34012,
+  "started_epoch": 1796297238.4314923,
   "live_logs": [
-    "[04:54:19 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:55:01 PM] Script Ready: Chutti Ka Bojh Aur Yaari | Hook: YAARI VS CHUTTI DRAMA",
-    "[04:55:01 PM] Clip 1/3 launching Veo (832 chars) on Account #1",
-    "[04:55:02 PM] Clip 1/3: AI Episodic Script",
-    "[04:55:04 PM] Clip 1/3: Cookie Sign-In (Account #1)",
-    "[04:55:22 PM] Clip 1/3 transient stall -> retrying cleanly on Account #1",
-    "[04:55:27 PM] Clip 1/3: AI Episodic Script"
+    "[04:57:18 PM] Dispatched Pro Master 20s job to GitHub Actions",
+    "[04:57:18 PM] Waiting for cloud runner to start Director & Clip 1/2..."
   ],
-  "epoch": 1796297127.419092,
-  "updated_at": "04:55:27 PM IST"
+  "epoch": 1796297238.4314933,
+  "updated_at": "04:57:18 PM IST"
 }
