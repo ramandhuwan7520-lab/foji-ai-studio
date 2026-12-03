@@ -1,29 +1,22 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "Clip 1/2 failed on available account(s) (completed 0 clips).",
-  "step_name": "Pro Master Standby",
-  "detail": "Clip 1/2 failed on available account(s) (completed 0 clips).",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Director: Writing 2-Clip (20s) Story",
+  "sub_detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "step_name": "Director: Writing 2-Clip (20s) Story",
+  "detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "status": "active",
+  "progress": 10,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 2,
   "clips_done": 0,
-  "account_slot": 2,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Maa Ki Roti Aur Fauji Yaari",
+  "account_slot": 1,
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796294279.4934368,
+  "started_epoch": 1796295225.6204245,
   "live_logs": [
-    "[04:09:13 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
-    "[04:09:20 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
-    "[04:09:21 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
-    "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)",
-    "[04:21:28 PM] Failover switched Clip 1/2 to Account #2",
-    "[04:21:29 PM] Clip 1/2: AI Episodic Script",
-    "[04:21:31 PM] Clip 1/2: Cookie Sign-In (Account #2)",
-    "[04:23:16 PM] Pro Master Standby — Clip 1/2 failed on available account(s) (completed 0 clips)."
+    "[04:23:45 PM] Director started 2-Clip (20s) story on Account #1"
   ],
-  "epoch": 1796295196.9895198,
-  "updated_at": "04:23:16 PM IST"
+  "epoch": 1796295225.6204853,
+  "updated_at": "04:23:45 PM IST"
 }
