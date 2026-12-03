@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
-  "step_name": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
-  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_title": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_name": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
   "status": "active",
-  "progress": 21,
+  "progress": 25,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -20,8 +20,10 @@
     "[04:58:48 PM] Clip 1/3 launching Veo (826 chars) on Account #1",
     "[04:58:49 PM] Clip 1/3: AI Episodic Script",
     "[04:58:50 PM] Clip 1/3: Cookie Sign-In (Account #1)",
-    "[04:59:20 PM] Clip 1/3: Create Video & 9:16 Portrait"
+    "[04:59:20 PM] Clip 1/3: Create Video & 9:16 Portrait",
+    "[04:59:31 PM] Clip 1/3: Step 4: Cast & 9:16 (Acc #1)",
+    "[04:59:39 PM] Clip 1/3: Step 5: Directing Scene (Acc #1)"
   ],
-  "epoch": 1796297360.1392958,
-  "updated_at": "04:59:20 PM IST"
+  "epoch": 1796297379.6268163,
+  "updated_at": "04:59:39 PM IST"
 }
