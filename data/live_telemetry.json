@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
+  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_name": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
+  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
   "status": "active",
-  "progress": 17,
+  "progress": 21,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -18,8 +18,9 @@
     "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:24:50 AM] Script Ready: Makra Ki Chutti Aur Maa Ka Swad | Hook: FAUJI KI AAKHRI CHUTTI",
     "[11:24:50 AM] Clip 1/2 launching Veo on Account #1",
-    "[11:24:51 AM] Clip 1/2: AI Episodic Script"
+    "[11:24:51 AM] Clip 1/2: AI Episodic Script",
+    "[11:24:53 AM] Clip 1/2: Cookie Sign-In (Account #1)"
   ],
-  "epoch": 1796277291.9039755,
-  "updated_at": "11:24:51 AM IST"
+  "epoch": 1796277293.2212112,
+  "updated_at": "11:24:53 AM IST"
 }
