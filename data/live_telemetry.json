@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): CHM: Oye Makra! Shishe mein apni shakal dekh raha hai ya koi bhoot? Makra: ",
-  "step_name": "Clip 1/3 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): CHM: Oye Makra! Shishe mein apni shakal dekh raha hai ya koi bhoot? Makra: ",
+  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[12:34:58 AM] Director started 3-Clip (30s) story on Account #1",
     "[12:35:14 AM] Script Ready: Makra Ki Desi Herogiri | Hook: MAKRA KA DESI SWAG",
-    "[12:35:14 AM] Clip 1/3 launching Veo (835 chars) on Account #1"
+    "[12:35:14 AM] Clip 1/3 launching Veo (835 chars) on Account #1",
+    "[12:35:16 AM] Clip 1/3: AI Episodic Script"
   ],
-  "epoch": 1796324714.7941763,
-  "updated_at": "12:35:14 AM IST"
+  "epoch": 1796324716.7630827,
+  "updated_at": "12:35:16 AM IST"
 }
