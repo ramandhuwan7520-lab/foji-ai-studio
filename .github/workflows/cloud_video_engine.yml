@@ -2,7 +2,7 @@ name: Foji 3D Cloud Studio Worker
 
 on:
   schedule:
-    # Exact 5 Daily IST Sessions: 12:19 AM, 06:19 AM, 11:19 AM, 04:19 PM, 09:19 PM IST
+    # Fallback schedule only (Render Exact IST Dispatcher is primary; Smart Gate + Concurrency prevent duplicates)
     - cron: '49 18 * * *'
     - cron: '49 0 * * *'
     - cron: '49 5 * * *'
@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       batch_count:
-        description: 'Number of videos to generate'
+        description: 'Number of Pro Master videos (capped to 1 per run)'
         required: false
         default: "1"
       track_id:
@@ -22,6 +22,11 @@ on:
         description: 'Custom Director Twist'
         required: false
         default: ''
+
+# STRICT CONCURRENCY LOCK: Never allow 2 parallel workers to collide on Account #1 or GitHub!
+concurrency:
+  group: foji-pro-master-video-worker
+  cancel-in-progress: false
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -54,7 +59,7 @@ jobs:
           python-version: '3.11'
           cache: 'pip'
 
-      - name: Fast Verify Pre-Installed Chrome & Xvfb (Takes 5 Seconds instead of 1 Hour!)
+      - name: Fast Verify Pre-Installed Chrome & Xvfb
         if: steps.session_gate.outputs.SHOULD_RUN == 'true'
         run: |
           if ! command -v xvfb-run &> /dev/null; then
@@ -70,7 +75,7 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt -q; fi
           pip install requests selenium python-dotenv instagrapi imageio-ffmpeg flask yt-dlp Pillow -q
 
-      - name: Run 13-Step Gemini 3D Video Pipeline Inside Virtual Display
+      - name: Run Pro Master 20-30s Video Pipeline Inside Virtual Display
         if: steps.session_gate.outputs.SHOULD_RUN == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -79,6 +84,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_COOKIES_JSON: ${{ secrets.GEMINI_COOKIES_JSON }}
           GEMINI_COOKIES_JSON_2: ${{ secrets.GEMINI_COOKIES_JSON_2 }}
+          GOOGLE_EMAIL_2: "kathanexastories@gmail.com"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GITHUB_PAT: ${{ secrets.GITHUB_PAT || secrets.GH_TOKEN || github.token }}
@@ -86,7 +92,7 @@ jobs:
           IG_USERNAME: ${{ secrets.IG_USERNAME }}
           IG_PASSWORD: ${{ secrets.IG_PASSWORD }}
           IG_SESSION_JSON: ${{ secrets.IG_SESSION_JSON }}
-          BATCH_COUNT: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.batch_count || '1' }}
+          BATCH_COUNT: "1"
           FORCE_TRACK_ID: ${{ github.event.inputs.track_id || '' }}
           CUSTOM_IDEA: ${{ github.event.inputs.custom_idea || '' }}
         run: |
