@@ -1,26 +1,27 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
-  "step_name": "Clip 1/2 (Acc #1): Cookie Sign-In (Account #1)",
-  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_title": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 1/2 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 21,
+  "progress": 24,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Chutti Aur Bhai Ka Pyar",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Farz Aur Yaari Ka Karz",
   "qa_badge": "",
-  "started_epoch": 1796276977.5161045,
+  "started_epoch": 1796276991.7471972,
   "live_logs": [
-    "[11:19:37 AM] Director started 2-Clip (20s) story on Account #1",
-    "[11:20:29 AM] Script Ready: Fauji Chutti Aur Bhai Ka Pyar | Hook: CHUTTI YA YAARI? MAKRA FASA!",
-    "[11:20:29 AM] Clip 1/2 launching Veo on Account #1",
-    "[11:20:30 AM] Clip 1/2: AI Episodic Script",
-    "[11:20:31 AM] Clip 1/2: Cookie Sign-In (Account #1)"
+    "[11:19:51 AM] Director started 2-Clip (20s) story on Account #1",
+    "[11:20:06 AM] Script Ready: Vardi Ka Farz Aur Yaari Ka Karz | Hook: GHAR KI YAAD YA VARDI?",
+    "[11:20:06 AM] Clip 1/2 launching Veo on Account #1",
+    "[11:20:07 AM] Clip 1/2: AI Episodic Script",
+    "[11:20:08 AM] Clip 1/2: Cookie Sign-In (Account #1)",
+    "[11:20:38 AM] Clip 1/2: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796277031.7124674,
-  "updated_at": "11:20:31 AM IST"
+  "epoch": 1796277038.125795,
+  "updated_at": "11:20:38 AM IST"
 }
