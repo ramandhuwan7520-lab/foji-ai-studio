@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
+  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_name": "Clip 1/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
+  "detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
   "status": "active",
-  "progress": 32,
+  "progress": 35,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796276991.7471972,
   "live_logs": [
-    "[11:19:51 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:20:06 AM] Script Ready: Vardi Ka Farz Aur Yaari Ka Karz | Hook: GHAR KI YAAD YA VARDI?",
     "[11:20:06 AM] Clip 1/2 launching Veo on Account #1",
     "[11:20:07 AM] Clip 1/2: AI Episodic Script",
     "[11:20:08 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[11:20:38 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[11:20:49 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
-    "[11:20:58 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)"
+    "[11:20:58 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
+    "[11:21:04 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)"
   ],
-  "epoch": 1796277058.5687037,
-  "updated_at": "11:20:58 AM IST"
+  "epoch": 1796277064.8509307,
+  "updated_at": "11:21:04 AM IST"
 }
