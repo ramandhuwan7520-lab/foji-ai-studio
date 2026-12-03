@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-11-21 16:22",
-    "track": "duty_fatigue",
-    "loc": "",
-    "d1": "Bawli, boori dhote waqt tera khat mil gaya, ab thakaan kahan, ab toh bas muskurahat bachi hai!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-21 16:25",
     "track": "agniveer_reality",
     "loc": "",
@@ -794,6 +787,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Diwali Night Duty Aur Fauji Dosti",
     "loc": "",
     "d1": "Sonu: Oye Makra! Diwali duty roster dekh ke aankh bhar aayi kya? Makra: Na re bhai! Bas iss chhote diye ko hawa!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-03 16:40",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Dosti Aur Ma Ka Farz",
+    "loc": "",
+    "d1": "Senior: Oye Makra! Ye do-do duty belt kyu pehni? Makra: Sahab, Raju ki mummy bimar hai, aaj uski night duty!",
     "d2": ""
   }
 ]
