@@ -1,23 +1,23 @@
 [
   {
-    "id": "notif_1796308442197",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 -> 13 Jan 2027 at 06:30 AM IST",
-    "status": "schedule",
-    "time_str": "08:04 PM",
-    "date_str": "03 Dec 2026",
-    "timestamp": 1796308442.1988487
-  },
-  {
-    "id": "notif_1796308438550",
+    "id": "notif_1796308451561",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 locked for 13 Jan 2027 at 06:30 AM IST!",
     "status": "success",
-    "time_str": "08:03 PM",
+    "time_str": "08:04 PM",
     "date_str": "03 Dec 2026",
-    "timestamp": 1796308438.5502608
+    "timestamp": 1796308451.5615957
+  },
+  {
+    "id": "notif_1796304826407",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Vardi Ka Saccha Asli Imtehan | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "07:03 PM",
+    "date_str": "03 Dec 2026",
+    "timestamp": 1796304826.4079196
   },
   {
     "id": "notif_1796302841339_197",
