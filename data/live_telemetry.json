@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/2 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (36s elapsed)",
+  "step_name": "Clip 1/2 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796294296_fauji_emotions.mp4... (36s elapsed)",
   "status": "active",
-  "progress": 32,
+  "progress": 35,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796294279.4934368,
   "live_logs": [
-    "[04:07:59 PM] Director started 2-Clip (20s) story on Account #1",
-    "[04:08:15 PM] Script Ready: Maa Ki Roti Aur Fauji Yaari | Hook: MAA KE HATH KI ROTI",
-    "[04:08:15 PM] Clip 1/2 launching Veo on Account #1",
     "[04:08:16 PM] Clip 1/2: AI Episodic Script",
     "[04:08:18 PM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[04:08:54 PM] Clip 1/2: Create Video & 9:16 Portrait",
     "[04:09:05 PM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
-    "[04:09:13 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)"
+    "[04:09:13 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
+    "[04:09:20 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[04:09:21 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
+    "[04:09:25 PM] Clip 1/2: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796294353.4220767,
-  "updated_at": "04:09:13 PM IST"
+  "epoch": 1796294401.5449402,
+  "updated_at": "04:10:01 PM IST"
 }
