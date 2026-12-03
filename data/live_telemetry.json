@@ -1,29 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP2_1796297566_fauji_emotions.mp4...",
-  "step_name": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP2_1796297566_fauji_emotions.mp4...",
+  "step_num": 4,
+  "step_title": "Clip 3/3 Starting (Acc #1)",
+  "sub_detail": "Scene 3 (Killer Desi Punchline / Climax): Billa: Abe tu bada devta ban raha hai! Chal, ab agle mahine tak meri saari ",
+  "step_name": "Clip 3/3 Starting (Acc #1)",
+  "detail": "Scene 3 (Killer Desi Punchline / Climax): Billa: Abe tu bada devta ban raha hai! Chal, ab agle mahine tak meri saari ",
   "status": "active",
-  "progress": 49,
+  "progress": 50,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "clip_3",
   "clips_total": 3,
-  "clips_done": 1,
+  "clips_done": 2,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Ka Tyag",
   "qa_badge": "",
   "started_epoch": 1796297271.1969697,
   "live_logs": [
-    "[05:02:48 PM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[05:03:16 PM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[05:03:27 PM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[05:03:35 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[05:03:42 PM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[05:03:43 PM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[05:03:47 PM] Clip 2/3: 3D Video Rendering (0.1 min)",
-    "[05:05:46 PM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[05:05:46 PM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[05:05:55 PM] Clip 2/3: Video Ready on Telegram & Frontend!",
+    "[05:05:55 PM] Clip 2/3 downloaded OK (2.4 MB)",
+    "[05:05:59 PM] Clip 3/3 launching Veo (834 chars) on Account #1"
   ],
-  "epoch": 1796297746.6716087,
-  "updated_at": "05:05:46 PM IST"
+  "epoch": 1796297759.2534633,
+  "updated_at": "05:05:59 PM IST"
 }
