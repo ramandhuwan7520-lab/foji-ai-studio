@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Sonu: Oye Makra! Akela kya soongh raha hai? Laddoo chhupa raha hai kya? Mak",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Sonu: Oye Makra! Akela kya soongh raha hai? Laddoo chhupa raha hai kya? Mak",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[04:07:59 PM] Director started 2-Clip (20s) story on Account #1",
     "[04:08:15 PM] Script Ready: Maa Ki Roti Aur Fauji Yaari | Hook: MAA KE HATH KI ROTI",
-    "[04:08:15 PM] Clip 1/2 launching Veo on Account #1"
+    "[04:08:15 PM] Clip 1/2 launching Veo on Account #1",
+    "[04:08:16 PM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796294295.1045606,
-  "updated_at": "04:08:15 PM IST"
+  "epoch": 1796294296.7415614,
+  "updated_at": "04:08:16 PM IST"
 }
