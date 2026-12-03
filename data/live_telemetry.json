@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Makra: Raju, ghar ja raha hoon par man yahin atka hai. Raju: Dhakkan! Tu va",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Makra: Raju, ghar ja raha hoon par man yahin atka hai. Raju: Dhakkan! Tu va",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[06:20:07 AM] Director started 2-Clip (20s) story on Account #1",
     "[06:20:26 AM] Script Ready: Fauji Ki Yaari Sabse Bhari | Hook: VARDI KI YAARI SABSE BHARI",
-    "[06:20:26 AM] Clip 1/2 launching Veo on Account #1"
+    "[06:20:26 AM] Clip 1/2 launching Veo on Account #1",
+    "[06:20:28 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796259026.7263849,
-  "updated_at": "06:20:26 AM IST"
+  "epoch": 1796259028.6799898,
+  "updated_at": "06:20:28 AM IST"
 }
