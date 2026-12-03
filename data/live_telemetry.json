@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #2): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/2 (Acc #2): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/2 (Acc #2): Cookie Sign-In (Account #2)",
+  "sub_detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
+  "step_name": "Clip 1/2 (Acc #2): Cookie Sign-In (Account #2)",
+  "detail": "Logging into Gemini & preparing Makra Only (Solo Army Scene)...",
   "status": "active",
-  "progress": 17,
+  "progress": 21,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796277326.5729408,
   "live_logs": [
-    "[11:25:26 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:26:00 AM] Script Ready: Raat Ke Do Baje Wali Fauji Dosti | Hook: 2 BAJE RAAT KO LANGAR KAAND",
     "[11:26:00 AM] Clip 1/2 launching Veo on Account #1",
     "[11:26:01 AM] Clip 1/2: AI Episodic Script",
     "[11:26:02 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[11:26:31 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[11:26:56 AM] Failover switched Clip 1/2 to Account #2",
-    "[11:26:58 AM] Clip 1/2: AI Episodic Script"
+    "[11:26:58 AM] Clip 1/2: AI Episodic Script",
+    "[11:26:59 AM] Clip 1/2: Cookie Sign-In (Account #2)"
   ],
-  "epoch": 1796277418.1330926,
-  "updated_at": "11:26:58 AM IST"
+  "epoch": 1796277419.4032948,
+  "updated_at": "11:26:59 AM IST"
 }
