@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Raju: Makra, ghar ja raha hai na? Maa se kehna tera bhai agle saal aayega. ",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Raju: Makra, ghar ja raha hai na? Maa se kehna tera bhai agle saal aayega. ",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[11:19:51 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:20:06 AM] Script Ready: Vardi Ka Farz Aur Yaari Ka Karz | Hook: GHAR KI YAAD YA VARDI?",
-    "[11:20:06 AM] Clip 1/2 launching Veo on Account #1"
+    "[11:20:06 AM] Clip 1/2 launching Veo on Account #1",
+    "[11:20:07 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796277006.0278745,
-  "updated_at": "11:20:06 AM IST"
+  "epoch": 1796277007.6627328,
+  "updated_at": "11:20:07 AM IST"
 }
