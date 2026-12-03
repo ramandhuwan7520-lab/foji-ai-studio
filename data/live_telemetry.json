@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/2 Starting (Acc #1)",
-  "sub_detail": "Scene 2 (Escalation & Emotional Payoff): Sonu: Oye, le gur-roti! Hum jaagenge, tabhi toh desh Diwali manayega! Makra",
-  "step_name": "Clip 2/2 Starting (Acc #1)",
-  "detail": "Scene 2 (Escalation & Emotional Payoff): Sonu: Oye, le gur-roti! Hum jaagenge, tabhi toh desh Diwali manayega! Makra",
+  "step_title": "Clip 2/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 2/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 42,
+  "progress": 46,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796295225.6204245,
   "live_logs": [
-    "[04:25:25 PM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
     "[04:25:32 PM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
     "[04:25:33 PM] Clip 1/2: Prompt Sent -> Rendering Started!",
     "[04:25:37 PM] Clip 1/2: 3D Video Rendering (0.1 min)",
     "[04:26:26 PM] Clip 1/2: 🎵 Mixing Genre BGM & Mastering...",
     "[04:26:37 PM] Clip 1/2: Video Ready on Telegram & Frontend!",
     "[04:26:37 PM] Clip 1/2 downloaded OK (2.9 MB)",
-    "[04:26:41 PM] Clip 2/2 launching Veo on Account #1"
+    "[04:26:41 PM] Clip 2/2 launching Veo on Account #1",
+    "[04:26:43 PM] Clip 2/2: AI Episodic Script"
   ],
-  "epoch": 1796295401.6181986,
-  "updated_at": "04:26:41 PM IST"
+  "epoch": 1796295403.0271306,
+  "updated_at": "04:26:43 PM IST"
 }
