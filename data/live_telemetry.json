@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Failover -> Acc #2",
-  "sub_detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
-  "step_name": "Clip 1/2 Failover -> Acc #2",
-  "detail": "Previous account hit limit — retrying Clip 1/2 on Account #2...",
+  "step_title": "Clip 1/2 (Acc #2): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #2): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 16,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -21,8 +21,9 @@
     "[11:26:01 AM] Clip 1/2: AI Episodic Script",
     "[11:26:02 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[11:26:31 AM] Clip 1/2: Create Video & 9:16 Portrait",
-    "[11:26:56 AM] Failover switched Clip 1/2 to Account #2"
+    "[11:26:56 AM] Failover switched Clip 1/2 to Account #2",
+    "[11:26:58 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796277416.668165,
-  "updated_at": "11:26:56 AM IST"
+  "epoch": 1796277418.1330926,
+  "updated_at": "11:26:58 AM IST"
 }
