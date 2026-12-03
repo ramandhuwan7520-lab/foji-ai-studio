@@ -62,7 +62,7 @@ jobs:
       - name: Fast Verify Pre-Installed Chrome & Xvfb
         if: steps.session_gate.outputs.SHOULD_RUN == 'true'
         run: |
-          if ! command -v xvfb-run &> /dev/null; then
+          if ! command -v xvfb-run &> /dev/null || ! command -v ffmpeg &> /dev/null; then
             sudo apt-get update -o Acquire::Retries=2 && sudo apt-get install -y --no-install-recommends xvfb ffmpeg
           fi
           google-chrome --version
