@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796304417_fauji_emotions.mp4... (36s elapsed)",
-  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP2_1796304417_fauji_emotions.mp4... (36s elapsed)",
+  "step_title": "Clip 2/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 2/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 47,
+  "progress": 35,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796304204.7794895,
   "live_logs": [
-    "[06:56:57 PM] Clip 2/3: AI Episodic Script",
-    "[06:56:58 PM] Clip 2/3: Cookie Sign-In (Account #1)",
     "[06:57:25 PM] Clip 2/3: Create Video & 9:16 Portrait",
     "[06:57:36 PM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[06:57:44 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[06:57:50 PM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[06:57:51 PM] Clip 2/3: Prompt Sent -> Rendering Started!",
-    "[06:57:56 PM] Clip 2/3: 3D Video Rendering (0.1 min)"
+    "[06:57:56 PM] Clip 2/3: 3D Video Rendering (0.1 min)",
+    "[06:58:55 PM] Clip 2/3 transient stall -> retrying cleanly on Account #1",
+    "[06:59:00 PM] Clip 2/3: AI Episodic Script"
   ],
-  "epoch": 1796304512.3346848,
-  "updated_at": "06:58:32 PM IST"
+  "epoch": 1796304540.3267784,
+  "updated_at": "06:59:00 PM IST"
 }
