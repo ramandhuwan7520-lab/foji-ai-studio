@@ -1,9 +1,22 @@
 {
-  "step_num": 2,
-  "step_title": "Step 2: Cloud Batch Running (3x)",
-  "sub_detail": "GitHub Actions generating 3 fresh 3D video(s)...",
+  "step_num": 1,
+  "step_title": "Director: Writing 3-Clip (30s) Story",
+  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_name": "Director: Writing 3-Clip (30s) Story",
+  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
   "status": "active",
-  "progress": 24,
-  "updated_at": "12:19:18 AM",
-  "epoch": 1796323758.3385267
+  "progress": 10,
+  "pro_master": true,
+  "stage_key": "director",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "",
+  "qa_badge": "",
+  "started_epoch": 1796323793.5346925,
+  "live_logs": [
+    "[12:19:53 AM] Director started 3-Clip (30s) story on Account #1"
+  ],
+  "epoch": 1796323793.534754,
+  "updated_at": "12:19:53 AM IST"
 }
