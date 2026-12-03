@@ -1,29 +1,22 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/2 (Acc #1): Rendering 3D Video (0.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796277171_fauji_emotions.mp4... (36s elapsed)",
-  "step_name": "Clip 2/2 (Acc #1): Rendering 3D Video (0.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP2_1796277171_fauji_emotions.mp4... (36s elapsed)",
+  "step_num": 1,
+  "step_title": "Director: Writing 2-Clip (20s) Story",
+  "sub_detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "step_name": "Director: Writing 2-Clip (20s) Story",
+  "detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
   "status": "active",
-  "progress": 64,
+  "progress": 10,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "director",
   "clips_total": 2,
-  "clips_done": 1,
+  "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Chutti Aur Bhai Ka Pyar",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796276977.5161045,
+  "started_epoch": 1796277278.5914655,
   "live_logs": [
-    "[11:22:51 AM] Clip 2/2: AI Episodic Script",
-    "[11:22:52 AM] Clip 2/2: Cookie Sign-In (Account #1)",
-    "[11:23:21 AM] Clip 2/2: Create Video & 9:16 Portrait",
-    "[11:23:33 AM] Clip 2/2: Step 4: Cast & 9:16 (Acc #1)",
-    "[11:23:42 AM] Clip 2/2: Step 5: Directing Scene (Acc #1)",
-    "[11:23:49 AM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
-    "[11:23:54 AM] Clip 2/2: Prompt Sent -> Rendering Started!",
-    "[11:24:00 AM] Clip 2/2: 3D Video Rendering (0.1 min)"
+    "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1"
   ],
-  "epoch": 1796277277.6951172,
-  "updated_at": "11:24:37 AM IST"
+  "epoch": 1796277278.5915189,
+  "updated_at": "11:24:38 AM IST"
 }
