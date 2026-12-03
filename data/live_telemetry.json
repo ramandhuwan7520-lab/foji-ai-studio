@@ -1,29 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
-  "step_name": "Pro Master Standby",
-  "detail": "FFmpeg not found in PATH! Please ensure FFmpeg is installed.",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (2-Clip / 20s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (2-Clip / 20s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Diwali Night Duty Aur Fauji Dosti",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796295225.6204245,
+  "started_epoch": 1796296168.9107292,
   "live_logs": [
-    "[04:27:37 PM] Clip 2/2: Step 6: Rendering 3D Video (Acc #1)",
-    "[04:27:38 PM] Clip 2/2: Prompt Sent -> Rendering Started!",
-    "[04:27:42 PM] Clip 2/2: 3D Video Rendering (0.1 min)",
-    "[04:28:37 PM] Clip 2/2: 🎵 Mixing Genre BGM & Mastering...",
-    "[04:28:46 PM] Clip 2/2: Video Ready on Telegram & Frontend!",
-    "[04:28:46 PM] Clip 2/2 downloaded OK (2.9 MB)",
-    "[04:28:46 PM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[04:28:47 PM] Pro Master Standby — FFmpeg not found in PATH! Please ensure FFmpeg is installed."
+    "[04:39:28 PM] Dispatched Pro Master 20s job to GitHub Actions",
+    "[04:39:28 PM] Waiting for cloud runner to start Director & Clip 1/2..."
   ],
-  "epoch": 1796295527.7016656,
-  "updated_at": "04:28:47 PM IST"
+  "epoch": 1796296168.9107296,
+  "updated_at": "04:39:28 PM IST"
 }
