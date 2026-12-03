@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Raju: Oye Makra, chutti par ja raha hai ya jung pe? Itni chinta kyun kar ra",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Raju: Oye Makra, chutti par ja raha hai ya jung pe? Itni chinta kyun kar ra",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[11:24:38 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:24:50 AM] Script Ready: Makra Ki Chutti Aur Maa Ka Swad | Hook: FAUJI KI AAKHRI CHUTTI",
-    "[11:24:50 AM] Clip 1/2 launching Veo on Account #1"
+    "[11:24:50 AM] Clip 1/2 launching Veo on Account #1",
+    "[11:24:51 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796277290.3607545,
-  "updated_at": "11:24:50 AM IST"
+  "epoch": 1796277291.9039755,
+  "updated_at": "11:24:51 AM IST"
 }
