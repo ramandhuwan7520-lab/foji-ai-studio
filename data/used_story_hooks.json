@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-11-21 14:44",
-    "track": "funny_fauji",
-    "loc": "",
-    "d1": "Bawli, suitcase hai ya bori? Itna achaar bhar diya, ab posting pe main jaunga ya ye laddo?",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-21 15:19",
     "track": "funny_fauji",
     "loc": "",
@@ -791,6 +784,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Makra Ki Chutti Aur Maa Ka Swad",
     "loc": "",
     "d1": "Raju: Oye Makra, chutti par ja raha hai ya jung pe? Itni chinta kyun kar raha hai bhai?",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-03 11:25",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 3: Raat Ke Do Baje Wali Fauji Dosti",
+    "loc": "",
+    "d1": "Mess Cook: Makra! Do baje duty? Khichdi thandi ho gayi! Makra: Ustad! Fauji ka jigar khichdi se bhi garam rehta hai!",
     "d2": ""
   }
 ]
