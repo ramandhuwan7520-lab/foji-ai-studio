@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Havildar: Oye Makra! Bistar baandh liya? Bada khush hai! Makra: Ustad, khus",
-  "step_name": "Clip 1/2 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Havildar: Oye Makra! Bistar baandh liya? Bada khush hai! Makra: Ustad, khus",
+  "step_title": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/2 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 17,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[11:19:37 AM] Director started 2-Clip (20s) story on Account #1",
     "[11:20:29 AM] Script Ready: Fauji Chutti Aur Bhai Ka Pyar | Hook: CHUTTI YA YAARI? MAKRA FASA!",
-    "[11:20:29 AM] Clip 1/2 launching Veo on Account #1"
+    "[11:20:29 AM] Clip 1/2 launching Veo on Account #1",
+    "[11:20:30 AM] Clip 1/2: AI Episodic Script"
   ],
-  "epoch": 1796277029.2012024,
-  "updated_at": "11:20:29 AM IST"
+  "epoch": 1796277030.3991747,
+  "updated_at": "11:20:30 AM IST"
 }
