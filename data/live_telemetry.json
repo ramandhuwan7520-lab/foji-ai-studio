@@ -1,22 +1,24 @@
 {
-  "step_num": 1,
-  "step_title": "Director: Writing 2-Clip (20s) Story",
-  "sub_detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
-  "step_name": "Director: Writing 2-Clip (20s) Story",
-  "detail": "Reading Learning Brain & crafting fresh multi-character script (Account #1)...",
+  "step_num": 2,
+  "step_title": "Clip 1/2 Starting (Acc #1)",
+  "sub_detail": "Scene 1 (Hook & Setup): Raju: Makra! Phir se wahi photo? Ghar ki yaad tadpa rahi hai ya maa ke hath",
+  "step_name": "Clip 1/2 Starting (Acc #1)",
+  "detail": "Scene 1 (Hook & Setup): Raju: Makra! Phir se wahi photo? Ghar ki yaad tadpa rahi hai ya maa ke hath",
   "status": "active",
-  "progress": 10,
+  "progress": 14,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 2,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Sacchi Yaari",
   "qa_badge": "",
-  "started_epoch": 1796259363.8550932,
+  "started_epoch": 1796259315.5438836,
   "live_logs": [
-    "[06:26:03 AM] Director started 2-Clip (20s) story on Account #1"
+    "[06:25:15 AM] Director started 2-Clip (20s) story on Account #1",
+    "[06:26:18 AM] Script Ready: Vardi Ka Karz Aur Sacchi Yaari | Hook: FAUJI KA ASLI TYOHAR",
+    "[06:26:18 AM] Clip 1/2 launching Veo on Account #1"
   ],
-  "epoch": 1796259363.8551545,
-  "updated_at": "06:26:03 AM IST"
+  "epoch": 1796259378.9974284,
+  "updated_at": "06:26:18 AM IST"
 }
