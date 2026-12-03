@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 3,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Vardi Ka Saccha Asli Imtehan",
+      "episode_title": "Makra Aur Vardi Ka Saccha Asli Imtehan",
+      "caption": "🎖️ Makra Aur Vardi Ka Saccha Asli Imtehan | Fauji Emotions, Dosti & Pride (Part #3)\n\n🔥 Ghar ki yaadon se bada vardi ka maan hota hai, fauji ke seene mein desh ka samman hota hai.\n\n🎵 Vibe: Desh Mere (Bhuj: The Pride of India) instrumental beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#indianarmy #faujiduty #tiranga #armybrotherhood #goosebumps #locborder #maakapyar #siachenheroes #fauji #jaihind",
+      "dialogue": "Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti cancel ho gayi kya? / Makra: Nahi Ustad! Maa ki chitti mili thi, unhone kaha border mat chhodna, tiranga upar rakhna beta. / Havildar: Maa ka desh-bhakt beta hai tu, chal duty par chal! Vardi ka karz sabse bada hai.",
+      "viral_hook_banner": "VARDI KA ASLI IMTEHAN",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.5,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796304824.6564248,
+      "created_at": "03 Dec 2026, 07:03 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
@@ -3526,7 +3549,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796302833.7374382,
+  "updated_epoch": 1796304824.930927,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
