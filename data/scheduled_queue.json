@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_083_DutyFatigue_Part_03_1123_002058.mp4",
-      "video_file": "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
-      "title": "Duty, Fatigue & Working Reality — Part 3: Mitti, Mehenat aur Muskurahat",
-      "track_id": "duty_fatigue",
-      "part_number": 3,
-      "dialogue": "Ustad ji, duniya afwahon pe nache, par mhara sukoon is vardi ki mitti aur mehenat mein hai!",
-      "shayari": "थकावट तो बस इस शरीर की है लाडले, म्हारै दिल में तो आज भी वर्दी की चमक बसै है।",
-      "caption": "🎖️ Part 3: Mitti, Mehenat aur Muskurahat | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, duniya afwahon pe nache, par mhara sukoon is vardi ki mitti aur mehenat mein hai!\"\n\n🔥 थकावट तो बस इस शरीर की है लाडले, म्हारै दिल में तो आज भी वर्दी की चमक बसै है।\n\n🎵 Vibe: O Desh Mere Teri Shaan Pe Sadke... Instrumental Flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "23 Nov 2026, 12:23 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-03_12:30",
-      "scheduled_epoch": 1796281200.0,
-      "scheduled_display": "03 Dec 2026 at 12:30 PM IST",
-      "date_label": "03 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-03T12:30:00+05:30",
-      "scheduled_for": "2026-12-03 12:30:00",
-      "scheduled_full_badge": "03 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1795377083.5048409
-    },
-    {
       "id": "vid_Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
       "video_file": "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
       "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 3: Chhutti Ka Asli Swad",
@@ -3559,7 +3537,7 @@
       "ig_media_pk": "4043641586699183601"
     }
   ],
-  "updated_epoch": 1796259689.7285867,
+  "updated_epoch": 1796281207.738586,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4547,6 +4525,7 @@
     "Video_079_CivilVsFauji_Part_02_1122_162000.mp4",
     "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
     "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
-    "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4"
+    "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
+    "Video_083_DutyFatigue_Part_03_1123_002058.mp4"
   ]
 }
