@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
-      "video_file": "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
-      "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 3: Chhutti Ka Asli Swad",
-      "track_id": "chhutti_ghar_wapsi",
-      "part_number": 3,
-      "dialogue": "Ustad ji, garam jamun toh nigal liya, par ghar ki chhutti khatam hone ka gham nahi nigla ja raha!",
-      "shayari": "Maa ki roti ka ghee aur baapu ki khamosh aankhein,\nVardi ki kasam, har chhutti bas yaadein banke reh jaave hain.",
-      "caption": "🎖️ Part 3: Chhutti Ka Asli Swad | Chhutti, Maa-Baap & Ghar Ki Yaadein\n\n🗣️ \"Ustad ji, garam jamun toh nigal liya, par ghar ki chhutti khatam hone ka gham nahi nigla ja raha!\"\n\n🔥 Maa ki roti ka ghee aur baapu ki khamosh aankhein,\nVardi ki kasam, har chhutti bas yaadein banke reh jaave hain.\n\n🎵 Vibe: Ghar aaja pardesi tera des bulaye re, emotional flute version.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "23 Nov 2026, 06:22 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-03_18:30",
-      "scheduled_epoch": 1796302800.0,
-      "scheduled_display": "03 Dec 2026 at 06:30 PM IST",
-      "date_label": "03 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-03T18:30:00+05:30",
-      "scheduled_for": "2026-12-03 18:30:00",
-      "scheduled_full_badge": "03 Dec 2026 • 06:30 PM IST",
-      "locked_at": 1795398624.2814326
-    },
-    {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
       "video_file": "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
       "title": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 3: Mess Ka Ragda Aur Asli Maafi",
@@ -3548,7 +3526,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796281286.0443993,
+  "updated_epoch": 1796302823.840516,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4548,6 +4526,7 @@
     "Video_080_VideoCallNetwork_Part_02_1122_162314.mp4",
     "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
     "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
-    "Video_083_DutyFatigue_Part_03_1123_002058.mp4"
+    "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
+    "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4"
   ]
 }
