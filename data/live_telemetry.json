@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 2/3 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 35,
+  "progress": 40,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796297271.1969697,
   "live_logs": [
-    "[05:01:30 PM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[05:01:42 PM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[05:01:50 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[05:01:57 PM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[05:01:58 PM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[05:02:02 PM] Clip 2/3: 3D Video Rendering (0.1 min)",
     "[05:02:41 PM] Clip 2/3 transient stall -> retrying cleanly on Account #1",
-    "[05:02:46 PM] Clip 2/3: AI Episodic Script"
+    "[05:02:46 PM] Clip 2/3: AI Episodic Script",
+    "[05:02:48 PM] Clip 2/3: Cookie Sign-In (Account #1)",
+    "[05:03:16 PM] Clip 2/3: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796297566.8480115,
-  "updated_at": "05:02:46 PM IST"
+  "epoch": 1796297596.2817593,
+  "updated_at": "05:03:16 PM IST"
 }
