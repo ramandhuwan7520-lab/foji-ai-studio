@@ -158,24 +158,24 @@ def _build_scene_veo_prompt(
 
     if include_meera:
         cast_part = (
-            f"9:16 vertical 3D animated film featuring the exact uploaded young Indian soldier (plain olive-green uniform, no shoulder stars) "
-            f"and Meera ({_clip_text(meera_outfit, 45)})."
+            f"9:16 vertical consistent semi-realistic 3D CGI film (realistic human proportions, NOT cartoonish) featuring the exact uploaded young Indian soldier "
+            f"in plain olive-green uniform and Meera ({_clip_text(meera_outfit, 40)})."
         )
     else:
         cast_part = (
-            f"9:16 vertical 3D animated film featuring the exact uploaded young Indian soldier (plain olive-green uniform, no shoulder stars) "
-            f"with {co_lock}. Strictly male cast only, zero female characters."
+            f"9:16 vertical consistent semi-realistic 3D CGI film (realistic human proportions, NOT cartoonish) featuring the exact uploaded young Indian soldier "
+            f"in plain olive-green uniform with {co_lock}. Strictly male cast only."
         )
 
-    cont_part = f" Same setting: {loc_lock}."
+    cont_part = f" Same setting: {loc_lock}. Plain uniforms: NO nameplates, NO chest text, NO cap badges, NO shoulder stars, NO lanyards."
     if bridge:
         cont_part += f" Continues from: {bridge}"
 
     raw_prompt = (
         f"{cast_part}{cont_part} "
         f"{cam_move}. {visual_action} "
-        f"Crisp fast Hindi/Haryanvi 2-speaker dialogue finishing in 8.5s with 1.5s reaction hold: \"{raw_diag}\" "
-        f"Expressive 3D acting, cinematic lighting. No on-screen text, no captions, no watermarks."
+        f"Dialogue starts immediately at 0.3s (zero silent pause), crisp Hindi/Haryanvi: \"{raw_diag}\" "
+        f"No on-screen text, no captions, no watermarks."
     )
 
     safe_prompt = fud._sanitize_veo_safe_prompt(raw_prompt)

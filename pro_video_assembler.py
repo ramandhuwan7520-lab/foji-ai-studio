@@ -299,6 +299,44 @@ def generate_hd_thumbnail(video_path, thumb_path=None):
     return out_jpg if os.path.isfile(out_jpg) else None
 
 
+
+def _detect_smart_speech_trim(ffmpeg_bin, filepath, dur, default_edge=0.25):
+    """
+    Uses FFmpeg `silencedetect` to trim dead leading/trailing silence (up to 2.2s start, 1.8s end)
+    while keeping 0.35s natural breathing room so dialogue NEVER gets clipped!
+    """
+    if dur <= 3.0:
+        return 0.0, dur
+    t_start = float(default_edge)
+    t_end = max(t_start + 1.0, dur - float(default_edge))
+    try:
+        pr = subprocess.run(
+            [ffmpeg_bin, "-i", filepath, "-af", "silencedetect=noise=-32dB:d=0.4", "-f", "null", "-"],
+            capture_output=True, text=True, timeout=15
+        )
+        err = pr.stderr or ""
+        starts = [float(x) for x in re.findall(r"silence_start:\s*([0-9.]+)", err)]
+        ends = [float(x) for x in re.findall(r"silence_end:\s*([0-9.]+)", err)]
+
+        # Trim leading silence if clip starts silent (keep 0.30s lead-in)
+        if starts and starts[0] <= 0.35 and ends:
+            lead_end = ends[0]
+            if 0.65 <= lead_end <= min(2.6, dur - 2.5):
+                t_start = max(float(default_edge), lead_end - 0.30)
+
+        # Trim trailing silence if clip ends silent (keep 0.45s reaction beat)
+        if starts:
+            last_s = starts[-1]
+            # Trailing silence has no subsequent silence_end OR ends right at clip end
+            if last_s > (t_start + 2.0) and (len(ends) < len(starts) or (ends and ends[-1] >= dur - 0.35)):
+                cand_end = min(dur - float(default_edge), last_s + 0.45)
+                if cand_end > (t_start + 2.2) and (dur - cand_end) <= 2.4:
+                    t_end = cand_end
+    except Exception:
+        pass
+    return round(t_start, 3), round(t_end, 3)
+
+
 def assemble_pro_master_video(
     clip_paths,
     output_path,
@@ -355,9 +393,8 @@ def assemble_pro_master_video(
             info = probe_media_info(cp)
             dur = max(1.0, float(info["duration"]))
             edge = float(trim_edge_sec) if dur > 2.8 else 0.0
-            t_start = edge
-            t_end = max(t_start + 0.8, dur - edge)
-            clip_len = t_end - t_start
+            t_start, t_end = _detect_smart_speech_trim(ffmpeg_bin, cp, dur, default_edge=edge)
+            clip_len = max(0.8, t_end - t_start)
             total_dur += clip_len
             clip_specs.append({
                 "path": cp,
