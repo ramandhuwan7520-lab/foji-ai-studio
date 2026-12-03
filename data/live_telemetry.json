@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
-  "step_name": "Clip 1/2 (Acc #1): Step 6: Rendering 3D Video (Acc #1)",
-  "detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_title": "Clip 1/2 (Acc #1): Prompt Sent -> Rendering Started!",
+  "sub_detail": "Gemini Veo is rendering _TMP_CLIP1_1796259018_fauji_emotions.mp4...",
+  "step_name": "Clip 1/2 (Acc #1): Prompt Sent -> Rendering Started!",
+  "detail": "Gemini Veo is rendering _TMP_CLIP1_1796259018_fauji_emotions.mp4...",
   "status": "active",
-  "progress": 35,
+  "progress": 32,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796258987.9763393,
   "live_logs": [
-    "[06:20:16 AM] Script Ready: Vardi Ka Farz Aur Bhai Ka Pyar | Hook: 3 AM DUTY KA SACH",
     "[06:20:16 AM] Clip 1/2 launching Veo on Account #1",
     "[06:20:18 AM] Clip 1/2: AI Episodic Script",
     "[06:20:20 AM] Clip 1/2: Cookie Sign-In (Account #1)",
     "[06:20:50 AM] Clip 1/2: Create Video & 9:16 Portrait",
     "[06:21:02 AM] Clip 1/2: Step 4: Cast & 9:16 (Acc #1)",
     "[06:21:11 AM] Clip 1/2: Step 5: Directing Scene (Acc #1)",
-    "[06:21:18 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)"
+    "[06:21:18 AM] Clip 1/2: Step 6: Rendering 3D Video (Acc #1)",
+    "[06:21:27 AM] Clip 1/2: Prompt Sent -> Rendering Started!"
   ],
-  "epoch": 1796259078.8046463,
-  "updated_at": "06:21:18 AM IST"
+  "epoch": 1796259087.0522852,
+  "updated_at": "06:21:27 AM IST"
 }
