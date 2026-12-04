@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 19.0s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 19.0s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (19s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (19s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796346064.1139123,
   "live_logs": [
-    "[06:37:11 AM] Clip 3/3: Create Video & 9:16 Portrait",
     "[06:37:29 AM] Failover switched Clip 3/3 to Account #2",
     "[06:37:31 AM] Clip 3/3: AI Episodic Script",
     "[06:37:32 AM] Clip 3/3: Cookie Sign-In (Account #2)",
     "[06:39:18 AM] Zero-Waste Guard: assembling Clip 1 + Clip 2 as full 20s reel",
     "[06:39:18 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
     "[06:39:30 AM] FFmpeg done (19.0s, 7.01 MB) -> Running 9-Frame Vision QA",
-    "[06:39:43 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[06:39:43 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[06:40:02 AM] DONE! Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796346583.6215014,
-  "updated_at": "06:39:43 AM IST"
+  "epoch": 1796346602.0806556,
+  "updated_at": "06:40:02 AM IST"
 }
