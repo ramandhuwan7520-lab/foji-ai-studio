@@ -1,29 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP3_1796381798_senior_mimicry.mp4...",
-  "step_name": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP3_1796381798_senior_mimicry.mp4...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 68,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_3",
+  "stage_key": "ffmpeg",
   "clips_total": 3,
-  "clips_done": 2,
+  "clips_done": 3,
   "account_slot": 1,
   "story_title": "Seniors & Ustad Ki Mimicry — Part 4: Makra Ki Ustad Mimicry Class",
   "qa_badge": "",
   "started_epoch": 1796381446.336015,
   "live_logs": [
-    "[04:26:39 PM] Clip 3/3: Cookie Sign-In (Account #1)",
-    "[04:27:07 PM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[04:27:18 PM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[04:27:26 PM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[04:27:33 PM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[04:27:34 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[04:27:38 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
-    "[04:30:22 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[04:30:22 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[04:30:34 PM] Clip 3/3: Video Ready on Telegram & Frontend!",
+    "[04:30:34 PM] Clip 3/3 downloaded OK (3.5 MB)",
+    "[04:30:34 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796382022.7093055,
-  "updated_at": "04:30:22 PM IST"
+  "epoch": 1796382034.7043564,
+  "updated_at": "04:30:34 PM IST"
 }
