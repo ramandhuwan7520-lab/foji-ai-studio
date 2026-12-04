@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796369481340",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 -> 04 Dec 2026 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "01:01 PM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796369481.3404675
+  },
+  {
     "id": "notif_1796369468768",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
