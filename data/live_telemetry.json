@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796365478_chm_bhm_clash.mp4... (36s elapsed)",
-  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP2_1796365478_chm_bhm_clash.mp4... (36s elapsed)",
+  "step_title": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
+  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP2_1796365478_chm_bhm_clash.mp4...",
+  "step_name": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
+  "detail": "Adding mood-matched BGM to _TMP_CLIP2_1796365478_chm_bhm_clash.mp4...",
   "status": "active",
-  "progress": 47,
+  "progress": 49,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796364922.7234678,
   "live_logs": [
-    "[11:54:38 AM] Clip 2/3: AI Episodic Script",
     "[11:54:39 AM] Clip 2/3: Cookie Sign-In (Account #1)",
     "[11:55:07 AM] Clip 2/3: Create Video & 9:16 Portrait",
     "[11:55:18 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[11:55:26 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[11:55:33 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[11:55:34 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
-    "[11:55:39 AM] Clip 2/3: 3D Video Rendering (0.1 min)"
+    "[11:55:39 AM] Clip 2/3: 3D Video Rendering (0.1 min)",
+    "[11:56:40 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering..."
   ],
-  "epoch": 1796365575.3055727,
-  "updated_at": "11:56:15 AM IST"
+  "epoch": 1796365600.4140277,
+  "updated_at": "11:56:40 AM IST"
 }
