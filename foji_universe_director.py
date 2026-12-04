@@ -2309,34 +2309,72 @@ def _fetch_github_json_zero_cache(rel_path):
     return None
 
 
-def _v15_load_deleted_basenames():
+_V15_DEL_REMOTE_TS = 0.0
+
+def _v15_load_deleted_basenames(fetch_remote=False):
+    global _V15_DEL_REMOTE_TS
     out = set()
     if os.path.exists("data/deleted_ids.json"):
         try:
-            for x in json.load(open("data/deleted_ids.json", "r", encoding="utf-8")):
+            raw = json.load(open("data/deleted_ids.json", "r", encoding="utf-8"))
+            seq = raw if isinstance(raw, list) else (list(raw.keys()) if isinstance(raw, dict) else [])
+            for x in seq:
                 if x:
                     out.add(os.path.basename(str(x)))
+        except Exception:
+            pass
+    now_t = time.time()
+    if (fetch_remote or (now_t - _V15_DEL_REMOTE_TS) >= 45.0) and "_fetch_github_json_zero_cache" in globals():
+        _V15_DEL_REMOTE_TS = now_t
+        try:
+            rem = _fetch_github_json_zero_cache("data/deleted_ids.json")
+            if isinstance(rem, (list, dict)):
+                seq = rem if isinstance(rem, list) else list(rem.keys())
+                rem_set = {os.path.basename(str(x)) for x in seq if x}
+                if rem_set - out:
+                    out |= rem_set
+                    os.makedirs("data", exist_ok=True)
+                    tmp = "data/deleted_ids.json.tmp"
+                    with open(tmp, "w", encoding="utf-8") as wf:
+                        json.dump(sorted(out), wf, indent=2, ensure_ascii=False)
+                    os.replace(tmp, "data/deleted_ids.json")
         except Exception:
             pass
     return out
 
 
 def _v15_load_lock_ledger(fetch_remote=False):
+    del_set = _v15_load_deleted_basenames(fetch_remote=fetch_remote)
     ledger = {}
     if os.path.exists(SCHEDULED_LOCK_FILE):
         try:
             d = json.load(open(SCHEDULED_LOCK_FILE, "r", encoding="utf-8"))
             if isinstance(d, dict):
-                ledger.update(d)
+                for k, v in d.items():
+                    kb = os.path.basename(str(k or ""))
+                    if kb and kb not in del_set:
+                        ledger[kb] = v
         except Exception:
             pass
     if fetch_remote:
         rem = _fetch_github_json_zero_cache(SCHEDULED_LOCK_FILE)
         if isinstance(rem, dict):
-            # Remote lock ledger wins for any locked items not yet on local disk
-            merged = dict(rem)
+            clean_rem = {}
+            for k, v in rem.items():
+                kb = os.path.basename(str(k or ""))
+                if kb and kb not in del_set:
+                    clean_rem[kb] = v
+            rem_max_ts = max((float((v or {}).get("locked_at", 0)) for v in clean_rem.values()), default=0.0)
+            merged = dict(clean_rem)
+            # Only preserve local entries strictly NEWER than remote cleanup timestamp (never resurrect deleted ghosts!)
             for k, v in ledger.items():
-                if k not in merged or float((v or {}).get("locked_at", 0)) >= float((merged.get(k) or {}).get("locked_at", 0)):
+                if k in del_set:
+                    continue
+                loc_ts = float((v or {}).get("locked_at", 0))
+                if k in merged:
+                    if loc_ts > float((merged.get(k) or {}).get("locked_at", 0)):
+                        merged[k] = v
+                elif loc_ts > rem_max_ts:
                     merged[k] = v
             ledger = merged
             try:
