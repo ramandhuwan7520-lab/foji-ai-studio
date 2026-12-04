@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 3,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Mess Wali Shayari",
-      "episode_title": "Makra Ki Mess Wali Shayari",
-      "caption": "🎖️ Makra Ki Mess Wali Shayari | Shayari, Desi Songs & Chutkule (Part #3)\n\n🔥 Sarhad pe goli khana humein har pal manzoor hai,\nPar mess wali wo patthrile daal se dil thoda door hai!\n\n🎵 Vibe: Haryanvi energetic dhol beat with rustic flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #armycomedy #faujimazak",
-      "dialogue": "Ustad: Oye Makra! Ye kya love letter likh raha hai? Duty chhod ke kab se kavi ban gaya tu? Makra! / Ustad: Zyada dimaag mat chala! Sunao, agar shayari bakwaas hui toh puri raat pitthu pehen ke ragda lagega! Makra: Ustad! / Makra: Dushman ki goli se darr nahi lagta sahab, darr toh mess ki uss daal se lagta hai jisme patthar!",
-      "viral_hook_banner": "MESS KI DAAL SAVAGE SHAYARI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 19.0,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796346592.2024572,
-      "created_at": "04 Dec 2026, 06:39 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
@@ -2679,6 +2656,37 @@
       "scheduled_full_badge": "14 Jan 2027 • 06:30 AM IST",
       "locked_at": 1795399029.0439305,
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 3,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Mess Wali Shayari",
+      "episode_title": "Makra Ki Mess Wali Shayari",
+      "caption": "🎖️ Makra Ki Mess Wali Shayari | Shayari, Desi Songs & Chutkule (Part #3)\n\n🔥 Sarhad pe goli khana humein har pal manzoor hai,\nPar mess wali wo patthrile daal se dil thoda door hai!\n\n🎵 Vibe: Haryanvi energetic dhol beat with rustic flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #armycomedy #faujimazak",
+      "dialogue": "Ustad: Oye Makra! Ye kya love letter likh raha hai? Duty chhod ke kab se kavi ban gaya tu? Makra! / Ustad: Zyada dimaag mat chala! Sunao, agar shayari bakwaas hui toh puri raat pitthu pehen ke ragda lagega! Makra: Ustad! / Makra: Dushman ki goli se darr nahi lagta sahab, darr toh mess ki uss daal se lagta hai jisme patthar!",
+      "viral_hook_banner": "MESS KI DAAL SAVAGE SHAYARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 19.0,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796346592.2024572,
+      "created_at": "04 Dec 2026, 06:39 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-14_12:30",
+      "scheduled_epoch": 1799910000.0,
+      "scheduled_display": "14 Jan 2027 at 12:30 PM IST",
+      "date_label": "14 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-14T12:30:00+05:30",
+      "scheduled_for": "2027-01-14 12:30:00",
+      "scheduled_full_badge": "14 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -3613,7 +3621,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796349572.2329416,
+  "updated_epoch": 1796350203.434755,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
