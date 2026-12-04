@@ -1,29 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
-  "sub_detail": "_TMP_CLIP3_1796410688_dosto_ki_backchodi.mp4 delivered to Telegram & Studio Vault!",
-  "step_name": "Clip 3/3 (Acc #1): Video Ready on Telegram & Frontend!",
-  "detail": "_TMP_CLIP3_1796410688_dosto_ki_backchodi.mp4 delivered to Telegram & Studio Vault!",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 69,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_3",
+  "stage_key": "ffmpeg",
   "clips_total": 3,
-  "clips_done": 2,
+  "clips_done": 3,
   "account_slot": 1,
   "story_title": "Dosto Ki Backchodi & Army Fun — Part 4: Makra Ka Desi Turbo Ghee Prank",
   "qa_badge": "",
   "started_epoch": 1796410229.254155,
   "live_logs": [
-    "[12:28:37 AM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[12:28:48 AM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[12:28:56 AM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[12:29:03 AM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[12:29:04 AM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[12:29:08 AM] Clip 3/3: 3D Video Rendering (0.1 min)",
     "[12:30:25 AM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
-    "[12:30:51 AM] Clip 3/3: Video Ready on Telegram & Frontend!"
+    "[12:30:51 AM] Clip 3/3: Video Ready on Telegram & Frontend!",
+    "[12:30:52 AM] Clip 3/3 downloaded OK (4.0 MB)",
+    "[12:30:52 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796410851.3316915,
-  "updated_at": "12:30:51 AM IST"
+  "epoch": 1796410852.7294981,
+  "updated_at": "12:30:52 AM IST"
 }
