@@ -385,15 +385,16 @@
     "created_at": "23 Nov 2026, 06:29 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-01_06:30",
-    "scheduled_epoch": 1796086800.0,
-    "scheduled_display": "01 Dec 2026 at 06:30 AM IST",
-    "date_label": "01 Dec 2026",
+    "scheduled_slot_key": "2027-01-14_06:30",
+    "scheduled_epoch": 1799888400.0,
+    "scheduled_display": "14 Jan 2027 at 06:30 AM IST",
+    "date_label": "14 Jan 2027",
     "time_label": "06:30 AM",
-    "scheduled_iso": "2026-12-01T06:30:00+05:30",
-    "scheduled_for": "2026-12-01 06:30:00",
-    "scheduled_full_badge": "01 Dec 2026 • 06:30 AM IST",
-    "locked_at": 1795399029.0439305
+    "scheduled_iso": "2027-01-14T06:30:00+05:30",
+    "scheduled_for": "2027-01-14 06:30:00",
+    "scheduled_full_badge": "14 Jan 2027 • 06:30 AM IST",
+    "locked_at": 1796349567.54518,
+    "shifted_for_pro_master": true
   },
   "Video_088_CivilVsFauji_Part_03_1123_111959.mp4": {
     "id": "vid_Video_088_CivilVsFauji_Part_03_1123_111959.mp4",
@@ -3116,14 +3117,14 @@
     "created_at": "04 Dec 2026, 06:28 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-13_18:30",
-    "scheduled_epoch": 1799845200.0,
-    "scheduled_display": "13 Jan 2027 at 06:30 PM IST",
-    "date_label": "13 Jan 2027",
+    "scheduled_slot_key": "2026-12-04_18:30",
+    "scheduled_epoch": 1796389200.0,
+    "scheduled_display": "04 Dec 2026 at 06:30 PM IST",
+    "date_label": "04 Dec 2026",
     "time_label": "06:30 PM",
-    "scheduled_iso": "2027-01-13T18:30:00+05:30",
-    "scheduled_for": "2027-01-13 18:30:00",
-    "scheduled_full_badge": "13 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1796349563.7285411
+    "scheduled_iso": "2026-12-04T18:30:00+05:30",
+    "scheduled_for": "2026-12-04 18:30:00",
+    "scheduled_full_badge": "04 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1796349567.5451767
   }
 }
