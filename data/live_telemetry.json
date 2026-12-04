@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 16,
+  "progress": 21,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -18,8 +18,10 @@
     "[09:20:36 PM] Director started 3-Clip (30s) story on Account #1",
     "[09:21:17 PM] Script Ready: Makra Ka Immunity Waala Laddoo | Hook: BARRACKS KA LADDOO CHOR",
     "[09:21:17 PM] Clip 1/3 launching Veo (832 chars) on Account #1",
-    "[09:21:19 PM] Clip 1/3: AI Episodic Script"
+    "[09:21:19 PM] Clip 1/3: AI Episodic Script",
+    "[09:21:20 PM] Clip 1/3: Cookie Sign-In (Account #1)",
+    "[09:21:57 PM] Clip 1/3: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796399479.2315898,
-  "updated_at": "09:21:19 PM IST"
+  "epoch": 1796399517.7562933,
+  "updated_at": "09:21:57 PM IST"
 }
