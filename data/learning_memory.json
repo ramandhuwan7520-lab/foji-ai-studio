@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "04 Dec 2026, 12:00 PM IST",
-  "updated_epoch": 1796365842.842312,
-  "total_recorded": 4,
+  "updated_at": "04 Dec 2026, 04:31 PM IST",
+  "updated_epoch": 1796382082.3466718,
+  "total_recorded": 5,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -95,6 +95,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 4,
+      "story_clips": 3,
+      "episode_title": "Makra Ki Ustad Mimicry Class",
+      "hook_banner": "USTAD KI MIMICRY PAD GAYI BHAARI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: 'Raju! Ustad bolta hai—Abe dhakkan, pet andar kar!' Raju: 'Oye Makra! Peeche ghoom, Ustad khada hai!' / Makra: 'Ustad ki mooch toh billi jaisi hai!' Ustad: 'Oye bilota! Mooc",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796382082.346617,
+      "created_at": "04 Dec 2026, 04:31 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -128,6 +151,12 @@
       "avg_qa": 98.0
     },
     "chm_bhm_clash": {
+      "generated": 1,
+      "hits": 0,
+      "flops": 0,
+      "avg_qa": 98.0
+    },
+    "senior_mimicry": {
       "generated": 1,
       "hits": 0,
       "flops": 0,
