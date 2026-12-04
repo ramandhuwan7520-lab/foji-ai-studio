@@ -1,9 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (8.9 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796363619_chm_bhm_clash.mp4... (532s elapsed)",
-  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (8.9 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP2_1796363619_chm_bhm_clash.mp4... (532s elapsed)",
+  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (9.7 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796363619_chm_bhm_clash.mp4... (582s elapsed)",
+  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (9.7 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP2_1796363619_chm_bhm_clash.mp4... (582s elapsed)",
   "status": "active",
   "progress": 47,
   "pro_master": true,
@@ -24,6 +24,6 @@
     "[11:24:33 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[11:24:37 AM] Clip 2/3: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796364210.4976537,
-  "updated_at": "11:33:30 AM IST"
+  "epoch": 1796364259.8362222,
+  "updated_at": "11:34:19 AM IST"
 }
