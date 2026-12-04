@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796410300_dosto_ki_backchodi.mp4... (36s elapsed)",
+  "step_name": "Clip 1/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796410300_dosto_ki_backchodi.mp4... (36s elapsed)",
   "status": "active",
-  "progress": 25,
+  "progress": 28,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796410229.254155,
   "live_logs": [
-    "[12:20:29 AM] Director started 3-Clip (30s) story on Account #1",
-    "[12:21:39 AM] Script Ready: Makra Ka Desi Turbo Ghee Prank | Hook: MAKRA KA DESI TURBO FORMULA",
-    "[12:21:39 AM] Clip 1/3 launching Veo (830 chars) on Account #1",
     "[12:21:40 AM] Clip 1/3: AI Episodic Script",
     "[12:21:41 AM] Clip 1/3: Cookie Sign-In (Account #1)",
     "[12:22:20 AM] Clip 1/3: Create Video & 9:16 Portrait",
     "[12:22:31 AM] Clip 1/3: Step 4: Cast & 9:16 (Acc #1)",
-    "[12:22:39 AM] Clip 1/3: Step 5: Directing Scene (Acc #1)"
+    "[12:22:39 AM] Clip 1/3: Step 5: Directing Scene (Acc #1)",
+    "[12:22:46 AM] Clip 1/3: Step 6: Rendering 3D Video (Acc #1)",
+    "[12:22:47 AM] Clip 1/3: Prompt Sent -> Rendering Started!",
+    "[12:22:51 AM] Clip 1/3: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796410359.7064807,
-  "updated_at": "12:22:39 AM IST"
+  "epoch": 1796410407.6367433,
+  "updated_at": "12:23:27 AM IST"
 }
