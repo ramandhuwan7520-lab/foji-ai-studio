@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 3,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ka Dard E Dil",
+      "episode_title": "Makra Ka Dard E Dil",
+      "caption": "🎖️ Makra Ka Dard E Dil | Shayari, Desi Songs & Chutkule (Part #3)\n\n🔥 Vardi ki shaan aur doston ka saath chahiye,\nMakra ko shayari ke liye bas ek plate mithaas chahiye!\n\n🎵 Vibe: Funny Haryanvi folk beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrabilla #armycomedy",
+      "dialogue": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham! / Makra: Arre sun to sahi! Ishq mein hum barbad ho gaye. Billa: Abe tu barbad nahi, subah ki drill mein! / Makra: Shayar ki kadr kar kamine! Billa: Jis din tu ragde se bachega, us din kadr karunga, chal ab chup-chaap!",
+      "viral_hook_banner": "MAKRA BANA NAKLI SHAYAR",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.5,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796345938.6308892,
+      "created_at": "04 Dec 2026, 06:28 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
@@ -3558,7 +3581,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796308462.642419,
+  "updated_epoch": 1796345938.9730673,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
