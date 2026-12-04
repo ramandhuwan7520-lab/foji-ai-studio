@@ -1,11 +1,11 @@
 {
   "step_num": 4,
-  "step_title": "Clip 3/3 Starting (Acc #1)",
-  "sub_detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: 'Ustad ji! Acting se jawano ka morale badha raha tha!' Ustad: 'Abe m",
-  "step_name": "Clip 3/3 Starting (Acc #1)",
-  "detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: 'Ustad ji! Acting se jawano ka morale badha raha tha!' Ustad: 'Abe m",
+  "step_title": "Clip 3/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 3/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 50,
+  "progress": 54,
   "pro_master": true,
   "stage_key": "clip_3",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796381446.336015,
   "live_logs": [
-    "[04:25:04 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[04:25:11 PM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[04:25:12 PM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[04:25:16 PM] Clip 2/3: 3D Video Rendering (0.1 min)",
     "[04:26:25 PM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
     "[04:26:33 PM] Clip 2/3: Video Ready on Telegram & Frontend!",
     "[04:26:33 PM] Clip 2/3 downloaded OK (3.5 MB)",
-    "[04:26:37 PM] Clip 3/3 launching Veo (830 chars) on Account #1"
+    "[04:26:37 PM] Clip 3/3 launching Veo (830 chars) on Account #1",
+    "[04:26:38 PM] Clip 3/3: AI Episodic Script"
   ],
-  "epoch": 1796381797.2900062,
-  "updated_at": "04:26:37 PM IST"
+  "epoch": 1796381798.554138,
+  "updated_at": "04:26:38 PM IST"
 }
