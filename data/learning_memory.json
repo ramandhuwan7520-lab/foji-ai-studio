@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "04 Dec 2026, 06:29 AM IST",
-  "updated_epoch": 1796345940.3701456,
-  "total_recorded": 2,
+  "updated_at": "04 Dec 2026, 06:39 AM IST",
+  "updated_epoch": 1796346594.8809044,
+  "total_recorded": 3,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -49,6 +49,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 3,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Mess Wali Shayari",
+      "hook_banner": "MESS KI DAAL SAVAGE SHAYARI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Ye kya love letter likh raha hai? Duty chhod ke kab se kavi ban gaya tu? Makra! / Ustad: Zyada dimaag mat chala! Sunao, agar shayari bakwaas hui toh puri raat pit",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796346594.880727,
+      "created_at": "04 Dec 2026, 06:39 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -76,7 +99,7 @@
       "avg_qa": 98.0
     },
     "fauji_shayari_chutkule": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
