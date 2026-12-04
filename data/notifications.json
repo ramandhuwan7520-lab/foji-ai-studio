@@ -1,53 +1,63 @@
 [
   {
-    "id": "notif_1796349558498",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4 -> 13 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:29 AM",
-    "date_str": "04 Dec 2026",
-    "timestamp": 1796349558.4982088
-  },
-  {
-    "id": "notif_1796349555428",
+    "id": "notif_1796349562548",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4 locked for 13 Jan 2027 at 06:30 PM IST!",
     "status": "success",
     "time_str": "07:29 AM",
     "date_str": "04 Dec 2026",
-    "timestamp": 1796349555.4287364
+    "timestamp": 1796349562.5481863
   },
   {
-    "id": "notif_1796346039162_381",
+    "id": "notif_1796346601787_650",
+    "type": "warning",
+    "title": "Scheduled Post Auto-Shifted",
+    "message": "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 could not post (Duplicate Guard (24h): Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 was already cl). Auto-shifted to 04 Dec 2026 at 12:30 PM IST & cascaded queue!",
+    "status": "warning",
+    "time_str": "06:40 AM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796346601.7871993
+  },
+  {
+    "id": "notif_1796346043951_108",
     "type": "warning",
     "title": "Scheduled Post Auto-Shifted",
     "message": "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 could not post (Video file Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 not found!). Auto-shifted to Next Slot & cascaded queue!",
     "status": "warning",
     "time_str": "06:30 AM",
     "date_str": "04 Dec 2026",
-    "timestamp": 1796346039.1629171
+    "timestamp": 1796346043.951229
   },
   {
-    "id": "notif_1796308442197",
+    "id": "notif_1796308465920",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 -> 13 Jan 2027 at 06:30 AM IST",
+    "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 -> 04 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "08:04 PM",
     "date_str": "03 Dec 2026",
-    "timestamp": 1796308442.1988487
+    "timestamp": 1796308465.9207592
   },
   {
-    "id": "notif_1796308438550",
+    "id": "notif_1796308451561",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 locked for 13 Jan 2027 at 06:30 AM IST!",
     "status": "success",
-    "time_str": "08:03 PM",
+    "time_str": "08:04 PM",
     "date_str": "03 Dec 2026",
-    "timestamp": 1796308438.5502608
+    "timestamp": 1796308451.5615957
+  },
+  {
+    "id": "notif_1796304826407",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 3: Makra Aur Vardi Ka Saccha Asli Imtehan | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "07:03 PM",
+    "date_str": "03 Dec 2026",
+    "timestamp": 1796304826.4079196
   },
   {
     "id": "notif_1796302841339_197",
@@ -598,25 +608,5 @@
     "time_str": "04:25 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796122521.6528184
-  },
-  {
-    "id": "notif_1796122460290",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #1)",
-    "message": "Episode: Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:24 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122460.290793
-  },
-  {
-    "id": "notif_1796122313455",
-    "type": "info",
-    "title": "🎬 Step 2: Gemini Login (Acc #2)",
-    "message": "Episode: CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update | Cast: Makra Only (Solo Army Scene)",
-    "status": "info",
-    "time_str": "04:21 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796122313.4557204
   }
 ]
