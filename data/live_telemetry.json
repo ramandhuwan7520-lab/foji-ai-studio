@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 28.5s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 28.5s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796381446.336015,
   "live_logs": [
-    "[04:27:34 PM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[04:27:38 PM] Clip 3/3: 3D Video Rendering (0.1 min)",
     "[04:30:22 PM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
     "[04:30:34 PM] Clip 3/3: Video Ready on Telegram & Frontend!",
     "[04:30:34 PM] Clip 3/3 downloaded OK (3.5 MB)",
     "[04:30:34 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
     "[04:30:50 PM] FFmpeg done (28.5s, 10.88 MB) -> Running 9-Frame Vision QA",
-    "[04:31:09 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[04:31:09 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[04:31:29 PM] DONE! Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796382069.696479,
-  "updated_at": "04:31:09 PM IST"
+  "epoch": 1796382089.3180826,
+  "updated_at": "04:31:29 PM IST"
 }
