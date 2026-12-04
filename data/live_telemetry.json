@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 1/3 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 16,
+  "progress": 21,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -18,8 +18,10 @@
     "[04:20:46 PM] Director started 3-Clip (30s) story on Account #1",
     "[04:21:59 PM] Script Ready: Makra Ki Ustad Mimicry Class | Hook: USTAD KI MIMICRY PAD GAYI BHAARI",
     "[04:21:59 PM] Clip 1/3 launching Veo (832 chars) on Account #1",
-    "[04:22:00 PM] Clip 1/3: AI Episodic Script"
+    "[04:22:00 PM] Clip 1/3: AI Episodic Script",
+    "[04:22:01 PM] Clip 1/3: Cookie Sign-In (Account #1)",
+    "[04:22:36 PM] Clip 1/3: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796381520.5584688,
-  "updated_at": "04:22:00 PM IST"
+  "epoch": 1796381556.1111832,
+  "updated_at": "04:22:36 PM IST"
 }
