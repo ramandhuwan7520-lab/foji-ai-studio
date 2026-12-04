@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 2/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796365478_chm_bhm_clash.mp4... (36s elapsed)",
+  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP2_1796365478_chm_bhm_clash.mp4... (36s elapsed)",
   "status": "active",
-  "progress": 44,
+  "progress": 47,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796364922.7234678,
   "live_logs": [
-    "[11:54:32 AM] Clip 1/3: Video Ready on Telegram & Frontend!",
-    "[11:54:32 AM] Clip 1/3 downloaded OK (4.1 MB)",
-    "[11:54:36 AM] Clip 2/3 launching Veo (832 chars) on Account #1",
     "[11:54:38 AM] Clip 2/3: AI Episodic Script",
     "[11:54:39 AM] Clip 2/3: Cookie Sign-In (Account #1)",
     "[11:55:07 AM] Clip 2/3: Create Video & 9:16 Portrait",
     "[11:55:18 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
-    "[11:55:26 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)"
+    "[11:55:26 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
+    "[11:55:33 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
+    "[11:55:34 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
+    "[11:55:39 AM] Clip 2/3: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796365526.7239788,
-  "updated_at": "11:55:26 AM IST"
+  "epoch": 1796365575.3055727,
+  "updated_at": "11:56:15 AM IST"
 }
