@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
-  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
-  "step_name": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
-  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_title": "Clip 2/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_name": "Clip 2/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
+  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
   "status": "active",
-  "progress": 40,
+  "progress": 44,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796399436.3049917,
   "live_logs": [
-    "[09:24:52 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
-    "[09:24:59 PM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[09:25:00 PM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[09:25:04 PM] Clip 2/3: 3D Video Rendering (0.1 min)",
     "[09:27:13 PM] Clip 2/3 waiting 8s -> retrying on Account #1",
     "[09:27:21 PM] Clip 2/3: AI Episodic Script",
     "[09:27:22 PM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[09:27:49 PM] Clip 2/3: Create Video & 9:16 Portrait"
+    "[09:27:49 PM] Clip 2/3: Create Video & 9:16 Portrait",
+    "[09:28:01 PM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
+    "[09:28:08 PM] Clip 2/3: Step 5: Directing Scene (Acc #1)"
   ],
-  "epoch": 1796399869.8380048,
-  "updated_at": "09:27:49 PM IST"
+  "epoch": 1796399888.844438,
+  "updated_at": "09:28:08 PM IST"
 }
