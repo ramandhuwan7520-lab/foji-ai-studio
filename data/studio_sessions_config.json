@@ -1,6 +1,6 @@
 {
   "master_auto_enabled": true,
-  "videos_per_session": 1,
+  "videos_per_session": 3,
   "gap_minutes_between_videos": 2,
   "posting_slots_ist": [
     "06:30",
@@ -19,9 +19,8 @@
       "time_ist": "00:19",
       "display": "12:19 AM",
       "enabled": true,
-      "skip_date": "",
-      "videos_count": 1,
-      "count": 1
+      "skip_date": "2026-11-20",
+      "last_triggered_date": "2026-12-04"
     },
     {
       "id": "S2",
@@ -30,8 +29,7 @@
       "display": "06:19 AM",
       "enabled": true,
       "skip_date": "",
-      "videos_count": 1,
-      "count": 1
+      "last_triggered_date": "2026-12-04"
     },
     {
       "id": "S3",
@@ -40,8 +38,7 @@
       "display": "11:19 AM",
       "enabled": true,
       "skip_date": "",
-      "videos_count": 1,
-      "count": 1
+      "last_triggered_date": "2026-12-04"
     },
     {
       "id": "S4",
@@ -50,8 +47,6 @@
       "display": "04:19 PM",
       "enabled": true,
       "skip_date": "",
-      "videos_count": 1,
-      "count": 1,
       "last_triggered_date": "2026-12-04"
     },
     {
@@ -60,10 +55,9 @@
       "time_ist": "21:19",
       "display": "09:19 PM",
       "enabled": true,
-      "skip_date": "",
-      "videos_count": 1,
-      "count": 1
+      "skip_date": "2026-11-20",
+      "last_triggered_date": "2026-12-03"
     }
   ],
-  "updated_at_ist": "19 Nov 2026, 10:07 PM IST"
+  "updated_at_ist": "20 Nov 2026, 11:59 PM IST"
 }
