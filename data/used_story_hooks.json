@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-21 21:23",
-    "track": "border_night_reality",
-    "title": "LOC Border Raat Ki Asli Pehredari — Part 1: Border Ka Safed Jhoot",
-    "loc": "",
-    "d1": "Bawli, afwahon pe mat ja, tera yo fauji border pe AC ki hawa kha raha hai, tu so ja!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-21 21:33",
     "track": "border_night_reality",
     "title": "LOC Border Raat Ki Asli Pehredari — Part 1: Pyar Ka Safed Jhoot",
@@ -797,6 +789,14 @@
     "title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ka Dard E Dil",
     "loc": "",
     "d1": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-04 06:31",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ki Mess Wali Shayari",
+    "loc": "",
+    "d1": "Ustad: Oye Makra! Ye kya love letter likh raha hai? Duty chhod ke kab se kavi ban gaya tu? Makra!",
     "d2": ""
   }
 ]
