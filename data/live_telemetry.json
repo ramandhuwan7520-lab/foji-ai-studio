@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 28.5s stitched MP4 (11.17 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 28.5s stitched MP4 (11.17 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796410229.254155,
   "live_logs": [
-    "[12:28:56 AM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[12:29:03 AM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[12:29:04 AM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[12:29:08 AM] Clip 3/3: 3D Video Rendering (0.1 min)",
     "[12:30:25 AM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
     "[12:30:51 AM] Clip 3/3: Video Ready on Telegram & Frontend!",
     "[12:30:52 AM] Clip 3/3 downloaded OK (4.0 MB)",
-    "[12:30:52 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
+    "[12:30:52 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
+    "[12:31:08 AM] FFmpeg done (28.5s, 11.17 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1796410852.7294981,
-  "updated_at": "12:30:52 AM IST"
+  "epoch": 1796410868.9097016,
+  "updated_at": "12:31:08 AM IST"
 }
