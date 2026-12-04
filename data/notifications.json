@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796382082348",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 4: Makra Ki Ustad Mimicry Class | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "04:31 PM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796382082.3482885
+  },
+  {
     "id": "notif_1796369481340",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
