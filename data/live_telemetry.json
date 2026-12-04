@@ -1,11 +1,11 @@
 {
   "step_num": 4,
-  "step_title": "Clip 3/3 Failover -> Acc #2",
-  "sub_detail": "Switching Clip 3/3 to Account #2...",
-  "step_name": "Clip 3/3 Failover -> Acc #2",
-  "detail": "Switching Clip 3/3 to Account #2...",
+  "step_title": "Clip 3/3 (Acc #2): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 3/3 (Acc #2): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 52,
+  "progress": 54,
   "pro_master": true,
   "stage_key": "clip_3",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796346064.1139123,
   "live_logs": [
-    "[06:36:29 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
     "[06:36:37 AM] Clip 2/3: Video Ready on Telegram & Frontend!",
     "[06:36:37 AM] Clip 2/3 downloaded OK (3.6 MB)",
     "[06:36:41 AM] Clip 3/3 launching Veo (833 chars) on Account #1",
     "[06:36:42 AM] Clip 3/3: AI Episodic Script",
     "[06:36:44 AM] Clip 3/3: Cookie Sign-In (Account #1)",
     "[06:37:11 AM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[06:37:29 AM] Failover switched Clip 3/3 to Account #2"
+    "[06:37:29 AM] Failover switched Clip 3/3 to Account #2",
+    "[06:37:31 AM] Clip 3/3: AI Episodic Script"
   ],
-  "epoch": 1796346449.7758367,
-  "updated_at": "06:37:29 AM IST"
+  "epoch": 1796346451.0118887,
+  "updated_at": "06:37:31 AM IST"
 }
