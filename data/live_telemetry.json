@@ -1,29 +1,22 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): Rendering 3D Video (6.4 min)",
-  "sub_detail": "Gemini Veo rendering _TMP_CLIP2_1796364406_chm_bhm_clash.mp4... (384s elapsed)",
-  "step_name": "Clip 2/3 (Acc #1): Rendering 3D Video (6.4 min)",
-  "detail": "Gemini Veo rendering _TMP_CLIP2_1796364406_chm_bhm_clash.mp4... (384s elapsed)",
+  "step_num": 1,
+  "step_title": "Director: Writing 3-Clip (30s) Story",
+  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_name": "Director: Writing 3-Clip (30s) Story",
+  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
   "status": "active",
-  "progress": 47,
+  "progress": 10,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "director",
   "clips_total": 3,
-  "clips_done": 1,
+  "clips_done": 0,
   "account_slot": 1,
-  "story_title": "CHM / BHM Se Ladai & Mazak — Part 4: Makra Vs Khadoos CHM Roast",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796363410.8237736,
+  "started_epoch": 1796364922.7234678,
   "live_logs": [
-    "[11:36:46 AM] Clip 2/3: AI Episodic Script",
-    "[11:36:47 AM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[11:37:14 AM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[11:37:25 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
-    "[11:37:33 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
-    "[11:37:39 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
-    "[11:37:40 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
-    "[11:37:44 AM] Clip 2/3: 3D Video Rendering (0.1 min)"
+    "[11:45:22 AM] Director started 3-Clip (30s) story on Account #1"
   ],
-  "epoch": 1796364849.1842532,
-  "updated_at": "11:44:09 AM IST"
+  "epoch": 1796364922.7235262,
+  "updated_at": "11:45:22 AM IST"
 }
