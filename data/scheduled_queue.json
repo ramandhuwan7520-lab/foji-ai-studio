@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 4,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 4: Makra Aur Khadoos CHM Ka Fallin Roast",
+      "episode_title": "Makra Aur Khadoos CHM Ka Fallin Roast",
+      "caption": "🎖️ Makra Aur Khadoos CHM Ka Fallin Roast | CHM / BHM Se Ladai & Mazak (Part #4)\n\n🔥 CHM ke dande ka khauf baaki platoon ko hoga,\nHaryanvi fauji toh senior ke samne bhi bindaas hi rahega!\n\n🎵 Vibe: Energetic Haryanvi beat with playful dholak and whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #chmroast #armycomedy",
+      "dialogue": "CHM: Oye Makra! Fall-in se bachne ko nakli patti kyun baandhi hai? Makra: Ustad ji, patti nakli hai par dukh! / CHM: Bakwas mat kar! Chal abhi guard room ke paanch chakkar laga! Makra: Saab, chakkar main lagaunga toh aapki BP! / CHM: Abe saale! Tere aage toh poori platoon fail hai! Makra: Ustad ji! Aapka danda sakht hai par meri Haryanvi!",
+      "viral_hook_banner": "MAKRA VS KHADOOS CHM ROAST",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.5,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796365840.211185,
+      "created_at": "04 Dec 2026, 12:00 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
@@ -3622,7 +3645,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796350214.43286,
+  "updated_epoch": 1796365840.9269242,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
