@@ -25,28 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
-      "video_file": "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4",
-      "title": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 3: Mess Ka Ragda Aur Asli Maafi",
-      "track_id": "fauji_dosti_barracks",
-      "part_number": 3,
-      "dialogue": "Ustad ji, internet aali maafi toh trend hai, mhari vardi ka yo pasina hi asli haqiqat hai!",
-      "shayari": "Baatan te maafi mangna toh shehar ka riwaaj hai,\nMhare liye toh yo pasina hi vardi ka taaj hai.",
-      "caption": "🎖️ Part 3: Mess Ka Ragda Aur Asli Maafi | Fauji Dosti & Barracks Ki Asli Zindagi\n\n🗣️ \"Ustad ji, internet aali maafi toh trend hai, mhari vardi ka yo pasina hi asli haqiqat hai!\"\n\n🔥 Baatan te maafi mangna toh shehar ka riwaaj hai,\nMhare liye toh yo pasina hi vardi ka taaj hai.\n\n🎵 Vibe: Sadda dil vi fauji, saddi jaan vi fauji... (High-energy folk dhol mix)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "23 Nov 2026, 06:26 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-04_06:30",
-      "scheduled_epoch": 1796346000.0,
-      "scheduled_display": "04 Dec 2026 at 06:30 AM IST",
-      "date_label": "04 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-04T06:30:00+05:30",
-      "scheduled_for": "2026-12-04 06:30:00",
-      "scheduled_full_badge": "04 Dec 2026 • 06:30 AM IST",
-      "locked_at": 1795398812.3162782
-    },
-    {
       "id": "vid_Video_087_BorderNightReality_Part_03_1123_062648.mp4",
       "video_file": "Video_087_BorderNightReality_Part_03_1123_062648.mp4",
       "title": "LOC Border Raat Ki Asli Pehredari — Part 3: Barracks Ka Gen Z Swag",
@@ -3581,7 +3559,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796345938.9730673,
+  "updated_epoch": 1796346026.6158853,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4582,6 +4560,7 @@
     "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
     "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
     "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
-    "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4"
+    "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
+    "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4"
   ]
 }
