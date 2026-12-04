@@ -1,29 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP2_1796345596_fauji_shayari_chutkule.mp4...",
-  "step_name": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP2_1796345596_fauji_shayari_chutkule.mp4...",
+  "step_num": 4,
+  "step_title": "Clip 3/3 Starting (Acc #1)",
+  "sub_detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: Shayar ki kadr kar kamine! Billa: Jis din tu ragde se bachega, us di",
+  "step_name": "Clip 3/3 Starting (Acc #1)",
+  "detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: Shayar ki kadr kar kamine! Billa: Jis din tu ragde se bachega, us di",
   "status": "active",
-  "progress": 49,
+  "progress": 50,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "clip_3",
   "clips_total": 3,
-  "clips_done": 1,
+  "clips_done": 2,
   "account_slot": 1,
   "story_title": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ka Dard E Dil",
   "qa_badge": "",
   "started_epoch": 1796345403.7633772,
   "live_logs": [
-    "[06:23:17 AM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[06:23:44 AM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[06:23:55 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[06:24:03 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[06:24:10 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[06:24:11 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[06:24:15 AM] Clip 2/3: 3D Video Rendering (0.1 min)",
-    "[06:25:24 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[06:25:24 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[06:25:32 AM] Clip 2/3: Video Ready on Telegram & Frontend!",
+    "[06:25:32 AM] Clip 2/3 downloaded OK (3.2 MB)",
+    "[06:25:36 AM] Clip 3/3 launching Veo (825 chars) on Account #1"
   ],
-  "epoch": 1796345724.1501014,
-  "updated_at": "06:25:24 AM IST"
+  "epoch": 1796345736.3283627,
+  "updated_at": "06:25:36 AM IST"
 }
