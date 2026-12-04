@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "03 Dec 2026, 07:03 PM IST",
-  "updated_epoch": 1796304826.406374,
-  "total_recorded": 1,
+  "updated_at": "04 Dec 2026, 06:29 AM IST",
+  "updated_epoch": 1796345940.3701456,
+  "total_recorded": 2,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -18,6 +18,29 @@
       "qa_status": "CLEAN",
       "created_epoch": 1796304826.4062905,
       "created_at": "03 Dec 2026, 07:03 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 3,
+      "story_clips": 3,
+      "episode_title": "Makra Ka Dard E Dil",
+      "hook_banner": "MAKRA BANA NAKLI SHAYAR",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham! / Makra: Arre sun to sahi! Ishq mein hum barbad ho gaye. Billa: Abe tu barbad",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796345940.3700838,
+      "created_at": "04 Dec 2026, 06:29 AM IST",
       "published_epoch": 0.0,
       "ig_media_id": "",
       "yt_video_id": "",
@@ -47,6 +70,12 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
+      "generated": 1,
+      "hits": 0,
+      "flops": 0,
+      "avg_qa": 98.0
+    },
+    "fauji_shayari_chutkule": {
       "generated": 1,
       "hits": 0,
       "flops": 0,
