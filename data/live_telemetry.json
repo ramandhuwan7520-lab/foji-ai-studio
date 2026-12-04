@@ -1,11 +1,11 @@
 {
   "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): AI Episodic Script",
-  "sub_detail": "Generating fresh connected script & wardrobe...",
-  "step_name": "Clip 2/3 (Acc #1): AI Episodic Script",
-  "detail": "Generating fresh connected script & wardrobe...",
+  "step_title": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
+  "sub_detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
+  "step_name": "Clip 2/3 (Acc #1): Create Video & 9:16 Portrait",
+  "detail": "Selecting Create Video + 9:16 + Uploading (Makra Only (Solo Army Scene))...",
   "status": "active",
-  "progress": 35,
+  "progress": 40,
   "pro_master": true,
   "stage_key": "clip_2",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796381446.336015,
   "live_logs": [
-    "[04:23:01 PM] Clip 1/3: Step 6: Rendering 3D Video (Acc #1)",
-    "[04:23:02 PM] Clip 1/3: Prompt Sent -> Rendering Started!",
     "[04:23:07 PM] Clip 1/3: 3D Video Rendering (0.1 min)",
     "[04:23:59 PM] Clip 1/3: 🎵 Mixing Genre BGM & Mastering...",
     "[04:24:10 PM] Clip 1/3: Video Ready on Telegram & Frontend!",
     "[04:24:10 PM] Clip 1/3 downloaded OK (4.4 MB)",
     "[04:24:14 PM] Clip 2/3 launching Veo (834 chars) on Account #1",
-    "[04:24:16 PM] Clip 2/3: AI Episodic Script"
+    "[04:24:16 PM] Clip 2/3: AI Episodic Script",
+    "[04:24:17 PM] Clip 2/3: Cookie Sign-In (Account #1)",
+    "[04:24:45 PM] Clip 2/3: Create Video & 9:16 Portrait"
   ],
-  "epoch": 1796381656.3134537,
-  "updated_at": "04:24:16 PM IST"
+  "epoch": 1796381685.119818,
+  "updated_at": "04:24:45 PM IST"
 }
