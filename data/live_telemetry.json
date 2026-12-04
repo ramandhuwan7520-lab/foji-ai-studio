@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 19.0s stitched MP4 (7.01 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 19.0s stitched MP4 (7.01 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 2,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796346064.1139123,
   "live_logs": [
-    "[06:36:42 AM] Clip 3/3: AI Episodic Script",
     "[06:36:44 AM] Clip 3/3: Cookie Sign-In (Account #1)",
     "[06:37:11 AM] Clip 3/3: Create Video & 9:16 Portrait",
     "[06:37:29 AM] Failover switched Clip 3/3 to Account #2",
     "[06:37:31 AM] Clip 3/3: AI Episodic Script",
     "[06:37:32 AM] Clip 3/3: Cookie Sign-In (Account #2)",
     "[06:39:18 AM] Zero-Waste Guard: assembling Clip 1 + Clip 2 as full 20s reel",
-    "[06:39:18 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+    "[06:39:18 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
+    "[06:39:30 AM] FFmpeg done (19.0s, 7.01 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1796346558.3494985,
-  "updated_at": "06:39:18 AM IST"
+  "epoch": 1796346570.1998007,
+  "updated_at": "06:39:30 AM IST"
 }
