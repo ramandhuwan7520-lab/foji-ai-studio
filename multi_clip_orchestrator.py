@@ -142,22 +142,11 @@ def _emit_pro_telemetry(
 
 
 def _has_account_2_available():
-    return (
-        os.path.isfile("gemini_cookies_secret_2.txt")
-        or bool((os.getenv("GEMINI_COOKIES_JSON_2") or "").strip())
-        or os.path.isfile("data/acc2_master_backup.json")
-    )
+    # Account #2 permanently disabled (Account #1 only)
+    return False
 
 
 def _get_starting_account_slot():
-    """Returns which account (1 or 2) should generate this complete story."""
-    try:
-        ds = fud.get_director_state() or {}
-        rot_enabled = bool(ds.get("acc2_rotation_enabled", False))
-        if rot_enabled and _has_account_2_available():
-            return 2 if int(ds.get("next_account_slot", 1)) == 2 else 1
-    except Exception:
-        pass
     return 1
 
 
@@ -622,9 +611,10 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
 
             # Smart Retry on SAME healthy account if it was a transient Veo hang (NOT a limit/login error!)
             if not clip_path and not _is_limit_or_auth_error(last_err):
-                print(f"🔁 [Smart Retry] Transient Veo hang on Account #{active_slot} (quota still active) -> 1 clean retry on Account #{active_slot}...")
-                _append_live_log(f"Clip {idx}/{total_clips} transient stall -> retrying cleanly on Account #{active_slot}")
-                time.sleep(5)
+                wait_r = 35 if "high traffic" in last_err.lower() else 8
+                print(f"🔁 [Smart Retry] Account #{active_slot} transient issue -> waiting {wait_r}s & retrying cleanly on Account #{active_slot}...")
+                _append_live_log(f"Clip {idx}/{total_clips} waiting {wait_r}s -> retrying on Account #{active_slot}")
+                time.sleep(wait_r)
                 try:
                     clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
                 except Exception as ce_r:
