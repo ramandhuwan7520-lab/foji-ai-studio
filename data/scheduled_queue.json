@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4",
-      "track_id": "senior_mimicry",
-      "track_name": "Seniors & Ustad Ki Mimicry",
-      "part_number": 4,
-      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 4: Makra Ki Ustad Mimicry Class",
-      "episode_title": "Makra Ki Ustad Mimicry Class",
-      "caption": "🎖️ Makra Ki Ustad Mimicry Class | Seniors & Ustad Ki Mimicry (Part #4)\n\n🔥 Ustad ki acting karke shaan dikha rahe the, peeche Ustad khada tha hum toh aasmaan dekh rahe the!\n\n🎵 Vibe: Funny brass band Haryanvi army comedy theme beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts",
-      "dialogue": "Makra: 'Raju! Ustad bolta hai—Abe dhakkan, pet andar kar!' Raju: 'Oye Makra! Peeche ghoom, Ustad khada hai!' / Makra: 'Ustad ki mooch toh billi jaisi hai!' Ustad: 'Oye bilota! Mooch billi jaisi, toh bolti kyun band hai?' / Makra: 'Ustad ji! Acting se jawano ka morale badha raha tha!' Ustad: 'Abe morale chhod, das round ground ke laga!'",
-      "viral_hook_banner": "USTAD KI MIMICRY PAD GAYI BHAARI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.5,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796382079.6006258,
-      "created_at": "04 Dec 2026, 04:31 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-04_18:30",
-      "scheduled_epoch": 1796389200.0,
-      "scheduled_display": "04 Dec 2026 at 06:30 PM IST",
-      "date_label": "04 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-04T18:30:00+05:30",
-      "scheduled_for": "2026-12-04 18:30:00",
-      "scheduled_full_badge": "04 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
       "track_id": "chm_bhm_clash",
@@ -1834,7 +1803,7 @@
       "ig_media_pk": "4043822740542781715"
     }
   ],
-  "updated_epoch": 1796385706.6032054,
+  "updated_epoch": 1796389214.448887,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -2835,6 +2804,7 @@
     "Video_081_FestivalOnDuty_Part_02_1122_162608.mp4",
     "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
     "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
-    "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4"
+    "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
+    "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4"
   ]
 }
