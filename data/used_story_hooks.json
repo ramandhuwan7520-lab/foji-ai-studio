@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 11:23",
-    "track": "fauji_dosti_barracks",
-    "title": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 2: Station Ki Baarish Aur Maa Ki Call",
-    "loc": "",
-    "d1": "Bawli, duniya BTS pe nache, par mere liye teri chai aur maa ki call hi asli sukoon hai!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-22 11:27",
     "track": "border_night_reality",
     "title": "LOC Border Raat Ki Asli Pehredari — Part 2: Trunk Ka Asli Raaz",
@@ -797,6 +789,14 @@
     "title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ka Desi Shayari Dhamaal",
     "loc": "",
     "d1": "Makra: Sun Billa! Dil diya tha jise, wo churan nikal gayi! Billa: Abe dhakkan, pehle roll-call mein pait andar karna!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-05 16:50",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ka Desi PT Roast",
+    "loc": "",
+    "d1": "Havildar: Abe Makra! Thali baja ke kya jugalbandi pel raha hai? Makra: Ustad, PT ke dard pe gazal gaa raha!",
     "d2": ""
   }
 ]
