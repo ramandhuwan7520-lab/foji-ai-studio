@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 28.2s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 28.2s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796485831.0079958,
   "live_logs": [
-    "[09:25:31 PM] Starting Scene 3/3 in the same Gemini chat...",
     "[09:25:31 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[09:27:15 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796486235.mp4...",
     "[09:27:21 PM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=6fb9096a)!",
     "[09:27:21 PM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
     "[09:27:22 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
     "[09:27:36 PM] FFmpeg done (28.2s, 9.49 MB) -> Running 9-Frame Vision QA",
-    "[09:28:48 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[09:28:48 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[09:29:01 PM] DONE! Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796486328.0114913,
-  "updated_at": "09:28:48 PM IST"
+  "epoch": 1796486341.4068587,
+  "updated_at": "09:29:01 PM IST"
 }
