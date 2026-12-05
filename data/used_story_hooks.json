@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 11:20",
-    "track": "chhutti_ghar_wapsi",
-    "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 2: Subah Ka Pehla Kadam",
-    "loc": "",
-    "d1": "Bawli, gaon ki mitti ki khushbu aur maa ke pairon ki dhool ne saari thakaan mita di!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-22 11:23",
     "track": "fauji_dosti_barracks",
     "title": "Fauji Dosti & Barracks Ki Asli Zindagi — Part 2: Station Ki Baarish Aur Maa Ki Call",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
     "loc": "",
     "d1": "Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai? Dimag kharab ho gaya!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-05 16:20",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ka Desi Shayari Dhamaal",
+    "loc": "",
+    "d1": "Makra: Sun Billa! Dil diya tha jise, wo churan nikal gayi! Billa: Abe dhakkan, pehle roll-call mein pait andar karna!",
     "d2": ""
   }
 ]
