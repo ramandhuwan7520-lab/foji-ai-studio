@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "12:35:59 AM",
-  "epoch": 1796497559.359084
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 5: Makra Ki Ustad Mimicry Ka Khulasa",
+  "qa_badge": "",
+  "started_epoch": 1796496631.3097057,
+  "live_logs": [
+    "[12:33:10 AM] Scene 3 baseline DOM -> videos=2, model_turns=5",
+    "[12:35:04 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
+    "[12:35:04 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
+    "[12:35:04 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[12:35:43 AM] Scene 3 baseline DOM -> videos=2, model_turns=5",
+    "[12:36:39 AM] ⚠️ Scene 3 failed (retryable_error: I encountered an error doing what you asked. Could you try again?) -> will retry in SAME chat.",
+    "[12:36:40 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
+    "[12:36:40 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1796497600.725731,
+  "updated_at": "12:36:40 AM IST"
 }
