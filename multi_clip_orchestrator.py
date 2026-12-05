@@ -569,100 +569,100 @@ def run_pro_master_video_pipeline(force_track_id=None, custom_idea="", num_clips
     _RUN_CTX["clips_total"] = total_clips
     _append_live_log(f"Script Ready: {story_pkg['episode_title']} | Hook: {story_pkg['viral_hook_banner']}")
 
-    # STAGE 2: SEQUENTIAL MULTI-CLIP VEO GENERATION
-    alt_slot = 2 if active_slot == 1 else 1
-    has_acc2 = _has_account_2_available()
-    failed_slots = set()
+    # STAGE 2: SINGLE-CHAT PERSISTENT GEMINI ENGINE (1 LOGIN -> 1 CHAT -> ALL SCENES)
+    import single_chat_video_engine as scve
+
+    active_slot = 1
+    _RUN_CTX["account_slot"] = active_slot
+    _ensure_account_email_env(active_slot)
     generated_clips = []
+
+    def _pick_char_img(candidates):
+        for p in candidates:
+            if p and os.path.isfile(p):
+                return os.path.abspath(p)
+        return None
+
+    foji_img = _pick_char_img([
+        story_pkg.get("foji_img"),
+        story_pkg.get("character_image"),
+        os.path.join("assets", "characters", "foji.png"),
+        os.path.join("assets", "foji.png"),
+        os.path.join("characters", "foji.png"),
+    ])
+    fojan_img = None
+    if story_pkg.get("include_meera", False):
+        fojan_img = _pick_char_img([
+            story_pkg.get("fojan_img"),
+            story_pkg.get("meera_image"),
+            os.path.join("assets", "characters", "fojan.png"),
+            os.path.join("assets", "characters", "meera.png"),
+            os.path.join("assets", "fojan.png"),
+            os.path.join("characters", "fojan.png"),
+        ])
+
+    scene_prompts = [sc["veo_prompt"] for sc in scenes]
+    sc_out_dir = os.path.abspath(os.path.join("output", "single_chat_clips", f"run_{int(time.time())}"))
 
     print(
         f"\n======================================================================\n"
-        f"🚀 [PRO MASTER ORCHESTRATOR] Starting {total_clips}-Clip ({total_clips * 10}s) Story on Account #{active_slot}\n"
+        f"🚀 [PRO MASTER SINGLE-CHAT] Starting {total_clips}-Scene ({total_clips * 10}s) Story on Account #1\n"
         f"   Title : {story_pkg['emotion_name']}\n"
-        f"   Hook  : {story_pkg['viral_hook_banner']} | SoloMale={not story_pkg['include_meera']}\n"
-        f"   Prompt Lengths: {[len(s['veo_prompt']) for s in scenes]} chars\n"
+        f"   Hook  : {story_pkg['viral_hook_banner']} | SoloMale={not story_pkg.get('include_meera', False)}\n"
+        f"   Chars : foji={bool(foji_img)} | fojan={bool(fojan_img)}\n"
+        f"   Prompt Lengths: {[len(p) for p in scene_prompts]} chars\n"
         f"======================================================================"
     )
 
     try:
-        for idx, sc in enumerate(scenes, start=1):
-            _RUN_CTX["account_slot"] = active_slot
+        def _sc_tel(step_num, title, detail, pct):
             _emit_pro_telemetry(
-                1 + idx,
-                f"Clip {idx}/{total_clips} Starting (Acc #{active_slot})",
-                f"Scene {idx} ({sc.get('beat_role', '')}): {sc.get('dialogue_hinglish', '')[:75]}",
+                step_num,
+                title,
+                detail,
                 "active",
-                14 + (idx - 1) * (56 // total_clips),
-                stage_key=f"clip_{idx}",
+                pct,
+                stage_key=f"clip_{max(1, min(total_clips, step_num - 1))}",
                 clips_total=total_clips,
-                clips_done=len(generated_clips),
+                clips_done=max(0, step_num - 2),
                 account_slot=active_slot,
-                log_line=f"Clip {idx}/{total_clips} launching Veo ({len(sc['veo_prompt'])} chars) on Account #{active_slot}"
+                log_line=f"{title}: {detail}"
             )
-            print(f"\n🎥 [Clip {idx}/{total_clips}] Generating on Account #{active_slot} ({len(sc['veo_prompt'])} chars) | {sc.get('dialogue_hinglish')}")
 
-            clip_path = None
-            last_err = ""
-            try:
-                clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
-            except Exception as ce:
-                last_err = str(ce)
-                print(f"⚠️ [Clip {idx}/{total_clips}] Account #{active_slot} error: {last_err}")
+        sc_res = scve.run_single_chat_scenes(
+            scene_prompts=scene_prompts,
+            foji_img=foji_img,
+            fojan_img=fojan_img,
+            out_dir=sc_out_dir,
+            telemetry_cb=_sc_tel,
+            log_cb=_append_live_log,
+            max_retries_per_scene=2,
+        )
 
-            # Smart Retry on SAME healthy account if it was a transient Veo hang (NOT a limit/login error!)
-            if not clip_path and not _is_limit_or_auth_error(last_err):
-                wait_r = 35 if "high traffic" in last_err.lower() else 8
-                print(f"🔁 [Smart Retry] Account #{active_slot} transient issue -> waiting {wait_r}s & retrying cleanly on Account #{active_slot}...")
-                _append_live_log(f"Clip {idx}/{total_clips} waiting {wait_r}s -> retrying on Account #{active_slot}")
-                time.sleep(wait_r)
-                try:
-                    clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
-                except Exception as ce_r:
-                    last_err = str(ce_r)
-                    print(f"⚠️ [Clip {idx}/{total_clips}] Retry Account #{active_slot} error: {last_err}")
+        sc_mode = sc_res.get("mode") or ""
+        generated_clips = list(sc_res.get("clips") or [])
 
-            # Failover to alternate account ONLY if current account hit limit or failed retry
-            if not clip_path and has_acc2 and alt_slot not in failed_slots:
-                failed_slots.add(active_slot)
-                print(f"🔁 [Account Failover] Account #{active_slot} failed/limit on Clip {idx} -> Trying Account #{alt_slot}!")
-                active_slot, alt_slot = alt_slot, active_slot
-                _RUN_CTX["account_slot"] = active_slot
-                _emit_pro_telemetry(
-                    1 + idx,
-                    f"Clip {idx}/{total_clips} Failover -> Acc #{active_slot}",
-                    f"Switching Clip {idx}/{total_clips} to Account #{active_slot}...",
-                    "active",
-                    16 + (idx - 1) * (56 // total_clips),
-                    stage_key=f"clip_{idx}",
-                    clips_total=total_clips,
-                    clips_done=len(generated_clips),
-                    account_slot=active_slot,
-                    log_line=f"Failover switched Clip {idx}/{total_clips} to Account #{active_slot}"
-                )
-                try:
-                    clip_path = _generate_single_scene_clip(sc, story_pkg, idx, total_clips, active_slot)
-                except Exception as ce2:
-                    print(f"⚠️ [Clip {idx}/{total_clips}] Failover Account #{active_slot} error: {ce2}")
-
-            if clip_path and os.path.isfile(clip_path):
-                generated_clips.append(clip_path)
-                mb = os.path.getsize(clip_path) / (1024 * 1024)
-                print(f"✅ [Clip {idx}/{total_clips}] Ready ({mb:.2f} MB) -> {os.path.basename(clip_path)}")
-                _append_live_log(f"Clip {idx}/{total_clips} downloaded OK ({mb:.1f} MB)")
-                if idx < total_clips:
-                    time.sleep(4)
+        if not sc_res.get("ok"):
+            if sc_res.get("abort_reason") == "limit":
+                raise RuntimeError(f"🛑 Gemini Veo Limit Reached (Single-Chat Aborted): {sc_res.get('error')}")
+            # Zero-Waste Guard: if Scene 3 failed after 2 valid clips succeeded, still stitch 20s reel!
+            if len(generated_clips) >= 2:
+                print("🛡️ [Zero-Waste Guard] Scene 3 failed — assembling first 2 clips as complete 20s reel!")
+                _append_live_log("Zero-Waste Guard: assembling 2 completed clips as full 20s reel")
+                sc_mode = "multi_clip_stitch"
             else:
-                if idx == 3 and len(generated_clips) == 2:
-                    print("🛡️ [Zero-Waste Guard] Clip 3 hit limit/error — assembling Clip 1 + Clip 2 as complete 20s reel!")
-                    _append_live_log("Zero-Waste Guard: assembling Clip 1 + Clip 2 as full 20s reel")
-                    break
-                raise RuntimeError(f"Clip {idx}/{total_clips} failed on available account(s) (completed {len(generated_clips)} clips).")
+                raise RuntimeError(f"Single-Chat Engine failed: {sc_res.get('error')}")
 
-        if len(generated_clips) < 2:
-            raise RuntimeError(f"Only {len(generated_clips)} clip(s) generated — minimum 2 required for Pro Master stitch!")
+        if sc_mode == "extended_single":
+            if len(generated_clips) < 1:
+                raise RuntimeError("Extended single-video mode returned no clip!")
+            print(f"🌟 [Single-Chat] Extended single video ({sc_res.get('final_duration', 0):.1f}s) -> direct FFmpeg polish!")
+        else:
+            if len(generated_clips) < 2:
+                raise RuntimeError(f"Only {len(generated_clips)} clip(s) generated — minimum 2 required for Pro Master stitch!")
 
         final_bname = story_pkg["video_file"]
-        if len(generated_clips) != total_clips:
+        if sc_mode != "extended_single" and len(generated_clips) != total_clips:
             final_bname = re.sub(r"Video_PRO\dC_", f"Video_PRO{len(generated_clips)}C_", final_bname)
             story_pkg["video_file"] = final_bname
 
