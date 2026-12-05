@@ -1,29 +1,8 @@
 {
-  "step_num": 8,
-  "step_title": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
-  "sub_detail": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
-  "step_name": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
-  "detail": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
-  "status": "completed",
-  "progress": 100,
-  "pro_master": true,
-  "stage_key": "done",
-  "clips_total": 3,
-  "clips_done": 3,
-  "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
-  "qa_badge": "Vision QA: 98/100 CLEAN",
-  "started_epoch": 1796449794.676139,
-  "live_logs": [
-    "[11:27:33 AM] Clip 3/3: 3D Video Rendering (0.1 min)",
-    "[11:28:42 AM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
-    "[11:28:51 AM] Clip 3/3: Video Ready on Telegram & Frontend!",
-    "[11:28:51 AM] Clip 3/3 downloaded OK (3.8 MB)",
-    "[11:28:51 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
-    "[11:29:08 AM] FFmpeg done (28.5s, 10.85 MB) -> Running 9-Frame Vision QA",
-    "[11:30:02 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
-    "[11:30:22 AM] DONE! Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 ready for 6:30 PM IST Priority Slot"
-  ],
-  "epoch": 1796450422.6652615,
-  "updated_at": "11:30:22 AM IST"
+  "step_num": 0,
+  "step_title": "STANDBY",
+  "sub_detail": "Ready",
+  "status": "idle",
+  "progress": 0,
+  "epoch": 1796451591.2369611
 }
