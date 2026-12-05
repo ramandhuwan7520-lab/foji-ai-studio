@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 Starting (Acc #1)",
-  "sub_detail": "Scene 1 (Hook & Setup): Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai?",
-  "step_name": "Clip 1/3 Starting (Acc #1)",
-  "detail": "Scene 1 (Hook & Setup): Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai?",
+  "step_title": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "sub_detail": "Generating fresh connected script & wardrobe...",
+  "step_name": "Clip 1/3 (Acc #1): AI Episodic Script",
+  "detail": "Generating fresh connected script & wardrobe...",
   "status": "active",
-  "progress": 14,
+  "progress": 16,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -17,8 +17,9 @@
   "live_logs": [
     "[11:19:54 AM] Director started 3-Clip (30s) story on Account #1",
     "[11:20:10 AM] Script Ready: Sacchi Yaari Aur Vardi Ki Kasam | Hook: MAKRA NE CHUTTI KYUN CHODI",
-    "[11:20:10 AM] Clip 1/3 launching Veo (834 chars) on Account #1"
+    "[11:20:10 AM] Clip 1/3 launching Veo (834 chars) on Account #1",
+    "[11:20:11 AM] Clip 1/3: AI Episodic Script"
   ],
-  "epoch": 1796449810.1982644,
-  "updated_at": "11:20:10 AM IST"
+  "epoch": 1796449811.735288,
+  "updated_at": "11:20:11 AM IST"
 }
