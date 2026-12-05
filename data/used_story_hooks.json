@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 06:23",
-    "track": "festival_on_duty",
-    "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 1: Sandbag Ki Diwali Aur Tera Tohfa",
-    "loc": "",
-    "d1": "Bawli, duty pe Diwali toh matti ke diye mein hai, par tera yo chupa tohfa tyohar ban gaya!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-22 06:26",
     "track": "fauji_safar_train",
     "title": "Fauji Safar: Train, Trunk & Posting — Part 1: Afwahon Ka Safar",
@@ -797,6 +789,14 @@
     "title": "Dosto Ki Backchodi & Army Fun — Part 4: Makra Ka Desi Turbo Ghee Prank",
     "loc": "",
     "d1": "Raju: Oye Makra! Blanket ke niche steel jar kyu chupa raha hai? Makra: Abe dhakkan! Emergency protein hai, gyan mat!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-05 06:20",
+    "track": "firing_ops_reality",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill",
+    "loc": "",
+    "d1": "Ustad: Abe Makra! Keechad mein sandbag sar par rakh ke kya tamasha banaya? Makra: Desi raincoat hai, Ustad!",
     "d2": ""
   }
 ]
