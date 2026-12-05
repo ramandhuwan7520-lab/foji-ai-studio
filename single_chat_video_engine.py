@@ -1,9 +1,10 @@
-# SINGLE-CHAT PERSISTENT GEMINI VIDEO ENGINE (PRO v3.1 — TUPLE + SAME-CHAT FIXED)
+# SINGLE-CHAT PERSISTENT GEMINI VIDEO ENGINE (PRO v3.2 — ANTI-DUPLICATE + STRICT COUNT + TG SNAPSHOTS)
 import os
 import re
 import glob
 import time
 import shutil
+import hashlib
 import subprocess
 import gemini_bot as gb
 
@@ -47,6 +48,14 @@ def _is_transient_reply_error(text):
     return any(k in low for k in TRANSIENT_ERROR_KEYWORDS)
 
 
+def _file_sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(131072), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def probe_video_duration_sec(video_path):
     if not video_path or not os.path.isfile(video_path):
         return 0.0
@@ -81,26 +90,85 @@ def probe_video_duration_sec(video_path):
     return 0.0
 
 
-def _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300):
+def _snapshot_dom_video_state(driver):
+    """Counts exact <video> elements & model response turns currently in Gemini chat."""
+    js = """
+    const vids = Array.from(document.querySelectorAll('video')).map(v => {
+        const s = (v.currentSrc || v.src || (v.querySelector('source') ? v.querySelector('source').src : '') || '').trim();
+        return { src: s, ready: v.readyState || 0, dur: Number(v.duration || 0) };
+    }).filter(x => x.src.length > 0);
+    const turns = document.querySelectorAll('model-response, .model-response-text, message-content, [data-message-author-role="model"]').length;
+    const latestTurn = document.querySelectorAll('model-response');
+    let latestTurnHasVideo = false;
+    let latestTurnVideoSrc = '';
+    if (latestTurn.length > 0) {
+        const lastEl = latestTurn[latestTurn.length - 1];
+        const lv = lastEl.querySelector('video');
+        if (lv) {
+            const s = (lv.currentSrc || lv.src || (lv.querySelector('source') ? lv.querySelector('source').src : '') || '').trim();
+            if (s) {
+                latestTurnHasVideo = true;
+                latestTurnVideoSrc = s;
+            }
+        }
+    }
+    return {
+        video_count: vids.length,
+        video_srcs: vids.map(x => x.src),
+        latest_video_src: vids.length ? vids[vids.length - 1].src : '',
+        latest_video_ready: vids.length ? vids[vids.length - 1].ready : 0,
+        turn_count: turns,
+        model_response_count: latestTurn.length,
+        latest_turn_has_video: latestTurnHasVideo,
+        latest_turn_video_src: latestTurnVideoSrc
+    };
+    """
+    try:
+        res = driver.execute_script(js)
+        if isinstance(res, dict):
+            return res
+    except Exception:
+        pass
+    return {
+        "video_count": 0, "video_srcs": [], "latest_video_src": "",
+        "latest_video_ready": 0, "turn_count": 0, "model_response_count": 0,
+        "latest_turn_has_video": False, "latest_turn_video_src": ""
+    }
+
+
+def _wait_for_strictly_new_video_in_same_chat(
+    driver,
+    prev_video_count,
+    prev_model_resp_count,
+    seen_video_urls,
+    min_wait_sec=25,
+    max_wait_sec=320,
+):
+    """
+    Waits STRICTLY for a genuinely NEW video card created AFTER the latest prompt:
+      1) Enforces minimum 25s render wait (never grabs stale clip at t=5s).
+      2) Requires EITHER `video_count > prev_video_count` OR a brand-new `model-response`
+         turn (`model_response_count > prev_model_resp_count`) that contains a `<video>`.
+      3) Always returns the LATEST `<video>` URL (never an older clip!).
+    """
     start_ts = time.time()
     stable_idle_checks = 0
     last_reply = ""
+
     while (time.time() - start_ts) < max_wait_sec:
         time.sleep(5)
+        elapsed = time.time() - start_ts
+
+        dom = _snapshot_dom_video_state(driver)
         st = gb.get_gemini_reply_and_video_status(driver, seen_video_urls) or {}
-        new_urls = [u for u in (st.get("new_video_urls") or []) if u and u not in seen_video_urls]
         reply_txt = str(st.get("screen_reply_text") or "").strip()
         is_gen = bool(st.get("is_generating"))
         if reply_txt:
             last_reply = reply_txt
 
-        if new_urls:
-            return "ok", new_urls[-1], st.get("download_btn"), reply_txt
-
+        # Immediate limit check
         if _is_limit_error(reply_txt):
             return "limit", "", None, reply_txt
-
-        # Also check on-screen Veo quota banner periodically
         try:
             vc = gb.verify_create_video_selected_or_detect_limit(driver)
             if isinstance(vc, str) and vc.startswith("LIMIT:"):
@@ -108,27 +176,61 @@ def _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300):
         except Exception:
             pass
 
-        if not is_gen and _is_transient_reply_error(reply_txt):
+        # Gate 1: Never accept a video before min_wait_sec (prevents stale Clip 1 re-render grab!)
+        if elapsed < min_wait_sec:
+            continue
+
+        # Gate 2: Strictly require NEW <video> element count OR new model-response turn containing a video
+        v_count = int(dom.get("video_count") or 0)
+        mr_count = int(dom.get("model_response_count") or 0)
+        has_strictly_more_videos = (v_count > prev_video_count)
+        has_new_turn_video = (mr_count > prev_model_resp_count) and bool(dom.get("latest_turn_has_video"))
+
+        if has_strictly_more_videos or has_new_turn_video:
+            candidate_url = dom.get("latest_turn_video_src") or dom.get("latest_video_src") or ""
+            if candidate_url:
+                # Give video card 4s to stabilize overlay/download controls cleanly
+                time.sleep(4)
+                st_fresh = gb.get_gemini_reply_and_video_status(driver, seen_video_urls) or {}
+                return "ok", candidate_url, st_fresh.get("download_btn"), reply_txt
+
+        # Gate 3: Non-limit error / stopped rendering check (only after 45s)
+        if not is_gen and _is_transient_reply_error(reply_txt) and elapsed > 30:
             stable_idle_checks += 1
             if stable_idle_checks >= 2:
                 return "retryable_error", "", None, reply_txt
-        elif not is_gen and (time.time() - start_ts) > 55:
+        elif not is_gen and elapsed > 65:
             stable_idle_checks += 1
-            if stable_idle_checks >= 4:
-                return "retryable_error", "", None, last_reply or "Generation stopped without video"
+            if stable_idle_checks >= 5:
+                return "retryable_error", "", None, last_reply or "Generation stopped without new video"
         else:
             stable_idle_checks = 0
 
     return "timeout", "", None, last_reply or "Video generation timed out"
 
 
-def _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, scene_prompt):
+def _send_telegram_scene_snapshot(driver, scene_idx, total_scenes, step_num, pct, note):
+    """Sends a live Telegram chat screenshot confirming Scene N prompt was sent."""
+    try:
+        if hasattr(gb, "broadcast_live_step_snapshot"):
+            gb.broadcast_live_step_snapshot(
+                driver,
+                step_num,
+                f"🚀 Scene {scene_idx}/{total_scenes} Prompt Sent (Same Chat)",
+                note,
+                pct,
+                send_telegram=True,
+            )
+    except Exception as e:
+        print(f"⚠️ [Single-Chat] Telegram snapshot note: {e}", flush=True)
+
+
+def _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, scene_prompt, scene_idx, total_scenes, step_num, pct):
     try:
         gb.dismiss_any_agree_or_consent_popup(driver)
     except Exception:
         pass
 
-    # Check if Create Video mode is still active in the same chat or got reset
     vc = "NOT_YET"
     try:
         vc = str(gb.verify_create_video_selected_or_detect_limit(driver) or "NOT_YET")
@@ -139,7 +241,6 @@ def _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, scene_prompt)
         raise RuntimeError(vc)
 
     if vc == "OK":
-        # Create Video chip is ALREADY active in this chat -> attach chars + fill prompt + send
         if foji_img and os.path.isfile(foji_img):
             try:
                 gb.inject_character_files_into_gemini(driver, foji_img, fojan_img)
@@ -151,13 +252,25 @@ def _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, scene_prompt)
                 except Exception:
                     pass
         if not gb.fill_gemini_prompt_box_and_verify(driver, scene_prompt):
-            raise RuntimeError("Could not fill follow-up prompt in same chat.")
+            raise RuntimeError(f"Could not fill Scene {scene_idx} prompt in same chat.")
         time.sleep(1.2)
         gb.dismiss_any_agree_or_consent_popup(driver)
         gb.click_gemini_send_button_strictly(driver)
+        time.sleep(3.0)
+        _send_telegram_scene_snapshot(
+            driver, scene_idx, total_scenes, step_num, pct,
+            f"Scene {scene_idx}/{total_scenes} sent in SAME Gemini chat — waiting for NEW video render..."
+        )
     else:
-        # Create Video chip reset after previous clip -> re-run locked 13-step pipeline INSIDE THE SAME OPEN CHAT
+        # Re-select Create Video + 9:16 inside the SAME open chat
         gb.execute_locked_13_step_gemini_pipeline(driver, foji_img, fojan_img, scene_prompt)
+        time.sleep(2.0)
+        gb.dismiss_any_agree_or_consent_popup(driver)
+        # Always send a clearly labeled Scene N/Total screenshot to Telegram
+        _send_telegram_scene_snapshot(
+            driver, scene_idx, total_scenes, step_num, pct,
+            f"Scene {scene_idx}/{total_scenes} Video Mode active & sent in SAME chat — rendering..."
+        )
 
 
 def run_single_chat_scenes(
@@ -173,7 +286,6 @@ def run_single_chat_scenes(
     raw_dl_dir = os.path.abspath(out_dir)
     total_scenes = len(scene_prompts)
 
-    # Always resolve character photos via gemini_bot.find_image if caller missed .jpg/.png
     if (not foji_img or not os.path.isfile(foji_img)) and hasattr(gb, "find_image"):
         foji_img = gb.find_image("foji")
     if fojan_img is not None and (not os.path.isfile(fojan_img)) and hasattr(gb, "find_image"):
@@ -197,6 +309,7 @@ def run_single_chat_scenes(
     driver = None
     chrome_proc = None
     downloaded_clips = []
+    downloaded_hashes = set()
     seen_video_urls = set()
 
     try:
@@ -204,7 +317,6 @@ def run_single_chat_scenes(
         _tel(1, "Single-Chat Login (Acc #1)", "Opening 1 persistent Gemini session for all scenes...", 10)
         _log(f"Launching Chrome & signing into Gemini (Acc #1 | foji={bool(foji_img)}, fojan={bool(fojan_img)})...")
 
-        # FIX #1: Unpack 2-tuple (driver, chrome_proc) cleanly!
         launched = gb.launch_resilient_chrome_session(raw_dl_dir, start_blank=True)
         if isinstance(launched, tuple):
             driver, chrome_proc = launched[0], launched[1]
@@ -223,12 +335,8 @@ def run_single_chat_scenes(
             except Exception:
                 pass
 
-        # Snapshot any pre-existing video URLs before Scene 1
-        try:
-            init_st = gb.get_gemini_reply_and_video_status(driver, set()) or {}
-            seen_video_urls.update(init_st.get("new_video_urls") or [])
-        except Exception:
-            pass
+        init_dom = _snapshot_dom_video_state(driver)
+        seen_video_urls.update(init_dom.get("video_srcs") or [])
 
         for idx, prompt_text in enumerate(scene_prompts, start=1):
             step_map = min(idx + 1, 5)
@@ -242,16 +350,26 @@ def run_single_chat_scenes(
             for attempt in range(1, max_retries_per_scene + 2):
                 if attempt > 1:
                     _log(f"Scene {idx} retry {attempt - 1}/{max_retries_per_scene} in SAME chat (waiting 35s)...")
-                    _tel(step_map, f"Scene {idx}/{total_scenes} Retry", "Transient error -> retrying same prompt in same chat...", base_pct + 5)
+                    _tel(step_map, f"Scene {idx}/{total_scenes} Retry", "Retrying same prompt in same chat...", base_pct + 5)
                     time.sleep(35)
+
+                # Snapshot EXACT DOM counts BEFORE sending this scene's prompt!
+                pre_dom = _snapshot_dom_video_state(driver)
+                prev_v_count = int(pre_dom.get("video_count") or 0)
+                prev_mr_count = int(pre_dom.get("model_response_count") or 0)
+                seen_video_urls.update(pre_dom.get("video_srcs") or [])
+                _log(f"Scene {idx} baseline DOM -> videos={prev_v_count}, model_turns={prev_mr_count}")
 
                 try:
                     if idx == 1 and attempt == 1:
                         gb.execute_locked_13_step_gemini_pipeline(driver, foji_img, fojan_img, prompt_text)
-                        time.sleep(1.5)
+                        time.sleep(2.0)
                         gb.dismiss_any_agree_or_consent_popup(driver)
                     else:
-                        _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, prompt_text)
+                        _send_followup_scene_in_same_chat(
+                            driver, foji_img, fojan_img, prompt_text,
+                            idx, total_scenes, step_map, base_pct + 8
+                        )
                 except Exception as e_send:
                     last_err = str(e_send)
                     if _is_limit_error(last_err):
@@ -263,7 +381,15 @@ def run_single_chat_scenes(
                     _log(f"⚠️ Scene {idx} send issue (non-limit): {last_err[:150]}")
                     continue
 
-                status, new_url, dl_btn, reply_txt = _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300)
+                # STRICT WAIT: Only accept a genuinely NEW video card created after this prompt!
+                status, new_url, dl_btn, reply_txt = _wait_for_strictly_new_video_in_same_chat(
+                    driver,
+                    prev_video_count=prev_v_count,
+                    prev_model_resp_count=prev_mr_count,
+                    seen_video_urls=seen_video_urls,
+                    min_wait_sec=25,
+                    max_wait_sec=320,
+                )
 
                 if status == "limit":
                     _log(f"🛑 LIMIT REACHED on Scene {idx}: {reply_txt[:160]} -> Aborting immediately!")
@@ -280,7 +406,7 @@ def run_single_chat_scenes(
                 seen_video_urls.add(new_url)
                 clip_out = os.path.join(raw_dl_dir, f"scene_{idx:02d}_{int(time.time())}.mp4")
                 existing_mp4s = set(glob.glob(os.path.join(raw_dl_dir, "*.mp4")))
-                _log(f"Scene {idx} ready! Downloading clip to {os.path.basename(clip_out)}...")
+                _log(f"Scene {idx} NEW video confirmed in DOM! Downloading strictly latest clip -> {os.path.basename(clip_out)}...")
 
                 dl_ok = False
                 try:
@@ -305,9 +431,21 @@ def run_single_chat_scenes(
                     last_err = f"Download error: {e_dl}"
 
                 if dl_ok:
+                    # ANTI-DUPLICATE SHA-256 SHIELD: Never allow Clip N to be an exact copy of Clip 1..N-1!
+                    c_hash = _file_sha256(clip_out)
+                    if c_hash in downloaded_hashes:
+                        _log(f"🛡️ DUPLICATE CLIP BLOCKED on Scene {idx}! Downloaded file matched previous clip hash ({c_hash[:10]}). Removing & retrying!")
+                        try:
+                            os.remove(clip_out)
+                        except Exception:
+                            pass
+                        last_err = "Duplicate clip hash detected (stale previous clip)"
+                        continue
+
                     dur = probe_video_duration_sec(clip_out)
+                    downloaded_hashes.add(c_hash)
                     downloaded_clips.append(clip_out)
-                    _log(f"✅ Scene {idx}/{total_scenes} downloaded ({dur:.1f}s)!")
+                    _log(f"✅ Scene {idx}/{total_scenes} UNIQUE clip verified ({dur:.1f}s | sha={c_hash[:8]})!")
                     scene_ok = True
                     break
                 else:
@@ -320,10 +458,11 @@ def run_single_chat_scenes(
                     "error": f"Scene {idx}/{total_scenes} failed after retries: {last_err}",
                 }
 
+        # SMART DURATION CHECK ON FINAL VIDEO (Scene 3 / Last Clip)
         last_clip = downloaded_clips[-1]
         last_dur = probe_video_duration_sec(last_clip)
         if last_dur > 11.5:
-            _log(f"🌟 SMART DURATION CHECK: Last video is {last_dur:.1f}s (>11.5s) -> Using ONLY this single extended video for FFmpeg!")
+            _log(f"🌟 SMART DURATION CHECK: Final video is {last_dur:.1f}s (>11.5s) -> Using ONLY this single extended video for FFmpeg!")
             return {
                 "ok": True,
                 "mode": "extended_single",
@@ -333,7 +472,7 @@ def run_single_chat_scenes(
                 "error": "",
             }
         else:
-            _log(f"🎞️ SMART DURATION CHECK: Last video is {last_dur:.1f}s (<=11.5s) -> Stitching all {len(downloaded_clips)} clips via FFmpeg!")
+            _log(f"🎞️ SMART DURATION CHECK: Final video is {last_dur:.1f}s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene {len(downloaded_clips)} in exact order!")
             return {
                 "ok": True,
                 "mode": "multi_clip_stitch",
