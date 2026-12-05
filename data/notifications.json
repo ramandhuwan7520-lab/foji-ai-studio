@@ -1,23 +1,13 @@
 [
   {
-    "id": "notif_1796454033704",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 -> 08 Dec 2026 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "12:30 PM",
-    "date_str": "05 Dec 2026",
-    "timestamp": 1796454033.7040336
-  },
-  {
-    "id": "notif_1796454023355",
+    "id": "notif_1796454031885",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 locked for 30 Dec 2026 at 12:30 PM IST!",
     "status": "success",
     "time_str": "12:30 PM",
     "date_str": "05 Dec 2026",
-    "timestamp": 1796454023.3554318
+    "timestamp": 1796454031.885606
   },
   {
     "id": "notif_1796450415520",
