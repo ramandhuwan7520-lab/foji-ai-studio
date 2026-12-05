@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 4,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ki Savage Fauji Shayari",
-      "episode_title": "Makra Ki Savage Fauji Shayari",
-      "caption": "🎖️ Makra Ki Savage Fauji Shayari | Shayari, Desi Songs & Chutkule (Part #4)\n\n🔥 Sarhad pe khade hain hum, dushman ki aafat aayi hai, \nMakra ke hathon mein aaj bas chai aur shayari aayi hai!\n\n🎵 Vibe: Desi Balak Gaon Ke Haryanvi Vibe\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Makra: Billa, sun! Aaj dil mein ishq ki aandhi uthi hai! Billa: Aandhi nahi, ye subah wali daal pet mein! / Makra: Mera ishq border hai, vardi meri mehbooba! Billa: Aur tera sasur hai wo Ustad, jo danda leke guard duty! / Makra: Oye, shayari mein Ustad ka naam mat le! Billa: Naam kya? Wo peeche khada hai, ab danda hi tera!",
-      "viral_hook_banner": "MAKRA KA DESI SHAYARI SWAG",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.47,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796471393.7256382,
-      "created_at": "05 Dec 2026, 05:19 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4",
@@ -985,6 +962,37 @@
       "scheduled_iso": "2026-12-30T06:30:00+05:30",
       "scheduled_for": "2026-12-30 06:30:00",
       "scheduled_full_badge": "30 Dec 2026 • 06:30 AM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 4,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ki Savage Fauji Shayari",
+      "episode_title": "Makra Ki Savage Fauji Shayari",
+      "caption": "🎖️ Makra Ki Savage Fauji Shayari | Shayari, Desi Songs & Chutkule (Part #4)\n\n🔥 Sarhad pe khade hain hum, dushman ki aafat aayi hai, \nMakra ke hathon mein aaj bas chai aur shayari aayi hai!\n\n🎵 Vibe: Desi Balak Gaon Ke Haryanvi Vibe\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "dialogue": "Makra: Billa, sun! Aaj dil mein ishq ki aandhi uthi hai! Billa: Aandhi nahi, ye subah wali daal pet mein! / Makra: Mera ishq border hai, vardi meri mehbooba! Billa: Aur tera sasur hai wo Ustad, jo danda leke guard duty! / Makra: Oye, shayari mein Ustad ka naam mat le! Billa: Naam kya? Wo peeche khada hai, ab danda hi tera!",
+      "viral_hook_banner": "MAKRA KA DESI SHAYARI SWAG",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.47,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796471393.7256382,
+      "created_at": "05 Dec 2026, 05:19 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-30_12:30",
+      "scheduled_epoch": 1798614000.0,
+      "scheduled_display": "30 Dec 2026 at 12:30 PM IST",
+      "date_label": "30 Dec 2026",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-30T12:30:00+05:30",
+      "scheduled_for": "2026-12-30 12:30:00",
+      "scheduled_full_badge": "30 Dec 2026 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -1930,7 +1938,7 @@
       "ig_media_pk": "4044729207978320765"
     }
   ],
-  "updated_epoch": 1796471394.7246087,
+  "updated_epoch": 1796475013.1509771,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
