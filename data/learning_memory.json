@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "05 Dec 2026, 06:28 AM IST",
-  "updated_epoch": 1796432319.9851332,
-  "total_recorded": 7,
+  "updated_at": "05 Dec 2026, 11:30 AM IST",
+  "updated_epoch": 1796450415.5193908,
+  "total_recorded": 8,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -164,6 +164,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 4,
+      "story_clips": 3,
+      "episode_title": "Sacchi Yaari Aur Vardi Ki Kasam",
+      "hook_banner": "MAKRA NE CHUTTI KYUN CHODI",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai? Dimag kharab ho gaya! / Makra: Oye Raju, mera mann badal gaya! Ghar jaake kya karunga? Yahan tere saath ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796450415.519207,
+      "created_at": "05 Dec 2026, 11:30 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -185,7 +208,7 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
