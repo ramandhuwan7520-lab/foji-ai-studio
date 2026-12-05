@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 4,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 4: Makra Ka Desi Turbo Ghee Prank",
-      "episode_title": "Makra Ka Desi Turbo Ghee Prank",
-      "caption": "🎖️ Makra Ka Desi Turbo Ghee Prank | Dosto Ki Backchodi & Army Fun (Part #4)\n\n🔥 Ghee chupa ke socha tha PT se bach jaunga,\nBhai ne chammach nikal ke kaha—main bhi turbo chalaunga!\n\n🎵 Vibe: Haryanvi fun beat fast dholak rhythm comedy drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Raju: Oye Makra! Blanket ke niche steel jar kyu chupa raha hai? Makra: Abe dhakkan! Emergency protein hai, gyan mat! / Raju: Oye saale! Ye desi ghee tera emergency protein kab se bana? Makra: Bhai, PT run mein turbo lagane ka! / Raju: Chal phir, aaja dono bhai milke turbo fit hote hain! Makra: Abe kamine! Mera engine bina daudaye hi seize!",
-      "viral_hook_banner": "MAKRA KA DESI TURBO FORMULA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.5,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796410906.916815,
-      "created_at": "05 Dec 2026, 12:31 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-06_06:30",
-      "scheduled_epoch": 1796518800.0,
-      "scheduled_display": "06 Dec 2026 at 06:30 AM IST",
-      "date_label": "06 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-06T06:30:00+05:30",
-      "scheduled_for": "2026-12-06 06:30:00",
-      "scheduled_full_badge": "06 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "video_file": "Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4",
       "track_id": "firing_ops_reality",
@@ -1936,9 +1905,20 @@
       "published_at": "04 Dec 2026, 06:32 PM IST",
       "published_epoch": 1796389346.3160925,
       "ig_media_pk": "4044729207978320765"
+    },
+    {
+      "id": "pub_1796475765555",
+      "video_file": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4",
+      "title": "Foji 3D Reel (Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Makra Ka Desi Turbo Ghee Prank | Dosto Ki Backchodi & Army Fun (Part #4)\n\n🔥 Ghee chupa ke socha tha PT se bach jaunga,\nBhai ne chammach nikal ke kaha—main bhi turbo chalaunga!\n\n🎵 Vibe: Haryanvi fun beat fast dholak rhythm comedy drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "status": "published",
+      "published_at": "05 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1796475765.555274,
+      "ig_media_pk": "4045453930718567226"
     }
   ],
-  "updated_epoch": 1796475615.1060064,
+  "updated_epoch": 1796475767.2614255,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -2939,6 +2919,17 @@
       "published_at": "04 Dec 2026, 06:32 PM IST",
       "published_epoch": 1796389346.3160925,
       "ig_media_pk": "4044729207978320765"
+    },
+    {
+      "id": "pub_1796475765555",
+      "video_file": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4",
+      "title": "Foji 3D Reel (Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Makra Ka Desi Turbo Ghee Prank | Dosto Ki Backchodi & Army Fun (Part #4)\n\n🔥 Ghee chupa ke socha tha PT se bach jaunga,\nBhai ne chammach nikal ke kaha—main bhi turbo chalaunga!\n\n🎵 Vibe: Haryanvi fun beat fast dholak rhythm comedy drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "status": "published",
+      "published_at": "05 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1796475765.555274,
+      "ig_media_pk": "4045453930718567226"
     }
   ],
   "upload_claimed_files": [
@@ -2951,6 +2942,7 @@
     "Video_082_FaujiSafarTrain_Part_02_1122_213423.mp4",
     "Video_083_DutyFatigue_Part_03_1123_002058.mp4",
     "Video_085_ChhuttiGharWapsi_Part_03_1123_062010.mp4",
-    "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4"
+    "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4",
+    "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4"
   ]
 }
