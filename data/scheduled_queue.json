@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 5,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 5: Makra Ki Ustad Mimicry Ka Khulasa",
+      "episode_title": "Makra Ki Ustad Mimicry Ka Khulasa",
+      "caption": "🎖️ Makra Ki Ustad Mimicry Ka Khulasa | Seniors & Ustad Ki Mimicry (Part #5)\n\n🔥 Nakli mimicry ke chakkar mein, asli maar khayega,\nUstad ke saamne Makra, ab ulta latak jayega.\n\n🎵 Vibe: Haryanvi funny rhythmic beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#faujimimicry #indianarmycomedy #makra #fauji #funnyarmy #barracksfun #armylife #haryanvi #desicomedy #faujidosti",
+      "dialogue": "Makra: Oye Raju, sun! Ustad bole—Abe dhakkan, kya boot polish karke aaya hai ya tatti? / Makra: Ustad bole—Teri bhains ki, kamine, uniform utaar ke khet mein hal chala, samjha kya? / Senior: Oye Makra! Ab mere samne wahi mimicry kar, ya main tujhe khet mein bhejoon?",
+      "viral_hook_banner": "USTAD GAYAB HOGAYA SAARE",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 19.07,
+      "qa_score": 96,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 96/100 CLEAN",
+      "created_epoch": 1796497680.4183903,
+      "created_at": "06 Dec 2026, 12:38 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4",
@@ -1949,7 +1972,7 @@
       "ig_media_pk": "4045453930718567226"
     }
   ],
-  "updated_epoch": 1796489955.4455793,
+  "updated_epoch": 1796497680.875107,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
