@@ -1,11 +1,11 @@
 {
   "step_num": 2,
-  "step_title": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "sub_detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
-  "step_name": "Clip 1/3 (Acc #1): Step 5: Directing Scene (Acc #1)",
-  "detail": "Injecting 3D Fauji scene script, dialogue & lighting cues...",
+  "step_title": "Clip 1/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "sub_detail": "Gemini Veo rendering _TMP_CLIP1_1796449811_fauji_emotions.mp4... (36s elapsed)",
+  "step_name": "Clip 1/3 (Acc #1): Rendering 3D Video (0.6 min)",
+  "detail": "Gemini Veo rendering _TMP_CLIP1_1796449811_fauji_emotions.mp4... (36s elapsed)",
   "status": "active",
-  "progress": 25,
+  "progress": 28,
   "pro_master": true,
   "stage_key": "clip_1",
   "clips_total": 3,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796449794.676139,
   "live_logs": [
-    "[11:19:54 AM] Director started 3-Clip (30s) story on Account #1",
-    "[11:20:10 AM] Script Ready: Sacchi Yaari Aur Vardi Ki Kasam | Hook: MAKRA NE CHUTTI KYUN CHODI",
-    "[11:20:10 AM] Clip 1/3 launching Veo (834 chars) on Account #1",
     "[11:20:11 AM] Clip 1/3: AI Episodic Script",
     "[11:20:13 AM] Clip 1/3: Cookie Sign-In (Account #1)",
     "[11:20:42 AM] Clip 1/3: Create Video & 9:16 Portrait",
     "[11:20:54 AM] Clip 1/3: Step 4: Cast & 9:16 (Acc #1)",
-    "[11:21:01 AM] Clip 1/3: Step 5: Directing Scene (Acc #1)"
+    "[11:21:01 AM] Clip 1/3: Step 5: Directing Scene (Acc #1)",
+    "[11:21:08 AM] Clip 1/3: Step 6: Rendering 3D Video (Acc #1)",
+    "[11:21:09 AM] Clip 1/3: Prompt Sent -> Rendering Started!",
+    "[11:21:13 AM] Clip 1/3: 3D Video Rendering (0.1 min)"
   ],
-  "epoch": 1796449861.9873824,
-  "updated_at": "11:21:01 AM IST"
+  "epoch": 1796449910.101016,
+  "updated_at": "11:21:50 AM IST"
 }
