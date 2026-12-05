@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ki Savage Fauji Shayari",
-  "qa_badge": "",
-  "started_epoch": 1796470880.1714518,
-  "live_logs": [
-    "[05:11:20 PM] Director started 3-Clip (30s) story on Account #1",
-    "[05:12:30 PM] Script Ready: Makra Ki Savage Fauji Shayari | Hook: MAKRA KA DESI SHAYARI SWAG",
-    "[05:12:30 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1796470950.3144724,
-  "updated_at": "05:12:30 PM IST"
+  "progress": 26,
+  "updated_at": "05:12:40 PM",
+  "epoch": 1796470960.277493
 }
