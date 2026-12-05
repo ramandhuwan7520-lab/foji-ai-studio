@@ -1,13 +1,13 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
-  "status": "active",
-  "progress": 10,
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "'tuple' object has no attribute 'execute_cdp_cmd'",
+  "step_name": "Pro Master Standby",
+  "detail": "'tuple' object has no attribute 'execute_cdp_cmd'",
+  "status": "error",
+  "progress": 0,
   "pro_master": true,
-  "stage_key": "clip_1",
+  "stage_key": "error",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
@@ -17,8 +17,10 @@
   "live_logs": [
     "[04:49:57 PM] Director started 3-Clip (30s) story on Account #1",
     "[04:50:19 PM] Script Ready: Makra Ka Desi PT Roast | Hook: MAKRA KI SAVAGE SHAYARI",
-    "[04:50:19 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
+    "[04:50:19 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[04:50:20 PM] Launching Chrome & signing into Gemini (Account #1 — 1 login for all scenes)...",
+    "[04:50:23 PM] Pro Master Standby — 'tuple' object has no attribute 'execute_cdp_cmd'"
   ],
-  "epoch": 1796469619.6064107,
-  "updated_at": "04:50:19 PM IST"
+  "epoch": 1796469623.099377,
+  "updated_at": "04:50:23 PM IST"
 }
