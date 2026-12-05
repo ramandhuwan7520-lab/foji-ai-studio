@@ -1,53 +1,73 @@
 [
   {
-    "id": "notif_1796432319986",
-    "type": "success",
-    "title": "Pro Master 28s Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:28 AM",
+    "id": "notif_1796435926546",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4 locked for 30 Dec 2026 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:28 AM",
     "date_str": "05 Dec 2026",
-    "timestamp": 1796432319.9862285
+    "timestamp": 1796435926.546335
   },
   {
-    "id": "notif_1796414552811",
+    "id": "notif_1796414546741",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4 -> 05 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "01:32 AM",
     "date_str": "05 Dec 2026",
-    "timestamp": 1796414552.8113308
+    "timestamp": 1796414546.741777
   },
   {
-    "id": "notif_1796414534891",
+    "id": "notif_1796414531709",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_021_DostoKiBackchodi_Part_04_1205_002137.mp4 locked for 30 Dec 2026 at 12:30 PM IST!",
     "status": "success",
     "time_str": "01:32 AM",
     "date_str": "05 Dec 2026",
-    "timestamp": 1796414534.891404
+    "timestamp": 1796414531.7091439
   },
   {
-    "id": "notif_1796385694726",
+    "id": "notif_1796389350827",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:32 PM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796389350.8277855
+  },
+  {
+    "id": "notif_1796385708567",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 -> 04 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "05:31 PM",
     "date_str": "04 Dec 2026",
-    "timestamp": 1796385694.726063
+    "timestamp": 1796385708.5679202
   },
   {
-    "id": "notif_1796385683848",
+    "id": "notif_1796385688116",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4 locked for 30 Dec 2026 at 12:30 PM IST!",
     "status": "success",
     "time_str": "05:31 PM",
     "date_str": "04 Dec 2026",
-    "timestamp": 1796385683.848208
+    "timestamp": 1796385688.116412
+  },
+  {
+    "id": "notif_1796382082348",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 4: Makra Ki Ustad Mimicry Class | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "04:31 PM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796382082.3482885
   },
   {
     "id": "notif_1796369481340",
