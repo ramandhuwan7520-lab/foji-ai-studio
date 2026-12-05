@@ -1,29 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP2_1796450048_fauji_emotions.mp4...",
-  "step_name": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP2_1796450048_fauji_emotions.mp4...",
+  "step_num": 4,
+  "step_title": "Clip 3/3 Starting (Acc #1)",
+  "sub_detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: Chup kar! Tere bapu bimar hain, tu ja. Meri bahen ki shadi mein tera",
+  "step_name": "Clip 3/3 Starting (Acc #1)",
+  "detail": "Scene 3 (Killer Desi Punchline / Climax): Makra: Chup kar! Tere bapu bimar hain, tu ja. Meri bahen ki shadi mein tera",
   "status": "active",
-  "progress": 49,
+  "progress": 50,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "clip_3",
   "clips_total": 3,
-  "clips_done": 1,
+  "clips_done": 2,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
   "qa_badge": "",
   "started_epoch": 1796449794.676139,
   "live_logs": [
-    "[11:24:09 AM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[11:24:37 AM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[11:24:49 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[11:24:57 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[11:25:04 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[11:25:05 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[11:25:09 AM] Clip 2/3: 3D Video Rendering (0.1 min)",
-    "[11:26:18 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[11:26:18 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[11:26:27 AM] Clip 2/3: Video Ready on Telegram & Frontend!",
+    "[11:26:27 AM] Clip 2/3 downloaded OK (3.3 MB)",
+    "[11:26:31 AM] Clip 3/3 launching Veo (834 chars) on Account #1"
   ],
-  "epoch": 1796450178.4814935,
-  "updated_at": "11:26:18 AM IST"
+  "epoch": 1796450191.6537802,
+  "updated_at": "11:26:31 AM IST"
 }
