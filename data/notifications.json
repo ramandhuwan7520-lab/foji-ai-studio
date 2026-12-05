@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796486336683",
-    "type": "success",
-    "title": "Pro Master 28s Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 5: Makra Vs Khadoos BHM Ka Clash | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "09:28 PM",
+    "id": "notif_1796489940942",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4 locked for 30 Dec 2026 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "10:29 PM",
     "date_str": "05 Dec 2026",
-    "timestamp": 1796486336.6834068
+    "timestamp": 1796489940.9421802
   },
   {
     "id": "notif_1796475770348",
