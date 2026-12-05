@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 06:26",
-    "track": "fauji_safar_train",
-    "title": "Fauji Safar: Train, Trunk & Posting — Part 1: Afwahon Ka Safar",
-    "loc": "",
-    "d1": "Bawli, internet ki jhoothi afwahon pe mat ja, asli Fauji toh is trunk aur vardi mein hai!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-22 11:20",
     "track": "chhutti_ghar_wapsi",
     "title": "Chhutti, Maa-Baap & Ghar Ki Yaadein — Part 2: Subah Ka Pehla Kadam",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill",
     "loc": "",
     "d1": "Ustad: Abe Makra! Keechad mein sandbag sar par rakh ke kya tamasha banaya? Makra: Desi raincoat hai, Ustad!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-05 11:20",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
+    "loc": "",
+    "d1": "Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai? Dimag kharab ho gaya!",
     "d2": ""
   }
 ]
