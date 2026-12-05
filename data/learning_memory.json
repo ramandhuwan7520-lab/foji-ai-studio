@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "05 Dec 2026, 11:30 AM IST",
-  "updated_epoch": 1796450415.5193908,
-  "total_recorded": 8,
+  "updated_at": "05 Dec 2026, 05:19 PM IST",
+  "updated_epoch": 1796471396.5162535,
+  "total_recorded": 9,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -187,6 +187,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 4,
+      "story_clips": 3,
+      "episode_title": "Makra Ki Savage Fauji Shayari",
+      "hook_banner": "MAKRA KA DESI SHAYARI SWAG",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Billa, sun! Aaj dil mein ishq ki aandhi uthi hai! Billa: Aandhi nahi, ye subah wali daal pet mein! / Makra: Mera ishq border hai, vardi meri mehbooba! Billa: Aur tera sasur ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796471396.516183,
+      "created_at": "05 Dec 2026, 05:19 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -214,7 +237,7 @@
       "avg_qa": 98.0
     },
     "fauji_shayari_chutkule": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
