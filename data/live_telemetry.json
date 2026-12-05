@@ -1,29 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP2_1796431954_firing_ops_reality.mp4...",
-  "step_name": "Clip 2/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP2_1796431954_firing_ops_reality.mp4...",
+  "step_num": 4,
+  "step_title": "Clip 3/3 Starting (Acc #1)",
+  "sub_detail": "Scene 3 (Killer Punchline): Ustad: Zabaan mat lada, keechad mein pachas push-up maar abhi! Makra: Ustad",
+  "step_name": "Clip 3/3 Starting (Acc #1)",
+  "detail": "Scene 3 (Killer Punchline): Ustad: Zabaan mat lada, keechad mein pachas push-up maar abhi! Makra: Ustad",
   "status": "active",
-  "progress": 49,
+  "progress": 50,
   "pro_master": true,
-  "stage_key": "clip_2",
+  "stage_key": "clip_3",
   "clips_total": 3,
-  "clips_done": 1,
+  "clips_done": 2,
   "account_slot": 1,
   "story_title": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill",
   "qa_badge": "",
   "started_epoch": 1796431788.4047546,
   "live_logs": [
-    "[06:22:36 AM] Clip 2/3: Cookie Sign-In (Account #1)",
-    "[06:23:03 AM] Clip 2/3: Create Video & 9:16 Portrait",
-    "[06:23:14 AM] Clip 2/3: Step 4: Cast & 9:16 (Acc #1)",
     "[06:23:22 AM] Clip 2/3: Step 5: Directing Scene (Acc #1)",
     "[06:23:29 AM] Clip 2/3: Step 6: Rendering 3D Video (Acc #1)",
     "[06:23:30 AM] Clip 2/3: Prompt Sent -> Rendering Started!",
     "[06:23:34 AM] Clip 2/3: 3D Video Rendering (0.1 min)",
-    "[06:24:35 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[06:24:35 AM] Clip 2/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[06:24:43 AM] Clip 2/3: Video Ready on Telegram & Frontend!",
+    "[06:24:43 AM] Clip 2/3 downloaded OK (6.0 MB)",
+    "[06:24:47 AM] Clip 3/3 launching Veo (834 chars) on Account #1"
   ],
-  "epoch": 1796432075.694158,
-  "updated_at": "06:24:35 AM IST"
+  "epoch": 1796432087.836002,
+  "updated_at": "06:24:47 AM IST"
 }
