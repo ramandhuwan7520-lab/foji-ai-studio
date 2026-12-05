@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "05 Dec 2026, 09:28 PM IST",
-  "updated_epoch": 1796486336.6824927,
-  "total_recorded": 10,
+  "updated_at": "06 Dec 2026, 12:38 AM IST",
+  "updated_epoch": 1796497682.393285,
+  "total_recorded": 11,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -233,6 +233,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 5,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Ustad Mimicry Ka Khulasa",
+      "hook_banner": "USTAD GAYAB HOGAYA SAARE",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Raju, sun! Ustad bole—Abe dhakkan, kya boot polish karke aaya hai ya tatti? / Makra: Ustad bole—Teri bhains ki, kamine, uniform utaar ke khet mein hal chala, samjha kya?",
+      "qa_score": 96,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796497682.3932064,
+      "created_at": "06 Dec 2026, 12:38 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -272,10 +295,10 @@
       "avg_qa": 98.0
     },
     "senior_mimicry": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 97.0
     },
     "dosto_ki_backchodi": {
       "generated": 1,
