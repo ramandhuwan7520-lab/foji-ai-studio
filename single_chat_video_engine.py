@@ -1,26 +1,18 @@
-"""
-SINGLE-CHAT PERSISTENT GEMINI VIDEO ENGINE (PRO v3)
-- 1 Chrome Launch + 1 Account #1 Login -> All scenes in the EXACT SAME Gemini chat.
-- Smart Error Guard:
-    * Limit / Quota error -> Immediate clean abort.
-    * Any other transient error -> Stay in same chat, wait 35s, retry same prompt (max 2 retries).
-- Smart Duration Detector:
-    * Checks final video duration via FFmpeg/ffprobe.
-    * If final video > 11.5s -> returns ONLY that single extended video for FFmpeg final edit.
-    * If final video <= 11.5s -> returns all scene clips in order for FFmpeg stitch + final edit.
-- Keeps `gemini_bot.py` 100% untouched by importing its battle-tested helpers directly.
-"""
+# SINGLE-CHAT PERSISTENT GEMINI VIDEO ENGINE (PRO v3.1 — TUPLE + SAME-CHAT FIXED)
 import os
 import re
+import glob
 import time
 import shutil
 import subprocess
 import gemini_bot as gb
 
 LIMIT_ERROR_KEYWORDS = (
+    "limit:",
     "daily limit",
     "limit reached",
     "reached your limit",
+    "reached your video generation limit",
     "create video not active",
     "quota",
     "try again tomorrow",
@@ -56,24 +48,21 @@ def _is_transient_reply_error(text):
 
 
 def probe_video_duration_sec(video_path):
-    """Returns video duration in seconds using ffprobe or imageio-ffmpeg fallback."""
     if not video_path or not os.path.isfile(video_path):
         return 0.0
-    # 1. Try ffprobe
     try:
         out = subprocess.check_output(
             [
                 "ffprobe", "-v", "error", "-show_entries", "format=duration",
-                "-of", "default=noprint_wrappers=1:nokey=1", video_path
+                "-of", "default=noprint_wrappers=1:nokey=1", video_path,
             ],
             stderr=subprocess.DEVNULL,
-            timeout=15
+            timeout=15,
         ).decode("utf-8", "ignore").strip()
         if out:
             return float(out)
     except Exception:
         pass
-    # 2. Fallback: ffmpeg -i stderr parse (works with imageio-ffmpeg too)
     ff_bin = shutil.which("ffmpeg")
     if not ff_bin:
         try:
@@ -83,10 +72,7 @@ def probe_video_duration_sec(video_path):
             ff_bin = None
     if ff_bin:
         try:
-            res = subprocess.run(
-                [ff_bin, "-i", video_path],
-                capture_output=True, text=True, timeout=15
-            )
+            res = subprocess.run([ff_bin, "-i", video_path], capture_output=True, text=True, timeout=15)
             m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", res.stderr or "")
             if m:
                 return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
@@ -96,11 +82,6 @@ def probe_video_duration_sec(video_path):
 
 
 def _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300):
-    """
-    Polls the current Gemini chat for a newly generated <video> URL not in `seen_video_urls`.
-    Returns (status, video_url, dl_btn, reply_text) where status in:
-      'ok', 'limit', 'retryable_error', 'timeout'
-    """
     start_ts = time.time()
     stable_idle_checks = 0
     last_reply = ""
@@ -119,11 +100,19 @@ def _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300):
         if _is_limit_error(reply_txt):
             return "limit", "", None, reply_txt
 
+        # Also check on-screen Veo quota banner periodically
+        try:
+            vc = gb.verify_create_video_selected_or_detect_limit(driver)
+            if isinstance(vc, str) and vc.startswith("LIMIT:"):
+                return "limit", "", None, vc
+        except Exception:
+            pass
+
         if not is_gen and _is_transient_reply_error(reply_txt):
             stable_idle_checks += 1
             if stable_idle_checks >= 2:
                 return "retryable_error", "", None, reply_txt
-        elif not is_gen and (time.time() - start_ts) > 45:
+        elif not is_gen and (time.time() - start_ts) > 55:
             stable_idle_checks += 1
             if stable_idle_checks >= 4:
                 return "retryable_error", "", None, last_reply or "Generation stopped without video"
@@ -134,28 +123,41 @@ def _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300):
 
 
 def _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, scene_prompt):
-    """Sends Scene 2 / Scene 3 inside the EXACT SAME active Gemini chat."""
     try:
         gb.dismiss_any_agree_or_consent_popup(driver)
     except Exception:
         pass
 
-    # Attach character reference images in the same chat
-    if foji_img and os.path.isfile(foji_img):
-        try:
-            gb.inject_character_files_into_gemini(driver, foji_img, fojan_img)
-            time.sleep(2.5)
-        except Exception:
+    # Check if Create Video mode is still active in the same chat or got reset
+    vc = "NOT_YET"
+    try:
+        vc = str(gb.verify_create_video_selected_or_detect_limit(driver) or "NOT_YET")
+    except Exception:
+        vc = "NOT_YET"
+
+    if vc.startswith("LIMIT:"):
+        raise RuntimeError(vc)
+
+    if vc == "OK":
+        # Create Video chip is ALREADY active in this chat -> attach chars + fill prompt + send
+        if foji_img and os.path.isfile(foji_img):
             try:
-                gb.paste_character_images_directly_into_prompt(driver, foji_img, fojan_img)
+                gb.inject_character_files_into_gemini(driver, foji_img, fojan_img)
                 time.sleep(2.5)
             except Exception:
-                pass
-
-    # Fill prompt box & click Send
-    gb.fill_gemini_prompt_box_and_verify(driver, scene_prompt)
-    time.sleep(1.2)
-    gb.click_gemini_send_button_strictly(driver)
+                try:
+                    gb.paste_character_images_directly_into_prompt(driver, foji_img, fojan_img)
+                    time.sleep(2.5)
+                except Exception:
+                    pass
+        if not gb.fill_gemini_prompt_box_and_verify(driver, scene_prompt):
+            raise RuntimeError("Could not fill follow-up prompt in same chat.")
+        time.sleep(1.2)
+        gb.dismiss_any_agree_or_consent_popup(driver)
+        gb.click_gemini_send_button_strictly(driver)
+    else:
+        # Create Video chip reset after previous clip -> re-run locked 13-step pipeline INSIDE THE SAME OPEN CHAT
+        gb.execute_locked_13_step_gemini_pipeline(driver, foji_img, fojan_img, scene_prompt)
 
 
 def run_single_chat_scenes(
@@ -167,21 +169,15 @@ def run_single_chat_scenes(
     log_cb=None,
     max_retries_per_scene=2,
 ):
-    """
-    Runs all scenes in ONE persistent Gemini chat (Account #1 ONLY).
-    Returns dict:
-      {
-        "ok": True/False,
-        "mode": "extended_single" | "multi_clip_stitch",
-        "clips": [list of verified mp4 paths],
-        "final_duration": float,
-        "abort_reason": "" | "limit" | "error",
-        "error": str
-      }
-    """
     os.makedirs(out_dir, exist_ok=True)
     raw_dl_dir = os.path.abspath(out_dir)
     total_scenes = len(scene_prompts)
+
+    # Always resolve character photos via gemini_bot.find_image if caller missed .jpg/.png
+    if (not foji_img or not os.path.isfile(foji_img)) and hasattr(gb, "find_image"):
+        foji_img = gb.find_image("foji")
+    if fojan_img is not None and (not os.path.isfile(fojan_img)) and hasattr(gb, "find_image"):
+        fojan_img = gb.find_image("fojan")
 
     def _log(msg):
         print(f"🎬 [Single-Chat] {msg}", flush=True)
@@ -199,13 +195,22 @@ def run_single_chat_scenes(
                 pass
 
     driver = None
+    chrome_proc = None
     downloaded_clips = []
     seen_video_urls = set()
 
     try:
+        gb._ACTIVE_COOKIE_ACCOUNT_SLOT = 1
         _tel(1, "Single-Chat Login (Acc #1)", "Opening 1 persistent Gemini session for all scenes...", 10)
-        _log("Launching Chrome & signing into Gemini (Account #1 — 1 login for all scenes)...")
-        driver = gb.launch_resilient_chrome_session(raw_dl_dir, start_blank=True)
+        _log(f"Launching Chrome & signing into Gemini (Acc #1 | foji={bool(foji_img)}, fojan={bool(fojan_img)})...")
+
+        # FIX #1: Unpack 2-tuple (driver, chrome_proc) cleanly!
+        launched = gb.launch_resilient_chrome_session(raw_dl_dir, start_blank=True)
+        if isinstance(launched, tuple):
+            driver, chrome_proc = launched[0], launched[1]
+        else:
+            driver, chrome_proc = launched, None
+
         gb.install_file_dialog_blocker(driver)
         gb.inject_cookies_and_open_gemini(driver, skip_cookie_inject=False)
         time.sleep(3)
@@ -217,6 +222,13 @@ def run_single_chat_scenes(
                 time.sleep(3)
             except Exception:
                 pass
+
+        # Snapshot any pre-existing video URLs before Scene 1
+        try:
+            init_st = gb.get_gemini_reply_and_video_status(driver, set()) or {}
+            seen_video_urls.update(init_st.get("new_video_urls") or [])
+        except Exception:
+            pass
 
         for idx, prompt_text in enumerate(scene_prompts, start=1):
             step_map = min(idx + 1, 5)
@@ -230,25 +242,15 @@ def run_single_chat_scenes(
             for attempt in range(1, max_retries_per_scene + 2):
                 if attempt > 1:
                     _log(f"Scene {idx} retry {attempt - 1}/{max_retries_per_scene} in SAME chat (waiting 35s)...")
-                    _tel(step_map, f"Scene {idx}/{total_scenes} Retry", f"Transient error -> retrying same prompt in same chat...", base_pct + 5)
+                    _tel(step_map, f"Scene {idx}/{total_scenes} Retry", "Transient error -> retrying same prompt in same chat...", base_pct + 5)
                     time.sleep(35)
 
                 try:
                     if idx == 1 and attempt == 1:
-                        # Scene 1 uses the locked 13-step Veo setup (selects Create Video + chars + prompt + send)
                         gb.execute_locked_13_step_gemini_pipeline(driver, foji_img, fojan_img, prompt_text)
+                        time.sleep(1.5)
+                        gb.dismiss_any_agree_or_consent_popup(driver)
                     else:
-                        # Check limit before follow-up if possible, then send in the SAME chat
-                        try:
-                            lim_check = gb.verify_create_video_selected_or_detect_limit(driver)
-                            if isinstance(lim_check, str) and _is_limit_error(lim_check):
-                                return {
-                                    "ok": False, "mode": "aborted", "clips": downloaded_clips,
-                                    "final_duration": 0.0, "abort_reason": "limit",
-                                    "error": f"Gemini Veo limit reached before Scene {idx}: {lim_check}"
-                                }
-                        except Exception:
-                            pass
                         _send_followup_scene_in_same_chat(driver, foji_img, fojan_img, prompt_text)
                 except Exception as e_send:
                     last_err = str(e_send)
@@ -256,19 +258,18 @@ def run_single_chat_scenes(
                         _log(f"🛑 LIMIT REACHED on Scene {idx}: {last_err} -> Aborting immediately!")
                         return {
                             "ok": False, "mode": "aborted", "clips": downloaded_clips,
-                            "final_duration": 0.0, "abort_reason": "limit", "error": last_err
+                            "final_duration": 0.0, "abort_reason": "limit", "error": last_err,
                         }
-                    _log(f"⚠️ Scene {idx} send issue (non-limit): {last_err[:140]}")
+                    _log(f"⚠️ Scene {idx} send issue (non-limit): {last_err[:150]}")
                     continue
 
-                # Wait for the new video in this same chat
                 status, new_url, dl_btn, reply_txt = _wait_for_new_video_in_same_chat(driver, seen_video_urls, max_wait_sec=300)
 
                 if status == "limit":
                     _log(f"🛑 LIMIT REACHED on Scene {idx}: {reply_txt[:160]} -> Aborting immediately!")
                     return {
                         "ok": False, "mode": "aborted", "clips": downloaded_clips,
-                        "final_duration": 0.0, "abort_reason": "limit", "error": reply_txt
+                        "final_duration": 0.0, "abort_reason": "limit", "error": reply_txt,
                     }
 
                 if status != "ok" or not new_url:
@@ -278,7 +279,7 @@ def run_single_chat_scenes(
 
                 seen_video_urls.add(new_url)
                 clip_out = os.path.join(raw_dl_dir, f"scene_{idx:02d}_{int(time.time())}.mp4")
-                existing_mp4s = {f for f in os.listdir(raw_dl_dir) if f.endswith(".mp4")}
+                existing_mp4s = set(glob.glob(os.path.join(raw_dl_dir, "*.mp4")))
                 _log(f"Scene {idx} ready! Downloading clip to {os.path.basename(clip_out)}...")
 
                 dl_ok = False
@@ -291,6 +292,15 @@ def run_single_chat_scenes(
                     elif isinstance(res_dl, str) and os.path.isfile(res_dl) and os.path.getsize(res_dl) > 150_000:
                         shutil.copy2(res_dl, clip_out)
                         dl_ok = True
+                    else:
+                        new_files = [
+                            p for p in glob.glob(os.path.join(raw_dl_dir, "*.mp4"))
+                            if p not in existing_mp4s and os.path.getsize(p) > 150_000
+                        ]
+                        if new_files:
+                            newest = max(new_files, key=os.path.getmtime)
+                            shutil.copy2(newest, clip_out)
+                            dl_ok = True
                 except Exception as e_dl:
                     last_err = f"Download error: {e_dl}"
 
@@ -307,10 +317,9 @@ def run_single_chat_scenes(
                 return {
                     "ok": False, "mode": "error", "clips": downloaded_clips,
                     "final_duration": 0.0, "abort_reason": "error",
-                    "error": f"Scene {idx}/{total_scenes} failed after retries: {last_err}"
+                    "error": f"Scene {idx}/{total_scenes} failed after retries: {last_err}",
                 }
 
-        # Smart Duration Check on the LAST generated video
         last_clip = downloaded_clips[-1]
         last_dur = probe_video_duration_sec(last_clip)
         if last_dur > 11.5:
@@ -321,7 +330,7 @@ def run_single_chat_scenes(
                 "clips": [last_clip],
                 "final_duration": last_dur,
                 "abort_reason": "",
-                "error": ""
+                "error": "",
             }
         else:
             _log(f"🎞️ SMART DURATION CHECK: Last video is {last_dur:.1f}s (<=11.5s) -> Stitching all {len(downloaded_clips)} clips via FFmpeg!")
@@ -331,7 +340,7 @@ def run_single_chat_scenes(
                 "clips": downloaded_clips,
                 "final_duration": sum(probe_video_duration_sec(c) for c in downloaded_clips),
                 "abort_reason": "",
-                "error": ""
+                "error": "",
             }
 
     finally:
@@ -342,5 +351,10 @@ def run_single_chat_scenes(
                 pass
             try:
                 driver.quit()
+            except Exception:
+                pass
+        if chrome_proc is not None:
+            try:
+                chrome_proc.terminate()
             except Exception:
                 pass
