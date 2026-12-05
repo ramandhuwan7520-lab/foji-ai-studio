@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796432319986",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:28 AM",
+    "date_str": "05 Dec 2026",
+    "timestamp": 1796432319.9862285
+  },
+  {
     "id": "notif_1796414552811",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
