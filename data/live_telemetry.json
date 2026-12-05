@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "05:12:40 PM",
-  "epoch": 1796470960.277493
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ki Savage Fauji Shayari",
+  "qa_badge": "",
+  "started_epoch": 1796470880.1714518,
+  "live_logs": [
+    "[05:11:20 PM] Director started 3-Clip (30s) story on Account #1",
+    "[05:12:30 PM] Script Ready: Makra Ki Savage Fauji Shayari | Hook: MAKRA KA DESI SHAYARI SWAG",
+    "[05:12:30 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[05:12:31 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[05:13:12 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1796470992.124389,
+  "updated_at": "05:13:12 PM IST"
 }
