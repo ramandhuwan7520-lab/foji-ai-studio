@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "05 Dec 2026, 12:31 AM IST",
-  "updated_epoch": 1796410908.5423691,
-  "total_recorded": 6,
+  "updated_at": "05 Dec 2026, 06:28 AM IST",
+  "updated_epoch": 1796432319.9851332,
+  "total_recorded": 7,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -141,6 +141,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 4,
+      "story_clips": 3,
+      "episode_title": "Makra Ki Keechad Wali Drill",
+      "hook_banner": "MUD DRILL MEIN ROAST",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Abe Makra! Keechad mein sandbag sar par rakh ke kya tamasha banaya? Makra: Desi raincoat hai, Ustad! / Ustad: Dhakkan! Bhaari bori raincoat hoti hai? Pura trench doob gaya! ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796432319.985066,
+      "created_at": "05 Dec 2026, 06:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -186,6 +209,12 @@
       "avg_qa": 98.0
     },
     "dosto_ki_backchodi": {
+      "generated": 1,
+      "hits": 0,
+      "flops": 0,
+      "avg_qa": 98.0
+    },
+    "firing_ops_reality": {
       "generated": 1,
       "hits": 0,
       "flops": 0,
