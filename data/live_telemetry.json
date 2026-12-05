@@ -1,26 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "'tuple' object has no attribute 'execute_cdp_cmd'",
-  "step_name": "Pro Master Standby",
-  "detail": "'tuple' object has no attribute 'execute_cdp_cmd'",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (3-Clip / 30s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (3-Clip / 30s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ka Desi Shayari Dhamaal",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796467821.0710506,
+  "started_epoch": 1796469547.3657343,
   "live_logs": [
-    "[04:20:21 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:20:53 PM] Script Ready: Makra Ka Desi Shayari Dhamaal | Hook: MAKRA KA SHAYARI ROAST",
-    "[04:20:53 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[04:20:54 PM] Launching Chrome & signing into Gemini (Account #1 — 1 login for all scenes)...",
-    "[04:21:00 PM] Pro Master Standby — 'tuple' object has no attribute 'execute_cdp_cmd'"
+    "[04:49:07 PM] Dispatched Pro Master 30s job to GitHub Actions",
+    "[04:49:07 PM] Waiting for cloud runner to start Director & Clip 1/3..."
   ],
-  "epoch": 1796467860.9400296,
-  "updated_at": "04:21:00 PM IST"
+  "epoch": 1796469547.3657355,
+  "updated_at": "04:49:07 PM IST"
 }
