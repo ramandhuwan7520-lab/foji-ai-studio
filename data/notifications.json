@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796497682394",
+    "type": "success",
+    "title": "Pro Master 19s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 5: Makra Ki Ustad Mimicry Ka Khulasa | Vision QA: 96/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "12:38 AM",
+    "date_str": "06 Dec 2026",
+    "timestamp": 1796497682.394186
+  },
+  {
     "id": "notif_1796489961803",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
