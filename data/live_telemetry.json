@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 28.5s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 28.5s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796470880.1714518,
   "live_logs": [
-    "[05:17:27 PM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
     "[05:17:27 PM] Scene 3/3 Retry: Transient error -> retrying same prompt in same chat...",
     "[05:18:21 PM] Scene 3 ready! Downloading clip to scene_03_1796471301.mp4...",
     "[05:18:27 PM] ✅ Scene 3/3 downloaded (10.0s)!",
     "[05:18:27 PM] 🎞️ SMART DURATION CHECK: Last video is 10.0s (<=11.5s) -> Stitching all 3 clips via FFmpeg!",
     "[05:18:29 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
     "[05:18:45 PM] FFmpeg done (28.5s, 10.16 MB) -> Running 9-Frame Vision QA",
-    "[05:19:44 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[05:19:44 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[05:20:07 PM] DONE! Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796471384.041176,
-  "updated_at": "05:19:44 PM IST"
+  "epoch": 1796471407.2101705,
+  "updated_at": "05:20:07 PM IST"
 }
