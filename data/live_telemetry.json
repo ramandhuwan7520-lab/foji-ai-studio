@@ -1,29 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "sub_detail": "Adding mood-matched BGM to _TMP_CLIP3_1796432088_firing_ops_reality.mp4...",
-  "step_name": "Clip 3/3 (Acc #1): 🎵 Mixing Genre BGM & Mastering...",
-  "detail": "Adding mood-matched BGM to _TMP_CLIP3_1796432088_firing_ops_reality.mp4...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 68,
+  "progress": 82,
   "pro_master": true,
-  "stage_key": "clip_3",
+  "stage_key": "ffmpeg",
   "clips_total": 3,
-  "clips_done": 2,
+  "clips_done": 3,
   "account_slot": 1,
   "story_title": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill",
   "qa_badge": "",
   "started_epoch": 1796431788.4047546,
   "live_logs": [
-    "[06:24:50 AM] Clip 3/3: Cookie Sign-In (Account #1)",
-    "[06:25:17 AM] Clip 3/3: Create Video & 9:16 Portrait",
-    "[06:25:28 AM] Clip 3/3: Step 4: Cast & 9:16 (Acc #1)",
     "[06:25:36 AM] Clip 3/3: Step 5: Directing Scene (Acc #1)",
     "[06:25:43 AM] Clip 3/3: Step 6: Rendering 3D Video (Acc #1)",
     "[06:25:44 AM] Clip 3/3: Prompt Sent -> Rendering Started!",
     "[06:25:48 AM] Clip 3/3: 3D Video Rendering (0.1 min)",
-    "[06:27:01 AM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering..."
+    "[06:27:01 AM] Clip 3/3: 🎵 Mixing Genre BGM & Mastering...",
+    "[06:27:09 AM] Clip 3/3: Video Ready on Telegram & Frontend!",
+    "[06:27:09 AM] Clip 3/3 downloaded OK (5.3 MB)",
+    "[06:27:09 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
   ],
-  "epoch": 1796432221.5957396,
-  "updated_at": "06:27:01 AM IST"
+  "epoch": 1796432229.8054848,
+  "updated_at": "06:27:09 AM IST"
 }
