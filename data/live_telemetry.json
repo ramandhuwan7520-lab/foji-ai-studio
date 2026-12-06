@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Mess Wali Savage Shayari",
-  "qa_badge": "",
-  "started_epoch": 1796572207.2057717,
-  "live_logs": [
-    "[09:20:07 PM] Director started 3-Clip (30s) story on Account #1",
-    "[09:20:42 PM] Script Ready: Makra Ki Mess Wali Savage Shayari | Hook: MAKRA KA MESS DHAMAKA",
-    "[09:20:42 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[09:20:43 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[09:21:16 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1796572276.9227371,
-  "updated_at": "09:21:16 PM IST"
+  "progress": 32,
+  "updated_at": "09:21:18 PM",
+  "epoch": 1796572278.4420345
 }
