@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "06 Dec 2026, 11:32 AM IST",
-  "updated_epoch": 1796536949.4779994,
-  "total_recorded": 13,
+  "updated_at": "06 Dec 2026, 04:38 PM IST",
+  "updated_epoch": 1796555321.9134784,
+  "total_recorded": 14,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -302,6 +302,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 5,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Diwali Aur Yaari",
+      "hook_banner": "FOJI KI ASLI YAARI",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Havildar: Oye Makra! Aaj rone wala mu kyun banaya hai? Ghar ki chitthi aayi hai? Makra: Haan saab, chota bhai! / Havildar: Abe dhakkan, foji ki vardi aur chutti dono kismat se milt",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796555321.9133885,
+      "created_at": "06 Dec 2026, 04:38 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -323,7 +346,7 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
