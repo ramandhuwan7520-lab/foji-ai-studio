@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Aur Mess Ke Laddoo Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796583019.9309428,
-  "live_logs": [
-    "[12:20:19 AM] Director started 3-Clip (30s) story on Account #1",
-    "[12:21:19 AM] Script Ready: Makra Aur Mess Ke Laddoo Kaand | Hook: MAKRA KA LADDOO KAAND",
-    "[12:21:19 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1796583079.6790316,
-  "updated_at": "12:21:19 AM IST"
+  "progress": 26,
+  "updated_at": "12:21:23 AM",
+  "epoch": 1796583083.910943
 }
