@@ -1,29 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Generation stopped without new video",
-  "step_name": "Pro Master Standby",
-  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Generation stopped without new video",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (3-Clip / 30s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (3-Clip / 30s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Mess Wali Savage Shayari",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796572207.2057717,
+  "started_epoch": 1796582958.8570082,
   "live_logs": [
-    "[09:27:09 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[09:27:46 PM] Scene 2 baseline DOM -> videos=2, model_turns=3",
-    "[09:29:32 PM] ⚠️ Scene 2 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[09:29:32 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
-    "[09:29:32 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[09:30:09 PM] Scene 2 baseline DOM -> videos=3, model_turns=4",
-    "[09:31:54 PM] ⚠️ Scene 2 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[09:31:56 PM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Generation stopped without new video"
+    "[12:19:18 AM] Dispatched Pro Master 30s job to GitHub Actions",
+    "[12:19:18 AM] Waiting for cloud runner to start Director & Clip 1/3..."
   ],
-  "epoch": 1796572916.5628533,
-  "updated_at": "09:31:56 PM IST"
+  "epoch": 1796582958.857009,
+  "updated_at": "12:19:18 AM IST"
 }
