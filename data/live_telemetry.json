@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 28.1s stitched MP4 (9.78 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 28.1s stitched MP4 (9.78 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 96/100 CLEAN | Uploading final 28.1s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 96/100 CLEAN | Uploading final 28.1s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 96/100 CLEAN",
   "started_epoch": 1796518220.6331944,
   "live_logs": [
-    "[06:35:35 AM] ⚠️ Scene 3 failed (retryable_error: Your video is ready!\n\n0:00 / 0:20) -> will retry in SAME chat.",
     "[06:35:35 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[06:35:35 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[06:36:11 AM] Scene 3 baseline DOM -> videos=3, model_turns=7",
     "[06:37:57 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[06:37:58 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[06:37:58 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[06:38:13 AM] FFmpeg done (28.1s, 9.78 MB) -> Running 9-Frame Vision QA"
+    "[06:38:13 AM] FFmpeg done (28.1s, 9.78 MB) -> Running 9-Frame Vision QA",
+    "[06:38:32 AM] Vision QA: 96/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1796519293.7375948,
-  "updated_at": "06:38:13 AM IST"
+  "epoch": 1796519312.2727277,
+  "updated_at": "06:38:32 AM IST"
 }
