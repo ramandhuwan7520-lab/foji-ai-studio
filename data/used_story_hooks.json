@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 21:37",
-    "track": "duty_fatigue",
-    "title": "Duty, Fatigue & Working Reality — Part 3: Fatigue, Food & Trunk Ka Tohfa",
-    "loc": "",
-    "d1": "Ustad ji, din bhar ration dhoya par mess mein yo tatta laddu aur trunk ka tohfa dekh thakaan mitti ho gayi!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-23 00:20",
     "track": "duty_fatigue",
     "title": "Duty, Fatigue & Working Reality — Part 3: Mitti, Mehenat aur Muskurahat",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 5: Makra Ki Diwali Aur Yaari",
     "loc": "",
     "d1": "Havildar: Oye Makra! Aaj rone wala mu kyun banaya hai? Ghar ki chitthi aayi hai? Makra: Haan saab, chota bhai!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-06 21:20",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Mess Wali Savage Shayari",
+    "loc": "",
+    "d1": "Makra: Oye Billa! Teri yaad mein kaju khaye, par mess mein sirf namak mile! Billa: Abe dhakkan, shayari band kar!",
     "d2": ""
   }
 ]
