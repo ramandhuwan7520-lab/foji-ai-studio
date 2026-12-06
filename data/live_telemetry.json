@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 5: Makra Ka Waterproof Mud Crawl",
-  "qa_badge": "",
-  "started_epoch": 1796536198.387162,
-  "live_logs": [
-    "[11:23:18 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[11:25:05 AM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[11:25:05 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:25:05 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[11:25:41 AM] Scene 2 baseline DOM -> videos=1, model_turns=2",
-    "[11:27:12 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796536632.mp4...",
-    "[11:27:18 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=50126c41)!",
-    "[11:27:18 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1796536638.815285,
-  "updated_at": "11:27:18 AM IST"
+  "progress": 59,
+  "updated_at": "11:27:36 AM",
+  "epoch": 1796536656.2695234
 }
