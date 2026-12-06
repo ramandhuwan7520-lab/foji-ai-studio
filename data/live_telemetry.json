@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
-  "qa_badge": "",
-  "started_epoch": 1796518220.6331944,
-  "live_logs": [
-    "[06:31:25 AM] Scene 3 baseline DOM -> videos=3, model_turns=5",
-    "[06:33:12 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[06:33:12 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[06:33:12 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[06:33:48 AM] Scene 3 baseline DOM -> videos=3, model_turns=6",
-    "[06:35:35 AM] ⚠️ Scene 3 failed (retryable_error: Your video is ready!\n\n0:00 / 0:20) -> will retry in SAME chat.",
-    "[06:35:35 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[06:35:35 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796519135.0254705,
-  "updated_at": "06:35:35 AM IST"
+  "progress": 59,
+  "updated_at": "06:36:27 AM",
+  "epoch": 1796519187.3270378
 }
