@@ -391,7 +391,7 @@
     "scheduled_for": "2026-12-31 12:30:00",
     "scheduled_full_badge": "31 Dec 2026 • 12:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1796558944.7298005
+    "locked_at": 1796558963.3541424
   },
   "Video_184_ChmBhmClash_Part_01_1201_162019.mp4": {
     "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
@@ -1181,14 +1181,14 @@
     "created_at": "06 Dec 2026, 04:38 PM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-31_06:30",
-    "scheduled_epoch": 1798678800.0,
-    "scheduled_display": "31 Dec 2026 at 06:30 AM IST",
-    "date_label": "31 Dec 2026",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2026-12-31T06:30:00+05:30",
-    "scheduled_for": "2026-12-31 06:30:00",
-    "scheduled_full_badge": "31 Dec 2026 • 06:30 AM IST",
-    "locked_at": 1796558958.8712893
+    "scheduled_slot_key": "2026-12-17_18:30",
+    "scheduled_epoch": 1797512400.0,
+    "scheduled_display": "17 Dec 2026 at 06:30 PM IST",
+    "date_label": "17 Dec 2026",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2026-12-17T18:30:00+05:30",
+    "scheduled_for": "2026-12-17 18:30:00",
+    "scheduled_full_badge": "17 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1796558963.3541386
   }
 }
