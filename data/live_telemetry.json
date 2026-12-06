@@ -1,29 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Scene 2/3 (Same Chat)",
-  "sub_detail": "Generating Scene 2 in persistent Gemini chat...",
-  "step_name": "Scene 2/3 (Same Chat)",
-  "detail": "Generating Scene 2 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 33,
-  "pro_master": true,
-  "stage_key": "clip_2",
-  "clips_total": 3,
-  "clips_done": 1,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
-  "qa_badge": "",
-  "started_epoch": 1796518220.6331944,
-  "live_logs": [
-    "[06:21:25 AM] Scene 1 baseline DOM -> videos=0, model_turns=0",
-    "[06:23:25 AM] ⚠️ Scene 1 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
-    "[06:23:25 AM] Scene 1 retry 1/2 in SAME chat (waiting 35s)...",
-    "[06:23:25 AM] Scene 1/3 Retry: Retrying same prompt in same chat...",
-    "[06:24:02 AM] Scene 1 baseline DOM -> videos=0, model_turns=1",
-    "[06:25:32 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1796518532.mp4...",
-    "[06:25:38 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=e6926d66)!",
-    "[06:25:38 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat..."
-  ],
-  "epoch": 1796518538.0518618,
-  "updated_at": "06:25:38 AM IST"
+  "progress": 41,
+  "updated_at": "06:25:55 AM",
+  "epoch": 1796518555.1550198
 }
