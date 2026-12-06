@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796555321914",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 5: Makra Ki Diwali Aur Yaari | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "04:38 PM",
+    "date_str": "06 Dec 2026",
+    "timestamp": 1796555321.9145222
+  },
+  {
     "id": "notif_1796540587420",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:20 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796125834.4752676
-  },
-  {
-    "id": "notif_1796125830612",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update locked for 05 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "05:20 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796125830.6125731
   }
 ]
