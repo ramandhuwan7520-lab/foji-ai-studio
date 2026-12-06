@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "11:29:24 AM",
-  "epoch": 1796536764.7023144
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 3,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 5: Makra Ka Waterproof Mud Crawl",
+  "qa_badge": "",
+  "started_epoch": 1796536198.387162,
+  "live_logs": [
+    "[11:28:32 AM] ⚠️ Scene 3 failed (retryable_error: I couldn't do that because I'm getting a lot of requests right now. Please try again later.) -> will retry in SAME chat.",
+    "[11:28:32 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
+    "[11:28:32 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[11:29:08 AM] Scene 3 baseline DOM -> videos=2, model_turns=4",
+    "[11:30:54 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796536854.mp4...",
+    "[11:31:00 AM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=2f7c99fe)!",
+    "[11:31:00 AM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
+    "[11:31:02 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1796536862.6128378,
+  "updated_at": "11:31:02 AM IST"
 }
