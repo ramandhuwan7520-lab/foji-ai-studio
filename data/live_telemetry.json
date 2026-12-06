@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 5: Makra Ka Waterproof Mud Crawl",
-  "qa_badge": "",
-  "started_epoch": 1796536198.387162,
-  "live_logs": [
-    "[11:19:58 AM] Director started 3-Clip (30s) story on Account #1",
-    "[11:20:59 AM] Script Ready: Makra Ka Waterproof Mud Crawl | Hook: MAKRA KA RAIN JUGAD",
-    "[11:20:59 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[11:21:00 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[11:21:39 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1796536299.888809,
-  "updated_at": "11:21:39 AM IST"
+  "progress": 32,
+  "updated_at": "11:21:41 AM",
+  "epoch": 1796536301.5557253
 }
