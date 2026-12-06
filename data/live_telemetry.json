@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Aur Mess Ke Laddoo Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796583019.9309428,
-  "live_logs": [
-    "[12:20:19 AM] Director started 3-Clip (30s) story on Account #1",
-    "[12:21:19 AM] Script Ready: Makra Aur Mess Ke Laddoo Kaand | Hook: MAKRA KA LADDOO KAAND",
-    "[12:21:19 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[12:21:21 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[12:21:57 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1796583117.1444874,
-  "updated_at": "12:21:57 AM IST"
+  "progress": 32,
+  "updated_at": "12:21:59 AM",
+  "epoch": 1796583119.0173686
 }
