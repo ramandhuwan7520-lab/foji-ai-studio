@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
-  "qa_badge": "",
-  "started_epoch": 1796518220.6331944,
-  "live_logs": [
-    "[06:20:20 AM] Director started 3-Clip (30s) story on Account #1",
-    "[06:20:43 AM] Script Ready: Makra Ka Boot Polish Jugaad | Hook: MAKRA KA DESI JUGAAD",
-    "[06:20:43 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[06:20:45 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[06:21:24 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1796518284.5239897,
-  "updated_at": "06:21:24 AM IST"
+  "progress": 32,
+  "updated_at": "06:21:25 AM",
+  "epoch": 1796518285.9056678
 }
