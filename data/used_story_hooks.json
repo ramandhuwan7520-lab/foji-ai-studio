@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-23 00:20",
-    "track": "duty_fatigue",
-    "title": "Duty, Fatigue & Working Reality — Part 3: Mitti, Mehenat aur Muskurahat",
-    "loc": "",
-    "d1": "Ustad ji, duniya afwahon pe nache, par mhara sukoon is vardi ki mitti aur mehenat mein hai!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-23 00:23",
     "track": "agniveer_reality",
     "title": "Agniveer Reality & Pride — Part 3: Station, Sukoon aur Ustad Ka Khauf",
@@ -797,6 +789,14 @@
     "title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Mess Wali Savage Shayari",
     "loc": "",
     "d1": "Makra: Oye Billa! Teri yaad mein kaju khaye, par mess mein sirf namak mile! Billa: Abe dhakkan, shayari band kar!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-07 00:21",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Aur Mess Ke Laddoo Kaand",
+    "loc": "",
+    "d1": "Abe Makra! Ye pocket mein kya chori ka maal dabaye baitha hai? Shakal dekh apni chor jaisi!",
     "d2": ""
   }
 ]
