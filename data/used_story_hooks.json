@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-22 16:26",
-    "track": "festival_on_duty",
-    "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 2: Holi Ka Asli Ragda",
-    "loc": "",
-    "d1": "Bawle, shehar aale toh razai mein sove hain, par mhare gaam ke chhore Holi bhi pasine mein manave hain!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-22 21:20",
     "track": "fauji_safar_train",
     "title": "Fauji Safar: Train, Trunk & Posting — Part 2: Matti Ka Namaste",
@@ -797,6 +789,14 @@
     "title": "Seniors & Ustad Ki Mimicry — Part 5: Makra Ki Ustad Mimicry Ka Khulasa",
     "loc": "",
     "d1": "Makra: Oye Raju, sun! Ustad bole—Abe dhakkan, kya boot polish karke aaya hai ya tatti?",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-06 06:20",
+    "track": "dosto_ki_backchodi",
+    "title": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
+    "loc": "",
+    "d1": "Sonu: Abe Makra! Mozon pe boot polish kyu ragad raha hai? Makra: Dhakkan, chhed chupa raha hu! Dur se CHM!",
     "d2": ""
   }
 ]
