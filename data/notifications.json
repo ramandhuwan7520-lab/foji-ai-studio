@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796583141652",
+    "type": "error",
+    "title": "Create Video Limit (Account #1)",
+    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
+    "status": "error",
+    "time_str": "12:22 AM",
+    "date_str": "07 Dec 2026",
+    "timestamp": 1796583141.652992
+  },
+  {
     "id": "notif_1796562142588",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
