@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "06 Dec 2026, 06:38 AM IST",
-  "updated_epoch": 1796519323.273429,
-  "total_recorded": 12,
+  "updated_at": "06 Dec 2026, 11:32 AM IST",
+  "updated_epoch": 1796536949.4779994,
+  "total_recorded": 13,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -279,6 +279,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 5,
+      "story_clips": 3,
+      "episode_title": "Makra Ka Waterproof Mud Crawl",
+      "hook_banner": "MAKRA KA RAIN JUGAD",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Sab keechad mein lat-pat hain aur tu is panni ke neeche kya haryali dhoond raha hai? Makra! / Ustad: Bada vardi premi ban raha hai? Ye panni hata aur dekh saamne ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796536949.4779441,
+      "created_at": "06 Dec 2026, 11:32 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -330,7 +353,7 @@
       "avg_qa": 97.0
     },
     "firing_ops_reality": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
