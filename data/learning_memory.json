@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "06 Dec 2026, 12:38 AM IST",
-  "updated_epoch": 1796497682.393285,
-  "total_recorded": 11,
+  "updated_at": "06 Dec 2026, 06:38 AM IST",
+  "updated_epoch": 1796519323.273429,
+  "total_recorded": 12,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -256,6 +256,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 5,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Boot Polish Jugaad",
+      "hook_banner": "MAKRA KA DESI JUGAAD",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Sonu: Abe Makra! Mozon pe boot polish kyu ragad raha hai? Makra: Dhakkan, chhed chupa raha hu! Dur se CHM! / Sonu: Kamine, inspection mein smell aayegi, pitwaayega hum sabko! Makra",
+      "qa_score": 96,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796519323.2733717,
+      "created_at": "06 Dec 2026, 06:38 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -301,10 +324,10 @@
       "avg_qa": 97.0
     },
     "dosto_ki_backchodi": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 97.0
     },
     "firing_ops_reality": {
       "generated": 1,
