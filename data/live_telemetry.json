@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "04:20:55 PM",
-  "epoch": 1796640655.193981
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 6: Makra Ki Ustad Wali Mimicry",
+  "qa_badge": "",
+  "started_epoch": 1796640629.4299672,
+  "live_logs": [
+    "[04:20:29 PM] Director started 3-Clip (30s) story on Account #1",
+    "[04:20:43 PM] Script Ready: Makra Ki Ustad Wali Mimicry | Hook: USTAD KI NAKAL BHARI",
+    "[04:20:43 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[04:20:45 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[04:21:26 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1796640686.8504848,
+  "updated_at": "04:21:26 PM IST"
 }
