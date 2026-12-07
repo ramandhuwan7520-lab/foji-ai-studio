@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 26.5s stitched MP4 (9.55 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 26.5s stitched MP4 (9.55 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 26.5s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 26.5s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
   "story_title": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796622646.785148,
   "live_logs": [
-    "[11:26:20 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[11:26:21 AM] Starting Scene 3/3 in the same Gemini chat...",
     "[11:26:21 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[11:27:46 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796623066.mp4...",
     "[11:27:52 AM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=05fc0b2b)!",
     "[11:27:52 AM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
     "[11:27:53 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
-    "[11:28:09 AM] FFmpeg done (26.5s, 9.55 MB) -> Running 9-Frame Vision QA"
+    "[11:28:09 AM] FFmpeg done (26.5s, 9.55 MB) -> Running 9-Frame Vision QA",
+    "[11:29:04 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1796623089.006748,
-  "updated_at": "11:28:09 AM IST"
+  "epoch": 1796623144.2427747,
+  "updated_at": "11:29:04 AM IST"
 }
