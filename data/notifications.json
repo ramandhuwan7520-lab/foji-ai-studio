@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796623155182",
+    "type": "success",
+    "title": "Pro Master 26s Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "11:29 AM",
+    "date_str": "07 Dec 2026",
+    "timestamp": 1796623155.1826508
+  },
+  {
     "id": "notif_1796609006926",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:24 PM",
     "date_str": "01 Dec 2026",
     "timestamp": 1796126096.9101355
-  },
-  {
-    "id": "notif_1796126089805",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi locked for 05 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "05:24 PM",
-    "date_str": "01 Dec 2026",
-    "timestamp": 1796126089.8052616
   }
 ]
