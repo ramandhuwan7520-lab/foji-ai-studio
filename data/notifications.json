@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796623155182",
-    "type": "success",
-    "title": "Pro Master 26s Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:29 AM",
+    "id": "notif_1796626765671",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4 locked for 01 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "12:29 PM",
     "date_str": "07 Dec 2026",
-    "timestamp": 1796623155.1826508
+    "timestamp": 1796626765.6710682
   },
   {
     "id": "notif_1796609006926",
