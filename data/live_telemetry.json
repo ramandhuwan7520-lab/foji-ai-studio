@@ -1,9 +1,9 @@
 {
-  "step_num": 3,
-  "step_title": "Step 3: Video Mode (Acc #1)",
-  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
+  "step_num": 4,
+  "step_title": "Step 4: Cast & 9:16 (Acc #1)",
+  "sub_detail": "Setting Format -> Video & Portrait (9:16), then attaching 3D Cast...",
   "status": "active",
-  "progress": 32,
-  "updated_at": "09:23:00 PM",
-  "epoch": 1796658780.805347
+  "progress": 48,
+  "updated_at": "09:23:12 PM",
+  "epoch": 1796658792.7442613
 }
