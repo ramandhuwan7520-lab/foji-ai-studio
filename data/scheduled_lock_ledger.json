@@ -525,7 +525,7 @@
     "scheduled_for": "2027-01-01 18:30:00",
     "scheduled_full_badge": "01 Jan 2027 • 06:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1796626769.9549978
+    "locked_at": 1796626787.5623739
   },
   "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4": {
     "id": "vid_Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
@@ -1215,14 +1215,14 @@
     "created_at": "07 Dec 2026, 11:29 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-01_12:30",
-    "scheduled_epoch": 1798786800.0,
-    "scheduled_display": "01 Jan 2027 at 12:30 PM IST",
-    "date_label": "01 Jan 2027",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2027-01-01T12:30:00+05:30",
-    "scheduled_for": "2027-01-01 12:30:00",
-    "scheduled_full_badge": "01 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1796626783.0935245
+    "scheduled_slot_key": "2026-12-19_18:30",
+    "scheduled_epoch": 1797685200.0,
+    "scheduled_display": "19 Dec 2026 at 06:30 PM IST",
+    "date_label": "19 Dec 2026",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2026-12-19T18:30:00+05:30",
+    "scheduled_for": "2026-12-19 18:30:00",
+    "scheduled_full_badge": "19 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1796626787.56237
   }
 }
