@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 6,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga",
-      "episode_title": "Makra Ka CHM Se Panga",
-      "caption": "🎖️ Makra Ka CHM Se Panga | CHM / BHM Se Ladai & Mazak (Part #6)\n\n🔥 Sher ki dahaad aur CHM ki fatkaar se darta nahi ye Makra,\nKyuki vardi ke niche dil hai desi aur dimaag hai thoda nakhra!\n\n🎵 Vibe: Haryanvi funny upbeat dhol track\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujicommunity #chmcomedy",
-      "dialogue": "CHM: Abe Makra! Ye diwar pakad ke kyo khada hai? Duty hai ya khatiya? Makra: Sahab, ye diwar kamzor thi! / CHM: Zuban mat lada! Kal quarter guard mein tera sahara nikalunga. Chal dhoop mein! Makra: Sahab, dhoop mein toh makkhan! / CHM: Narm dil ke bachche! Zyada dimaag mat chala samjha? Makra: Sahab, dimaag chalane ke liye petrol lagta hai, aur!",
-      "viral_hook_banner": "CHM VS MAKRA ROAST",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 26.5,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796623152.9433992,
-      "created_at": "07 Dec 2026, 11:29 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
@@ -1143,6 +1120,37 @@
       "scheduled_for": "2027-01-01 06:30:00",
       "scheduled_full_badge": "01 Jan 2027 • 06:30 AM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 6,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga",
+      "episode_title": "Makra Ka CHM Se Panga",
+      "caption": "🎖️ Makra Ka CHM Se Panga | CHM / BHM Se Ladai & Mazak (Part #6)\n\n🔥 Sher ki dahaad aur CHM ki fatkaar se darta nahi ye Makra,\nKyuki vardi ke niche dil hai desi aur dimaag hai thoda nakhra!\n\n🎵 Vibe: Haryanvi funny upbeat dhol track\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujicommunity #chmcomedy",
+      "dialogue": "CHM: Abe Makra! Ye diwar pakad ke kyo khada hai? Duty hai ya khatiya? Makra: Sahab, ye diwar kamzor thi! / CHM: Zuban mat lada! Kal quarter guard mein tera sahara nikalunga. Chal dhoop mein! Makra: Sahab, dhoop mein toh makkhan! / CHM: Narm dil ke bachche! Zyada dimaag mat chala samjha? Makra: Sahab, dimaag chalane ke liye petrol lagta hai, aur!",
+      "viral_hook_banner": "CHM VS MAKRA ROAST",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 26.5,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796623152.9433992,
+      "created_at": "07 Dec 2026, 11:29 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-01_12:30",
+      "scheduled_epoch": 1798786800.0,
+      "scheduled_display": "01 Jan 2027 at 12:30 PM IST",
+      "date_label": "01 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-01T12:30:00+05:30",
+      "scheduled_for": "2027-01-01 12:30:00",
+      "scheduled_full_badge": "01 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2110,7 +2118,7 @@
       "ig_media_pk": "4046178695519596359"
     }
   ],
-  "updated_epoch": 1796623153.5390105,
+  "updated_epoch": 1796626762.0563426,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
