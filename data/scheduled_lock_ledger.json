@@ -449,15 +449,16 @@
     "created_at": "01 Dec 2026, 04:27 PM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-10_18:30",
-    "scheduled_epoch": 1796907600.0,
-    "scheduled_display": "10 Dec 2026 at 06:30 PM IST",
-    "date_label": "10 Dec 2026",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-10T18:30:00+05:30",
-    "scheduled_for": "2026-12-10 18:30:00",
-    "scheduled_full_badge": "10 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796381079.832853
+    "scheduled_slot_key": "2027-01-01_06:30",
+    "scheduled_epoch": 1798765200.0,
+    "scheduled_display": "01 Jan 2027 at 06:30 AM IST",
+    "date_label": "01 Jan 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-01-01T06:30:00+05:30",
+    "scheduled_for": "2027-01-01 06:30:00",
+    "scheduled_full_badge": "01 Jan 2027 • 06:30 AM IST",
+    "shifted_for_pro_master": true,
+    "locked_at": 1796608984.7954338
   },
   "Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4": {
     "id": "vid_Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4",
@@ -1181,14 +1182,14 @@
     "created_at": "07 Dec 2026, 06:32 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-31_18:30",
-    "scheduled_epoch": 1798722000.0,
-    "scheduled_display": "31 Dec 2026 at 06:30 PM IST",
-    "date_label": "31 Dec 2026",
+    "scheduled_slot_key": "2026-12-18_18:30",
+    "scheduled_epoch": 1797598800.0,
+    "scheduled_display": "18 Dec 2026 at 06:30 PM IST",
+    "date_label": "18 Dec 2026",
     "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-31T18:30:00+05:30",
-    "scheduled_for": "2026-12-31 18:30:00",
-    "scheduled_full_badge": "31 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796608980.972549
+    "scheduled_iso": "2026-12-18T18:30:00+05:30",
+    "scheduled_for": "2026-12-18 18:30:00",
+    "scheduled_full_badge": "18 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1796608984.7954304
   }
 }
