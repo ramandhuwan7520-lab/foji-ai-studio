@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "06 Dec 2026, 04:38 PM IST",
-  "updated_epoch": 1796555321.9134784,
-  "total_recorded": 14,
+  "updated_at": "07 Dec 2026, 06:32 AM IST",
+  "updated_epoch": 1796605376.7745273,
+  "total_recorded": 15,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -325,6 +325,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 5,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Samosa Shayari Kaand",
+      "hook_banner": "MAKRA KI DHAKAD SHAYARI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Billa! Sher ki dahaad aur fauji ka pyaar, dono hi khatarnaak hote hain! Billa: Abe dhakkan, pehle ye baalti! / Makra: Dil mein jwala hai, aankhon mein angaar! Hum woh fauji ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796605376.7744474,
+      "created_at": "07 Dec 2026, 06:32 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -352,7 +375,7 @@
       "avg_qa": 98.0
     },
     "fauji_shayari_chutkule": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
