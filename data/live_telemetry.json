@@ -1,9 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_num": 2,
+  "step_title": "Scene 1/3 Retry",
+  "sub_detail": "Retrying same prompt in same chat...",
+  "step_name": "Scene 1/3 Retry",
+  "detail": "Retrying same prompt in same chat...",
   "status": "active",
-  "progress": 74,
-  "updated_at": "12:22:47 AM",
-  "epoch": 1796669567.041447
+  "progress": 20,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 6: CHM Ki Mimicry Ka Khata Meetha Ragda",
+  "qa_badge": "",
+  "started_epoch": 1796669449.9782765,
+  "live_logs": [
+    "[12:21:31 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[12:21:33 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[12:22:17 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
+    "[12:22:18 AM] Starting Scene 1/3 in the same Gemini chat...",
+    "[12:22:18 AM] Scene 1 baseline DOM -> videos=0, model_turns=0",
+    "[12:23:30 AM] ⚠️ Scene 1 failed (retryable_error: I encountered an error doing what you asked. Could you try again?) -> will retry in SAME chat.",
+    "[12:23:30 AM] Scene 1 retry 1/2 in SAME chat (waiting 35s)...",
+    "[12:23:30 AM] Scene 1/3 Retry: Retrying same prompt in same chat..."
+  ],
+  "epoch": 1796669610.583439,
+  "updated_at": "12:23:30 AM IST"
 }
