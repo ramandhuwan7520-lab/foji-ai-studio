@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "07 Dec 2026, 06:32 AM IST",
-  "updated_epoch": 1796605376.7745273,
-  "total_recorded": 15,
+  "updated_at": "07 Dec 2026, 11:29 AM IST",
+  "updated_epoch": 1796623155.1807168,
+  "total_recorded": 16,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -348,6 +348,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 6,
+      "story_clips": 3,
+      "episode_title": "Makra Ka CHM Se Panga",
+      "hook_banner": "CHM VS MAKRA ROAST",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Abe Makra! Ye diwar pakad ke kyo khada hai? Duty hai ya khatiya? Makra: Sahab, ye diwar kamzor thi! / CHM: Zuban mat lada! Kal quarter guard mein tera sahara nikalunga. Chal d",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796623155.1806521,
+      "created_at": "07 Dec 2026, 11:29 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -381,7 +404,7 @@
       "avg_qa": 98.0
     },
     "chm_bhm_clash": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
