@@ -1,9 +1,29 @@
 {
-  "step_num": 2,
-  "step_title": "\ud83d\ude80 Scene 1/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 1/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
-  "status": "active",
-  "progress": 23,
-  "updated_at": "12:30:44 AM",
-  "epoch": 1796670044.0060382
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "Single-Chat Engine failed: Scene 1/3 failed after retries: timeout: Video generation timed out",
+  "step_name": "Pro Master Standby",
+  "detail": "Single-Chat Engine failed: Scene 1/3 failed after retries: timeout: Video generation timed out",
+  "status": "error",
+  "progress": 0,
+  "pro_master": true,
+  "stage_key": "error",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 6: CHM Ki Mimicry Ka Khata Meetha Ragda",
+  "qa_badge": "",
+  "started_epoch": 1796669449.9782765,
+  "live_logs": [
+    "[12:23:30 AM] Scene 1/3 Retry: Retrying same prompt in same chat...",
+    "[12:24:08 AM] Scene 1 baseline DOM -> videos=0, model_turns=1",
+    "[12:29:51 AM] ⚠️ Scene 1 failed (timeout: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
+    "[12:29:51 AM] Scene 1 retry 2/2 in SAME chat (waiting 35s)...",
+    "[12:29:51 AM] Scene 1/3 Retry: Retrying same prompt in same chat...",
+    "[12:30:28 AM] Scene 1 baseline DOM -> videos=0, model_turns=2",
+    "[12:36:11 AM] ⚠️ Scene 1 failed (timeout: Video generation timed out) -> will retry in SAME chat.",
+    "[12:36:14 AM] Pro Master Standby — Single-Chat Engine failed: Scene 1/3 failed after retries: timeout: Video generation timed out"
+  ],
+  "epoch": 1796670374.1372657,
+  "updated_at": "12:36:14 AM IST"
 }
