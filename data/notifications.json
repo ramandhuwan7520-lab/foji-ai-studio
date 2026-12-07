@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796648430732_983",
-    "type": "warning",
-    "title": "Scheduled Post Auto-Shifted",
-    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 could not post (Distributed Atomic Lock: Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 already clai). Auto-shifted to 08 Dec 2026 at 06:30 AM IST & cascaded queue!",
-    "status": "warning",
-    "time_str": "06:30 PM",
+    "id": "notif_1796648554591",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:32 PM",
     "date_str": "07 Dec 2026",
-    "timestamp": 1796648430.732106
+    "timestamp": 1796648554.5910316
   },
   {
     "id": "notif_1796626794348",
@@ -598,5 +598,165 @@
     "time_str": "12:20 PM",
     "date_str": "02 Dec 2026",
     "timestamp": 1796194238.2322905
+  },
+  {
+    "id": "notif_1796194234185",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar locked for 09 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "12:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194234.1855192
+  },
+  {
+    "id": "notif_1796176688178",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4 -> 09 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "07:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176688.178899
+  },
+  {
+    "id": "notif_1796176683959",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi locked for 09 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:28 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176683.9591203
+  },
+  {
+    "id": "notif_1796176678772",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4 -> 08 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176678.7721815
+  },
+  {
+    "id": "notif_1796176674351",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad locked for 08 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:27 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176674.3515797
+  },
+  {
+    "id": "notif_1796176508921",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_193_SeniorMimicry_Part_02_1202_062446.mp4 -> 08 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:25 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176508.9215527
+  },
+  {
+    "id": "notif_1796176504080",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal locked for 08 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:25 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176504.080962
+  },
+  {
+    "id": "notif_1796176443239",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_192_SeniorMimicry_Part_02_1202_062339.mp4 -> 08 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "07:24 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176443.2393785
+  },
+  {
+    "id": "notif_1796176439365",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 2: BHM Ki Chaal Aur Makra Ka Bura Haal locked for 08 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:23 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176439.3654141
+  },
+  {
+    "id": "notif_1796176302557",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_191_ChmBhmClash_Part_02_1202_062113.mp4 -> 07 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:21 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176302.5573454
+  },
+  {
+    "id": "notif_1796176297935",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab locked for 07 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:21 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176297.9353373
+  },
+  {
+    "id": "notif_1796176239895",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_191_ChmBhmClash_Part_02_1202_062021.mp4 -> 07 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176239.8959498
+  },
+  {
+    "id": "notif_1796176232037",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock locked for 07 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:20 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796176232.0374537
+  },
+  {
+    "id": "notif_1796155487384",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4 -> 07 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "01:34 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796155487.3849914
+  },
+  {
+    "id": "notif_1796155483974",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Shayari, Desi Songs & Chutkule — Part 1: Paneer vs Chhutti: Makra's Paradise locked for 07 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "01:34 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796155483.974425
+  },
+  {
+    "id": "notif_1796154665621",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_189_FaujiEmotions_Part_01_1202_002037.mp4 -> 06 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "01:21 AM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796154665.621236
   }
 ]
