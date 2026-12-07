@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Samosa Shayari Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796604617.518458,
-  "live_logs": [
-    "[06:25:26 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[06:26:48 AM] ⚠️ Scene 3 failed (retryable_error: I couldn't do that because I'm getting a lot of requests right now. Please try again later.) -> will retry in SAME chat.",
-    "[06:26:48 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[06:26:48 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[06:27:24 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
-    "[06:29:11 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[06:29:11 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[06:29:11 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796605151.468058,
-  "updated_at": "06:29:11 AM IST"
+  "progress": 59,
+  "updated_at": "06:30:03 AM",
+  "epoch": 1796605203.869003
 }
