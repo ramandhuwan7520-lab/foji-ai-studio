@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Samosa Shayari Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796604617.518458,
-  "live_logs": [
-    "[06:23:25 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1796604805.mp4...",
-    "[06:23:31 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=0a629686)!",
-    "[06:23:31 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
-    "[06:23:33 AM] Starting Scene 2/3 in the same Gemini chat...",
-    "[06:23:33 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[06:25:19 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796604919.mp4...",
-    "[06:25:25 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=5c8ccd71)!",
-    "[06:25:25 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1796604925.0205665,
-  "updated_at": "06:25:25 AM IST"
+  "progress": 59,
+  "updated_at": "06:25:42 AM",
+  "epoch": 1796604942.5642757
 }
