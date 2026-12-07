@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 5,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Samosa Shayari Kaand",
-      "episode_title": "Makra Ki Samosa Shayari Kaand",
-      "caption": "🎖️ Makra Ki Samosa Shayari Kaand | Shayari, Desi Songs & Chutkule (Part #5)\n\n🔥 Canteen ki plate aur fauji ka pet,\nDono bhare rahein toh dushman ki baj jaye band aur gate!\n\n🎵 Vibe: High-energy Haryanvi folk beat with dholak and bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimasti #haryanvicomedy",
-      "dialogue": "Makra: Billa! Sher ki dahaad aur fauji ka pyaar, dono hi khatarnaak hote hain! Billa: Abe dhakkan, pehle ye baalti! / Makra: Dil mein jwala hai, aankhon mein angaar! Hum woh fauji hain jo karte hain dushmano ka sanghaar! Billa: Oye! / Makra: Billa, tu nahi samjhega! Ye shayari nahi, canteen ke samose khatam hone ka dard hai! Billa: Teri bhains ki!!",
-      "viral_hook_banner": "MAKRA KI DHAKAD SHAYARI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 19.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796605374.321814,
-      "created_at": "07 Dec 2026, 06:32 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
@@ -1111,6 +1088,37 @@
       "scheduled_for": "2026-12-31 12:30:00",
       "scheduled_full_badge": "31 Dec 2026 • 12:30 PM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 5,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Samosa Shayari Kaand",
+      "episode_title": "Makra Ki Samosa Shayari Kaand",
+      "caption": "🎖️ Makra Ki Samosa Shayari Kaand | Shayari, Desi Songs & Chutkule (Part #5)\n\n🔥 Canteen ki plate aur fauji ka pet,\nDono bhare rahein toh dushman ki baj jaye band aur gate!\n\n🎵 Vibe: High-energy Haryanvi folk beat with dholak and bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimasti #haryanvicomedy",
+      "dialogue": "Makra: Billa! Sher ki dahaad aur fauji ka pyaar, dono hi khatarnaak hote hain! Billa: Abe dhakkan, pehle ye baalti! / Makra: Dil mein jwala hai, aankhon mein angaar! Hum woh fauji hain jo karte hain dushmano ka sanghaar! Billa: Oye! / Makra: Billa, tu nahi samjhega! Ye shayari nahi, canteen ke samose khatam hone ka dard hai! Billa: Teri bhains ki!!",
+      "viral_hook_banner": "MAKRA KI DHAKAD SHAYARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 19.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796605374.321814,
+      "created_at": "07 Dec 2026, 06:32 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-31_18:30",
+      "scheduled_epoch": 1798722000.0,
+      "scheduled_display": "31 Dec 2026 at 06:30 PM IST",
+      "date_label": "31 Dec 2026",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-31T18:30:00+05:30",
+      "scheduled_for": "2026-12-31 18:30:00",
+      "scheduled_full_badge": "31 Dec 2026 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2078,7 +2086,7 @@
       "ig_media_pk": "4046178695519596359"
     }
   ],
-  "updated_epoch": 1796605375.13257,
+  "updated_epoch": 1796608976.8870409,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
