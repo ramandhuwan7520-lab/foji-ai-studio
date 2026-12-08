@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 27.0s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 27.0s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (27s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (27s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796691048.5224578,
   "live_logs": [
-    "[06:27:56 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[06:28:33 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[06:29:24 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796691564.mp4...",
     "[06:29:30 AM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=b4375415)!",
     "[06:29:30 AM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
     "[06:29:32 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
     "[06:29:44 AM] FFmpeg done (27.0s, 9.37 MB) -> Running 9-Frame Vision QA",
-    "[06:29:55 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[06:29:55 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[06:30:19 AM] DONE! Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796691595.0826051,
-  "updated_at": "06:29:55 AM IST"
+  "epoch": 1796691619.08943,
+  "updated_at": "06:30:19 AM IST"
 }
