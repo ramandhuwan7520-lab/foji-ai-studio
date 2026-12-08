@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "08 Dec 2026, 06:30 AM IST",
-  "updated_epoch": 1796691610.335112,
-  "total_recorded": 17,
+  "updated_at": "08 Dec 2026, 04:28 PM IST",
+  "updated_epoch": 1796727515.8843033,
+  "total_recorded": 18,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -394,6 +394,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 6,
+      "story_clips": 3,
+      "episode_title": "Makra Ka Desi Lassi Kaand",
+      "hook_banner": "MAKRA KI SECRET LASSI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "BHM: Abe Makra! Is botal mein kya hai? Daru hai ya nasha? Makra: Sahab, ye mera desi engine oil hai! / BHM: Dikha mujhe! Itna engine oil hai toh hum bhi check karein! Makra: Sahab,",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796727515.8842225,
+      "created_at": "08 Dec 2026, 04:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -439,10 +462,10 @@
       "avg_qa": 97.3
     },
     "dosto_ki_backchodi": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 97.0
+      "avg_qa": 97.3
     },
     "firing_ops_reality": {
       "generated": 2,
