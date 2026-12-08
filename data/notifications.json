@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796727515886",
-    "type": "success",
-    "title": "Pro Master 28s Reel Ready!",
-    "message": "Dosto Ki Backchodi & Army Fun — Part 6: Makra Ka Desi Lassi Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:28 PM",
+    "id": "notif_1796731130706",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 locked for 02 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "05:28 PM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796727515.886226
+    "timestamp": 1796731130.7061994
   },
   {
     "id": "notif_1796713297806",
