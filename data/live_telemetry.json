@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 27.7s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 27.7s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (28s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1796727046.4851174,
   "live_logs": [
-    "[04:25:16 PM] Starting Scene 3/3 in the same Gemini chat...",
     "[04:25:16 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[04:27:02 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796727422.mp4...",
     "[04:27:08 PM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=1e451921)!",
     "[04:27:08 PM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
     "[04:27:10 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
     "[04:27:26 PM] FFmpeg done (27.7s, 9.98 MB) -> Running 9-Frame Vision QA",
-    "[04:28:22 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[04:28:22 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[04:28:47 PM] DONE! Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1796727502.3916116,
-  "updated_at": "04:28:22 PM IST"
+  "epoch": 1796727527.7901585,
+  "updated_at": "04:28:47 PM IST"
 }
