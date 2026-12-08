@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Night Drill",
-  "qa_badge": "",
-  "started_epoch": 1796746142.5676,
-  "live_logs": [
-    "[09:39:02 PM] Director started 3-Clip (30s) story on Account #1",
-    "[09:39:17 PM] Script Ready: Makra Ka Muddy Night Drill | Hook: MAKRA KA NIGHT RAGDA",
-    "[09:39:17 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1796746157.5712519,
-  "updated_at": "09:39:17 PM IST"
+  "progress": 26,
+  "updated_at": "09:39:29 PM",
+  "epoch": 1796746169.9191198
 }
