@@ -538,7 +538,7 @@
     "scheduled_for": "2027-01-02 12:30:00",
     "scheduled_full_badge": "02 Jan 2027 • 12:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1796695243.445701
+    "locked_at": 1796695239.6899621
   },
   "Video_192_SeniorMimicry_Part_02_1202_062339.mp4": {
     "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -884,38 +884,6 @@
     "scheduled_full_badge": "04 Dec 2026 • 06:30 PM IST",
     "locked_at": 1796385687.9805198
   },
-  "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4": {
-    "video_file": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
-    "video_path": "output/raw_videos/Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
-    "track_id": "fauji_emotions",
-    "track_name": "Fauji Emotions, Dosti & Pride",
-    "part_number": 4,
-    "emotion_name": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
-    "episode_title": "Sacchi Yaari Aur Vardi Ki Kasam",
-    "caption": "🎖️ Sacchi Yaari Aur Vardi Ki Kasam | Fauji Emotions, Dosti & Pride (Part #4)\n\n🔥 Vardi ki shaan mein hum ghar bhul jaate hain,\nYaar ki takleef dekh kar raste mod aate hain.\n\n🎵 Vibe: Emotional slow Haryanvi flute theme with patriotic undertones\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-    "dialogue": "Raju: Abe Makra, teri toh aaj ghar ki train thi? Ye bag kyun khol raha hai? Dimag kharab ho gaya! / Makra: Oye Raju, mera mann badal gaya! Ghar jaake kya karunga? Yahan tere saath mess ki kadwi chai piyunga na! / Makra: Chup kar! Tere bapu bimar hain, tu ja. Meri bahen ki shadi mein tera bhai vardi mein khada milega!",
-    "viral_hook_banner": "MAKRA NE CHUTTI KYUN CHODI",
-    "is_pro_master": true,
-    "priority_evening_slot": true,
-    "story_clips": 3,
-    "duration_sec": 28.5,
-    "qa_score": 98,
-    "qa_status": "CLEAN",
-    "qa_badge": "Vision QA: 98/100 CLEAN",
-    "created_epoch": 1796450412.471911,
-    "created_at": "05 Dec 2026, 11:30 AM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-08_18:30",
-    "scheduled_epoch": 1796734800.0,
-    "scheduled_display": "08 Dec 2026 at 06:30 PM IST",
-    "date_label": "08 Dec 2026",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-08T18:30:00+05:30",
-    "scheduled_for": "2026-12-08 18:30:00",
-    "scheduled_full_badge": "08 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796454036.039505
-  },
   "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4": {
     "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
     "video_path": "output/raw_videos/Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
@@ -1202,7 +1170,7 @@
     "scheduled_iso": "2026-12-20T18:30:00+05:30",
     "scheduled_for": "2026-12-20 18:30:00",
     "scheduled_full_badge": "20 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796695243.4456956
+    "locked_at": 1796695239.689953
   },
   "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4": {
     "video_file": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4",
@@ -1234,6 +1202,6 @@
     "scheduled_iso": "2026-12-21T18:30:00+05:30",
     "scheduled_for": "2026-12-21 18:30:00",
     "scheduled_full_badge": "21 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796731146.3301036
+    "locked_at": 1796731135.4356382
   }
 }
