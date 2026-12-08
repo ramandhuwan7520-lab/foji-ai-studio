@@ -1,29 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Scene 2/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 2/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 38,
-  "pro_master": true,
-  "stage_key": "clip_2",
-  "clips_total": 3,
-  "clips_done": 1,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Machchar War",
-  "qa_badge": "",
-  "started_epoch": 1796755846.6807015,
-  "live_logs": [
-    "[12:25:25 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[12:27:12 AM] ⚠️ Scene 2 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
-    "[12:27:12 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
-    "[12:27:12 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[12:27:49 AM] Scene 2 baseline DOM -> videos=1, model_turns=2",
-    "[12:29:21 AM] ⚠️ Scene 2 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[12:29:21 AM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
-    "[12:29:21 AM] Scene 2/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796756361.7184484,
-  "updated_at": "12:29:21 AM IST"
+  "progress": 41,
+  "updated_at": "12:30:14 AM",
+  "epoch": 1796756414.1610608
 }
