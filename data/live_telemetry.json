@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "09:39:29 PM",
-  "epoch": 1796746169.9191198
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Night Drill",
+  "qa_badge": "",
+  "started_epoch": 1796746142.5676,
+  "live_logs": [
+    "[09:39:02 PM] Director started 3-Clip (30s) story on Account #1",
+    "[09:39:17 PM] Script Ready: Makra Ka Muddy Night Drill | Hook: MAKRA KA NIGHT RAGDA",
+    "[09:39:17 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[09:39:19 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[09:40:02 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1796746202.7877202,
+  "updated_at": "09:40:02 PM IST"
 }
