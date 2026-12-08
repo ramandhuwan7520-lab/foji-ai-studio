@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-30 21:25",
-    "track": "festival_on_duty",
-    "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 8: Afwah vs Asli Laddu (Diwali Special)",
-    "loc": "",
-    "d1": "Ustad ji, resignation ki afwah jhoothi se, par yo chori-chhupe khaya laddu katti asli se, maaf kar do!",
-    "d2": ""
-  },
-  {
     "ts": "2026-11-30 21:28",
     "track": "fauji_safar_train",
     "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Night Drill",
     "loc": "",
     "d1": "Ustad: Abe Makra! Is keechad mein soti bhains ki tarah kyun pada hai? Dushman aa gaya toh? Makra: Ustad, main!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-09 00:21",
+    "track": "firing_ops_reality",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Machchar War",
+    "loc": "",
+    "d1": "Ustad: Abe Makra! Dushman pe nazar hai ya apni khujli pe? Makra: Ustad, ye machchar dushman se zyada khatarnak hamla!",
     "d2": ""
   }
 ]
