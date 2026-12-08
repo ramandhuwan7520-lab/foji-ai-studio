@@ -1,63 +1,73 @@
 [
   {
-    "id": "notif_1796734830040_936",
-    "type": "warning",
-    "title": "Scheduled Post Auto-Shifted",
-    "message": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 could not post (Distributed Atomic Lock: Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 already cl). Auto-shifted to 09 Dec 2026 at 06:30 AM IST & cascaded queue!",
-    "status": "warning",
-    "time_str": "06:30 PM",
+    "id": "notif_1796734958798",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:32 PM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796734830.040681
+    "timestamp": 1796734958.7983747
   },
   {
-    "id": "notif_1796731154314",
+    "id": "notif_1796731147873",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 -> 21 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "05:29 PM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796731154.314043
+    "timestamp": 1796731147.8738127
   },
   {
-    "id": "notif_1796731140789",
+    "id": "notif_1796731130706",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4 locked for 02 Jan 2027 at 06:30 PM IST!",
     "status": "success",
-    "time_str": "05:29 PM",
+    "time_str": "05:28 PM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796731140.7894332
+    "timestamp": 1796731130.7061994
   },
   {
-    "id": "notif_1796695254652",
+    "id": "notif_1796713297806",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_085_BorderNightReality_Part_08_1130_111957.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:31 PM",
+    "date_str": "08 Dec 2026",
+    "timestamp": 1796713297.8062472
+  },
+  {
+    "id": "notif_1796695250419",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4 -> 20 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "07:30 AM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796695254.652709
+    "timestamp": 1796695250.4190435
   },
   {
-    "id": "notif_1796695234421",
+    "id": "notif_1796695230588",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4 locked for 02 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "07:30 AM",
     "date_str": "08 Dec 2026",
-    "timestamp": 1796695234.4215868
+    "timestamp": 1796695230.5884984
   },
   {
-    "id": "notif_1796648554591",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:32 PM",
+    "id": "notif_1796648430732_983",
+    "type": "warning",
+    "title": "Scheduled Post Auto-Shifted",
+    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 could not post (Distributed Atomic Lock: Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 already clai). Auto-shifted to 08 Dec 2026 at 06:30 AM IST & cascaded queue!",
+    "status": "warning",
+    "time_str": "06:30 PM",
     "date_str": "07 Dec 2026",
-    "timestamp": 1796648554.5910316
+    "timestamp": 1796648430.732106
   },
   {
     "id": "notif_1796626794348",
@@ -598,5 +608,55 @@
     "time_str": "12:24 PM",
     "date_str": "02 Dec 2026",
     "timestamp": 1796194499.4155817
+  },
+  {
+    "id": "notif_1796194440338",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_198_FaujiEmotions_Part_02_1202_112339.mp4 -> 10 Jan 2027 at 06:30 AM IST",
+    "status": "schedule",
+    "time_str": "12:24 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194440.3380408
+  },
+  {
+    "id": "notif_1796194436133",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 2: Border Ki Baarish Aur Fauji Jazba locked for 10 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "12:23 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194436.1332316
+  },
+  {
+    "id": "notif_1796194273492",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112104.mp4 -> 09 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194273.4929516
+  },
+  {
+    "id": "notif_1796194269202",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 2: Desert Heat and Tactical Focus locked for 09 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "12:21 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194269.202809
+  },
+  {
+    "id": "notif_1796194238232",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 -> 09 Jan 2027 at 12:30 PM IST",
+    "status": "schedule",
+    "time_str": "12:20 PM",
+    "date_str": "02 Dec 2026",
+    "timestamp": 1796194238.2322905
   }
 ]
