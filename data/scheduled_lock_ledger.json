@@ -1,36 +1,4 @@
 {
-  "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4": {
-    "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-    "video_path": "output/raw_videos/Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-    "track_id": "fauji_shayari_chutkule",
-    "track_name": "Shayari, Desi Songs & Chutkule",
-    "part_number": 3,
-    "emotion_name": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ka Dard E Dil",
-    "episode_title": "Makra Ka Dard E Dil",
-    "caption": "🎖️ Makra Ka Dard E Dil | Shayari, Desi Songs & Chutkule (Part #3)\n\n🔥 Vardi ki shaan aur doston ka saath chahiye,\nMakra ko shayari ke liye bas ek plate mithaas chahiye!\n\n🎵 Vibe: Funny Haryanvi folk beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrabilla #armycomedy",
-    "dialogue": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham! / Makra: Arre sun to sahi! Ishq mein hum barbad ho gaye. Billa: Abe tu barbad nahi, subah ki drill mein! / Makra: Shayar ki kadr kar kamine! Billa: Jis din tu ragde se bachega, us din kadr karunga, chal ab chup-chaap!",
-    "viral_hook_banner": "MAKRA BANA NAKLI SHAYAR",
-    "is_pro_master": true,
-    "priority_evening_slot": true,
-    "story_clips": 3,
-    "duration_sec": 28.5,
-    "qa_score": 98,
-    "qa_status": "CLEAN",
-    "qa_badge": "Vision QA: 98/100 CLEAN",
-    "created_epoch": 1796345938.6308892,
-    "created_at": "04 Dec 2026, 06:28 AM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-05_18:30",
-    "scheduled_epoch": 1796475600.0,
-    "scheduled_display": "05 Dec 2026 at 06:30 PM IST",
-    "date_label": "05 Dec 2026",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-05T18:30:00+05:30",
-    "scheduled_for": "2026-12-05 18:30:00",
-    "scheduled_full_badge": "05 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796381079.832853
-  },
   "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4": {
     "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
     "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
@@ -1277,6 +1245,6 @@
     "scheduled_iso": "2026-12-23T18:30:00+05:30",
     "scheduled_for": "2026-12-23 18:30:00",
     "scheduled_full_badge": "23 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796799828.401597
+    "locked_at": 1796799821.6795685
   }
 }
