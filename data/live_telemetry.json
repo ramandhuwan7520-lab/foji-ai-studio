@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ki Toote Dil Wali Shayari",
-  "qa_badge": "",
-  "started_epoch": 1796813452.9569001,
-  "live_logs": [
-    "[04:20:52 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:21:57 PM] Script Ready: Makra Ki Toote Dil Wali Shayari | Hook: MAKRA KA TOOTA DIL",
-    "[04:21:57 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1796813517.443733,
-  "updated_at": "04:21:57 PM IST"
+  "progress": 26,
+  "updated_at": "04:22:09 PM",
+  "epoch": 1796813529.7307837
 }
