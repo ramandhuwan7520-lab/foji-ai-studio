@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "09:30:25 PM",
-  "epoch": 1796832025.2311437
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ka Khushbu Wala Kaand",
+  "qa_badge": "",
+  "started_epoch": 1796831449.841541,
+  "live_logs": [
+    "[09:27:44 PM] Scene 2 baseline DOM -> videos=1, model_turns=3",
+    "[09:29:32 PM] ⚠️ Scene 2 failed (retryable_error: I'm having a hard time fulfilling your request. Can I help you with something else instead?) -> will retry in SAME chat.",
+    "[09:29:32 PM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
+    "[09:29:32 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[09:30:09 PM] Scene 2 baseline DOM -> videos=1, model_turns=4",
+    "[09:32:00 PM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796832120.mp4...",
+    "[09:32:06 PM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=ef8f24d5)!",
+    "[09:32:06 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1796832126.7288077,
+  "updated_at": "09:32:06 PM IST"
 }
