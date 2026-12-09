@@ -2107,9 +2107,34 @@
       "published_at": "08 Dec 2026, 06:32 PM IST",
       "published_epoch": 1796734952.7086966,
       "ig_media_pk": "4047628356151393066"
+    },
+    {
+      "id": "vid_Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "video_file": "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena",
+      "track_id": "civil_vs_fauji",
+      "part_number": 8,
+      "dialogue": "Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!",
+      "shayari": "Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.",
+      "caption": "🎖️ Part 8: AI Afwah vs Asli Paseena | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!\"\n\n🔥 Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.\n\n🎵 Vibe: O des mere teri shaan pe sadke, koi dhan hai kya teri dhool se badhke...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 11:33 AM IST",
+      "status": "published",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-09_06:30",
+      "scheduled_epoch": 1796778000.0,
+      "scheduled_display": "09 Dec 2026 at 06:30 AM IST",
+      "date_label": "09 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-09T06:30:00+05:30",
+      "scheduled_for": "2026-12-09 06:30:00",
+      "scheduled_full_badge": "09 Dec 2026 • 06:30 AM IST",
+      "locked_at": 1796022138.2065725,
+      "published_at": "09 Dec 2026, 06:30 AM IST",
+      "published_epoch": 1796778015.4359994,
+      "ig_media_pk": "ALREADY_LIVE"
     }
   ],
-  "updated_epoch": 1796778007.822091,
+  "updated_epoch": 1796778018.1176317,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3165,6 +3190,31 @@
       "published_at": "08 Dec 2026, 06:32 PM IST",
       "published_epoch": 1796734952.7086966,
       "ig_media_pk": "4047628356151393066"
+    },
+    {
+      "id": "vid_Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "video_file": "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+      "title": "Civil Duniya vs Fauji Asli Hakikat — Part 8: AI Afwah vs Asli Paseena",
+      "track_id": "civil_vs_fauji",
+      "part_number": 8,
+      "dialogue": "Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!",
+      "shayari": "Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.",
+      "caption": "🎖️ Part 8: AI Afwah vs Asli Paseena | Civil Duniya vs Fauji Asli Hakikat\n\n🗣️ \"Ustad ji, duniya AI aali afwahon pe lade, mhara yo matti aala paseena katti asli se!\"\n\n🔥 Duniya jhoothi afwahon mein hi uljhi reh jaavegi,\nMhari vardi ki chamak katti asli rang dikhavegi.\n\n🎵 Vibe: O des mere teri shaan pe sadke, koi dhan hai kya teri dhool se badhke...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 11:33 AM IST",
+      "status": "published",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-09_06:30",
+      "scheduled_epoch": 1796778000.0,
+      "scheduled_display": "09 Dec 2026 at 06:30 AM IST",
+      "date_label": "09 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-09T06:30:00+05:30",
+      "scheduled_for": "2026-12-09 06:30:00",
+      "scheduled_full_badge": "09 Dec 2026 • 06:30 AM IST",
+      "locked_at": 1796022138.2065725,
+      "published_at": "09 Dec 2026, 06:30 AM IST",
+      "published_epoch": 1796778015.4359994,
+      "ig_media_pk": "ALREADY_LIVE"
     }
   ],
   "upload_claimed_files": [
@@ -3182,7 +3232,6 @@
     "Video_PRO3C_620_FiringOpsReality_Part_04_1205_062032.mp4",
     "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
     "Video_085_BorderNightReality_Part_08_1130_111957.mp4",
-    "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
-    "Video_144_CivilVsFauji_Part_08_1130_113134.mp4"
+    "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4"
   ]
 }
