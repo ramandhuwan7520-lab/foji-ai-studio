@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 6,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ka Khushbu Wala Kaand",
+      "episode_title": "Makra Ka Khushbu Wala Kaand",
+      "caption": "🎖️ Makra Ka Khushbu Wala Kaand | Shayari, Desi Songs & Chutkule (Part #6)\n\n🔥 Maa ki mamta aur yaar ki gaali,\nDono bina foji ki zindagi hai bilkul khaali!\n\n🎵 Vibe: Desi Haryanvi beat with dholak and funny flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #faujijokes #haryanvicomedy",
+      "dialogue": "Billa: Abe Makra! Ye tiffin mein naak ghusa ke kya choong raha hai? Chori-chupe maal dabane ka plan hai? / Makra: Abe ja na dhakkan! Maa ke paratho ki khushbu hai, tere jaise bhukkad ke bas ki baat nahi! / Billa: Are ye toh khali hai! Makra, tu toh pagla gaya hai? Khali dabbe ko choom raha hai saale?",
+      "viral_hook_banner": "MAKRA KA DESI JADU",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796832610.6845117,
+      "created_at": "09 Dec 2026, 09:40 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
@@ -2163,7 +2186,7 @@
       "ig_media_pk": "4048352969311249038"
     }
   ],
-  "updated_epoch": 1796821336.9137528,
+  "updated_epoch": 1796832611.3897858,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
