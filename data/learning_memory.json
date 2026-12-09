@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "09 Dec 2026, 11:33 AM IST",
-  "updated_epoch": 1796796200.610792,
-  "total_recorded": 20,
+  "updated_at": "09 Dec 2026, 09:40 PM IST",
+  "updated_epoch": 1796832613.8319938,
+  "total_recorded": 21,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -463,6 +463,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 6,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Khushbu Wala Kaand",
+      "hook_banner": "MAKRA KA DESI JADU",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Billa: Abe Makra! Ye tiffin mein naak ghusa ke kya choong raha hai? Chori-chupe maal dabane ka plan hai? / Makra: Abe ja na dhakkan! Maa ke paratho ki khushbu hai, tere jaise bhukk",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796832613.8319175,
+      "created_at": "09 Dec 2026, 09:40 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -490,7 +513,7 @@
       "avg_qa": 98.0
     },
     "fauji_shayari_chutkule": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
