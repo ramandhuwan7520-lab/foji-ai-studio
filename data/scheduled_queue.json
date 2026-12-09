@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 3,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 3: Makra Ka Dard E Dil",
-      "episode_title": "Makra Ka Dard E Dil",
-      "caption": "🎖️ Makra Ka Dard E Dil | Shayari, Desi Songs & Chutkule (Part #3)\n\n🔥 Vardi ki shaan aur doston ka saath chahiye,\nMakra ko shayari ke liye bas ek plate mithaas chahiye!\n\n🎵 Vibe: Funny Haryanvi folk beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrabilla #armycomedy",
-      "dialogue": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham! / Makra: Arre sun to sahi! Ishq mein hum barbad ho gaye. Billa: Abe tu barbad nahi, subah ki drill mein! / Makra: Shayar ki kadr kar kamine! Billa: Jis din tu ragde se bachega, us din kadr karunga, chal ab chup-chaap!",
-      "viral_hook_banner": "MAKRA BANA NAKLI SHAYAR",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.5,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796345938.6308892,
-      "created_at": "04 Dec 2026, 06:28 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-09_18:30",
-      "scheduled_epoch": 1796821200.0,
-      "scheduled_display": "09 Dec 2026 at 06:30 PM IST",
-      "date_label": "09 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-09T18:30:00+05:30",
-      "scheduled_for": "2026-12-09 18:30:00",
-      "scheduled_full_badge": "09 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
       "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
       "title": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry",
@@ -2183,7 +2152,7 @@
       "ig_media_pk": "4047990189303405328"
     }
   ],
-  "updated_epoch": 1796799833.4632428,
+  "updated_epoch": 1796821211.8595798,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3268,6 +3237,7 @@
     "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
     "Video_085_BorderNightReality_Part_08_1130_111957.mp4",
     "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
-    "Video_144_CivilVsFauji_Part_08_1130_113134.mp4"
+    "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
+    "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4"
   ]
 }
