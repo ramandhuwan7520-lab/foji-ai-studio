@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "09:37:13 PM",
-  "epoch": 1796832433.2353454
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ka Khushbu Wala Kaand",
+  "qa_badge": "",
+  "started_epoch": 1796831449.841541,
+  "live_logs": [
+    "[09:34:33 PM] Scene 3 baseline DOM -> videos=2, model_turns=6",
+    "[09:36:20 PM] ⚠️ Scene 3 failed (retryable_error: Your video is ready!\n\n0:00 / 0:20) -> will retry in SAME chat.",
+    "[09:36:20 PM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
+    "[09:36:20 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[09:36:57 PM] Scene 3 baseline DOM -> videos=2, model_turns=7",
+    "[09:38:46 PM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[09:38:48 PM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
+    "[09:38:48 PM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1796832528.5966818,
+  "updated_at": "09:38:48 PM IST"
 }
