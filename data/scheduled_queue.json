@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 6,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 6: Fauji Dosti Aur Diwali Ka Farz",
+      "episode_title": "Fauji Dosti Aur Diwali Ka Farz",
+      "caption": "🎖️ Fauji Dosti Aur Diwali Ka Farz | Fauji Emotions, Dosti & Pride (Part #6)\n\n🔥 Ghar se door hain par dil sabka saath hai, Is vardi ki yaari mein kuch alag hi baat hai!\n\n🎵 Vibe: Sandese aate hain patriotic lo-fi remix\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #desipride #armybrotherhood",
+      "dialogue": "Raju: Abe Makra, ghar pe sab diye jala rahe honge, hum yahan dushman gin rahe hain. Makra: Dhakkan! Border pe! / Raju: Bolna aasan hai bhai, par ghar ki yaad toh aati hai na? Makra: Yaad unhe aati hai jinka koi! / Raju: Maan gaya bhai, teri baaton mein dum hai! Makra: Dum toh vardi mein hai saale! Chal ab ye mess!",
+      "viral_hook_banner": "YAARI WALI DIWALI PRIDE",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796796197.2311535,
+      "created_at": "09 Dec 2026, 11:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
@@ -2152,7 +2175,7 @@
       "ig_media_pk": "4047990189303405328"
     }
   ],
-  "updated_epoch": 1796781692.8950334,
+  "updated_epoch": 1796796198.4248686,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
