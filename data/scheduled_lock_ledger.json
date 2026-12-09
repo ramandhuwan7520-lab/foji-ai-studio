@@ -609,15 +609,16 @@
     "created_at": "02 Dec 2026, 11:23 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-14_18:30",
-    "scheduled_epoch": 1797253200.0,
-    "scheduled_display": "14 Dec 2026 at 06:30 PM IST",
-    "date_label": "14 Dec 2026",
+    "scheduled_slot_key": "2027-01-03_18:30",
+    "scheduled_epoch": 1798981200.0,
+    "scheduled_display": "03 Jan 2027 at 06:30 PM IST",
+    "date_label": "03 Jan 2027",
     "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-14T18:30:00+05:30",
-    "scheduled_for": "2026-12-14 18:30:00",
-    "scheduled_full_badge": "14 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796381079.832853
+    "scheduled_iso": "2027-01-03T18:30:00+05:30",
+    "scheduled_for": "2027-01-03 18:30:00",
+    "scheduled_full_badge": "03 Jan 2027 • 06:30 PM IST",
+    "shifted_for_pro_master": true,
+    "locked_at": 1796836233.8771677
   },
   "Video_198_FaujiEmotions_Part_02_1202_112339.mp4": {
     "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -1269,14 +1270,14 @@
     "created_at": "09 Dec 2026, 09:40 PM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-03_12:30",
-    "scheduled_epoch": 1798959600.0,
-    "scheduled_display": "03 Jan 2027 at 12:30 PM IST",
-    "date_label": "03 Jan 2027",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2027-01-03T12:30:00+05:30",
-    "scheduled_for": "2027-01-03 12:30:00",
-    "scheduled_full_badge": "03 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1796836233.1964939
+    "scheduled_slot_key": "2026-12-24_18:30",
+    "scheduled_epoch": 1798117200.0,
+    "scheduled_display": "24 Dec 2026 at 06:30 PM IST",
+    "date_label": "24 Dec 2026",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2026-12-24T18:30:00+05:30",
+    "scheduled_for": "2026-12-24 18:30:00",
+    "scheduled_full_badge": "24 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1796836233.877163
   }
 }
