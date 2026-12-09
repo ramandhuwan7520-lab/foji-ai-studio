@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-11-30 21:28",
-    "track": "fauji_safar_train",
-    "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
-    "loc": "",
-    "d1": "Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 00:20",
     "track": "training_ustad",
     "title": "Academy Training & Morning Drill — Part 9: Sandook Ka Raaz Aur Ustad Ka Ragda",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Machchar War",
     "loc": "",
     "d1": "Ustad: Abe Makra! Dushman pe nazar hai ya apni khujli pe? Makra: Ustad, ye machchar dushman se zyada khatarnak hamla!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-09 06:21",
+    "track": "firing_ops_reality",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ki Night Vigilance Bakchodi",
+    "loc": "",
+    "d1": "Biru: Abe Makra! Dushman border pe khada hai aur tu yahan keechad mein baith ke paranthe tod raha hai?",
     "d2": ""
   }
 ]
