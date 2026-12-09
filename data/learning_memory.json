@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "09 Dec 2026, 06:31 AM IST",
-  "updated_epoch": 1796778065.55624,
-  "total_recorded": 19,
+  "updated_at": "09 Dec 2026, 11:33 AM IST",
+  "updated_epoch": 1796796200.610792,
+  "total_recorded": 20,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -440,6 +440,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 6,
+      "story_clips": 2,
+      "episode_title": "Fauji Dosti Aur Diwali Ka Farz",
+      "hook_banner": "YAARI WALI DIWALI PRIDE",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Raju: Abe Makra, ghar pe sab diye jala rahe honge, hum yahan dushman gin rahe hain. Makra: Dhakkan! Border pe! / Raju: Bolna aasan hai bhai, par ghar ki yaad toh aati hai na? Makra",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796796200.6105893,
+      "created_at": "09 Dec 2026, 11:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -461,7 +484,7 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
