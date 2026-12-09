@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 6: Fauji Dosti Aur Diwali Ka Farz",
-  "qa_badge": "",
-  "started_epoch": 1796795430.521865,
-  "live_logs": [
-    "[11:25:17 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[11:27:04 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[11:27:04 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:27:04 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[11:27:41 AM] Scene 3 baseline DOM -> videos=3, model_turns=3",
-    "[11:29:28 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[11:29:28 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[11:29:28 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796795968.4298508,
-  "updated_at": "11:29:28 AM IST"
+  "progress": 59,
+  "updated_at": "11:30:21 AM",
+  "epoch": 1796796021.2100194
 }
