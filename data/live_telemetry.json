@@ -1,9 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Step 6: Rendering 3D Video (Acc #1)",
-  "sub_detail": "Gemini Veo is rendering your vertical 9:16 3D reel (~60-90s)...",
+  "step_num": 3,
+  "step_title": "Scene 2/3 (Same Chat)",
+  "sub_detail": "Generating Scene 2 in persistent Gemini chat...",
+  "step_name": "Scene 2/3 (Same Chat)",
+  "detail": "Generating Scene 2 in persistent Gemini chat...",
   "status": "active",
-  "progress": 74,
-  "updated_at": "12:21:59 AM",
-  "epoch": 1796842319.225085
+  "progress": 33,
+  "pro_master": true,
+  "stage_key": "clip_2",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "CHM / BHM Se Ladai & Mazak — Part 7: Makra Ka CHM Savage Roast",
+  "qa_badge": "",
+  "started_epoch": 1796842231.6605096,
+  "live_logs": [
+    "[12:20:50 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[12:20:52 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[12:21:28 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
+    "[12:21:30 AM] Starting Scene 1/3 in the same Gemini chat...",
+    "[12:21:30 AM] Scene 1 baseline DOM -> videos=0, model_turns=0",
+    "[12:23:06 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1796842386.mp4...",
+    "[12:23:11 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=4d3e8f7c)!",
+    "[12:23:11 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat..."
+  ],
+  "epoch": 1796842391.9438632,
+  "updated_at": "12:23:11 AM IST"
 }
