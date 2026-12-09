@@ -1,29 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm generating your video. This could take a few minutes, so che",
-  "step_name": "Pro Master Standby",
-  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm generating your video. This could take a few minutes, so che",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (3-Clip / 30s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (3-Clip / 30s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ka Muddy Machchar War",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1796755846.6807015,
+  "started_epoch": 1796777353.7337039,
   "live_logs": [
-    "[12:27:12 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[12:27:49 AM] Scene 2 baseline DOM -> videos=1, model_turns=2",
-    "[12:29:21 AM] ⚠️ Scene 2 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[12:29:21 AM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
-    "[12:29:21 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[12:29:58 AM] Scene 2 baseline DOM -> videos=1, model_turns=3",
-    "[12:31:45 AM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[12:31:47 AM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm generating your video. This could take a few minutes, so che"
+    "[06:19:13 AM] Dispatched Pro Master 30s job to GitHub Actions",
+    "[06:19:13 AM] Waiting for cloud runner to start Director & Clip 1/3..."
   ],
-  "epoch": 1796756507.2997088,
-  "updated_at": "12:31:47 AM IST"
+  "epoch": 1796777353.7337048,
+  "updated_at": "06:19:13 AM IST"
 }
