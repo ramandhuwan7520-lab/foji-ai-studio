@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 06:20",
-    "track": "training_ustad",
-    "title": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa",
-    "loc": "",
-    "d1": "Ustad ji, yo gulab jamun mitha koni, yo toh agni-pariksha se jo mooh mein pighal rahi se!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 06:23",
     "track": "unit_ragda",
     "title": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 6: Fauji Dosti Aur Diwali Ka Farz",
     "loc": "",
     "d1": "Raju: Abe Makra, ghar pe sab diye jala rahe honge, hum yahan dushman gin rahe hain. Makra: Dhakkan! Border pe!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-09 16:21",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ki Toote Dil Wali Shayari",
+    "loc": "",
+    "d1": "Makra: Billa! Is dil ke tukde ho gaye! Billa: Abe tera dil hai ya tyre jo roz fat-ta hai?",
     "d2": ""
   }
 ]
