@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "12:23:29 AM",
-  "epoch": 1796842409.76403
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "CHM / BHM Se Ladai & Mazak — Part 7: Makra Ka CHM Savage Roast",
+  "qa_badge": "",
+  "started_epoch": 1796842231.6605096,
+  "live_logs": [
+    "[12:23:06 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1796842386.mp4...",
+    "[12:23:11 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=4d3e8f7c)!",
+    "[12:23:11 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
+    "[12:23:13 AM] Starting Scene 2/3 in the same Gemini chat...",
+    "[12:23:13 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[12:24:49 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796842489.mp4...",
+    "[12:24:55 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=5aea827f)!",
+    "[12:24:55 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1796842495.155907,
+  "updated_at": "12:24:55 AM IST"
 }
