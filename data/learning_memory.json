@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "08 Dec 2026, 04:28 PM IST",
-  "updated_epoch": 1796727515.8843033,
-  "total_recorded": 18,
+  "updated_at": "09 Dec 2026, 06:31 AM IST",
+  "updated_epoch": 1796778065.55624,
+  "total_recorded": 19,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -417,6 +417,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 6,
+      "story_clips": 3,
+      "episode_title": "Makra Ki Night Vigilance Bakchodi",
+      "hook_banner": "MAKRA KA RATRI VIGILANCE",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Biru: Abe Makra! Dushman border pe khada hai aur tu yahan keechad mein baith ke paranthe tod raha hai? / Makra: Ustad! Nazar dushman pe hi hai, par khali pet toh dushman bhi dost l",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796778065.5561738,
+      "created_at": "09 Dec 2026, 06:31 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -468,7 +491,7 @@
       "avg_qa": 97.3
     },
     "firing_ops_reality": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
