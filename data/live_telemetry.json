@@ -1,9 +1,29 @@
 {
   "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_title": "Scene 2/3 Retry",
+  "sub_detail": "Retrying same prompt in same chat...",
+  "step_name": "Scene 2/3 Retry",
+  "detail": "Retrying same prompt in same chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "04:28:00 PM",
-  "epoch": 1796813880.4825633
+  "progress": 38,
+  "pro_master": true,
+  "stage_key": "clip_2",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 6: Makra Ki Toote Dil Wali Shayari",
+  "qa_badge": "",
+  "started_epoch": 1796813452.9569001,
+  "live_logs": [
+    "[04:25:21 PM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[04:27:07 PM] ⚠️ Scene 2 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
+    "[04:27:07 PM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
+    "[04:27:07 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:27:44 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:29:31 PM] ⚠️ Scene 2 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
+    "[04:29:31 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[04:29:31 PM] Scene 2/3 Retry: Retrying same prompt in same chat..."
+  ],
+  "epoch": 1796813971.0062654,
+  "updated_at": "04:29:31 PM IST"
 }
