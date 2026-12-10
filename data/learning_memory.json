@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "10 Dec 2026, 06:37 AM IST",
-  "updated_epoch": 1796864860.520785,
-  "total_recorded": 23,
+  "updated_at": "10 Dec 2026, 11:33 AM IST",
+  "updated_epoch": 1796882588.5549195,
+  "total_recorded": 24,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -532,6 +532,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 7,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Desi Iron Toaster Kaand",
+      "hook_banner": "DESI ARMY TOASTER KAAND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Abe Makra! Press ulta karke roti sekega? Oye Raju, ye Army toaster hai, tuition mat de! / Aadha hissa de, nahi toh CHM sahab ko abhi bolunga! Abe dhakkan, fuse uda toh CHM tera roa",
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1796882588.5548587,
+      "created_at": "10 Dec 2026, 11:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -577,10 +600,10 @@
       "avg_qa": 97.5
     },
     "dosto_ki_backchodi": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 97.3
+      "avg_qa": 93.5
     },
     "firing_ops_reality": {
       "generated": 3,
