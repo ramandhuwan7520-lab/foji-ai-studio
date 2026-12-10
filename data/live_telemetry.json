@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "11:24:23 AM",
-  "epoch": 1796882063.1307085
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Dosto Ki Backchodi & Army Fun — Part 7: Makra Ka Desi Iron Toaster Kaand",
+  "qa_badge": "",
+  "started_epoch": 1796881837.9389794,
+  "live_logs": [
+    "[11:23:59 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1796882039.mp4...",
+    "[11:24:05 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=b928890e)!",
+    "[11:24:05 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
+    "[11:24:07 AM] Starting Scene 2/3 in the same Gemini chat...",
+    "[11:24:07 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[11:25:37 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796882137.mp4...",
+    "[11:25:43 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=6650ee96)!",
+    "[11:25:43 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1796882143.2868633,
+  "updated_at": "11:25:43 AM IST"
 }
