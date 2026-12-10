@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 7,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 7: Makra Ki Havildar Mimicry Kaand",
+      "episode_title": "Makra Ki Havildar Mimicry Kaand",
+      "caption": "🎖️ Makra Ki Havildar Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #7)\n\n🔥 उस्ताद का खौफ और बैरक की यह मस्ती न्यारी है, फौजियों की यह डांट भी जान से ज्यादा प्यारी है।\n\n🎵 Vibe: Haryanvi fauji comedy beats with thumping dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps",
+      "dialogue": "Makra: Chai thandi hai toh border pe baraf jamau kya! Raju: Abe chup, Havildar ne sun liya toh ragda denge! / Makra: Havildar ki muchh dekh Raju, do jhadu jaisi latki hai! Raju: Abe piche dekh, asli toofan khada hai! / Havildar: Oye Makra! Meri muchh pasand aayi toh sau baithak laga! Makra: Sahab ji, main toh acting seekh raha tha!",
+      "viral_hook_banner": "HAVILDAR KI SAVAGE MIMICRY",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 38.17,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1796864858.1305456,
+      "created_at": "10 Dec 2026, 06:37 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
@@ -2226,7 +2249,7 @@
       "ig_media_pk": "4048352969311249038"
     }
   ],
-  "updated_epoch": 1796846333.3933678,
+  "updated_epoch": 1796864858.837596,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
