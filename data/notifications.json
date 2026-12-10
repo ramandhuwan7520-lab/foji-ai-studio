@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796868490883",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4 -> 26 Dec 2026 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:38 AM",
+    "date_str": "10 Dec 2026",
+    "timestamp": 1796868490.8835635
+  },
+  {
     "id": "notif_1796868474201",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
