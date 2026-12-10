@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 11:19",
-    "track": "duty_fatigue",
-    "title": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda",
-    "loc": "",
-    "d1": "Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 11:20",
     "track": "duty_fatigue",
     "title": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty",
@@ -797,6 +789,14 @@
     "title": "CHM / BHM Se Ladai & Mazak — Part 7: Makra Ka CHM Savage Roast",
     "loc": "",
     "d1": "CHM: Oye Makra! Ye jhadu pakad ke kyu soya hai? Ye teri duty hai ya tera sasural, dhakkan?",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-10 06:21",
+    "track": "senior_mimicry",
+    "title": "Seniors & Ustad Ki Mimicry — Part 7: Makra Ki Havildar Mimicry Kaand",
+    "loc": "",
+    "d1": "Makra: Chai thandi hai toh border pe baraf jamau kya! Raju: Abe chup, Havildar ne sun liya toh ragda denge!",
     "d2": ""
   }
 ]
