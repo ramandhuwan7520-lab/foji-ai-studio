@@ -25,28 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-      "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-      "title": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry",
-      "track_id": "video_call_network",
-      "part_number": 8,
-      "dialogue": "Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!",
-      "shayari": "Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!",
-      "caption": "🎖️ Part 8: Signal, Laddu aur Ustad ki Entry | 1-Bar Network & Fauji Video Call\n\n🗣️ \"Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!\"\n\n🔥 Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!\n\n🎵 Vibe: Soulful Haryanvi flute melody with a sudden comedic beat drop.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-      "created_at": "30 Nov 2026, 04:22 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-10_12:30",
-      "scheduled_epoch": 1796886000.0,
-      "scheduled_display": "10 Dec 2026 at 12:30 PM IST",
-      "date_label": "10 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-10T12:30:00+05:30",
-      "scheduled_for": "2026-12-10 12:30:00",
-      "scheduled_full_badge": "10 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1796039433.481329
-    },
-    {
       "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
       "track_id": "fauji_shayari_chutkule",
@@ -2281,7 +2259,7 @@
       "ig_media_pk": "4048352969311249038"
     }
   ],
-  "updated_epoch": 1796882586.724045,
+  "updated_epoch": 1796886009.2623994,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3378,6 +3356,7 @@
     "Video_085_BorderNightReality_Part_08_1130_111957.mp4",
     "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
     "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
-    "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4"
+    "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
+    "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4"
   ]
 }
