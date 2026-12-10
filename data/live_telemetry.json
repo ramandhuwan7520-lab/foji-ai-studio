@@ -1,29 +1,9 @@
 {
   "step_num": 2,
-  "step_title": "Scene 1/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 1/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 1/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 1/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 20,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Target Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796899848.6037643,
-  "live_logs": [
-    "[04:21:05 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[04:21:06 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[04:21:49 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
-    "[04:21:50 PM] Starting Scene 1/3 in the same Gemini chat...",
-    "[04:21:50 PM] Scene 1 baseline DOM -> videos=0, model_turns=0",
-    "[04:27:47 PM] ⚠️ Scene 1 failed (timeout: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[04:27:47 PM] Scene 1 retry 1/2 in SAME chat (waiting 35s)...",
-    "[04:27:47 PM] Scene 1/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796900267.4799132,
-  "updated_at": "04:27:47 PM IST"
+  "progress": 23,
+  "updated_at": "04:28:40 PM",
+  "epoch": 1796900320.0682752
 }
