@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 29.0s stitched MP4 (10.56 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 29.0s stitched MP4 (10.56 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1796881837.9389794,
   "live_logs": [
-    "[11:27:57 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[11:29:43 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[11:29:43 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[11:29:43 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[11:30:19 AM] Scene 3 baseline DOM -> videos=2, model_turns=4",
     "[11:32:06 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
     "[11:32:07 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
-    "[11:32:07 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+    "[11:32:07 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
+    "[11:32:24 AM] FFmpeg done (29.0s, 10.56 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1796882527.6627162,
-  "updated_at": "11:32:07 AM IST"
+  "epoch": 1796882544.0611563,
+  "updated_at": "11:32:24 AM IST"
 }
