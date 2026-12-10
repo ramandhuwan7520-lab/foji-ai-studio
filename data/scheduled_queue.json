@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 4,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 4: Makra Ki Savage Fauji Shayari",
-      "episode_title": "Makra Ki Savage Fauji Shayari",
-      "caption": "🎖️ Makra Ki Savage Fauji Shayari | Shayari, Desi Songs & Chutkule (Part #4)\n\n🔥 Sarhad pe khade hain hum, dushman ki aafat aayi hai, \nMakra ke hathon mein aaj bas chai aur shayari aayi hai!\n\n🎵 Vibe: Desi Balak Gaon Ke Haryanvi Vibe\n\n🇮🇳 Follow @ai_foji_lovelife for Part #5!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Makra: Billa, sun! Aaj dil mein ishq ki aandhi uthi hai! Billa: Aandhi nahi, ye subah wali daal pet mein! / Makra: Mera ishq border hai, vardi meri mehbooba! Billa: Aur tera sasur hai wo Ustad, jo danda leke guard duty! / Makra: Oye, shayari mein Ustad ka naam mat le! Billa: Naam kya? Wo peeche khada hai, ab danda hi tera!",
-      "viral_hook_banner": "MAKRA KA DESI SHAYARI SWAG",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.47,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796471393.7256382,
-      "created_at": "05 Dec 2026, 05:19 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-10_18:30",
-      "scheduled_epoch": 1796907600.0,
-      "scheduled_display": "10 Dec 2026 at 06:30 PM IST",
-      "date_label": "10 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-10T18:30:00+05:30",
-      "scheduled_for": "2026-12-10 18:30:00",
-      "scheduled_full_badge": "10 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
       "video_file": "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
       "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 8: Afwah vs Asli Laddu (Diwali Special)",
@@ -2278,7 +2247,7 @@
       "ig_media_pk": "4048896162020771115"
     }
   ],
-  "updated_epoch": 1796886228.6469903,
+  "updated_epoch": 1796907611.485983,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3387,6 +3356,7 @@
     "Video_PRO3C_1120_FaujiEmotions_Part_04_1205_112008.mp4",
     "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
     "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-    "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4"
+    "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
+    "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4"
   ]
 }
