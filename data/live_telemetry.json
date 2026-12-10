@@ -1,9 +1,29 @@
 {
   "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_title": "Scene 2/3 Retry",
+  "sub_detail": "Retrying same prompt in same chat...",
+  "step_name": "Scene 2/3 Retry",
+  "detail": "Retrying same prompt in same chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "06:26:29 AM",
-  "epoch": 1796864189.6664565
+  "progress": 38,
+  "pro_master": true,
+  "stage_key": "clip_2",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 7: Makra Ki Havildar Mimicry Kaand",
+  "qa_badge": "",
+  "started_epoch": 1796863844.2611814,
+  "live_logs": [
+    "[06:23:50 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[06:25:37 AM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[06:25:37 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
+    "[06:25:37 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[06:26:13 AM] Scene 2 baseline DOM -> videos=2, model_turns=2",
+    "[06:28:00 AM] ⚠️ Scene 2 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
+    "[06:28:00 AM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[06:28:00 AM] Scene 2/3 Retry: Retrying same prompt in same chat..."
+  ],
+  "epoch": 1796864280.3244417,
+  "updated_at": "06:28:00 AM IST"
 }
