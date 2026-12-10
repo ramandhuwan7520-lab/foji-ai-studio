@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 7,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 7: Makra Ka Desi Iron Toaster Kaand",
+      "episode_title": "Makra Ka Desi Iron Toaster Kaand",
+      "caption": "🎖️ Makra Ka Desi Iron Toaster Kaand | Dosto Ki Backchodi & Army Fun (Part #7)\n\n🔥 जुगाड़ के दम पे ही तो चलती है ये फौजी यारी,\nआयरन पे टोस्ट सेक के जीत ली बाज़ी सारी!\n\n🎵 Vibe: Haryanvi fauji dosti upbeat energetic beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #barrackslife #faujijugaad",
+      "dialogue": "Abe Makra! Press ulta karke roti sekega? Oye Raju, ye Army toaster hai, tuition mat de! / Aadha hissa de, nahi toh CHM sahab ko abhi bolunga! Abe dhakkan, fuse uda toh CHM tera roast banayega! / Roti toh jal gayi! Ab kya khayega re makra? Roti jali nahi, Haryanvi crunch aaya hai, tu bas plate pakad!",
+      "viral_hook_banner": "DESI ARMY TOASTER KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.03,
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "qa_badge": "Vision QA: 82/100 PASS_WITH_NOTES",
+      "created_epoch": 1796882586.207972,
+      "created_at": "10 Dec 2026, 11:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
@@ -2258,7 +2281,7 @@
       "ig_media_pk": "4048352969311249038"
     }
   ],
-  "updated_epoch": 1796868491.3183813,
+  "updated_epoch": 1796882586.724045,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
