@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "10 Dec 2026, 12:28 AM IST",
-  "updated_epoch": 1796842693.993265,
-  "total_recorded": 22,
+  "updated_at": "10 Dec 2026, 06:37 AM IST",
+  "updated_epoch": 1796864860.520785,
+  "total_recorded": 23,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -509,6 +509,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 7,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Havildar Mimicry Kaand",
+      "hook_banner": "HAVILDAR KI SAVAGE MIMICRY",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Chai thandi hai toh border pe baraf jamau kya! Raju: Abe chup, Havildar ne sun liya toh ragda denge! / Makra: Havildar ki muchh dekh Raju, do jhadu jaisi latki hai! Raju: Ab",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1796864860.5207205,
+      "created_at": "10 Dec 2026, 06:37 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -548,10 +571,10 @@
       "avg_qa": 98.0
     },
     "senior_mimicry": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 97.3
+      "avg_qa": 97.5
     },
     "dosto_ki_backchodi": {
       "generated": 3,
