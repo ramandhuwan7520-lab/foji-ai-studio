@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796864860522",
+    "type": "success",
+    "title": "Pro Master 38s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 7: Makra Ki Havildar Mimicry Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:37 AM",
+    "date_str": "10 Dec 2026",
+    "timestamp": 1796864860.5228138
+  },
+  {
     "id": "notif_1796846336334",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
