@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1796907620486_372",
+    "type": "warning",
+    "title": "Scheduled Post Auto-Shifted",
+    "message": "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4 could not post (Distributed Atomic Lock: Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4 alr). Auto-shifted to 11 Dec 2026 at 06:30 AM IST & cascaded queue!",
+    "status": "warning",
+    "time_str": "06:30 PM",
+    "date_str": "10 Dec 2026",
+    "timestamp": 1796907620.4865143
+  },
+  {
     "id": "notif_1796886231356",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -588,35 +598,5 @@
     "time_str": "06:30 PM",
     "date_str": "03 Dec 2026",
     "timestamp": 1796302841.3396642
-  },
-  {
-    "id": "notif_1796281289139",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_083_DutyFatigue_Part_03_1123_002058.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "12:31 PM",
-    "date_str": "03 Dec 2026",
-    "timestamp": 1796281289.1395648
-  },
-  {
-    "id": "notif_1796230489237",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_206_FiringOpsReality_Part_03_1202_212422.mp4 -> 12 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "10:24 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796230489.2372234
-  },
-  {
-    "id": "notif_1796230484852",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret aur Fauji Tevar locked for 12 Jan 2027 at 06:30 PM IST!",
-    "status": "success",
-    "time_str": "10:24 PM",
-    "date_str": "02 Dec 2026",
-    "timestamp": 1796230484.8529823
   }
 ]
