@@ -1,26 +1,4 @@
 {
-  "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4": {
-    "id": "vid_Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-    "video_file": "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-    "title": "1-Bar Network & Fauji Video Call — Part 8: Signal, Laddu aur Ustad ki Entry",
-    "track_id": "video_call_network",
-    "part_number": 8,
-    "dialogue": "Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!",
-    "shayari": "Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!",
-    "caption": "🎖️ Part 8: Signal, Laddu aur Ustad ki Entry | 1-Bar Network & Fauji Video Call\n\n🗣️ \"Bawli, yo ek danda signal aur mess ke laddu toh thik the, par niche Ustad dekh gaya!\"\n\n🔥 Signal ki talaash mein chhat pe chadh gaya tera yaar, \nNiche Ustad khada se, par upar tera beshumaar pyaar!\n\n🎵 Vibe: Soulful Haryanvi flute melody with a sudden comedic beat drop.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
-    "created_at": "30 Nov 2026, 04:22 PM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-06_06:30",
-    "scheduled_epoch": 1796518800.0,
-    "scheduled_display": "06 Dec 2026 at 06:30 AM IST",
-    "date_label": "06 Dec 2026",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2026-12-06T06:30:00+05:30",
-    "scheduled_for": "2026-12-06 06:30:00",
-    "scheduled_full_badge": "06 Dec 2026 • 06:30 AM IST",
-    "locked_at": 1796381079.832853
-  },
   "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4": {
     "id": "vid_Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
     "video_file": "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
@@ -685,7 +663,7 @@
     "scheduled_for": "2027-01-04 12:30:00",
     "scheduled_full_badge": "04 Jan 2027 • 12:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1796868478.8653
+    "locked_at": 1796868482.1918843
   },
   "Video_202_ChmBhmClash_Part_03_1202_162420.mp4": {
     "id": "vid_Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
@@ -1343,6 +1321,6 @@
     "scheduled_iso": "2026-12-26T18:30:00+05:30",
     "scheduled_for": "2026-12-26 18:30:00",
     "scheduled_full_badge": "26 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796868478.8652968
+    "locked_at": 1796868482.1918807
   }
 }
