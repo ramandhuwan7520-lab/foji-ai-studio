@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 7,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 7: Fauji Yaari Aur Vardi Ka Maan",
+      "episode_title": "Fauji Yaari Aur Vardi Ka Maan",
+      "caption": "🎖️ Fauji Yaari Aur Vardi Ka Maan | Fauji Emotions, Dosti & Pride (Part #7)\n\n🔥 Ghar ki yaad aati hai par farz bada hota hai,\nFauji wahi jo har mushkil mein saath khada hota hai.\n\n🎵 Vibe: Soulful patriotic flute theme with a slow desi dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "dialogue": "Raju: Abe Makra! Chhutti pakki ho gayi, bag pack kiya ya nahi? Makra: Pack toh hai Raju, par barracks ki! / Raju: Abe dhakkan! Maa tera intezar kar rahi hai, ghar ja! Makra: Maa wahan hai Raju, par ye vardi bhi! / Raju: Sahi kaha! Hum vardi wale pasine ka rishta hain! Makra: Chhutti cancel! Asli tyohar toh apne bhaiyon ke saath!",
+      "viral_hook_banner": "VARDI HI MERA PARIWAR",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 18.57,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797015785.4174988,
+      "created_at": "12 Dec 2026, 12:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
@@ -2259,7 +2282,7 @@
       "ig_media_pk": "4049802578948710879"
     }
   ],
-  "updated_epoch": 1796994166.4077659,
+  "updated_epoch": 1797015786.2812498,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
