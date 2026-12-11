@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "11:27:10 AM",
-  "epoch": 1796968630.384589
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
+  "qa_badge": "",
+  "started_epoch": 1796968230.7307045,
+  "live_logs": [
+    "[11:24:56 AM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[11:26:17 AM] ⚠️ Scene 2 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
+    "[11:26:17 AM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[11:26:17 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[11:26:54 AM] Scene 2 baseline DOM -> videos=1, model_turns=3",
+    "[11:28:44 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1796968724.mp4...",
+    "[11:28:50 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=8cda1cac)!",
+    "[11:28:50 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1796968730.1747835,
+  "updated_at": "11:28:50 AM IST"
 }
