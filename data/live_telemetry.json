@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "09:23:14 PM",
-  "epoch": 1797004394.359604
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 7: Makra Ka Shoes Polishing Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797004279.9396265,
+  "live_logs": [
+    "[09:21:19 PM] Director started 3-Clip (30s) story on Account #1",
+    "[09:23:03 PM] Script Ready: Makra Ka Shoes Polishing Kaand | Hook: MAKRA KI FOOTWEAR AAG",
+    "[09:23:03 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[09:23:05 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[09:23:46 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1797004426.128992,
+  "updated_at": "09:23:46 PM IST"
 }
