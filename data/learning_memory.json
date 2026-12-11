@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "10 Dec 2026, 11:33 AM IST",
-  "updated_epoch": 1796882588.5549195,
-  "total_recorded": 24,
+  "updated_at": "11 Dec 2026, 11:36 AM IST",
+  "updated_epoch": 1796969170.0262814,
+  "total_recorded": 25,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -555,6 +555,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 7,
+      "story_clips": 3,
+      "episode_title": "Makra Ka Muddy Beauty Parlour",
+      "hook_banner": "MAKRA KA KEECHAD DHAMAKA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Oye Makra! Dushman border paar kar gaya aur tu yahan keechad mein soya hai? Ustad, main toh camouflage facial kar! / Shaane mat ban! Tera chehra dekh ke dushman hasi se mar jayega!",
+      "qa_score": 83,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1796969170.0262296,
+      "created_at": "11 Dec 2026, 11:36 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -606,10 +629,10 @@
       "avg_qa": 93.5
     },
     "firing_ops_reality": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 94.2
     }
   }
 }
