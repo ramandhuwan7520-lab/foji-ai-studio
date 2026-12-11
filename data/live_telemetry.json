@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 7: Makra Ka Shoes Polishing Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797004279.9396265,
-  "live_logs": [
-    "[09:21:19 PM] Director started 3-Clip (30s) story on Account #1",
-    "[09:23:03 PM] Script Ready: Makra Ka Shoes Polishing Kaand | Hook: MAKRA KI FOOTWEAR AAG",
-    "[09:23:03 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1797004383.3159266,
-  "updated_at": "09:23:03 PM IST"
+  "progress": 26,
+  "updated_at": "09:23:14 PM",
+  "epoch": 1797004394.359604
 }
