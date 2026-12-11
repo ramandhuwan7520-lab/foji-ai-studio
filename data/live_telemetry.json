@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
-  "qa_badge": "",
-  "started_epoch": 1796968230.7307045,
-  "live_logs": [
-    "[11:28:51 AM] Scene 3 baseline DOM -> videos=2, model_turns=4",
-    "[11:30:37 AM] ⚠️ Scene 3 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
-    "[11:30:37 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:30:37 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[11:31:14 AM] Scene 3 baseline DOM -> videos=2, model_turns=4",
-    "[11:32:35 AM] ⚠️ Scene 3 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[11:32:35 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[11:32:35 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1796968955.5387752,
-  "updated_at": "11:32:35 AM IST"
+  "progress": 59,
+  "updated_at": "11:33:27 AM",
+  "epoch": 1796969007.9709685
 }
