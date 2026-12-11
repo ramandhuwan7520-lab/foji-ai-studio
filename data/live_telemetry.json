@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 18.6s stitched MP4 (5.48 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 18.6s stitched MP4 (5.48 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 18.6s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 18.6s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Fauji Emotions, Dosti & Pride — Part 7: Fauji Yaari Aur Vardi Ka Maan",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1797015029.4788282,
   "live_logs": [
-    "[12:29:27 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[12:29:27 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[12:29:27 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[12:30:03 AM] Scene 3 baseline DOM -> videos=4, model_turns=4",
     "[12:31:49 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
     "[12:31:51 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[12:31:51 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[12:32:03 AM] FFmpeg done (18.6s, 5.48 MB) -> Running 9-Frame Vision QA"
+    "[12:32:03 AM] FFmpeg done (18.6s, 5.48 MB) -> Running 9-Frame Vision QA",
+    "[12:32:57 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1797015723.7808807,
-  "updated_at": "12:32:03 AM IST"
+  "epoch": 1797015777.572171,
+  "updated_at": "12:32:57 AM IST"
 }
