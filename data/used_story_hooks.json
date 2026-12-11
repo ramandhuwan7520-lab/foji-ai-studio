@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 16:19",
-    "track": "chm_bhm_clash",
-    "title": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update",
-    "loc": "",
-    "d1": "CHM: 'Re Makra! Ye 2026 ki Agniveer bharti hai, chacha ki baraat nahi! Discipline kahan hai?' Makra: 'Ustad, digital ke ",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 16:20",
     "track": "chm_bhm_clash",
     "title": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
     "loc": "",
     "d1": "Oye Makra! Dushman border paar kar gaya aur tu yahan keechad mein soya hai? Ustad, main toh camouflage facial kar!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-11 16:20",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 7: Makra Aur Train Ka Foji Safar",
+    "loc": "",
+    "d1": "Raju: Abe Makra! Yeh seat hai ya general dabba? Kisine raste mein pura gaon chadha liya.",
     "d2": ""
   }
 ]
