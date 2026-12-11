@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "11 Dec 2026, 11:36 AM IST",
-  "updated_epoch": 1796969170.0262814,
-  "total_recorded": 25,
+  "updated_at": "12 Dec 2026, 12:33 AM IST",
+  "updated_epoch": 1797015787.9002619,
+  "total_recorded": 26,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -578,6 +578,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 7,
+      "story_clips": 2,
+      "episode_title": "Fauji Yaari Aur Vardi Ka Maan",
+      "hook_banner": "VARDI HI MERA PARIWAR",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Raju: Abe Makra! Chhutti pakki ho gayi, bag pack kiya ya nahi? Makra: Pack toh hai Raju, par barracks ki! / Raju: Abe dhakkan! Maa tera intezar kar rahi hai, ghar ja! Makra: Maa wa",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797015787.9002016,
+      "created_at": "12 Dec 2026, 12:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -599,7 +622,7 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
