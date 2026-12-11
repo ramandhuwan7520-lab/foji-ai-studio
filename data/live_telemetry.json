@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "11:33:27 AM",
-  "epoch": 1796969007.9709685
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 3,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
+  "qa_badge": "",
+  "started_epoch": 1796968230.7307045,
+  "live_logs": [
+    "[11:32:35 AM] ⚠️ Scene 3 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
+    "[11:32:35 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
+    "[11:32:35 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[11:33:12 AM] Scene 3 baseline DOM -> videos=2, model_turns=6",
+    "[11:34:48 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1796969088.mp4...",
+    "[11:34:53 AM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=7aec52c1)!",
+    "[11:34:54 AM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
+    "[11:34:56 AM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1796969096.5958247,
+  "updated_at": "11:34:56 AM IST"
 }
