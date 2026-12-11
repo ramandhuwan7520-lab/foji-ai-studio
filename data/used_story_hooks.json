@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 16:23",
-    "track": "senior_mimicry",
-    "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand",
-    "loc": "",
-    "d1": "Makra: 'Oye dhakkan! Chhaati nikaal, pet andar! Main Ustad hoon, tera chacha nahi!' Ustad: 'Makra! Nakal toh top hai... ",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 16:24",
     "track": "senior_mimicry",
     "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 7: Makra Ka Shoes Polishing Kaand",
     "loc": "",
     "d1": "Raju: Abe Makra, ye boot chamka raha hai ya aaina? Makra: Oye, kal inspection hai, shakal dikhni chahiye.",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-12 00:21",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 7: Fauji Yaari Aur Vardi Ka Maan",
+    "loc": "",
+    "d1": "Raju: Abe Makra! Chhutti pakki ho gayi, bag pack kiya ya nahi? Makra: Pack toh hai Raju, par barracks ki!",
     "d2": ""
   }
 ]
