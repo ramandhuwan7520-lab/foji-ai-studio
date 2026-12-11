@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
-  "status": "active",
-  "progress": 41,
-  "updated_at": "06:28:34 AM",
-  "epoch": 1796950714.307835
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:20",
+  "step_name": "Pro Master Standby",
+  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:20",
+  "status": "error",
+  "progress": 0,
+  "pro_master": true,
+  "stage_key": "error",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Night Drill Kaand",
+  "qa_badge": "",
+  "started_epoch": 1796950223.1364324,
+  "live_logs": [
+    "[06:25:18 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[06:25:54 AM] Scene 2 baseline DOM -> videos=2, model_turns=2",
+    "[06:27:41 AM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:20) -> will retry in SAME chat.",
+    "[06:27:41 AM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[06:27:41 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[06:28:18 AM] Scene 2 baseline DOM -> videos=2, model_turns=3",
+    "[06:30:05 AM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:20) -> will retry in SAME chat.",
+    "[06:30:07 AM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:20"
+  ],
+  "epoch": 1796950807.6494262,
+  "updated_at": "06:30:07 AM IST"
 }
