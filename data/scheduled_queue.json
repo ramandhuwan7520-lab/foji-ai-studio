@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 7,
+      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
+      "episode_title": "Makra Ka Muddy Beauty Parlour",
+      "caption": "🎖️ Makra Ka Muddy Beauty Parlour | Firing Drill, Ops & Hard Conditions (Part #7)\n\n🔥 Keechad mein latpath fauji, dushman ki aafat hai,\nMakra ki baaton mein maza, par desh se mohabbat hai!\n\n🎵 Vibe: Fast-paced Haryanvi folk instrumental with rain sounds\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts",
+      "dialogue": "Oye Makra! Dushman border paar kar gaya aur tu yahan keechad mein soya hai? Ustad, main toh camouflage facial kar! / Shaane mat ban! Tera chehra dekh ke dushman hasi se mar jayega! Ustad, wahi toh plan hai, hasi mein unko! / Zyaada dimaag mat chala, uth aur patrolling kar! Theek hai Ustad, par dushman ko bol dena ki asli sher abhi!",
+      "viral_hook_banner": "MAKRA KA KEECHAD DHAMAKA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.6,
+      "qa_score": 83,
+      "qa_status": "PASS_WITH_NOTES",
+      "qa_badge": "Vision QA: 83/100 PASS_WITH_NOTES",
+      "created_epoch": 1796969167.465694,
+      "created_at": "11 Dec 2026, 11:36 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2247,7 +2270,7 @@
       "ig_media_pk": "4049439753810131625"
     }
   ],
-  "updated_epoch": 1796950887.888998,
+  "updated_epoch": 1796969168.0572538,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
