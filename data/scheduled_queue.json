@@ -2,6 +2,28 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
+      "id": "vid_Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
+      "video_file": "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
+      "title": "Tyohar Duty Par (Diwali, Holi & Rakhi) — Part 8: Afwah vs Asli Laddu (Diwali Special)",
+      "track_id": "festival_on_duty",
+      "part_number": 8,
+      "dialogue": "Ustad ji, resignation ki afwah jhoothi se, par yo chori-chhupe khaya laddu katti asli se, maaf kar do!",
+      "shayari": "Vardi ki shaan mein jhuth ka koi kaam nahi, \nMhare desh ke jazbe ka kisi pe koi naam nahi.",
+      "caption": "🎖️ Part 8: Afwah vs Asli Laddu (Diwali Special) | Tyohar Duty Par (Diwali, Holi & Rakhi)\n\n🗣️ \"Ustad ji, resignation ki afwah jhoothi se, par yo chori-chhupe khaya laddu katti asli se, maaf kar do!\"\n\n🔥 Vardi ki shaan mein jhuth ka koi kaam nahi, \nMhare desh ke jazbe ka kisi pe koi naam nahi.\n\n🎵 Vibe: Sandese Aate Hain (Slow Reverb Lo-Fi Mix)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels",
+      "created_at": "30 Nov 2026, 09:28 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-11_12:30",
+      "scheduled_epoch": 1796972400.0,
+      "scheduled_display": "11 Dec 2026 at 12:30 PM IST",
+      "date_label": "11 Dec 2026",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-11T12:30:00+05:30",
+      "scheduled_for": "2026-12-11 12:30:00",
+      "scheduled_full_badge": "11 Dec 2026 • 12:30 PM IST",
+      "locked_at": 1796057745.3647904
+    },
+    {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
       "track_id": "fauji_emotions",
@@ -2236,7 +2258,7 @@
       "ig_media_pk": "4049077793318877938"
     }
   ],
-  "updated_epoch": 1796950811.4025347,
+  "updated_epoch": 1796950817.8899672,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3357,7 +3379,6 @@
     "Video_144_CivilVsFauji_Part_08_1130_113134.mp4",
     "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
     "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
-    "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
-    "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4"
+    "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4"
   ]
 }
