@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Night Drill Kaand",
-  "qa_badge": "",
-  "started_epoch": 1796950223.1364324,
-  "live_logs": [
-    "[06:20:23 AM] Director started 3-Clip (30s) story on Account #1",
-    "[06:21:28 AM] Script Ready: Makra Ka Muddy Night Drill Kaand | Hook: MAKRA KA KEECHAD FACIAL",
-    "[06:21:28 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[06:21:30 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[06:22:05 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1796950325.4283187,
-  "updated_at": "06:22:05 AM IST"
+  "progress": 32,
+  "updated_at": "06:22:07 AM",
+  "epoch": 1796950327.2551184
 }
