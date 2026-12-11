@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1796969170027",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour | Vision QA: 83/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:36 AM",
+    "id": "notif_1796972791996",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4 locked for 04 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "12:36 PM",
     "date_str": "11 Dec 2026",
-    "timestamp": 1796969170.027471
+    "timestamp": 1796972791.9967394
   },
   {
     "id": "notif_1796950890993",
