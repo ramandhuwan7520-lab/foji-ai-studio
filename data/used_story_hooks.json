@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 11:26",
-    "track": "love_meera",
-    "title": "Foji & Fojan Desi Nok-Jhok — Part 9: Chhutti Cancel Aur Vardi Ka Farz",
-    "loc": "",
-    "d1": "Bawli, chhutti cancel ho gayi, vardi ki kasam pehle hai, agle mahine ghar aaunga, wada raha!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 16:19",
     "track": "chm_bhm_clash",
     "title": "CHM / BHM Se Ladai & Mazak — Part 1: CHM Ka Digital Software Update",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Night Drill Kaand",
     "loc": "",
     "d1": "Ustad: Makra! Pet zameen pe laga, allergy hai kya? Makra: Ustad, naya uniform hai, mummy chillaegi keechad dekh kar!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-11 11:20",
+    "track": "firing_ops_reality",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
+    "loc": "",
+    "d1": "Oye Makra! Dushman border paar kar gaya aur tu yahan keechad mein soya hai? Ustad, main toh camouflage facial kar!",
     "d2": ""
   }
 ]
