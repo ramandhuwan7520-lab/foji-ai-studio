@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797037207719",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 7: Makra Ki Mess Daal Shayari | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:30 AM",
+    "id": "notif_1797040818706",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4 locked for 05 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "07:30 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797037207.7196887
+    "timestamp": 1797040818.706549
   },
   {
     "id": "notif_1797019422425",
