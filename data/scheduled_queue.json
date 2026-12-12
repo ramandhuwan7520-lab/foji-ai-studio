@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 8,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
-      "episode_title": "Makra Ka Barracks Paratha Kaand",
-      "caption": "🎖️ Makra Ka Barracks Paratha Kaand | Dosto Ki Backchodi & Army Fun (Part #8)\n\n🔥 Barracks ki dosti aur canteen ka swaad, CHM ke dar mein bhi aati hai paratho ki yaad!\n\n🎵 Vibe: Desi Haryanvi funny background beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Raju: Abe Makra! Takiye mein kya ghusa raha hai? Makra: Abe chup kar, canteen ka paratha hai, CHM dekh lega! / Raju: Aadha mera hai, varna abhi shor macha dunga! Makra: Saale gaddar, ye le... par jaldi kha, CHM ke juton! / CHM: Oye Makra! Takiye pe pushups kyu maar raha hai? Makra: Sahab, takiya naram hai, dil ko thandak milti hai!",
-      "viral_hook_banner": "TAKIYE MEIN PARATHA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797091358.8585794,
-      "created_at": "12 Dec 2026, 09:32 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
@@ -1287,6 +1264,37 @@
       "scheduled_for": "2027-01-06 12:30:00",
       "scheduled_full_badge": "06 Jan 2027 • 12:30 PM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 8,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
+      "episode_title": "Makra Ka Barracks Paratha Kaand",
+      "caption": "🎖️ Makra Ka Barracks Paratha Kaand | Dosto Ki Backchodi & Army Fun (Part #8)\n\n🔥 Barracks ki dosti aur canteen ka swaad, CHM ke dar mein bhi aati hai paratho ki yaad!\n\n🎵 Vibe: Desi Haryanvi funny background beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "dialogue": "Raju: Abe Makra! Takiye mein kya ghusa raha hai? Makra: Abe chup kar, canteen ka paratha hai, CHM dekh lega! / Raju: Aadha mera hai, varna abhi shor macha dunga! Makra: Saale gaddar, ye le... par jaldi kha, CHM ke juton! / CHM: Oye Makra! Takiye pe pushups kyu maar raha hai? Makra: Sahab, takiya naram hai, dil ko thandak milti hai!",
+      "viral_hook_banner": "TAKIYE MEIN PARATHA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797091358.8585794,
+      "created_at": "12 Dec 2026, 09:32 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-06_18:30",
+      "scheduled_epoch": 1799240400.0,
+      "scheduled_display": "06 Jan 2027 at 06:30 PM IST",
+      "date_label": "06 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-06T18:30:00+05:30",
+      "scheduled_for": "2027-01-06 18:30:00",
+      "scheduled_full_badge": "06 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2375,7 +2383,7 @@
       "ig_media_pk": "4050527354243535243"
     }
   ],
-  "updated_epoch": 1797091359.3649962,
+  "updated_epoch": 1797094962.0879722,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
