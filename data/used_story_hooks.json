@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 21:20",
-    "track": "dosto_ki_backchodi",
-    "title": "Dosto Ki Backchodi & Army Fun — Part 1: Mess Chori Aur Makra Ka Jugad",
-    "loc": "",
-    "d1": "Raju: 'Makra! Mug mein chai hai ya mess ki chori? Dikha abhi!' Makra: 'Chup kar! Ye gulab jamun nahi, mera agla ration h",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 21:24",
     "track": "firing_ops_reality",
     "title": "Firing Drill, Ops & Hard Conditions — Part 1: Mud-Crawl vs Gen-Z Swag",
@@ -797,6 +789,14 @@
     "title": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
     "loc": "",
     "d1": "Raju: Abe Makra! Takiye mein kya ghusa raha hai? Makra: Abe chup kar, canteen ka paratha hai, CHM dekh lega!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-13 00:21",
+    "track": "firing_ops_reality",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 8: Makra Ka Muddy Night Drill",
+    "loc": "",
+    "d1": "Ustad: Oye Makra! Ye dushman ka intezaar ho raha hai ya yahan keechad mein sone ka plan bana liya? Makra!",
     "d2": ""
   }
 ]
