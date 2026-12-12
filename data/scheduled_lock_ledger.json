@@ -140,7 +140,7 @@
     "scheduled_for": "2027-01-05 18:30:00",
     "scheduled_full_badge": "05 Jan 2027 • 06:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1797040824.407256
+    "locked_at": 1797040834.460543
   },
   "Video_180_DutyFatigue_Part_09_1201_112001.mp4": {
     "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
@@ -1388,14 +1388,14 @@
     "created_at": "12 Dec 2026, 06:30 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-05_12:30",
-    "scheduled_epoch": 1799132400.0,
-    "scheduled_display": "05 Jan 2027 at 12:30 PM IST",
-    "date_label": "05 Jan 2027",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2027-01-05T12:30:00+05:30",
-    "scheduled_for": "2027-01-05 12:30:00",
-    "scheduled_full_badge": "05 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1797040830.6164756
+    "scheduled_slot_key": "2026-12-30_18:30",
+    "scheduled_epoch": 1798635600.0,
+    "scheduled_display": "30 Dec 2026 at 06:30 PM IST",
+    "date_label": "30 Dec 2026",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2026-12-30T18:30:00+05:30",
+    "scheduled_for": "2026-12-30 18:30:00",
+    "scheduled_full_badge": "30 Dec 2026 • 06:30 PM IST",
+    "locked_at": 1797040834.4605393
   }
 }
