@@ -1,73 +1,103 @@
 [
   {
-    "id": "notif_1797059031229",
+    "id": "notif_1797059037287",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4 locked for 06 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "12:33 PM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797059031.229175
+    "timestamp": 1797059037.2874002
   },
   {
-    "id": "notif_1797040846039",
+    "id": "notif_1797058899490",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "12:31 PM",
+    "date_str": "12 Dec 2026",
+    "timestamp": 1797058899.490286
+  },
+  {
+    "id": "notif_1797040834299",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4 -> 30 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "07:30 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797040846.0395744
+    "timestamp": 1797040834.300002
   },
   {
-    "id": "notif_1797040829555",
+    "id": "notif_1797040818706",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4 locked for 05 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "07:30 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797040829.555051
+    "timestamp": 1797040818.706549
   },
   {
-    "id": "notif_1797019414429",
+    "id": "notif_1797019422425",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4 -> 29 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "01:33 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797019414.4296002
+    "timestamp": 1797019422.4260046
   },
   {
-    "id": "notif_1797019402500",
+    "id": "notif_1797019407863",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4 locked for 05 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "01:33 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797019402.5004299
+    "timestamp": 1797019407.8630936
   },
   {
-    "id": "notif_1796972805848",
+    "id": "notif_1796994170086",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:32 PM",
+    "date_str": "11 Dec 2026",
+    "timestamp": 1796994170.0869963
+  },
+  {
+    "id": "notif_1796972813592",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4 -> 28 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "12:36 PM",
     "date_str": "11 Dec 2026",
-    "timestamp": 1796972805.8487651
+    "timestamp": 1796972813.5929973
   },
   {
-    "id": "notif_1796972791996",
+    "id": "notif_1796972801032",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4 locked for 04 Jan 2027 at 06:30 PM IST!",
     "status": "success",
     "time_str": "12:36 PM",
     "date_str": "11 Dec 2026",
-    "timestamp": 1796972791.9967394
+    "timestamp": 1796972801.0323503
+  },
+  {
+    "id": "notif_1796969170027",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour | Vision QA: 83/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "11:36 AM",
+    "date_str": "11 Dec 2026",
+    "timestamp": 1796969170.027471
   },
   {
     "id": "notif_1796950890993",
