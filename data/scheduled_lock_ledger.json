@@ -1,26 +1,4 @@
 {
-  "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4": {
-    "id": "vid_Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-    "video_file": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-    "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
-    "track_id": "fauji_safar_train",
-    "part_number": 8,
-    "dialogue": "Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!",
-    "shayari": "Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.",
-    "caption": "🎖️ Part 8: Aalas vs Asli Jazba | Fauji Safar: Train, Trunk & Posting\n\n🗣️ \"Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!\"\n\n🔥 Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.\n\n🎵 Vibe: Desh mere desh mere meri jaan hai tu...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#morningmotivation #faujisafar #indianarmy #haryanviswag #discipline #agniveer #indianrailways #desifauji",
-    "created_at": "30 Nov 2026, 09:31 PM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-07_06:30",
-    "scheduled_epoch": 1796605200.0,
-    "scheduled_display": "07 Dec 2026 at 06:30 AM IST",
-    "date_label": "07 Dec 2026",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2026-12-07T06:30:00+05:30",
-    "scheduled_for": "2026-12-07 06:30:00",
-    "scheduled_full_badge": "07 Dec 2026 • 06:30 AM IST",
-    "locked_at": 1796381079.832853
-  },
   "Video_177_TrainingUstad_Part_09_1201_062024.mp4": {
     "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
     "video_file": "Video_177_TrainingUstad_Part_09_1201_062024.mp4",
@@ -140,7 +118,7 @@
     "scheduled_for": "2027-01-05 18:30:00",
     "scheduled_full_badge": "05 Jan 2027 • 06:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1797040834.460543
+    "locked_at": 1797040824.407256
   },
   "Video_180_DutyFatigue_Part_09_1201_112001.mp4": {
     "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
@@ -1396,6 +1374,6 @@
     "scheduled_iso": "2026-12-30T18:30:00+05:30",
     "scheduled_for": "2026-12-30 18:30:00",
     "scheduled_full_badge": "30 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1797040834.4605393
+    "locked_at": 1797040824.4072523
   }
 }
