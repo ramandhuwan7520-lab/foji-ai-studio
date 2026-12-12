@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 5,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 5: Makra Vs Khadoos BHM Ka Clash",
-      "episode_title": "Makra Vs Khadoos BHM Ka Clash",
-      "caption": "🎖️ Makra Vs Khadoos BHM Ka Clash | CHM / BHM Se Ladai & Mazak (Part #5)\n\n🔥 Ustad ki daant aur dhoop ki maar, fauji jhel leta hai har baar,\nPar jab BHM dikhaye akad, toh Makra kar deta hai system bezaar!\n\n🎵 Vibe: Savage Haryanvi high-bass instrumental\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makraroast #bhmvsfauji",
-      "dialogue": "BHM: Abe Makra! Ye peti khatiya hai? Boot chamkaane the ya kismat chamka raha? Makra: Ustad, kismat chamak gayi! / BHM: Zabaan mat lada! Kal parade mein tera polish nikaal dunga. Makra: Ustad, aapke orders ka vazan hi itna hai! / BHM: Hoshyaar mat ban! Teri chutti cancel kar dunga. Makra: Ustad, chutti kismat se milti hai, par aapki shakal dukh!",
-      "viral_hook_banner": "MAKRA NE BHM KO DHUL CHATAYI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.2,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796486335.1427488,
-      "created_at": "05 Dec 2026, 09:28 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-12_18:30",
-      "scheduled_epoch": 1797080400.0,
-      "scheduled_display": "12 Dec 2026 at 06:30 PM IST",
-      "date_label": "12 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-12T18:30:00+05:30",
-      "scheduled_for": "2026-12-12 18:30:00",
-      "scheduled_full_badge": "12 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
       "video_file": "Video_177_TrainingUstad_Part_09_1201_062024.mp4",
       "title": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa",
@@ -2372,7 +2341,7 @@
       "ig_media_pk": "4050345803803368598"
     }
   ],
-  "updated_epoch": 1797076881.6774826,
+  "updated_epoch": 1797080410.4273956,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3529,6 +3498,7 @@
     "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
     "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
     "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
-    "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4"
+    "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
+    "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4"
   ]
 }
