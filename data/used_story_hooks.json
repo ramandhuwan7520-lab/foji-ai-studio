@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-01 16:24",
-    "track": "senior_mimicry",
-    "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi",
-    "loc": "",
-    "d1": "Makra: 'Oye dhakkan! Chhaati nikaal! PT mein memna banta hai?' Ustad: 'Makra! Sher main hoon, tu abhi memna ban ke 50 pu",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-01 16:27",
     "track": "dosto_ki_backchodi",
     "title": "Dosto Ki Backchodi & Army Fun — Part 1: Makra Ka 'CO' Wala Khauf",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 7: Fauji Yaari Aur Vardi Ka Maan",
     "loc": "",
     "d1": "Raju: Abe Makra! Chhutti pakki ho gayi, bag pack kiya ya nahi? Makra: Pack toh hai Raju, par barracks ki!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-12 06:21",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 7: Makra Ki Mess Daal Shayari",
+    "loc": "",
+    "d1": "Makra: Arz kiya hai, teri daal mein tairti bas haldi ki parchhai! Cook: Abe Makra! Badi karchhi se khopdi tod!",
     "d2": ""
   }
 ]
