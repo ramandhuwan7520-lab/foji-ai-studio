@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "04:26:35 PM",
-  "epoch": 1797072995.3545883
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 8: Makra Ki BHM Mimicry Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797072629.1931758,
+  "live_logs": [
+    "[04:23:56 PM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[04:25:42 PM] ⚠️ Scene 2 failed (retryable_error: I'm having a hard time fulfilling your request. Can I help you with something else instead?) -> will retry in SAME chat.",
+    "[04:25:42 PM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
+    "[04:25:42 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:26:19 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:27:40 PM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797073060.mp4...",
+    "[04:27:46 PM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=36b3d56d)!",
+    "[04:27:46 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1797073066.3021624,
+  "updated_at": "04:27:46 PM IST"
 }
