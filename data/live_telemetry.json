@@ -1,29 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Scene 2/3 (Same Chat)",
-  "sub_detail": "Generating Scene 2 in persistent Gemini chat...",
-  "step_name": "Scene 2/3 (Same Chat)",
-  "detail": "Generating Scene 2 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 33,
-  "pro_master": true,
-  "stage_key": "clip_2",
-  "clips_total": 3,
-  "clips_done": 1,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797090644.6399736,
-  "live_logs": [
-    "[09:21:44 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[09:21:45 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[09:22:27 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
-    "[09:22:28 PM] Starting Scene 1/3 in the same Gemini chat...",
-    "[09:22:28 PM] Scene 1 baseline DOM -> videos=0, model_turns=0",
-    "[09:23:42 PM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797090822.mp4...",
-    "[09:23:48 PM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=154a0d42)!",
-    "[09:23:48 PM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat..."
-  ],
-  "epoch": 1797090828.686442,
-  "updated_at": "09:23:48 PM IST"
+  "progress": 41,
+  "updated_at": "09:24:06 PM",
+  "epoch": 1797090846.3610404
 }
