@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 8,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
+      "episode_title": "Makra Ka Barracks Paratha Kaand",
+      "caption": "🎖️ Makra Ka Barracks Paratha Kaand | Dosto Ki Backchodi & Army Fun (Part #8)\n\n🔥 Barracks ki dosti aur canteen ka swaad, CHM ke dar mein bhi aati hai paratho ki yaad!\n\n🎵 Vibe: Desi Haryanvi funny background beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "dialogue": "Raju: Abe Makra! Takiye mein kya ghusa raha hai? Makra: Abe chup kar, canteen ka paratha hai, CHM dekh lega! / Raju: Aadha mera hai, varna abhi shor macha dunga! Makra: Saale gaddar, ye le... par jaldi kha, CHM ke juton! / CHM: Oye Makra! Takiye pe pushups kyu maar raha hai? Makra: Sahab, takiya naram hai, dil ko thandak milti hai!",
+      "viral_hook_banner": "TAKIYE MEIN PARATHA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797091358.8585794,
+      "created_at": "12 Dec 2026, 09:32 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
@@ -2352,7 +2375,7 @@
       "ig_media_pk": "4050527354243535243"
     }
   ],
-  "updated_epoch": 1797080543.6788783,
+  "updated_epoch": 1797091359.3649962,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
