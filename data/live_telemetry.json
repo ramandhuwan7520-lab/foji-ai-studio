@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 29.1s stitched MP4 (11.37 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 29.1s stitched MP4 (11.37 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1797090644.6399736,
   "live_logs": [
-    "[09:28:00 PM] Scene 3 baseline DOM -> videos=3, model_turns=3",
     "[09:28:55 PM] ⚠️ Scene 3 failed (retryable_error: I encountered an error doing what you asked. Could you try again?) -> will retry in SAME chat.",
     "[09:28:55 PM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[09:28:55 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[09:29:32 PM] Scene 3 baseline DOM -> videos=3, model_turns=4",
     "[09:31:18 PM] ⚠️ Scene 3 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
     "[09:31:20 PM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
-    "[09:31:20 PM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+    "[09:31:20 PM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
+    "[09:31:36 PM] FFmpeg done (29.1s, 11.37 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1797091280.0068069,
-  "updated_at": "09:31:20 PM IST"
+  "epoch": 1797091296.742948,
+  "updated_at": "09:31:36 PM IST"
 }
