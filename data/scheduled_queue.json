@@ -25,28 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-      "video_file": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
-      "title": "Fauji Safar: Train, Trunk & Posting — Part 8: Aalas vs Asli Jazba",
-      "track_id": "fauji_safar_train",
-      "part_number": 8,
-      "dialogue": "Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!",
-      "shayari": "Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.",
-      "caption": "🎖️ Part 8: Aalas vs Asli Jazba | Fauji Safar: Train, Trunk & Posting\n\n🗣️ \"Ustad ji, duniya rajai mein dushman dhunde, mhara asli dushman toh yo subah ka aalas se!\"\n\n🔥 Aalas te nata tod ke, humne matti te yaari laayi se, \nDuniya soti reh jya, jab mhari vardi ne pehredari dikhayi se.\n\n🎵 Vibe: Desh mere desh mere meri jaan hai tu...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#morningmotivation #faujisafar #indianarmy #haryanviswag #discipline #agniveer #indianrailways #desifauji",
-      "created_at": "30 Nov 2026, 09:31 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-12_12:30",
-      "scheduled_epoch": 1797058800.0,
-      "scheduled_display": "12 Dec 2026 at 12:30 PM IST",
-      "date_label": "12 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-12T12:30:00+05:30",
-      "scheduled_for": "2026-12-12 12:30:00",
-      "scheduled_full_badge": "12 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1796057938.400701
-    },
-    {
       "video_file": "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
       "track_id": "chm_bhm_clash",
@@ -2344,7 +2322,7 @@
       "ig_media_pk": "4049802578948710879"
     }
   ],
-  "updated_epoch": 1797055410.3565352,
+  "updated_epoch": 1797058814.838247,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3489,6 +3467,7 @@
     "Video_174_VideoCallNetwork_Part_08_1130_162004.mp4",
     "Video_PRO3C_1712_FaujiShayariChutkule_Part_04_1205_171228.mp4",
     "Video_174_FestivalOnDuty_Part_08_1130_212536.mp4",
-    "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4"
+    "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
+    "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4"
   ]
 }
