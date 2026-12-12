@@ -1,123 +1,93 @@
 [
   {
-    "id": "notif_1797073260078",
-    "type": "success",
-    "title": "Pro Master 19s Reel Ready!",
-    "message": "Seniors & Ustad Ki Mimicry — Part 8: Makra Ki BHM Mimicry Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:31 PM",
+    "id": "notif_1797076861070",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4 locked for 06 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:31 PM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797073260.0785444
+    "timestamp": 1797076861.070822
   },
   {
-    "id": "notif_1797059059218",
+    "id": "notif_1797059044481",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4 -> 31 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "12:34 PM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797059059.218594
+    "timestamp": 1797059044.4815378
   },
   {
-    "id": "notif_1797059037287",
+    "id": "notif_1797059031229",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4 locked for 06 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "12:33 PM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797059037.2874002
+    "timestamp": 1797059031.229175
   },
   {
-    "id": "notif_1797058899490",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "12:31 PM",
-    "date_str": "12 Dec 2026",
-    "timestamp": 1797058899.490286
-  },
-  {
-    "id": "notif_1797040834299",
+    "id": "notif_1797040846039",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4 -> 30 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "07:30 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797040834.300002
+    "timestamp": 1797040846.0395744
   },
   {
-    "id": "notif_1797040818706",
+    "id": "notif_1797040829555",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4 locked for 05 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "07:30 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797040818.706549
+    "timestamp": 1797040829.555051
   },
   {
-    "id": "notif_1797019422425",
+    "id": "notif_1797019414429",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4 -> 29 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "01:33 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797019422.4260046
+    "timestamp": 1797019414.4296002
   },
   {
-    "id": "notif_1797019407863",
+    "id": "notif_1797019402500",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4 locked for 05 Jan 2027 at 12:30 PM IST!",
     "status": "success",
     "time_str": "01:33 AM",
     "date_str": "12 Dec 2026",
-    "timestamp": 1797019407.8630936
+    "timestamp": 1797019402.5004299
   },
   {
-    "id": "notif_1796994170086",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:32 PM",
-    "date_str": "11 Dec 2026",
-    "timestamp": 1796994170.0869963
-  },
-  {
-    "id": "notif_1796972813592",
+    "id": "notif_1796972805848",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4 -> 28 Dec 2026 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "12:36 PM",
     "date_str": "11 Dec 2026",
-    "timestamp": 1796972813.5929973
+    "timestamp": 1796972805.8487651
   },
   {
-    "id": "notif_1796972801032",
+    "id": "notif_1796972791996",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4 locked for 04 Jan 2027 at 06:30 PM IST!",
     "status": "success",
     "time_str": "12:36 PM",
     "date_str": "11 Dec 2026",
-    "timestamp": 1796972801.0323503
-  },
-  {
-    "id": "notif_1796969170027",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour | Vision QA: 83/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:36 AM",
-    "date_str": "11 Dec 2026",
-    "timestamp": 1796969170.027471
+    "timestamp": 1796972791.9967394
   },
   {
     "id": "notif_1796950890993",
