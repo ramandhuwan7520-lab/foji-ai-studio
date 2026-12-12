@@ -1,29 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Scene 2/3 (Same Chat)",
-  "sub_detail": "Generating Scene 2 in persistent Gemini chat...",
-  "step_name": "Scene 2/3 (Same Chat)",
-  "detail": "Generating Scene 2 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 33,
-  "pro_master": true,
-  "stage_key": "clip_2",
-  "clips_total": 3,
-  "clips_done": 1,
-  "account_slot": 1,
-  "story_title": "Seniors & Ustad Ki Mimicry — Part 8: Makra Ki BHM Mimicry Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797072629.1931758,
-  "live_logs": [
-    "[04:21:36 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[04:21:37 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[04:22:18 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
-    "[04:22:19 PM] Starting Scene 1/3 in the same Gemini chat...",
-    "[04:22:19 PM] Scene 1 baseline DOM -> videos=0, model_turns=0",
-    "[04:23:49 PM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797072829.mp4...",
-    "[04:23:55 PM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=e2ec0e5f)!",
-    "[04:23:55 PM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat..."
-  ],
-  "epoch": 1797072835.0208828,
-  "updated_at": "04:23:55 PM IST"
+  "progress": 41,
+  "updated_at": "04:24:12 PM",
+  "epoch": 1797072852.2975304
 }
