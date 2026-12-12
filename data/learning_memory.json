@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "12 Dec 2026, 06:30 AM IST",
-  "updated_epoch": 1797037207.7169323,
-  "total_recorded": 27,
+  "updated_at": "12 Dec 2026, 11:33 AM IST",
+  "updated_epoch": 1797055411.9422567,
+  "total_recorded": 28,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -624,6 +624,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 8,
+      "story_clips": 2,
+      "episode_title": "Makra Ka CHM Inspection Roast",
+      "hook_banner": "CHM KO DIYA ROAST",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Abe Makra! Bootlace se farsh kyu naap raha hai? Makra: Ustad, check kar raha hu aapka gussa kahan girega! / CHM: Abe dhakkan! Farsh ragadne ko bola tha, gyan pelne nahi! Makra",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797055411.9411569,
+      "created_at": "12 Dec 2026, 11:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -657,7 +680,7 @@
       "avg_qa": 98.0
     },
     "chm_bhm_clash": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
