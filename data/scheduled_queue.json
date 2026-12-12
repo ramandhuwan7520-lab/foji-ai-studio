@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_021_FiringOpsReality_Part_08_1213_002136.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_021_FiringOpsReality_Part_08_1213_002136.mp4",
-      "track_id": "firing_ops_reality",
-      "track_name": "Firing Drill, Ops & Hard Conditions",
-      "part_number": 8,
-      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 8: Makra Ka Muddy Night Drill",
-      "episode_title": "Makra Ka Muddy Night Drill",
-      "caption": "🎖️ Makra Ka Muddy Night Drill | Firing Drill, Ops & Hard Conditions (Part #8)\n\n🔥 Keechad mein latpat badan hai, par hausle asmaan mein,\nFauji ki masti dekho, har mushkil ke maidan mein!\n\n🎵 Vibe: Desi Haryanvi beat with heavy dhol and monsoon rain sound effects\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #faujimasti #haryanvicomedy",
-      "dialogue": "Ustad: Oye Makra! Ye dushman ka intezaar ho raha hai ya yahan keechad mein sone ka plan bana liya? Makra! / Ustad: Abbe oye! Ye drill hai, koi kheti nahi! Pura chehra mitti mein bhigo rakha hai, hosh kahan hai? Makra! / Ustad: Zada bakchodi mat kar! Agar dushman ne pakad liya toh kya bolega? Keechad wala bhoot hoon main? Makra: Nahi!",
-      "viral_hook_banner": "KEECHAD MEIN CAMOUFLAGE KAAND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 19.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797101926.5837092,
-      "created_at": "13 Dec 2026, 12:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
@@ -1318,6 +1295,37 @@
       "scheduled_for": "2027-01-06 12:30:00",
       "scheduled_full_badge": "06 Jan 2027 • 12:30 PM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO3C_021_FiringOpsReality_Part_08_1213_002136.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_021_FiringOpsReality_Part_08_1213_002136.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 8,
+      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 8: Makra Ka Muddy Night Drill",
+      "episode_title": "Makra Ka Muddy Night Drill",
+      "caption": "🎖️ Makra Ka Muddy Night Drill | Firing Drill, Ops & Hard Conditions (Part #8)\n\n🔥 Keechad mein latpat badan hai, par hausle asmaan mein,\nFauji ki masti dekho, har mushkil ke maidan mein!\n\n🎵 Vibe: Desi Haryanvi beat with heavy dhol and monsoon rain sound effects\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #faujimasti #haryanvicomedy",
+      "dialogue": "Ustad: Oye Makra! Ye dushman ka intezaar ho raha hai ya yahan keechad mein sone ka plan bana liya? Makra! / Ustad: Abbe oye! Ye drill hai, koi kheti nahi! Pura chehra mitti mein bhigo rakha hai, hosh kahan hai? Makra! / Ustad: Zada bakchodi mat kar! Agar dushman ne pakad liya toh kya bolega? Keechad wala bhoot hoon main? Makra: Nahi!",
+      "viral_hook_banner": "KEECHAD MEIN CAMOUFLAGE KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797101926.5837092,
+      "created_at": "13 Dec 2026, 12:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-06_18:30",
+      "scheduled_epoch": 1799240400.0,
+      "scheduled_display": "06 Jan 2027 at 06:30 PM IST",
+      "date_label": "06 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-06T18:30:00+05:30",
+      "scheduled_for": "2027-01-06 18:30:00",
+      "scheduled_full_badge": "06 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2406,7 +2414,7 @@
       "ig_media_pk": "4050527354243535243"
     }
   ],
-  "updated_epoch": 1797101927.7101667,
+  "updated_epoch": 1797105544.7798047,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
