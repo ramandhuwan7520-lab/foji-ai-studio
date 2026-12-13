@@ -1,53 +1,43 @@
 [
   {
-    "id": "notif_1797181092597",
+    "id": "notif_1797181096530",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4 -> 07 Jan 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "10:28 PM",
     "date_str": "13 Dec 2026",
-    "timestamp": 1797181092.597858
+    "timestamp": 1797181096.530499
   },
   {
-    "id": "notif_1797181075366",
+    "id": "notif_1797181079376",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4 locked for 08 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "10:27 PM",
     "date_str": "13 Dec 2026",
-    "timestamp": 1797181075.3664784
+    "timestamp": 1797181079.3766167
   },
   {
-    "id": "notif_1797166948772",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:32 PM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797166948.7728093
-  },
-  {
-    "id": "notif_1797163399042",
+    "id": "notif_1797163406156",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4 -> 06 Jan 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "05:33 PM",
     "date_str": "13 Dec 2026",
-    "timestamp": 1797163399.0422215
+    "timestamp": 1797163406.1563067
   },
   {
-    "id": "notif_1797163385386",
+    "id": "notif_1797163392051",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4 locked for 08 Jan 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "05:33 PM",
     "date_str": "13 Dec 2026",
-    "timestamp": 1797163385.3868964
+    "timestamp": 1797163392.0512233
   },
   {
     "id": "notif_1797145559006",
@@ -798,5 +788,15 @@
     "time_str": "07:29 AM",
     "date_str": "04 Dec 2026",
     "timestamp": 1796349558.4982088
+  },
+  {
+    "id": "notif_1796349555428",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4 locked for 13 Jan 2027 at 06:30 PM IST!",
+    "status": "success",
+    "time_str": "07:29 AM",
+    "date_str": "04 Dec 2026",
+    "timestamp": 1796349555.4287364
   }
 ]
