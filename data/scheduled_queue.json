@@ -1347,28 +1347,6 @@
       "shifted_for_pro_master": true
     },
     {
-      "id": "vid_Video_180_DutyFatigue_Part_09_1201_111957.mp4",
-      "video_file": "Video_180_DutyFatigue_Part_09_1201_111957.mp4",
-      "title": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda",
-      "track_id": "duty_fatigue",
-      "part_number": 9,
-      "dialogue": "Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!",
-      "shayari": "Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.",
-      "caption": "🎖️ Part 9: Gen Z Swag Aur Duty Ka Ragda | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!\"\n\n🔥 Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.\n\n🎵 Vibe: Ae watan... mere watan... tera mera pyar nirala hai.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 11:22 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-07_18:30",
-      "scheduled_epoch": 1799326800.0,
-      "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
-      "date_label": "07 Jan 2027",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2027-01-07T18:30:00+05:30",
-      "scheduled_for": "2027-01-07 18:30:00",
-      "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
-      "shifted_for_pro_master": true
-    },
-    {
       "video_file": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
       "track_id": "senior_mimicry",
@@ -1390,14 +1368,36 @@
       "created_at": "13 Dec 2026, 09:27 PM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-08_06:30",
-      "scheduled_epoch": 1799370000.0,
-      "scheduled_display": "08 Jan 2027 at 06:30 AM IST",
+      "scheduled_slot_key": "2027-01-07_18:30",
+      "scheduled_epoch": 1799326800.0,
+      "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
+      "date_label": "07 Jan 2027",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-07T18:30:00+05:30",
+      "scheduled_for": "2027-01-07 18:30:00",
+      "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "id": "vid_Video_180_DutyFatigue_Part_09_1201_111957.mp4",
+      "video_file": "Video_180_DutyFatigue_Part_09_1201_111957.mp4",
+      "title": "Duty, Fatigue & Working Reality — Part 9: Gen Z Swag Aur Duty Ka Ragda",
+      "track_id": "duty_fatigue",
+      "part_number": 9,
+      "dialogue": "Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!",
+      "shayari": "Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.",
+      "caption": "🎖️ Part 9: Gen Z Swag Aur Duty Ka Ragda | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, log Gen-Z ke nakhre dikhave, mhara toh yo duty aala ragda hi asli swag se!\"\n\n🔥 Ghar ki ticket radd hui toh dukh koni laadle,\nMhara toh yo duty aala ragda hi asli sukoon se.\n\n🎵 Vibe: Ae watan... mere watan... tera mera pyar nirala hai.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "created_at": "01 Dec 2026, 11:22 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-08_12:30",
+      "scheduled_epoch": 1799391600.0,
+      "scheduled_display": "08 Jan 2027 at 12:30 PM IST",
       "date_label": "08 Jan 2027",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2027-01-08T06:30:00+05:30",
-      "scheduled_for": "2027-01-08 06:30:00",
-      "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-08T12:30:00+05:30",
+      "scheduled_for": "2027-01-08 12:30:00",
+      "scheduled_full_badge": "08 Jan 2027 • 12:30 PM IST",
+      "shifted_for_pro_master": true
     }
   ],
   "published_posts": [
@@ -2508,7 +2508,7 @@
       "ig_media_pk": "4051252179811499739"
     }
   ],
-  "updated_epoch": 1797181071.790115,
+  "updated_epoch": 1797181089.7263212,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
