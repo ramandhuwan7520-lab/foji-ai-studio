@@ -2,14 +2,6 @@
   {
     "ts": "2026-12-02 00:20",
     "track": "fauji_emotions",
-    "title": "Fauji Emotions, Dosti & Pride — Part 1: Siachen ki Barf aur Purani Chappal",
-    "loc": "",
-    "d1": "CHM: Oye Makra, Siachen ki barf mein ye Hawaii chappal pehen ke patrol pe gaya tha? Makra: Ustad, boot thande ho gaye th",
-    "d2": ""
-  },
-  {
-    "ts": "2026-12-02 00:20",
-    "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 1: Post-Duty Sannata aur Puraani Yaadein",
     "loc": "",
     "d1": "Sonu: Oye Makra! Ghar ki yaad mein mitti se khelna chhod, kal border duty par jaana hai. Makra: Ghar toh kabka chhod aay",
@@ -797,6 +789,14 @@
     "title": "CHM / BHM Se Ladai & Mazak — Part 9: Makra Ka BHM Hairdryer Kaand",
     "loc": "",
     "d1": "BHM: Abe Makra! Is kambal ke niche kya chhipa raha hai? Jaldi bahar nikal ise, varna ragda dunga! Makra: Saab!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-13 21:21",
+    "track": "senior_mimicry",
+    "title": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand",
+    "loc": "",
+    "d1": "Makra: Oye dhakkano! Pet andar, chhati bahar! Baraat mein aaye ho kya? Raju: Abe Makra chup, Ustad ne pakda toh!",
     "d2": ""
   }
 ]
