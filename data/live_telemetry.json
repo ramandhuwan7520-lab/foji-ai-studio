@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "12:22:31 AM",
-  "epoch": 1797187951.451067
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Dosto Ki Backchodi & Army Fun — Part 9: Makra Ka Anda Scam",
+  "qa_badge": "",
+  "started_epoch": 1797187875.9446218,
+  "live_logs": [
+    "[12:21:15 AM] Director started 3-Clip (30s) story on Account #1",
+    "[12:22:21 AM] Script Ready: Makra Ka Anda Scam | Hook: ANDE KA KAND",
+    "[12:22:21 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[12:22:22 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[12:23:03 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1797187983.0343924,
+  "updated_at": "12:23:03 AM IST"
 }
