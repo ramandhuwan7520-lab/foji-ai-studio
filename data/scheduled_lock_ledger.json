@@ -1,26 +1,4 @@
 {
-  "Video_177_TrainingUstad_Part_09_1201_062024.mp4": {
-    "id": "vid_Video_177_TrainingUstad_Part_09_1201_062024.mp4",
-    "video_file": "Video_177_TrainingUstad_Part_09_1201_062024.mp4",
-    "title": "Academy Training & Morning Drill — Part 9: Mess Ka Meetha Aur Ustad Ka Gussa",
-    "track_id": "training_ustad",
-    "part_number": 9,
-    "dialogue": "Ustad ji, yo gulab jamun mitha koni, yo toh agni-pariksha se jo mooh mein pighal rahi se!",
-    "shayari": "Ragda ho ya rasgulla, fauji har haal mein mauj leve se,\nUstad ki daant mein bhi mhare bhaiyo, asli pyar hove se.",
-    "caption": "🎖️ Part 9: Mess Ka Meetha Aur Ustad Ka Gussa | Academy Training & Morning Drill\n\n🗣️ \"Ustad ji, yo gulab jamun mitha koni, yo toh agni-pariksha se jo mooh mein pighal rahi se!\"\n\n🔥 Ragda ho ya rasgulla, fauji har haal mein mauj leve se,\nUstad ki daant mein bhi mhare bhaiyo, asli pyar hove se.\n\n🎵 Vibe: Haye re tera chaska, yo vardi ka jazba...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujicommunity #messcomedy #indianarmy #haryanvistatus #agniveer #academyday #faujilife",
-    "created_at": "01 Dec 2026, 06:23 AM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-07_12:30",
-    "scheduled_epoch": 1796626800.0,
-    "scheduled_display": "07 Dec 2026 at 12:30 PM IST",
-    "date_label": "07 Dec 2026",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2026-12-07T12:30:00+05:30",
-    "scheduled_for": "2026-12-07 12:30:00",
-    "scheduled_full_badge": "07 Dec 2026 • 12:30 PM IST",
-    "locked_at": 1796381079.832853
-  },
   "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4": {
     "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
     "video_path": "output/raw_videos/Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
@@ -520,7 +498,7 @@
     "scheduled_for": "2027-01-07 06:30:00",
     "scheduled_full_badge": "07 Jan 2027 • 06:30 AM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1797105569.7539294
+    "locked_at": 1797105552.7748969
   },
   "Video_198_FaujiEmotions_Part_02_1202_112339.mp4": {
     "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -1470,6 +1448,6 @@
     "scheduled_iso": "2027-01-03T18:30:00+05:30",
     "scheduled_for": "2027-01-03 18:30:00",
     "scheduled_full_badge": "03 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797105569.7539244
+    "locked_at": 1797105552.7748938
   }
 }
