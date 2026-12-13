@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797141922546",
-    "type": "success",
-    "title": "Pro Master 39s Reel Ready!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 8: Makra Ki Surili Tansen Wali Bakchodi | Vision QA: 83/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:35 AM",
+    "id": "notif_1797145532304",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_1121_FaujiShayariChutkule_Part_08_1213_112126.mp4 locked for 07 Jan 2027 at 12:30 PM IST!",
+    "status": "success",
+    "time_str": "12:35 PM",
     "date_str": "13 Dec 2026",
-    "timestamp": 1797141922.546951
+    "timestamp": 1797145532.30461
   },
   {
     "id": "notif_1797127549444",
