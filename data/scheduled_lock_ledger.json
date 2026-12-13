@@ -55,16 +55,16 @@
     "created_at": "01 Dec 2026, 11:22 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-07_18:30",
-    "scheduled_epoch": 1799326800.0,
-    "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
-    "date_label": "07 Jan 2027",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2027-01-07T18:30:00+05:30",
-    "scheduled_for": "2027-01-07 18:30:00",
-    "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
+    "scheduled_slot_key": "2027-01-08_12:30",
+    "scheduled_epoch": 1799391600.0,
+    "scheduled_display": "08 Jan 2027 at 12:30 PM IST",
+    "date_label": "08 Jan 2027",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2027-01-08T12:30:00+05:30",
+    "scheduled_for": "2027-01-08 12:30:00",
+    "scheduled_full_badge": "08 Jan 2027 • 12:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1797145546.564935
+    "locked_at": 1797181081.9192207
   },
   "Video_180_DutyFatigue_Part_09_1201_112001.mp4": {
     "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
@@ -1512,7 +1512,7 @@
     "scheduled_iso": "2027-01-06T18:30:00+05:30",
     "scheduled_for": "2027-01-06 18:30:00",
     "scheduled_full_badge": "06 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797163398.1333673
+    "locked_at": 1797163391.3610523
   },
   "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4": {
     "video_file": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
@@ -1536,14 +1536,14 @@
     "created_at": "13 Dec 2026, 09:27 PM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-08_06:30",
-    "scheduled_epoch": 1799370000.0,
-    "scheduled_display": "08 Jan 2027 at 06:30 AM IST",
-    "date_label": "08 Jan 2027",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2027-01-08T06:30:00+05:30",
-    "scheduled_for": "2027-01-08 06:30:00",
-    "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST",
-    "locked_at": 1797181080.4727485
+    "scheduled_slot_key": "2027-01-07_18:30",
+    "scheduled_epoch": 1799326800.0,
+    "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
+    "date_label": "07 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-07T18:30:00+05:30",
+    "scheduled_for": "2027-01-07 18:30:00",
+    "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1797181081.9192157
   }
 }
