@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 9: Makra Ka Anda Scam",
-  "qa_badge": "",
-  "started_epoch": 1797187875.9446218,
-  "live_logs": [
-    "[12:24:29 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797188069.mp4...",
-    "[12:24:35 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=7343138c)!",
-    "[12:24:35 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
-    "[12:24:36 AM] Starting Scene 2/3 in the same Gemini chat...",
-    "[12:24:36 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[12:26:26 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797188186.mp4...",
-    "[12:26:32 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=bd73ef24)!",
-    "[12:26:32 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1797188192.6822474,
-  "updated_at": "12:26:32 AM IST"
+  "progress": 59,
+  "updated_at": "12:26:50 AM",
+  "epoch": 1797188210.5579035
 }
