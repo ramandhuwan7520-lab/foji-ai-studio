@@ -87,16 +87,16 @@
     "created_at": "01 Dec 2026, 11:22 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-05_18:30",
-    "scheduled_epoch": 1799154000.0,
-    "scheduled_display": "05 Jan 2027 at 06:30 PM IST",
-    "date_label": "05 Jan 2027",
+    "scheduled_slot_key": "2027-01-07_18:30",
+    "scheduled_epoch": 1799326800.0,
+    "scheduled_display": "07 Jan 2027 at 06:30 PM IST",
+    "date_label": "07 Jan 2027",
     "time_label": "06:30 PM",
-    "scheduled_iso": "2027-01-05T18:30:00+05:30",
-    "scheduled_for": "2027-01-05 18:30:00",
-    "scheduled_full_badge": "05 Jan 2027 • 06:30 PM IST",
+    "scheduled_iso": "2027-01-07T18:30:00+05:30",
+    "scheduled_for": "2027-01-07 18:30:00",
+    "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
     "shifted_for_pro_master": true,
-    "locked_at": 1797040834.460543
+    "locked_at": 1797145537.841381
   },
   "Video_180_DutyFatigue_Part_09_1201_112001.mp4": {
     "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
@@ -1504,14 +1504,14 @@
     "created_at": "13 Dec 2026, 11:35 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-07_12:30",
-    "scheduled_epoch": 1799305200.0,
-    "scheduled_display": "07 Jan 2027 at 12:30 PM IST",
-    "date_label": "07 Jan 2027",
-    "time_label": "12:30 PM",
-    "scheduled_iso": "2027-01-07T12:30:00+05:30",
-    "scheduled_for": "2027-01-07 12:30:00",
-    "scheduled_full_badge": "07 Jan 2027 • 12:30 PM IST",
-    "locked_at": 1797145534.2434044
+    "scheduled_slot_key": "2027-01-05_18:30",
+    "scheduled_epoch": 1799154000.0,
+    "scheduled_display": "05 Jan 2027 at 06:30 PM IST",
+    "date_label": "05 Jan 2027",
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-05T18:30:00+05:30",
+    "scheduled_for": "2027-01-05 18:30:00",
+    "scheduled_full_badge": "05 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1797145537.841378
   }
 }
