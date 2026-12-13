@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "13 Dec 2026, 11:35 AM IST",
-  "updated_epoch": 1797141922.5456893,
-  "total_recorded": 33,
+  "updated_at": "13 Dec 2026, 04:32 PM IST",
+  "updated_epoch": 1797159770.3580775,
+  "total_recorded": 34,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -762,6 +762,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 9,
+      "story_clips": 2,
+      "episode_title": "Makra Ka BHM Hairdryer Kaand",
+      "hook_banner": "BHM VS MAKRA ROAST",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "BHM: Abe Makra! Is kambal ke niche kya chhipa raha hai? Jaldi bahar nikal ise, varna ragda dunga! Makra: Saab! / BHM: Hairdryer se jute garam kar raha hai? Tu foji hai ya parlour w",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797159770.3579895,
+      "created_at": "13 Dec 2026, 04:32 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -795,7 +818,7 @@
       "avg_qa": 95.9
     },
     "chm_bhm_clash": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
