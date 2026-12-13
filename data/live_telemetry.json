@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Shayari, Desi Songs & Chutkule — Part 8: Makra Ki Surili Tansen Wali Bakchodi",
-  "qa_badge": "",
-  "started_epoch": 1797141057.4277241,
-  "live_logs": [
-    "[11:23:34 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[11:25:20 AM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[11:25:20 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:25:20 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[11:25:57 AM] Scene 2 baseline DOM -> videos=2, model_turns=2",
-    "[11:27:51 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797141471.mp4...",
-    "[11:27:57 AM] ✅ Scene 2/3 UNIQUE clip verified (30.0s | sha=62b01d8f)!",
-    "[11:27:57 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1797141477.906558,
-  "updated_at": "11:27:57 AM IST"
+  "progress": 59,
+  "updated_at": "11:28:15 AM",
+  "epoch": 1797141495.2000484
 }
