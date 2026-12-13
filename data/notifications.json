@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797177466210",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "09:27 PM",
+    "date_str": "13 Dec 2026",
+    "timestamp": 1797177466.210332
+  },
+  {
     "id": "notif_1797166948772",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "07:29 AM",
     "date_str": "04 Dec 2026",
     "timestamp": 1796349555.4287364
-  },
-  {
-    "id": "notif_1796346039162_381",
-    "type": "warning",
-    "title": "Scheduled Post Auto-Shifted",
-    "message": "Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 could not post (Video file Video_086_FaujiDostiBarracks_Part_03_1123_062321.mp4 not found!). Auto-shifted to Next Slot & cascaded queue!",
-    "status": "warning",
-    "time_str": "06:30 AM",
-    "date_str": "04 Dec 2026",
-    "timestamp": 1796346039.1629171
   }
 ]
