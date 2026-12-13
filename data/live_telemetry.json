@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 83/100 PASS_WITH_NOTES | Uploading final 38.7s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 83/100 PASS_WITH_NOTES | Uploading final 38.7s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (39s | Vision QA: 83/100 PASS_WITH_NOTES)",
+  "sub_detail": "Video_PRO2C_1121_FaujiShayariChutkule_Part_08_1213_112126.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (39s | Vision QA: 83/100 PASS_WITH_NOTES)",
+  "detail": "Video_PRO2C_1121_FaujiShayariChutkule_Part_08_1213_112126.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 83/100 PASS_WITH_NOTES",
   "started_epoch": 1797141057.4277241,
   "live_logs": [
-    "[11:32:06 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[11:32:06 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[11:32:43 AM] Scene 3 baseline DOM -> videos=4, model_turns=5",
     "[11:34:29 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[11:34:30 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[11:34:30 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
     "[11:34:50 AM] FFmpeg done (38.7s, 13.11 MB) -> Running 9-Frame Vision QA",
-    "[11:35:10 AM] Vision QA: 83/100 PASS_WITH_NOTES -> Uploading final video & sending Telegram preview"
+    "[11:35:10 AM] Vision QA: 83/100 PASS_WITH_NOTES -> Uploading final video & sending Telegram preview",
+    "[11:35:29 AM] DONE! Video_PRO2C_1121_FaujiShayariChutkule_Part_08_1213_112126.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1797141910.2508495,
-  "updated_at": "11:35:10 AM IST"
+  "epoch": 1797141929.9376726,
+  "updated_at": "11:35:29 AM IST"
 }
