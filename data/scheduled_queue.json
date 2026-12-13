@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
-      "track_id": "senior_mimicry",
-      "track_name": "Seniors & Ustad Ki Mimicry",
-      "part_number": 9,
-      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand",
-      "episode_title": "Makra Ki Ustad Mimicry Kaand",
-      "caption": "🎖️ Makra Ki Ustad Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #9)\n\n🔥 Ustad ki mimicry karke banta tha jo sher,\nUstad ne peeche khade hoke dher kar diya der!\n\n🎵 Vibe: Funny Haryanvi dholak comedy drill sound effect\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos",
-      "dialogue": "Makra: Oye dhakkano! Pet andar, chhati bahar! Baraat mein aaye ho kya? Raju: Abe Makra chup, Ustad ne pakda toh! / Makra: Ustad ka pet dekho, poora football nigal rakha hai! Raju: Abe Makra peeche dekh, asli Ustad khada hai! / Ustad: Mera pet football hai? Chal maidan ke das chakkar laga! Makra: Ustad ji, main toh aapki body ki tareef!",
-      "viral_hook_banner": "USTAD KI MIMICRY KAAND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.6,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797177463.4389775,
-      "created_at": "13 Dec 2026, 09:27 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_179_UnitRagda_Part_09_1201_062349.mp4",
@@ -1390,6 +1367,37 @@
       "scheduled_for": "2027-01-07 18:30:00",
       "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2121_SeniorMimicry_Part_09_1213_212118.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 9,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand",
+      "episode_title": "Makra Ki Ustad Mimicry Kaand",
+      "caption": "🎖️ Makra Ki Ustad Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #9)\n\n🔥 Ustad ki mimicry karke banta tha jo sher,\nUstad ne peeche khade hoke dher kar diya der!\n\n🎵 Vibe: Funny Haryanvi dholak comedy drill sound effect\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos",
+      "dialogue": "Makra: Oye dhakkano! Pet andar, chhati bahar! Baraat mein aaye ho kya? Raju: Abe Makra chup, Ustad ne pakda toh! / Makra: Ustad ka pet dekho, poora football nigal rakha hai! Raju: Abe Makra peeche dekh, asli Ustad khada hai! / Ustad: Mera pet football hai? Chal maidan ke das chakkar laga! Makra: Ustad ji, main toh aapki body ki tareef!",
+      "viral_hook_banner": "USTAD KI MIMICRY KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.6,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797177463.4389775,
+      "created_at": "13 Dec 2026, 09:27 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-08_06:30",
+      "scheduled_epoch": 1799370000.0,
+      "scheduled_display": "08 Jan 2027 at 06:30 AM IST",
+      "date_label": "08 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-08T06:30:00+05:30",
+      "scheduled_for": "2027-01-08 06:30:00",
+      "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2500,7 +2508,7 @@
       "ig_media_pk": "4051252179811499739"
     }
   ],
-  "updated_epoch": 1797177464.4423454,
+  "updated_epoch": 1797181071.7638893,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
