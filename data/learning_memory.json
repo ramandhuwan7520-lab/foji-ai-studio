@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "13 Dec 2026, 12:28 AM IST",
-  "updated_epoch": 1797101929.9274151,
-  "total_recorded": 31,
+  "updated_at": "13 Dec 2026, 06:35 AM IST",
+  "updated_epoch": 1797123906.5308614,
+  "total_recorded": 32,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -716,6 +716,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 8,
+      "story_clips": 2,
+      "episode_title": "Makra Aur Fauji Dosti Ka Farz",
+      "hook_banner": "FAUJI YAARI KA BALIDAAN",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Raju: Makra! Apni chhutti cancel karke mera naam kyu diya? Makra: Maa teri beemar hai bhai, apna parivaar toh vardi! / Raju: Saale! Tu do saal se ghar nahi gaya! Makra: Dosti mein ",
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1797123906.5308056,
+      "created_at": "13 Dec 2026, 06:35 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -737,10 +760,10 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 95.3
     },
     "fauji_shayari_chutkule": {
       "generated": 6,
