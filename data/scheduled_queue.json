@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 9,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 9: Makra Ka BHM Hairdryer Kaand",
-      "episode_title": "Makra Ka BHM Hairdryer Kaand",
-      "caption": "🎖️ Makra Ka BHM Hairdryer Kaand | CHM / BHM Se Ladai & Mazak (Part #9)\n\n🔥 CHM ki dhons aur BHM ka gussa, Makra ne bana diya sabka kissa! Vardi ka rob apni jagah, par dosti mein chalta hai thoda sa chaska!\n\n🎵 Vibe: Funny Haryanvi upbeat folk beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#faujihomecoming #indianarmy #armylife #faujimasti #haryanvicomedy #makrabackchodi #armyhumor #viralreels #desifoji #proudtobeindian",
-      "dialogue": "BHM: Abe Makra! Is kambal ke niche kya chhipa raha hai? Jaldi bahar nikal ise, varna ragda dunga! Makra: Saab! / BHM: Hairdryer se jute garam kar raha hai? Tu foji hai ya parlour wali madam ka khas rishtedar? Makra: Saab! / BHM: Kal se tu poori barracks ki safai karega! Makra: Saab, safai toh kar dunga, par aapke bhayanak kharate mera!",
-      "viral_hook_banner": "BHM VS MAKRA ROAST",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 26.97,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797159767.7357848,
-      "created_at": "13 Dec 2026, 04:32 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
@@ -1390,6 +1367,37 @@
       "scheduled_for": "2027-01-07 18:30:00",
       "scheduled_full_badge": "07 Jan 2027 • 06:30 PM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1621_ChmBhmClash_Part_09_1213_162133.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 9,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 9: Makra Ka BHM Hairdryer Kaand",
+      "episode_title": "Makra Ka BHM Hairdryer Kaand",
+      "caption": "🎖️ Makra Ka BHM Hairdryer Kaand | CHM / BHM Se Ladai & Mazak (Part #9)\n\n🔥 CHM ki dhons aur BHM ka gussa, Makra ne bana diya sabka kissa! Vardi ka rob apni jagah, par dosti mein chalta hai thoda sa chaska!\n\n🎵 Vibe: Funny Haryanvi upbeat folk beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#faujihomecoming #indianarmy #armylife #faujimasti #haryanvicomedy #makrabackchodi #armyhumor #viralreels #desifoji #proudtobeindian",
+      "dialogue": "BHM: Abe Makra! Is kambal ke niche kya chhipa raha hai? Jaldi bahar nikal ise, varna ragda dunga! Makra: Saab! / BHM: Hairdryer se jute garam kar raha hai? Tu foji hai ya parlour wali madam ka khas rishtedar? Makra: Saab! / BHM: Kal se tu poori barracks ki safai karega! Makra: Saab, safai toh kar dunga, par aapke bhayanak kharate mera!",
+      "viral_hook_banner": "BHM VS MAKRA ROAST",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 26.97,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797159767.7357848,
+      "created_at": "13 Dec 2026, 04:32 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-08_06:30",
+      "scheduled_epoch": 1799370000.0,
+      "scheduled_display": "08 Jan 2027 at 06:30 AM IST",
+      "date_label": "08 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-08T06:30:00+05:30",
+      "scheduled_for": "2027-01-08 06:30:00",
+      "scheduled_full_badge": "08 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2489,7 +2497,7 @@
       "ig_media_pk": "4050889318593549085"
     }
   ],
-  "updated_epoch": 1797159768.5605726,
+  "updated_epoch": 1797163382.2545974,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
