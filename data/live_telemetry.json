@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 8: Makra Aur Fauji Dosti Ka Farz",
-  "qa_badge": "",
-  "started_epoch": 1797123050.1561642,
-  "live_logs": [
-    "[06:25:48 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797123348.mp4...",
-    "[06:25:54 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=17292d72)!",
-    "[06:25:54 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
-    "[06:25:55 AM] Starting Scene 2/3 in the same Gemini chat...",
-    "[06:25:55 AM] Scene 2 baseline DOM -> videos=1, model_turns=2",
-    "[06:27:20 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797123440.mp4...",
-    "[06:27:26 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=2a398fa4)!",
-    "[06:27:26 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1797123446.3048332,
-  "updated_at": "06:27:26 AM IST"
+  "progress": 59,
+  "updated_at": "06:27:43 AM",
+  "epoch": 1797123463.4853735
 }
