@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 8,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 8: Makra Aur Fauji Dosti Ka Farz",
-      "episode_title": "Makra Aur Fauji Dosti Ka Farz",
-      "caption": "🎖️ Makra Aur Fauji Dosti Ka Farz | Fauji Emotions, Dosti & Pride (Part #8)\n\n🔥 Ghar ki chhat chhoot gayi par dosti ka aasmaan mil gaya, fauji yaar ke seene mein humein poora Hindustan mil gaya.\n\n🎵 Vibe: Maa teri mitti mein mil jaawaan slow emotional flute and dhol theme\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #faujibrotherhood",
-      "dialogue": "Raju: Makra! Apni chhutti cancel karke mera naam kyu diya? Makra: Maa teri beemar hai bhai, apna parivaar toh vardi! / Raju: Saale! Tu do saal se ghar nahi gaya! Makra: Dosti mein hisaab mat rakh, maa ka aashirwad leke aa! / Raju: Ye yaari main zindagi bhar nahi bhuloonga bhai! Makra: Vardi ka farz aur yaari, dono dil se nibhate hain!",
-      "viral_hook_banner": "FAUJI YAARI KA BALIDAAN",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 28.9,
-      "qa_score": 82,
-      "qa_status": "PASS_WITH_NOTES",
-      "qa_badge": "Vision QA: 82/100 PASS_WITH_NOTES",
-      "created_epoch": 1797123904.6075952,
-      "created_at": "13 Dec 2026, 06:35 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
@@ -1328,6 +1305,37 @@
       "scheduled_for": "2027-01-07 06:30:00",
       "scheduled_full_badge": "07 Jan 2027 • 06:30 AM IST",
       "shifted_for_pro_master": true
+    },
+    {
+      "video_file": "Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 8,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 8: Makra Aur Fauji Dosti Ka Farz",
+      "episode_title": "Makra Aur Fauji Dosti Ka Farz",
+      "caption": "🎖️ Makra Aur Fauji Dosti Ka Farz | Fauji Emotions, Dosti & Pride (Part #8)\n\n🔥 Ghar ki chhat chhoot gayi par dosti ka aasmaan mil gaya, fauji yaar ke seene mein humein poora Hindustan mil gaya.\n\n🎵 Vibe: Maa teri mitti mein mil jaawaan slow emotional flute and dhol theme\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #faujibrotherhood",
+      "dialogue": "Raju: Makra! Apni chhutti cancel karke mera naam kyu diya? Makra: Maa teri beemar hai bhai, apna parivaar toh vardi! / Raju: Saale! Tu do saal se ghar nahi gaya! Makra: Dosti mein hisaab mat rakh, maa ka aashirwad leke aa! / Raju: Ye yaari main zindagi bhar nahi bhuloonga bhai! Makra: Vardi ka farz aur yaari, dono dil se nibhate hain!",
+      "viral_hook_banner": "FAUJI YAARI KA BALIDAAN",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 28.9,
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "qa_badge": "Vision QA: 82/100 PASS_WITH_NOTES",
+      "created_epoch": 1797123904.6075952,
+      "created_at": "13 Dec 2026, 06:35 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-07_12:30",
+      "scheduled_epoch": 1799305200.0,
+      "scheduled_display": "07 Jan 2027 at 12:30 PM IST",
+      "date_label": "07 Jan 2027",
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2027-01-07T12:30:00+05:30",
+      "scheduled_for": "2027-01-07 12:30:00",
+      "scheduled_full_badge": "07 Jan 2027 • 12:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2427,7 +2435,7 @@
       "ig_media_pk": "4050889318593549085"
     }
   ],
-  "updated_epoch": 1797123905.0899665,
+  "updated_epoch": 1797127520.9003117,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
