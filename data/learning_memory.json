@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "13 Dec 2026, 09:27 PM IST",
-  "updated_epoch": 1797177466.2090714,
-  "total_recorded": 35,
+  "updated_at": "14 Dec 2026, 12:34 AM IST",
+  "updated_epoch": 1797188671.0559933,
+  "total_recorded": 36,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -808,6 +808,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_DostoKiBackchodi_Part_09_1214_002218.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 9,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Anda Scam",
+      "hook_banner": "ANDE KA KAND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Billa: Oye Makra! Chalte waqt kamar kyu hila raha hai? Pockets mein kya chhipa rakha hai tune, sach bol? / Makra: Abe kuch nahi, ration hai. Billa: Ye murgi ke bachhe lag rahe hain",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797188671.0559347,
+      "created_at": "14 Dec 2026, 12:34 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -853,10 +876,10 @@
       "avg_qa": 97.7
     },
     "dosto_ki_backchodi": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 94.4
+      "avg_qa": 95.0
     },
     "firing_ops_reality": {
       "generated": 5,
