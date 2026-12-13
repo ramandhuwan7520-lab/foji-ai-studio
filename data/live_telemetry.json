@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 38.7s stitched MP4 (13.11 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 38.7s stitched MP4 (13.11 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 83/100 PASS_WITH_NOTES | Uploading final 38.7s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 83/100 PASS_WITH_NOTES | Uploading final 38.7s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Shayari, Desi Songs & Chutkule — Part 8: Makra Ki Surili Tansen Wali Bakchodi",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 83/100 PASS_WITH_NOTES",
   "started_epoch": 1797141057.4277241,
   "live_logs": [
-    "[11:32:06 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[11:32:06 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[11:32:06 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[11:32:43 AM] Scene 3 baseline DOM -> videos=4, model_turns=5",
     "[11:34:29 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[11:34:30 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[11:34:30 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[11:34:50 AM] FFmpeg done (38.7s, 13.11 MB) -> Running 9-Frame Vision QA"
+    "[11:34:50 AM] FFmpeg done (38.7s, 13.11 MB) -> Running 9-Frame Vision QA",
+    "[11:35:10 AM] Vision QA: 83/100 PASS_WITH_NOTES -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1797141890.2117429,
-  "updated_at": "11:34:50 AM IST"
+  "epoch": 1797141910.2508495,
+  "updated_at": "11:35:10 AM IST"
 }
