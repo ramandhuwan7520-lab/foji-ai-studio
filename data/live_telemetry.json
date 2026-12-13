@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 3 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "09:25:08 PM",
-  "epoch": 1797177308.3795042
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 3,
+  "account_slot": 1,
+  "story_title": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797177048.8473887,
+  "live_logs": [
+    "[09:24:51 PM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=8b12c758)!",
+    "[09:24:51 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
+    "[09:24:52 PM] Starting Scene 3/3 in the same Gemini chat...",
+    "[09:24:52 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[09:26:17 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797177377.mp4...",
+    "[09:26:23 PM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=326d3ce8)!",
+    "[09:26:23 PM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
+    "[09:26:25 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1797177385.0928783,
+  "updated_at": "09:26:25 PM IST"
 }
