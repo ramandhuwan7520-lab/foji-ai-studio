@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 9,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ki Shayari Ka Postmortem",
-      "episode_title": "Makra Ki Shayari Ka Postmortem",
-      "caption": "🎖️ Makra Ki Shayari Ka Postmortem | Shayari, Desi Songs & Chutkule (Part #9)\n\n🔥 Vardi ki shaan aur doston ka saath,\nFauji ki shayari mein hai alag hi baat!\n\n🎵 Vibe: Haryanvi folk instrumental with a fast dholak beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
-      "dialogue": "Makra: Arz kiya hai, teri dosti mein humne kulfi khayi hai! Billa: Abe dhakkan, kulfi kahan? Ye toh canteen ki! / Makra: Shayeri mat tod saale! Arz hai, teri yaari mein vardi chamkayi hai! Billa: Aur meri vardi pe tune peeli! / Makra: Oye sach mein gir gayi kya? Billa: Haan dhakkan! Ab shayari chhod aur rumaal pakad, varna Ustad tera ragda!",
-      "viral_hook_banner": "MAKRA KA SHAYARI KAAND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797274936.998926,
-      "created_at": "15 Dec 2026, 12:32 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
@@ -1462,6 +1439,37 @@
       "scheduled_iso": "2027-01-10T18:30:00+05:30",
       "scheduled_for": "2027-01-10 18:30:00",
       "scheduled_full_badge": "10 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 9,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ki Shayari Ka Postmortem",
+      "episode_title": "Makra Ki Shayari Ka Postmortem",
+      "caption": "🎖️ Makra Ki Shayari Ka Postmortem | Shayari, Desi Songs & Chutkule (Part #9)\n\n🔥 Vardi ki shaan aur doston ka saath,\nFauji ki shayari mein hai alag hi baat!\n\n🎵 Vibe: Haryanvi folk instrumental with a fast dholak beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
+      "dialogue": "Makra: Arz kiya hai, teri dosti mein humne kulfi khayi hai! Billa: Abe dhakkan, kulfi kahan? Ye toh canteen ki! / Makra: Shayeri mat tod saale! Arz hai, teri yaari mein vardi chamkayi hai! Billa: Aur meri vardi pe tune peeli! / Makra: Oye sach mein gir gayi kya? Billa: Haan dhakkan! Ab shayari chhod aur rumaal pakad, varna Ustad tera ragda!",
+      "viral_hook_banner": "MAKRA KA SHAYARI KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797274936.998926,
+      "created_at": "15 Dec 2026, 12:32 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-11_06:30",
+      "scheduled_epoch": 1799629200.0,
+      "scheduled_display": "11 Jan 2027 at 06:30 AM IST",
+      "date_label": "11 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-11T06:30:00+05:30",
+      "scheduled_for": "2027-01-11 06:30:00",
+      "scheduled_full_badge": "11 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2594,7 +2602,7 @@
       "ig_media_pk": "4051976852513955225"
     }
   ],
-  "updated_epoch": 1797274937.9915576,
+  "updated_epoch": 1797278552.9514976,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
