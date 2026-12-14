@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 9,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ki Shayari Ka Postmortem",
+      "episode_title": "Makra Ki Shayari Ka Postmortem",
+      "caption": "🎖️ Makra Ki Shayari Ka Postmortem | Shayari, Desi Songs & Chutkule (Part #9)\n\n🔥 Vardi ki shaan aur doston ka saath,\nFauji ki shayari mein hai alag hi baat!\n\n🎵 Vibe: Haryanvi folk instrumental with a fast dholak beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
+      "dialogue": "Makra: Arz kiya hai, teri dosti mein humne kulfi khayi hai! Billa: Abe dhakkan, kulfi kahan? Ye toh canteen ki! / Makra: Shayeri mat tod saale! Arz hai, teri yaari mein vardi chamkayi hai! Billa: Aur meri vardi pe tune peeli! / Makra: Oye sach mein gir gayi kya? Billa: Haan dhakkan! Ab shayari chhod aur rumaal pakad, varna Ustad tera ragda!",
+      "viral_hook_banner": "MAKRA KA SHAYARI KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797274936.998926,
+      "created_at": "15 Dec 2026, 12:32 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
@@ -2571,7 +2594,7 @@
       "ig_media_pk": "4051976852513955225"
     }
   ],
-  "updated_epoch": 1797253332.701651,
+  "updated_epoch": 1797274937.9915576,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
