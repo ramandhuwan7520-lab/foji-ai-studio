@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "14 Dec 2026, 12:34 AM IST",
-  "updated_epoch": 1797188671.0559933,
-  "total_recorded": 36,
+  "updated_at": "14 Dec 2026, 06:32 AM IST",
+  "updated_epoch": 1797210177.6605535,
+  "total_recorded": 37,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -831,6 +831,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_621_FiringOpsReality_Part_09_1214_062117.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 9,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Tactical Bunker Scam",
+      "hook_banner": "MAKRA KA TACTICAL SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Abe Makra! Is bori mein reth kyu nahi bhari tune? Makra: Ustad ji, tactical camouflage hai, dushman confuse ho! / Ustad: Kamine! Thermocol se bunker banayega? Sau pushups la",
+      "qa_score": 83,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1797210177.660486,
+      "created_at": "14 Dec 2026, 06:32 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -882,10 +905,10 @@
       "avg_qa": 95.0
     },
     "firing_ops_reality": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 95.0
+      "avg_qa": 93.0
     }
   }
 }
