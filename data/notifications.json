@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797245950947",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 9: Fauji Dosti Aur Ghar Ki Yaad | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "04:29 PM",
+    "date_str": "14 Dec 2026",
+    "timestamp": 1797245950.947207
+  },
+  {
     "id": "notif_1797231715059",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "05:31 PM",
     "date_str": "04 Dec 2026",
     "timestamp": 1796385683.848208
-  },
-  {
-    "id": "notif_1796369481340",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4 -> 04 Dec 2026 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "01:01 PM",
-    "date_str": "04 Dec 2026",
-    "timestamp": 1796369481.3404675
   }
 ]
