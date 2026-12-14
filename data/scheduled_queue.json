@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_179_UnitRagda_Part_09_1201_062349.mp4",
-      "video_file": "Video_179_UnitRagda_Part_09_1201_062349.mp4",
-      "title": "Ustad Ka Ragda & Punishment — Part 9: Signal Ka Sannata Aur Mess Ka Ragda",
-      "track_id": "unit_ragda",
-      "part_number": 9,
-      "dialogue": "Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!",
-      "shayari": "Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!",
-      "caption": "🎖️ Part 9: Signal Ka Sannata Aur Mess Ka Ragda | Ustad Ka Ragda & Punishment\n\n🗣️ \"Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!\"\n\n🔥 Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!\n\n🎵 Vibe: Soulful Haryanvi melody with a hard-hitting dholak transition.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 06:26 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-14_18:30",
-      "scheduled_epoch": 1797253200.0,
-      "scheduled_display": "14 Dec 2026 at 06:30 PM IST",
-      "date_label": "14 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-14T18:30:00+05:30",
-      "scheduled_for": "2026-12-14 18:30:00",
-      "scheduled_full_badge": "14 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
       "track_id": "senior_mimicry",
@@ -44,14 +23,14 @@
       "created_at": "06 Dec 2026, 12:38 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-15_06:30",
-      "scheduled_epoch": 1797296400.0,
-      "scheduled_display": "15 Dec 2026 at 06:30 AM IST",
-      "date_label": "15 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-15T06:30:00+05:30",
-      "scheduled_for": "2026-12-15 06:30:00",
-      "scheduled_full_badge": "15 Dec 2026 • 06:30 AM IST"
+      "scheduled_slot_key": "2026-12-14_18:30",
+      "scheduled_epoch": 1797253200.0,
+      "scheduled_display": "14 Dec 2026 at 06:30 PM IST",
+      "date_label": "14 Dec 2026",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-14T18:30:00+05:30",
+      "scheduled_for": "2026-12-14 18:30:00",
+      "scheduled_full_badge": "14 Dec 2026 • 06:30 PM IST"
     },
     {
       "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
@@ -65,14 +44,14 @@
       "created_at": "01 Dec 2026, 06:30 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-15_12:30",
-      "scheduled_epoch": 1797318000.0,
-      "scheduled_display": "15 Dec 2026 at 12:30 PM IST",
+      "scheduled_slot_key": "2026-12-15_06:30",
+      "scheduled_epoch": 1797296400.0,
+      "scheduled_display": "15 Dec 2026 at 06:30 AM IST",
       "date_label": "15 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-15T12:30:00+05:30",
-      "scheduled_for": "2026-12-15 12:30:00",
-      "scheduled_full_badge": "15 Dec 2026 • 12:30 PM IST"
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-15T06:30:00+05:30",
+      "scheduled_for": "2026-12-15 06:30:00",
+      "scheduled_full_badge": "15 Dec 2026 • 06:30 AM IST"
     },
     {
       "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
@@ -2568,9 +2547,20 @@
       "published_at": "13 Dec 2026, 06:32 PM IST",
       "published_epoch": 1797166943.0576096,
       "ig_media_pk": "4051252179811499739"
+    },
+    {
+      "id": "pub_1797231708651",
+      "video_file": "Video_179_UnitRagda_Part_09_1201_062349.mp4",
+      "title": "Foji 3D Reel (Video_179_UnitRagda_Part_09_1201_062349.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Part 9: Signal Ka Sannata Aur Mess Ka Ragda | Ustad Ka Ragda & Punishment\n\n🗣️ \"Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!\"\n\n🔥 Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!\n\n🎵 Vibe: Soulful Haryanvi melody with a hard-hitting dholak transition.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "status": "published",
+      "published_at": "14 Dec 2026, 12:31 PM IST",
+      "published_epoch": 1797231708.6512837,
+      "ig_media_pk": "4051795453211164823"
     }
   ],
-  "updated_epoch": 1797231629.3257847,
+  "updated_epoch": 1797231711.1527598,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3736,6 +3726,17 @@
       "published_at": "13 Dec 2026, 06:32 PM IST",
       "published_epoch": 1797166943.0576096,
       "ig_media_pk": "4051252179811499739"
+    },
+    {
+      "id": "pub_1797231708651",
+      "video_file": "Video_179_UnitRagda_Part_09_1201_062349.mp4",
+      "title": "Foji 3D Reel (Video_179_UnitRagda_Part_09_1201_062349.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Part 9: Signal Ka Sannata Aur Mess Ka Ragda | Ustad Ka Ragda & Punishment\n\n🗣️ \"Bawli, yo ek danda signal meri jaan se, par pichhe Ustad khade hain, ab pakka ragda hoyega!\"\n\n🔥 Duniya ke signal fail hain mhari ek dandi ke aage,\nVardi ki kasam, mhara ishq bhi duty ki dhaal jaage!\n\n🎵 Vibe: Soulful Haryanvi melody with a hard-hitting dholak transition.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "status": "published",
+      "published_at": "14 Dec 2026, 12:31 PM IST",
+      "published_epoch": 1797231708.6512837,
+      "ig_media_pk": "4051795453211164823"
     }
   ],
   "upload_claimed_files": [
@@ -3762,6 +3763,7 @@
     "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
     "Video_175_FaujiSafarTrain_Part_08_1130_212835.mp4",
     "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
-    "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4"
+    "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
+    "Video_179_UnitRagda_Part_09_1201_062349.mp4"
   ]
 }
