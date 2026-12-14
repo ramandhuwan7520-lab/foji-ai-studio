@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "09:22:49 PM",
-  "epoch": 1797263569.4857824
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ka Desi Protein Scam",
+  "qa_badge": "",
+  "started_epoch": 1797263458.1703432,
+  "live_logs": [
+    "[09:20:58 PM] Director started 3-Clip (30s) story on Account #1",
+    "[09:22:37 PM] Script Ready: Makra Ka Desi Protein Scam | Hook: MAKRA KA PROTEIN KAAND",
+    "[09:22:37 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[09:22:39 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[09:23:21 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1797263601.1509697,
+  "updated_at": "09:23:21 PM IST"
 }
