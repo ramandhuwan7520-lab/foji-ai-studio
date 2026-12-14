@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1621_FaujiEmotions_Part_09_1214_162129.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_FaujiEmotions_Part_09_1214_162129.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 9,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 9: Fauji Dosti Aur Ghar Ki Yaad",
-      "episode_title": "Fauji Dosti Aur Ghar Ki Yaad",
-      "caption": "🎖️ Fauji Dosti Aur Ghar Ki Yaad | Fauji Emotions, Dosti & Pride (Part #9)\n\n🔥 Ghar ki raunak hum se hai, desh ki hifazat hum se hai,\nYe vardi hi hamara gehna, aur dosti hi hamara sukoon hai.\n\n🎵 Vibe: Sandese aate hain emotional instrumental vibe\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujidosti #jaihind",
-      "dialogue": "Raju! Kone mein diya kyu jala raha? Ghar ki yaad aayi? Makra bhai, vardi pehni hai toh ghar peeche chhoot! / Peeche nahi chhuta, pura desh tera ghar hai! Hum sab tere bhai hain. Sahi kaha, vardi wala parivar hi sabse! / Duniya tyohar manati hai kyunki hum khade hain. Muskura aur ye barfi kha! Jai Hind bhai! Is dosti pe sab!",
-      "viral_hook_banner": "FAUJI KI ASLI DIWALI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797245948.9235446,
-      "created_at": "14 Dec 2026, 04:29 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
@@ -1462,6 +1439,37 @@
       "scheduled_iso": "2027-01-09T18:30:00+05:30",
       "scheduled_for": "2027-01-09 18:30:00",
       "scheduled_full_badge": "09 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_FaujiEmotions_Part_09_1214_162129.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_FaujiEmotions_Part_09_1214_162129.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 9,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 9: Fauji Dosti Aur Ghar Ki Yaad",
+      "episode_title": "Fauji Dosti Aur Ghar Ki Yaad",
+      "caption": "🎖️ Fauji Dosti Aur Ghar Ki Yaad | Fauji Emotions, Dosti & Pride (Part #9)\n\n🔥 Ghar ki raunak hum se hai, desh ki hifazat hum se hai,\nYe vardi hi hamara gehna, aur dosti hi hamara sukoon hai.\n\n🎵 Vibe: Sandese aate hain emotional instrumental vibe\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujidosti #jaihind",
+      "dialogue": "Raju! Kone mein diya kyu jala raha? Ghar ki yaad aayi? Makra bhai, vardi pehni hai toh ghar peeche chhoot! / Peeche nahi chhuta, pura desh tera ghar hai! Hum sab tere bhai hain. Sahi kaha, vardi wala parivar hi sabse! / Duniya tyohar manati hai kyunki hum khade hain. Muskura aur ye barfi kha! Jai Hind bhai! Is dosti pe sab!",
+      "viral_hook_banner": "FAUJI KI ASLI DIWALI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797245948.9235446,
+      "created_at": "14 Dec 2026, 04:29 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-10_06:30",
+      "scheduled_epoch": 1799542800.0,
+      "scheduled_display": "10 Jan 2027 at 06:30 AM IST",
+      "date_label": "10 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-10T06:30:00+05:30",
+      "scheduled_for": "2027-01-10 06:30:00",
+      "scheduled_full_badge": "10 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2583,7 +2591,7 @@
       "ig_media_pk": "4051795453211164823"
     }
   ],
-  "updated_epoch": 1797245949.4551737,
+  "updated_epoch": 1797249558.394369,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
