@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-02 06:20",
-    "track": "chm_bhm_clash",
-    "title": "CHM / BHM Se Ladai & Mazak — Part 2: CHM Ka Checkup Aur Makra Ka Buffer Stock",
-    "loc": "",
-    "d1": "CHM: Re Makra! Ye pet hai ya halwai ki dukaan? Saavdhan! Makra: Ustad ji, ye dushman ki goliyaan jhelne ka buffer stock ",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-02 06:21",
     "track": "chm_bhm_clash",
     "title": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab",
@@ -797,6 +789,14 @@
     "title": "Fauji Emotions, Dosti & Pride — Part 9: Fauji Dosti Aur Ghar Ki Yaad",
     "loc": "",
     "d1": "Raju! Kone mein diya kyu jala raha? Ghar ki yaad aayi? Makra bhai, vardi pehni hai toh ghar peeche chhoot!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-14 21:22",
+    "track": "fauji_shayari_chutkule",
+    "title": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ka Desi Protein Scam",
+    "loc": "",
+    "d1": "Billa: Abe Makra, ye protein ka dabba hai ya mitti ka bhara hua koi purana khatara?",
     "d2": ""
   }
 ]
