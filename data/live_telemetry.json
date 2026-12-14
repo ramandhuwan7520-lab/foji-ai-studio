@@ -1,9 +1,29 @@
 {
   "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_title": "Scene 3/3 Retry",
+  "sub_detail": "Retrying same prompt in same chat...",
+  "step_name": "Scene 3/3 Retry",
+  "detail": "Retrying same prompt in same chat...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "06:27:49 AM",
-  "epoch": 1797209869.8650033
+  "progress": 56,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 9: Makra Ka Tactical Bunker Scam",
+  "qa_badge": "",
+  "started_epoch": 1797209443.1966105,
+  "live_logs": [
+    "[06:25:09 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[06:26:57 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[06:26:57 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
+    "[06:26:57 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[06:27:33 AM] Scene 3 baseline DOM -> videos=3, model_turns=3",
+    "[06:29:21 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[06:29:21 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
+    "[06:29:21 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
+  ],
+  "epoch": 1797209961.3571815,
+  "updated_at": "06:29:21 AM IST"
 }
