@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797210177663",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 9: Makra Ka Tactical Bunker Scam | Vision QA: 83/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:32 AM",
+    "date_str": "14 Dec 2026",
+    "timestamp": 1797210177.663928
+  },
+  {
     "id": "notif_1797192299642",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:30 PM",
     "date_str": "04 Dec 2026",
     "timestamp": 1796367629.064409
-  },
-  {
-    "id": "notif_1796350221391",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4 -> 14 Jan 2027 at 12:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:40 AM",
-    "date_str": "04 Dec 2026",
-    "timestamp": 1796350221.391895
   }
 ]
