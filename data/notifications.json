@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797274940035",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 9: Makra Ki Shayari Ka Postmortem | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "12:32 AM",
+    "id": "notif_1797278555954",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4 locked for 11 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "01:32 AM",
     "date_str": "15 Dec 2026",
-    "timestamp": 1797274940.0356855
+    "timestamp": 1797278555.9549732
   },
   {
     "id": "notif_1797253335989",
