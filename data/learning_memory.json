@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "14 Dec 2026, 04:29 PM IST",
-  "updated_epoch": 1797245950.9446294,
-  "total_recorded": 38,
+  "updated_at": "15 Dec 2026, 12:32 AM IST",
+  "updated_epoch": 1797274940.0341635,
+  "total_recorded": 39,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -877,6 +877,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 9,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Shayari Ka Postmortem",
+      "hook_banner": "MAKRA KA SHAYARI KAAND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Arz kiya hai, teri dosti mein humne kulfi khayi hai! Billa: Abe dhakkan, kulfi kahan? Ye toh canteen ki! / Makra: Shayeri mat tod saale! Arz hai, teri yaari mein vardi chamk",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797274940.0333173,
+      "created_at": "15 Dec 2026, 12:32 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -904,10 +927,10 @@
       "avg_qa": 95.7
     },
     "fauji_shayari_chutkule": {
-      "generated": 7,
+      "generated": 8,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 95.9
+      "avg_qa": 96.2
     },
     "chm_bhm_clash": {
       "generated": 6,
