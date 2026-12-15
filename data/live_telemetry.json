@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "CHM / BHM Se Ladai & Mazak — Part 10: Makra Ka Sarkari Fan Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797313832.917172,
-  "live_logs": [
-    "[11:24:42 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797314082.mp4...",
-    "[11:24:48 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=781f3035)!",
-    "[11:24:48 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
-    "[11:24:49 AM] Starting Scene 3/3 in the same Gemini chat...",
-    "[11:24:49 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[11:26:36 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[11:26:36 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:26:36 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1797314196.0346506,
-  "updated_at": "11:26:36 AM IST"
+  "progress": 59,
+  "updated_at": "11:27:28 AM",
+  "epoch": 1797314248.4441314
 }
