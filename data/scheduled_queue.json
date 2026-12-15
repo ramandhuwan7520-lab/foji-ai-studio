@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 5,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 5: Makra Ka Boot Polish Jugaad",
-      "episode_title": "Makra Ka Boot Polish Jugaad",
-      "caption": "🎖️ Makra Ka Boot Polish Jugaad | Dosto Ki Backchodi & Army Fun (Part #5)\n\n🔥 फौजी का दिमाग चले जब देसी जुगाड़ पर, बड़े-बड़े उस्ताद भी हंस पड़ते हैं इस यार पर!\n\n🎵 Vibe: Energetic Haryanvi comedy dhol beats with desi brass horns\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos",
-      "dialogue": "Sonu: Abe Makra! Mozon pe boot polish kyu ragad raha hai? Makra: Dhakkan, chhed chupa raha hu! Dur se CHM! / Sonu: Kamine, inspection mein smell aayegi, pitwaayega hum sabko! Makra: Bhai ye Kiwi polish hai! CHM khushboodaar samajh ke salute! / Sonu: Abe whistle baji, teri taangein bhediye jaisi kaali ho gayi! Makra: Oye chup! Ye polish nahi, commando level ki!",
-      "viral_hook_banner": "MAKRA KA DESI JUGAAD",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 28.1,
-      "qa_score": 96,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 96/100 CLEAN",
-      "created_epoch": 1796519321.2771056,
-      "created_at": "06 Dec 2026, 06:38 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-15_18:30",
-      "scheduled_epoch": 1797339600.0,
-      "scheduled_display": "15 Dec 2026 at 06:30 PM IST",
-      "date_label": "15 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-15T18:30:00+05:30",
-      "scheduled_for": "2026-12-15 18:30:00",
-      "scheduled_full_badge": "15 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
       "video_file": "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
       "title": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty",
@@ -2685,7 +2654,7 @@
       "ig_media_pk": "4052338901353973027"
     }
   ],
-  "updated_epoch": 1797336194.6669765,
+  "updated_epoch": 1797339606.6706722,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3912,6 +3881,7 @@
     "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
     "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
     "Video_179_UnitRagda_Part_09_1201_062349.mp4",
-    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4"
+    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
+    "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4"
   ]
 }
