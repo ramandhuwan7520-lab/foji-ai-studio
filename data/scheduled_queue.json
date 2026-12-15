@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_10_1215_162105.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_SeniorMimicry_Part_10_1215_162105.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 10,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 10: Makra Ki Ustad Wali Chal",
+      "episode_title": "Makra Ki Ustad Wali Chal",
+      "caption": "🎖️ Makra Ki Ustad Wali Chal | Seniors & Ustad Ki Mimicry (Part #10)\n\n🔥 Ustad ki nakal aur kismat ka khel, Makra ki aaj hone wali hai jail!\n\n🎵 Vibe: Funny Haryanvi upbeat dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujimimicry #desicomedy",
+      "dialogue": "Makra: Oye dhakkano! Pet andar, chhati bahar! Ustad ki entry dekhi? Bilkul gadhe jaisa chalta hai budhau! Raju: Abe Makra! / Makra: Kya pichhe dekhu? Wo khadoos Ustad abhi mess mein daal fook raha hoga! Ustad: Accha? Aur ye khadoos teri! / Makra: Arre Ustad ji! Main toh acting seekh raha tha! Ustad: Acting chod, ab ground ke das chakkar laga, varna!",
+      "viral_hook_banner": "USTAD KI NAKAL BHARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 26.73,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797332562.9217832,
+      "created_at": "15 Dec 2026, 04:32 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
@@ -2654,7 +2677,7 @@
       "ig_media_pk": "4052338901353973027"
     }
   ],
-  "updated_epoch": 1797317991.349951,
+  "updated_epoch": 1797332563.7007258,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
