@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 26.7s stitched MP4 (10.47 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 26.7s stitched MP4 (10.47 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 26.7s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 26.7s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 3,
   "account_slot": 1,
   "story_title": "Seniors & Ustad Ki Mimicry — Part 10: Makra Ki Ustad Wali Chal",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1797331850.6463163,
   "live_logs": [
-    "[04:29:11 PM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
     "[04:29:11 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[04:29:47 PM] Scene 3 baseline DOM -> videos=3, model_turns=4",
     "[04:31:18 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797332478.mp4...",
     "[04:31:24 PM] ✅ Scene 3/3 UNIQUE clip verified (10.0s | sha=81cb49d7)!",
     "[04:31:24 PM] 🎞️ SMART DURATION CHECK: Final video is 10.0s (<=11.5s) -> Stitching Scene 1 -> Scene 2 -> Scene 3 in exact order!",
     "[04:31:25 PM] FFmpeg stitching 3 clips with Hook Banner & BGM (-20 dB)",
-    "[04:31:40 PM] FFmpeg done (26.7s, 10.47 MB) -> Running 9-Frame Vision QA"
+    "[04:31:40 PM] FFmpeg done (26.7s, 10.47 MB) -> Running 9-Frame Vision QA",
+    "[04:32:33 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1797332500.606758,
-  "updated_at": "04:31:40 PM IST"
+  "epoch": 1797332553.8071811,
+  "updated_at": "04:32:33 PM IST"
 }
