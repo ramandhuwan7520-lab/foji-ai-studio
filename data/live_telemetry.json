@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 10: Makra Ka Moksha Jalebi Scam",
-  "qa_badge": "",
-  "started_epoch": 1797349858.2520976,
-  "live_logs": [
-    "[09:20:58 PM] Director started 3-Clip (30s) story on Account #1",
-    "[09:21:33 PM] Script Ready: Makra Ka Moksha Jalebi Scam | Hook: MAKRA KA JALEBI DHAMAKA",
-    "[09:21:33 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[09:21:34 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[09:22:06 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1797349926.3592355,
-  "updated_at": "09:22:06 PM IST"
+  "progress": 32,
+  "updated_at": "09:22:08 PM",
+  "epoch": 1797349928.3333619
 }
