@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "video_file": "Video_180_FunnyFauji_Part_09_1201_062709.mp4",
-      "title": "Fauji Masti, Bakwas & Comedy — Part 9: Pehli Pagaar Aur Maayi Ka Gehna",
-      "track_id": "funny_fauji",
-      "part_number": 9,
-      "dialogue": "Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!",
-      "shayari": "Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.",
-      "caption": "🎖️ Part 9: Pehli Pagaar Aur Maayi Ka Gehna | Fauji Masti, Bakwas & Comedy\n\n🗣️ \"Ustad ji, pehli pagaar aayi se, naye joote koni, abki baar maayi khatir sone ki baali bhejunga!\"\n\n🔥 Khoe gye matti mein toh ke hoya, maa ka sapna pura kar diya,\nVardi ki pehli kamai ne, ghar ka kona-kona roshan kar diya.\n\n🎵 Vibe: Maa meri pyaari maa, tera laadla fauji ban gaya...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
-      "created_at": "01 Dec 2026, 06:30 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-15_12:30",
-      "scheduled_epoch": 1797318000.0,
-      "scheduled_display": "15 Dec 2026 at 12:30 PM IST",
-      "date_label": "15 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-15T12:30:00+05:30",
-      "scheduled_for": "2026-12-15 12:30:00",
-      "scheduled_full_badge": "15 Dec 2026 • 12:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
       "track_id": "dosto_ki_backchodi",
@@ -2602,7 +2581,7 @@
       "ig_media_pk": "4051976852513955225"
     }
   ],
-  "updated_epoch": 1797296407.7555952,
+  "updated_epoch": 1797296404.5795267,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3818,6 +3797,7 @@
     "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
     "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
     "Video_179_UnitRagda_Part_09_1201_062349.mp4",
-    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4"
+    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
+    "Video_180_FunnyFauji_Part_09_1201_062709.mp4"
   ]
 }
