@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "11:21:00 AM",
-  "epoch": 1797313860.1026092
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "CHM / BHM Se Ladai & Mazak — Part 10: Makra Ka Sarkari Fan Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797313832.917172,
+  "live_logs": [
+    "[11:20:32 AM] Director started 3-Clip (30s) story on Account #1",
+    "[11:20:52 AM] Script Ready: Makra Ka Sarkari Fan Kaand | Hook: MAKRA ROASTS STRICT CHM",
+    "[11:20:52 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[11:20:53 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[11:21:31 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1797313891.3160968,
+  "updated_at": "11:21:31 AM IST"
 }
