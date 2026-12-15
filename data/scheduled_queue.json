@@ -13,14 +13,14 @@
       "created_at": "01 Dec 2026, 06:30 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-15_06:30",
-      "scheduled_epoch": 1797296400.0,
-      "scheduled_display": "15 Dec 2026 at 06:30 AM IST",
+      "scheduled_slot_key": "2026-12-15_12:30",
+      "scheduled_epoch": 1797318000.0,
+      "scheduled_display": "15 Dec 2026 at 12:30 PM IST",
       "date_label": "15 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-15T06:30:00+05:30",
-      "scheduled_for": "2026-12-15 06:30:00",
-      "scheduled_full_badge": "15 Dec 2026 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-15T12:30:00+05:30",
+      "scheduled_for": "2026-12-15 12:30:00",
+      "scheduled_full_badge": "15 Dec 2026 • 12:30 PM IST"
     },
     {
       "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
@@ -2602,7 +2602,7 @@
       "ig_media_pk": "4051976852513955225"
     }
   ],
-  "updated_epoch": 1797278572.8828464,
+  "updated_epoch": 1797296407.7555952,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
