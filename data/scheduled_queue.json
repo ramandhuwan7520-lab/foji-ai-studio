@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_2121_DostoKiBackchodi_Part_10_1215_212131.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2121_DostoKiBackchodi_Part_10_1215_212131.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 10,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 10: Makra Ka Moksha Jalebi Scam",
+      "episode_title": "Makra Ka Moksha Jalebi Scam",
+      "caption": "🎖️ Makra Ka Moksha Jalebi Scam | Dosto Ki Backchodi & Army Fun (Part #10)\n\n🔥 Duty pe nind aaye toh bahana dhoondte hain, doston ki thhaali se nivaana dhoondte hain! Fauji hain hum, maut se nahi darte, bas Ustad ki nazar se thhikana dhoondte hain!\n\n🎵 Vibe: Desi Haryanvi drum beat with a funny flute twist\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujibackchodi #makrashorts",
+      "dialogue": "Raju: Abe Makra! Tu yahan baba kyu bana hai? Makra: Shaant reh! Main brahmaand se connect ho raha hoon, disturb! / Raju: Brahmaand se ya canteen ke samoson se? Mehak aa rahi hai! Makra: Ye dhyan ki shakti hai Raju, tu! / Raju: Acha! Ye Jalebi moksha hai? Adha baant varna Ustad ko bataunga! Makra: Le kha le! Saala yahan shanti se!",
+      "viral_hook_banner": "MAKRA KA JALEBI DHAMAKA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797350496.4176598,
+      "created_at": "15 Dec 2026, 09:31 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
@@ -2665,7 +2688,7 @@
       "ig_media_pk": "4052701658905499341"
     }
   ],
-  "updated_epoch": 1797339740.6510756,
+  "updated_epoch": 1797350497.2073333,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
