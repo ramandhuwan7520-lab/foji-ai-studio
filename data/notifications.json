@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797360735051",
+    "type": "error",
+    "title": "Create Video Limit (Account #1)",
+    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
+    "status": "error",
+    "time_str": "12:22 AM",
+    "date_str": "16 Dec 2026",
+    "timestamp": 1797360735.0513391
+  },
+  {
     "id": "notif_1797354138930",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
