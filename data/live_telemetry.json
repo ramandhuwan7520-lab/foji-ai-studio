@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "11:23:33 AM",
-  "epoch": 1797314013.4905818
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "CHM / BHM Se Ladai & Mazak — Part 10: Makra Ka Sarkari Fan Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797313832.917172,
+  "live_logs": [
+    "[11:23:10 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797313990.mp4...",
+    "[11:23:16 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=8356914f)!",
+    "[11:23:16 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
+    "[11:23:17 AM] Starting Scene 2/3 in the same Gemini chat...",
+    "[11:23:17 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[11:24:42 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797314082.mp4...",
+    "[11:24:48 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=781f3035)!",
+    "[11:24:48 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1797314088.47541,
+  "updated_at": "11:24:48 AM IST"
 }
