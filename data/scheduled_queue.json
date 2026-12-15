@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_621_LoveMeera_Part_09_1215_062109.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_621_LoveMeera_Part_09_1215_062109.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 9,
+      "emotion_name": "Foji Love, Meera & Maa — Part 9: Makra Aur Fojan Meera Ka Romance",
+      "episode_title": "Makra Aur Fojan Meera Ka Romance",
+      "caption": "🎖️ Makra Aur Fojan Meera Ka Romance | Foji Love, Meera & Maa (Part #9)\n\n🔥 वर्दी का रौब भी Meera तेरे आगे झुक जाता है, तू मुस्कुरा दे तो फौजी का दिल यहीं रुक जाता है।\n\n🎵 Vibe: Haryanvi folk acoustic flute romantic crescendo\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #fojilove",
+      "dialogue": "Meera: Fauji sahab, border se aate hi aaine pe rob jamane lage? Makra: Bawli Meera, tera Fauji aaine ko bhi! / Meera: Chup raho! Meri bindi ki tareef bhool gaye, danda khao ab! Makra: Arrey Meera, teri laal bindi to poore! / Meera: Makkhan mat lagao, border wapas kab jaana hai sach batao? Makra: Pehle tera dil jeet loon bawli, border toh!",
+      "viral_hook_banner": "FOJI KA DESI ISHQ",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 39.3,
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "qa_badge": "Vision QA: 82/100 PASS_WITH_NOTES",
+      "created_epoch": 1797296510.422663,
+      "created_at": "15 Dec 2026, 06:31 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
@@ -2592,7 +2615,7 @@
       "ig_media_pk": "4052338901353973027"
     }
   ],
-  "updated_epoch": 1797296492.7799928,
+  "updated_epoch": 1797296511.288685,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3819,7 +3842,6 @@
     "Video_PRO3C_2121_ChmBhmClash_Part_05_1205_212141.mp4",
     "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
     "Video_179_UnitRagda_Part_09_1201_062349.mp4",
-    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
-    "Video_180_FunnyFauji_Part_09_1201_062709.mp4"
+    "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4"
   ]
 }
