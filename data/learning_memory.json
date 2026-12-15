@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "15 Dec 2026, 06:31 AM IST",
-  "updated_epoch": 1797296512.905091,
-  "total_recorded": 40,
+  "updated_at": "15 Dec 2026, 11:29 AM IST",
+  "updated_epoch": 1797314347.4017868,
+  "total_recorded": 41,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -923,6 +923,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1120_ChmBhmClash_Part_10_1215_112050.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 10,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Sarkari Fan Kaand",
+      "hook_banner": "MAKRA ROASTS STRICT CHM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Oye Makra! Ye fan kahan se churaya tune? Makra: Sahab, churaya nahi, ye to vardi ki garmi nikaalne wala! / CHM: Oye! Ye bijli tere baap ki hai? Makra: Sahab, vardi apni hai au",
+      "qa_score": 82,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1797314347.401653,
+      "created_at": "15 Dec 2026, 11:29 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -956,10 +979,10 @@
       "avg_qa": 96.2
     },
     "chm_bhm_clash": {
-      "generated": 6,
+      "generated": 7,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 95.7
     },
     "senior_mimicry": {
       "generated": 6,
