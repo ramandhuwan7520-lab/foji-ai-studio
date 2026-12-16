@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4",
-      "track_id": "training_ustad",
-      "track_name": "Agniveer Training & Discipline",
-      "part_number": 10,
-      "emotion_name": "Agniveer Training & Discipline — Part 10: Makra Ka Aerodynamic Mud Crawl",
-      "episode_title": "Makra Ka Aerodynamic Mud Crawl",
-      "caption": "🎖️ Makra Ka Aerodynamic Mud Crawl | Agniveer Training & Discipline (Part #10)\n\n🔥 Koshish kari thi maine thodi mehnat bachane ki,\nUstad ne scheme nikaal di meri haddi tudwane ki!\n\n🎵 Vibe: Fast-paced Haryanvi dhol training beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #agniveer #faujimasti #desicomedy #armylife #faujians #trainingday",
-      "dialogue": "Ustad: Oye Makra! Tu kohni se reng raha hai ya barf pe phisal raha hai? Itni speed kahan se aayi?! / Ustad: Chakma ke baap! Zara apni chhati utha... abe ye niche roller-pahiye kahan se laga liye tune? Tu fauji hai! / Ustad: Dimaag ki dahi mat kar! Ab ye pahiya tere sir pe rahega aur tu poore ground ke das chakkar!",
-      "viral_hook_banner": "MAKRA KA CRAWLING SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797401005.2726495,
-      "created_at": "16 Dec 2026, 11:33 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
@@ -1544,6 +1521,37 @@
       "scheduled_iso": "2027-01-15T18:30:00+05:30",
       "scheduled_for": "2027-01-15 18:30:00",
       "scheduled_full_badge": "15 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 10,
+      "emotion_name": "Agniveer Training & Discipline — Part 10: Makra Ka Aerodynamic Mud Crawl",
+      "episode_title": "Makra Ka Aerodynamic Mud Crawl",
+      "caption": "🎖️ Makra Ka Aerodynamic Mud Crawl | Agniveer Training & Discipline (Part #10)\n\n🔥 Koshish kari thi maine thodi mehnat bachane ki,\nUstad ne scheme nikaal di meri haddi tudwane ki!\n\n🎵 Vibe: Fast-paced Haryanvi dhol training beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #agniveer #faujimasti #desicomedy #armylife #faujians #trainingday",
+      "dialogue": "Ustad: Oye Makra! Tu kohni se reng raha hai ya barf pe phisal raha hai? Itni speed kahan se aayi?! / Ustad: Chakma ke baap! Zara apni chhati utha... abe ye niche roller-pahiye kahan se laga liye tune? Tu fauji hai! / Ustad: Dimaag ki dahi mat kar! Ab ye pahiya tere sir pe rahega aur tu poore ground ke das chakkar!",
+      "viral_hook_banner": "MAKRA KA CRAWLING SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797401005.2726495,
+      "created_at": "16 Dec 2026, 11:33 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-16_06:30",
+      "scheduled_epoch": 1800061200.0,
+      "scheduled_display": "16 Jan 2027 at 06:30 AM IST",
+      "date_label": "16 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-16T06:30:00+05:30",
+      "scheduled_for": "2027-01-16 06:30:00",
+      "scheduled_full_badge": "16 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2709,7 +2717,7 @@
       "ig_media_pk": "4053244824897207195"
     }
   ],
-  "updated_epoch": 1797404485.639308,
+  "updated_epoch": 1797404623.582434,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
