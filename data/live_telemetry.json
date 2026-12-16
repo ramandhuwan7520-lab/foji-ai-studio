@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Murga Air-India Scam",
   "qa_badge": "",
   "started_epoch": 1797418243.597196,
   "live_logs": [
-    "[04:20:43 PM] Director started 3-Clip (30s) story on Account #1"
+    "[04:20:43 PM] Director started 3-Clip (30s) story on Account #1",
+    "[04:21:40 PM] Script Ready: Makra Ka Murga Air-India Scam | Hook: MAKRA KA AIR INDIA RAGDA",
+    "[04:21:40 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1797418243.5972471,
-  "updated_at": "04:20:43 PM IST"
+  "epoch": 1797418300.774679,
+  "updated_at": "04:21:40 PM IST"
 }
