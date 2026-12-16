@@ -1,9 +1,29 @@
 {
   "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_title": "Scene 2/3 Retry",
+  "sub_detail": "Retrying same prompt in same chat...",
+  "step_name": "Scene 2/3 Retry",
+  "detail": "Retrying same prompt in same chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "04:26:37 PM",
-  "epoch": 1797418597.064576
+  "progress": 38,
+  "pro_master": true,
+  "stage_key": "clip_2",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Murga Air-India Scam",
+  "qa_badge": "",
+  "started_epoch": 1797418243.597196,
+  "live_logs": [
+    "[04:23:59 PM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[04:25:44 PM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
+    "[04:25:44 PM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
+    "[04:25:44 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:26:21 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:28:06 PM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
+    "[04:28:06 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[04:28:06 PM] Scene 2/3 Retry: Retrying same prompt in same chat..."
+  ],
+  "epoch": 1797418686.8437407,
+  "updated_at": "04:28:06 PM IST"
 }
