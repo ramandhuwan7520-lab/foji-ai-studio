@@ -25,6 +25,27 @@
   ],
   "scheduled_posts": [
     {
+      "id": "vid_Video_180_DutyFatigue_Part_09_1201_112001.mp4",
+      "video_file": "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
+      "title": "Duty, Fatigue & Working Reality — Part 9: Fake Afwah vs Asli Duty",
+      "track_id": "duty_fatigue",
+      "part_number": 9,
+      "dialogue": "Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!",
+      "shayari": "Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.",
+      "caption": "🎖️ Part 9: Fake Afwah vs Asli Duty | Duty, Fatigue & Working Reality\n\n🗣️ \"Ustad ji, fake video aali afwah bhul jao, mhara yo midnight pehra katti real se!\"\n\n🔥 Afwahon ki duniya mein haqeeqat ki pehchaan hoon main,\nApne desh ki hifazat ka ek nanha sa jahaan hoon main.\n\n🎵 Vibe: Tu Chahiye - slowed and reverb background hum\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels",
+      "created_at": "01 Dec 2026, 11:22 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-16_18:30",
+      "scheduled_epoch": 1797426000.0,
+      "scheduled_display": "16 Dec 2026 at 06:30 PM IST",
+      "date_label": "16 Dec 2026",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-16T18:30:00+05:30",
+      "scheduled_for": "2026-12-16 18:30:00",
+      "scheduled_full_badge": "16 Dec 2026 • 06:30 PM IST"
+    },
+    {
       "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
       "track_id": "firing_ops_reality",
@@ -46,14 +67,14 @@
       "created_at": "06 Dec 2026, 11:32 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-16_18:30",
-      "scheduled_epoch": 1797426000.0,
-      "scheduled_display": "16 Dec 2026 at 06:30 PM IST",
-      "date_label": "16 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-16T18:30:00+05:30",
-      "scheduled_for": "2026-12-16 18:30:00",
-      "scheduled_full_badge": "16 Dec 2026 • 06:30 PM IST"
+      "scheduled_slot_key": "2026-12-17_06:30",
+      "scheduled_epoch": 1797469200.0,
+      "scheduled_display": "17 Dec 2026 at 06:30 AM IST",
+      "date_label": "17 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-17T06:30:00+05:30",
+      "scheduled_for": "2026-12-17 06:30:00",
+      "scheduled_full_badge": "17 Dec 2026 • 06:30 AM IST"
     },
     {
       "id": "vid_Video_181_AgniveerReality_Part_09_1201_112315.mp4",
@@ -67,14 +88,14 @@
       "created_at": "01 Dec 2026, 11:25 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-17_06:30",
-      "scheduled_epoch": 1797469200.0,
-      "scheduled_display": "17 Dec 2026 at 06:30 AM IST",
+      "scheduled_slot_key": "2026-12-17_12:30",
+      "scheduled_epoch": 1797490800.0,
+      "scheduled_display": "17 Dec 2026 at 12:30 PM IST",
       "date_label": "17 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-17T06:30:00+05:30",
-      "scheduled_for": "2026-12-17 06:30:00",
-      "scheduled_full_badge": "17 Dec 2026 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-17T12:30:00+05:30",
+      "scheduled_for": "2026-12-17 12:30:00",
+      "scheduled_full_badge": "17 Dec 2026 • 12:30 PM IST"
     },
     {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
@@ -2698,7 +2719,7 @@
       "ig_media_pk": "4052701658905499341"
     }
   ],
-  "updated_epoch": 1797404407.222593,
+  "updated_epoch": 1797404410.5060894,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3937,7 +3958,6 @@
     "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
     "Video_179_UnitRagda_Part_09_1201_062349.mp4",
     "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
-    "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
-    "Video_180_DutyFatigue_Part_09_1201_112001.mp4"
+    "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4"
   ]
 }
