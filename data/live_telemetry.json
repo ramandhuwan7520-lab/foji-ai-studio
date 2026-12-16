@@ -1,29 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "🛑 Gemini Veo Limit Reached (Single-Chat Aborted): Create Video Not Active on Account #1 — Create video composer ('Describe your video') did ",
-  "step_name": "Pro Master Standby",
-  "detail": "🛑 Gemini Veo Limit Reached (Single-Chat Aborted): Create Video Not Active on Account #1 — Create video composer ('Describe your video') did ",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (3-Clip / 30s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (3-Clip / 30s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Agniveer Training & Discipline — Part 10: Makra Ka Aadha Shave Kaand",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1797360651.429752,
+  "started_epoch": 1797382153.8529725,
   "live_logs": [
-    "[12:21:03 AM] Script Ready: Makra Ka Aadha Shave Kaand | Hook: MAKRA KA SHAVING KAAND",
-    "[12:21:03 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[12:21:05 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[12:21:50 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat...",
-    "[12:21:51 AM] Starting Scene 1/3 in the same Gemini chat...",
-    "[12:21:51 AM] Scene 1 baseline DOM -> videos=0, model_turns=0",
-    "[12:22:16 AM] 🛑 LIMIT REACHED on Scene 1: Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full) -> Aborting immediately!",
-    "[12:22:18 AM] Pro Master Standby — 🛑 Gemini Veo Limit Reached (Single-Chat Aborted): Create Video Not Active on Account #1 — Create video composer ('Describe your video') did"
+    "[06:19:13 AM] Dispatched Pro Master 30s job to GitHub Actions",
+    "[06:19:13 AM] Waiting for cloud runner to start Director & Clip 1/3..."
   ],
-  "epoch": 1797360738.8194253,
-  "updated_at": "12:22:18 AM IST"
+  "epoch": 1797382153.8529732,
+  "updated_at": "06:19:13 AM IST"
 }
