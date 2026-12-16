@@ -1,29 +1,23 @@
 {
-  "step_num": 0,
-  "step_title": "Pro Master Standby",
-  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm sorry, I'm experiencing unusually high traffic right now gen",
-  "step_name": "Pro Master Standby",
-  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm sorry, I'm experiencing unusually high traffic right now gen",
-  "status": "error",
-  "progress": 0,
+  "step_num": 1,
+  "step_title": "Cloud Worker Booting (3-Clip / 30s)",
+  "sub_detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "step_name": "Cloud Worker Booting (3-Clip / 30s)",
+  "detail": "GitHub Actions runner accepted job — Director starting in ~20 seconds...",
+  "status": "active",
+  "progress": 12,
   "pro_master": true,
-  "stage_key": "error",
+  "stage_key": "director",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Helicopter Ragda Scam",
+  "story_title": "",
   "qa_badge": "",
-  "started_epoch": 1797436284.5112457,
+  "started_epoch": 1797446946.797708,
   "live_logs": [
-    "[09:39:17 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[09:39:54 PM] Scene 2 baseline DOM -> videos=1, model_turns=4",
-    "[09:40:49 PM] ⚠️ Scene 2 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[09:40:49 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
-    "[09:40:49 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[09:41:26 PM] Scene 2 baseline DOM -> videos=1, model_turns=5",
-    "[09:42:58 PM] ⚠️ Scene 2 failed (retryable_error: I'm sorry, I'm experiencing unusually high traffic right now generating videos and am at full capacity. Please try again later.) -> will retry in SAME chat.",
-    "[09:42:59 PM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I'm sorry, I'm experiencing unusually high traffic right now gen"
+    "[12:19:06 AM] Dispatched Pro Master 30s job to GitHub Actions",
+    "[12:19:06 AM] Waiting for cloud runner to start Director & Clip 1/3..."
   ],
-  "epoch": 1797437579.7318027,
-  "updated_at": "09:42:59 PM IST"
+  "epoch": 1797446946.797709,
+  "updated_at": "12:19:06 AM IST"
 }
