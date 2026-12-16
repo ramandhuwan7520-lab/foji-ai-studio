@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
-  "status": "active",
-  "progress": 41,
-  "updated_at": "04:28:59 PM",
-  "epoch": 1797418739.0576613
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:10",
+  "step_name": "Pro Master Standby",
+  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:10",
+  "status": "error",
+  "progress": 0,
+  "pro_master": true,
+  "stage_key": "error",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Murga Air-India Scam",
+  "qa_badge": "",
+  "started_epoch": 1797418243.597196,
+  "live_logs": [
+    "[04:25:44 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:26:21 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:28:06 PM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
+    "[04:28:06 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[04:28:06 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:28:43 PM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[04:30:29 PM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
+    "[04:30:31 PM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: Your video is ready!\n\n0:00 / 0:10"
+  ],
+  "epoch": 1797418831.9847229,
+  "updated_at": "04:30:31 PM IST"
 }
