@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 37.7s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 37.7s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (38s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (38s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1797533502.120647,
   "live_logs": [
-    "[12:34:22 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[12:34:22 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[12:34:59 AM] Scene 3 baseline DOM -> videos=4, model_turns=5",
     "[12:36:54 AM] ⚠️ Scene 3 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
     "[12:36:55 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[12:36:55 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
     "[12:37:14 AM] FFmpeg done (37.7s, 11.19 MB) -> Running 9-Frame Vision QA",
-    "[12:38:17 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[12:38:17 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[12:38:36 AM] DONE! Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1797534497.2802188,
-  "updated_at": "12:38:17 AM IST"
+  "epoch": 1797534516.7147205,
+  "updated_at": "12:38:36 AM IST"
 }
