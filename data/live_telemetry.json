@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 (Same Chat)",
-  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
-  "step_name": "Scene 3/3 (Same Chat)",
-  "detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 51,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Fauji Emotions, Dosti & Pride — Part 10: Vardi Ki Asli Chamak",
-  "qa_badge": "",
-  "started_epoch": 1797533502.120647,
-  "live_logs": [
-    "[12:25:51 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[12:27:38 AM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
-    "[12:27:38 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
-    "[12:27:38 AM] Scene 2/3 Retry: Retrying same prompt in same chat...",
-    "[12:28:14 AM] Scene 2 baseline DOM -> videos=2, model_turns=2",
-    "[12:30:06 AM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797534006.mp4...",
-    "[12:30:12 AM] ✅ Scene 2/3 UNIQUE clip verified (30.0s | sha=f2755c25)!",
-    "[12:30:12 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
-  ],
-  "epoch": 1797534012.0755486,
-  "updated_at": "12:30:12 AM IST"
+  "progress": 59,
+  "updated_at": "12:30:29 AM",
+  "epoch": 1797534029.7785761
 }
