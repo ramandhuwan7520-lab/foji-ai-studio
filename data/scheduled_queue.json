@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_181_AgniveerReality_Part_09_1201_112315.mp4",
-      "video_file": "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
-      "title": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu",
-      "track_id": "agniveer_reality",
-      "part_number": 9,
-      "dialogue": "Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!",
-      "shayari": "Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.",
-      "caption": "🎖️ Part 9: Safar, Swag aur Mess ka Laddu | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!\"\n\n🔥 Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.\n\n🎵 Vibe: Mitti ki khushbu, vardi ka junoon, maa ka aashirwad...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #factcheck",
-      "created_at": "01 Dec 2026, 11:25 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-17_12:30",
-      "scheduled_epoch": 1797490800.0,
-      "scheduled_display": "17 Dec 2026 at 12:30 PM IST",
-      "date_label": "17 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-17T12:30:00+05:30",
-      "scheduled_for": "2026-12-17 12:30:00",
-      "scheduled_full_badge": "17 Dec 2026 • 12:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
       "track_id": "fauji_emotions",
@@ -2697,7 +2676,7 @@
       "ig_media_pk": "4053426502676638420"
     }
   ],
-  "updated_epoch": 1797469226.6275606,
+  "updated_epoch": 1797469222.9328353,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3960,6 +3939,7 @@
     "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
     "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
     "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
-    "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4"
+    "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
+    "Video_181_AgniveerReality_Part_09_1201_112315.mp4"
   ]
 }
