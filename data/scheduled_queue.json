@@ -1,6 +1,50 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_620_UnitRagda_Part_10_1217_062052.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_620_UnitRagda_Part_10_1217_062052.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 10,
+      "emotion_name": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Vibration Ragda Kaand",
+      "episode_title": "Makra Ka Vibration Ragda Kaand",
+      "caption": "🎖️ Makra Ka Vibration Ragda Kaand | Ustad Ka Ragda & Punishment (Part #10)\n\n🔥 Makre ki vardi mein aag hai, par aadat badi kharab hai,\nUstad ke ragde mein hi, asli fauji banta lajawab hai.\n\n🎵 Vibe: Fast-paced Haryanvi dhol beat with a funny flute twist.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#locborder #siachenheroes #indianarmy #armybrotherhood #faujiragda #desicomedy #haryanviattitude #goosebumps #ustadkaragda",
+      "dialogue": "Oye Makra! Is pitthu mein dushman ka sir hai ya teri dadi ka charkha? Itna ghurr-ghurr kyu kar raha? / Saale! Tu drill ground pe massager laya hai? Ab tere badan ki saari vibration main nikalunga, chal front-roll maar! / Ustad ji, dimag hil gaya toh vardi ki jagah ghagra pehan ke aa jaunga, phir mat kehna Makra bigad gaya!",
+      "viral_hook_banner": "MAKRA KA VIBRATION RAGDA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797469248.9285247,
+      "created_at": "17 Dec 2026, 06:30 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
+    {
+      "id": "vid_Video_181_AgniveerReality_Part_09_1201_112315.mp4",
+      "video_file": "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
+      "title": "Agniveer Reality & Pride — Part 9: Safar, Swag aur Mess ka Laddu",
+      "track_id": "agniveer_reality",
+      "part_number": 9,
+      "dialogue": "Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!",
+      "shayari": "Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.",
+      "caption": "🎖️ Part 9: Safar, Swag aur Mess ka Laddu | Agniveer Reality & Pride\n\n🗣️ \"Ustad ji, fake video aali afwah chhoro, mhara toh yo train ka darwaja aur mess ka laddu hi asli sach se!\"\n\n🔥 Ghar te door han par dil mein desh ka jazba katti bhari se,\nYo safar mushkil se par vardi paun ki mhari puri taiyari se.\n\n🎵 Vibe: Mitti ki khushbu, vardi ka junoon, maa ka aashirwad...\n\n🇮🇳 Follow @ai_foji_lovelife for Part #10!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #factcheck",
+      "created_at": "01 Dec 2026, 11:25 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-17_06:30",
+      "scheduled_epoch": 1797469200.0,
+      "scheduled_display": "17 Dec 2026 at 06:30 AM IST",
+      "date_label": "17 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-17T06:30:00+05:30",
+      "scheduled_for": "2026-12-17 06:30:00",
+      "scheduled_full_badge": "17 Dec 2026 • 06:30 AM IST"
+    },
     {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
@@ -2676,7 +2720,7 @@
       "ig_media_pk": "4053426502676638420"
     }
   ],
-  "updated_epoch": 1797469222.9328353,
+  "updated_epoch": 1797469249.491671,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -3939,7 +3983,6 @@
     "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4",
     "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
     "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
-    "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
-    "Video_181_AgniveerReality_Part_09_1201_112315.mp4"
+    "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4"
   ]
 }
