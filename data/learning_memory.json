@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "17 Dec 2026, 06:30 AM IST",
-  "updated_epoch": 1797469251.0909648,
-  "total_recorded": 45,
+  "updated_at": "17 Dec 2026, 11:33 AM IST",
+  "updated_epoch": 1797487392.0548344,
+  "total_recorded": 46,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1038,6 +1038,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1121_FiringOpsReality_Part_10_1217_112101.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 10,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Tactical Cooling Scam",
+      "hook_banner": "MAKRA KA AC DHAMAKA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Is mitti ke gadde mein geela bori sar pe rakh ke kya yoga kar raha hai? Makra! / Ustad: Body temperature ya thandi hawa? Baaki sab dhoop mein tap rahe hain aur tu",
+      "qa_score": 95,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797487392.0536845,
+      "created_at": "17 Dec 2026, 11:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1089,10 +1112,10 @@
       "avg_qa": 95.4
     },
     "firing_ops_reality": {
-      "generated": 6,
+      "generated": 7,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 93.0
+      "avg_qa": 93.3
     },
     "love_meera": {
       "generated": 1,
