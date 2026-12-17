@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "12:35:23 AM",
-  "epoch": 1797534323.0327966
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 10: Vardi Ki Asli Chamak",
+  "qa_badge": "",
+  "started_epoch": 1797533502.120647,
+  "live_logs": [
+    "[12:32:36 AM] Scene 3 baseline DOM -> videos=4, model_turns=4",
+    "[12:34:22 AM] ⚠️ Scene 3 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
+    "[12:34:22 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
+    "[12:34:22 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[12:34:59 AM] Scene 3 baseline DOM -> videos=4, model_turns=5",
+    "[12:36:54 AM] ⚠️ Scene 3 failed (retryable_error: I seem to be encountering an error. Can I try something else for you?) -> will retry in SAME chat.",
+    "[12:36:55 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
+    "[12:36:55 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1797534415.9811625,
+  "updated_at": "12:36:55 AM IST"
 }
