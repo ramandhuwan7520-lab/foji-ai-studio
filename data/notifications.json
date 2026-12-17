@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797505470976",
-    "type": "success",
-    "title": "Pro Master 19s Reel Ready!",
-    "message": "Duty Pressure, Fatigue & Pareshani — Part 10: Makra Ki Fatigue Duty Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:34 PM",
+    "id": "notif_1797509091409",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1621_DutyFatigue_Part_10_1217_162153.mp4 locked for 19 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:34 PM",
     "date_str": "17 Dec 2026",
-    "timestamp": 1797505470.976334
+    "timestamp": 1797509091.4099321
   },
   {
     "id": "notif_1797491027292",
