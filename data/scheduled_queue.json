@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1621_DutyFatigue_Part_10_1217_162153.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_DutyFatigue_Part_10_1217_162153.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 10,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 10: Makra Ki Fatigue Duty Kaand",
+      "episode_title": "Makra Ki Fatigue Duty Kaand",
+      "caption": "🎖️ Makra Ki Fatigue Duty Kaand | Duty Pressure, Fatigue & Pareshani (Part #10)\n\n🔥 Duty ki raah mein neend kho gayi, chhutti ki ummeed ab rone lagi. Fauji ki kismat mein thakaan likhi hai, par tirange ki shaan mein jaan basi hai.\n\n🎵 Vibe: Sultani fatigue duty high-bass Haryanvi beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #makracomedy #faujiswag",
+      "dialogue": "CHM: Oye Makra! Aankh band karke rasgulle kha raha hai kya? Chal uth, naya duty roster taiyaar hai! Makra: Ustad! / CHM: Reham gaya chhutti pe! Ye le, abhi store room ki safai aur canteen duty bhi teri hi hai! Makra! / CHM: Zada bakchodi mat kar! Agle panch minute mein report kar, varna teri chhutti gol kar dunga! Makra: Chhutti toh!",
+      "viral_hook_banner": "MAKRA KI DOUBLE DUTY",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.03,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797505467.2341251,
+      "created_at": "17 Dec 2026, 04:34 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
@@ -2749,7 +2772,7 @@
       "ig_media_pk": "4053788618097097542"
     }
   ],
-  "updated_epoch": 1797491024.6609757,
+  "updated_epoch": 1797505468.680858,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
