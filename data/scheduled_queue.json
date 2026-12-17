@@ -36,14 +36,14 @@
       "created_at": "01 Dec 2026, 11:25 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-17_06:30",
-      "scheduled_epoch": 1797469200.0,
-      "scheduled_display": "17 Dec 2026 at 06:30 AM IST",
+      "scheduled_slot_key": "2026-12-17_12:30",
+      "scheduled_epoch": 1797490800.0,
+      "scheduled_display": "17 Dec 2026 at 12:30 PM IST",
       "date_label": "17 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-17T06:30:00+05:30",
-      "scheduled_for": "2026-12-17 06:30:00",
-      "scheduled_full_badge": "17 Dec 2026 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-17T12:30:00+05:30",
+      "scheduled_for": "2026-12-17 12:30:00",
+      "scheduled_full_badge": "17 Dec 2026 • 12:30 PM IST"
     },
     {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
@@ -2720,7 +2720,7 @@
       "ig_media_pk": "4053426502676638420"
     }
   ],
-  "updated_epoch": 1797469249.491671,
+  "updated_epoch": 1797469262.8952012,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
