@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "16 Dec 2026, 11:33 AM IST",
-  "updated_epoch": 1797401007.2583263,
-  "total_recorded": 44,
+  "updated_at": "17 Dec 2026, 06:30 AM IST",
+  "updated_epoch": 1797469251.0909648,
+  "total_recorded": 45,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1015,6 +1015,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_620_UnitRagda_Part_10_1217_062052.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 10,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Vibration Ragda Kaand",
+      "hook_banner": "MAKRA KA VIBRATION RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Oye Makra! Is pitthu mein dushman ka sir hai ya teri dadi ka charkha? Itna ghurr-ghurr kyu kar raha? / Saale! Tu drill ground pe massager laya hai? Ab tere badan ki saari vibration",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797469251.090903,
+      "created_at": "17 Dec 2026, 06:30 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1078,6 +1101,12 @@
       "avg_qa": 82.0
     },
     "training_ustad": {
+      "generated": 1,
+      "hits": 0,
+      "flops": 0,
+      "avg_qa": 98.0
+    },
+    "unit_ragda": {
       "generated": 1,
       "hits": 0,
       "flops": 0,
