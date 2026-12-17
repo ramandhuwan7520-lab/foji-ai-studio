@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_1121_FiringOpsReality_Part_10_1217_112101.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1121_FiringOpsReality_Part_10_1217_112101.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 10,
+      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 10: Makra Ka Tactical Cooling Scam",
+      "episode_title": "Makra Ka Tactical Cooling Scam",
+      "caption": "🎖️ Makra Ka Tactical Cooling Scam | Firing Drill, Ops & Hard Conditions (Part #10)\n\n🔥 Dhoop ho ya baarish, fauji kabhi nahi harta,\nMakra toh mitti mein bhi AC ka jugaad hai karta!\n\n🎵 Vibe: Fast-paced Haryanvi dhol beats with a heavy bassline\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #haryanvicomedy #desifauji #faujijindabad #trainingdays",
+      "dialogue": "Ustad: Oye Makra! Is mitti ke gadde mein geela bori sar pe rakh ke kya yoga kar raha hai? Makra! / Ustad: Body temperature ya thandi hawa? Baaki sab dhoop mein tap rahe hain aur tu yahan AC bana ke baitha! / Ustad: Abe tere dimaag mein fuse hai hi nahi! Chal khada ho, poori platoon ko bori se hawa kar! Makra!",
+      "viral_hook_banner": "MAKRA KA AC DHAMAKA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 19.07,
+      "qa_score": 95,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 95/100 CLEAN",
+      "created_epoch": 1797487389.4609756,
+      "created_at": "17 Dec 2026, 11:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
@@ -2718,7 +2741,7 @@
       "ig_media_pk": "4053788618097097542"
     }
   ],
-  "updated_epoch": 1797472880.9832504,
+  "updated_epoch": 1797487390.2700014,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
