@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Vibration Ragda Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797468641.7735343,
-  "live_logs": [
-    "[06:20:41 AM] Director started 3-Clip (30s) story on Account #1",
-    "[06:20:53 AM] Script Ready: Makra Ka Vibration Ragda Kaand | Hook: MAKRA KA VIBRATION RAGDA",
-    "[06:20:53 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1797468653.6829803,
-  "updated_at": "06:20:53 AM IST"
+  "progress": 26,
+  "updated_at": "06:21:06 AM",
+  "epoch": 1797468666.897297
 }
