@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "06:21:06 AM",
-  "epoch": 1797468666.897297
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Ustad Ka Ragda & Punishment — Part 10: Makra Ka Vibration Ragda Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797468641.7735343,
+  "live_logs": [
+    "[06:20:41 AM] Director started 3-Clip (30s) story on Account #1",
+    "[06:20:53 AM] Script Ready: Makra Ka Vibration Ragda Kaand | Hook: MAKRA KA VIBRATION RAGDA",
+    "[06:20:53 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[06:20:55 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[06:21:37 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1797468697.8474224,
+  "updated_at": "06:21:37 AM IST"
 }
