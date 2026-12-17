@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 10,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 10: Vardi Ki Asli Chamak",
-      "episode_title": "Vardi Ki Asli Chamak",
-      "caption": "🎖️ Vardi Ki Asli Chamak | Fauji Emotions, Dosti & Pride (Part #10)\n\n🔥 Resham ke kapde toh duniya pehenti hai mere dost,\nFauji ki vardi ka toh kafan bhi naseeb walon ko milta hai.\n\n🎵 Vibe: Sandese aate hain instrumental emotional flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #brotherhood #faujimotivation",
-      "dialogue": "Abe Raju! Shakal kyu latka rakhi hai? Chote ki shaadi hai ya tera court-martial hone wala hai? / Bhai, maa ne kurta silwaya tha. Bol rahi thi ki mera fauji beta shaadi mein sabse alag dikhega. / Kurte mein toh tu civilian dikhta, is vardi mein toh tu pura Hindustan dikh raha hai saale!",
-      "viral_hook_banner": "VARDI VS KURTA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 37.67,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797534508.2054071,
-      "created_at": "18 Dec 2026, 12:38 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
@@ -1585,6 +1562,37 @@
       "scheduled_iso": "2027-01-19T18:30:00+05:30",
       "scheduled_for": "2027-01-19 18:30:00",
       "scheduled_full_badge": "19 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_FaujiEmotions_Part_10_1218_002244.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 10,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 10: Vardi Ki Asli Chamak",
+      "episode_title": "Vardi Ki Asli Chamak",
+      "caption": "🎖️ Vardi Ki Asli Chamak | Fauji Emotions, Dosti & Pride (Part #10)\n\n🔥 Resham ke kapde toh duniya pehenti hai mere dost,\nFauji ki vardi ka toh kafan bhi naseeb walon ko milta hai.\n\n🎵 Vibe: Sandese aate hain instrumental emotional flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #brotherhood #faujimotivation",
+      "dialogue": "Abe Raju! Shakal kyu latka rakhi hai? Chote ki shaadi hai ya tera court-martial hone wala hai? / Bhai, maa ne kurta silwaya tha. Bol rahi thi ki mera fauji beta shaadi mein sabse alag dikhega. / Kurte mein toh tu civilian dikhta, is vardi mein toh tu pura Hindustan dikh raha hai saale!",
+      "viral_hook_banner": "VARDI VS KURTA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 37.67,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797534508.2054071,
+      "created_at": "18 Dec 2026, 12:38 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-20_06:30",
+      "scheduled_epoch": 1800406800.0,
+      "scheduled_display": "20 Jan 2027 at 06:30 AM IST",
+      "date_label": "20 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-20T06:30:00+05:30",
+      "scheduled_for": "2027-01-20 06:30:00",
+      "scheduled_full_badge": "20 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -2783,7 +2791,7 @@
       "ig_media_pk": "4054151247059562077"
     }
   ],
-  "updated_epoch": 1797534509.013463,
+  "updated_epoch": 1797538114.65441,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
