@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 5,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 5: Makra Ki Diwali Aur Yaari",
-      "episode_title": "Makra Ki Diwali Aur Yaari",
-      "caption": "🎖️ Makra Ki Diwali Aur Yaari | Fauji Emotions, Dosti & Pride (Part #5)\n\n🔥 Ghar ki yaad mein aankhen bhale nam ho jaye,\nPar vardi pe daag lage toh foji mar mit jaye.\n\n🎵 Vibe: Sandese Aate Hain instrumental emotional flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #6!\n\n#faujihomecoming #indianarmy #brotherhood #faujiemotions #armybarracks #desipride #jaihind #viralshorts #indianarmyvideo",
-      "dialogue": "Havildar: Oye Makra! Aaj rone wala mu kyun banaya hai? Ghar ki chitthi aayi hai? Makra: Haan saab, chota bhai! / Havildar: Abe dhakkan, foji ki vardi aur chutti dono kismat se milti hai, par ye dosti hamesha milti hai. Makra! / Havildar: Le khale, meri maa ne bheje hain. Hum sabki maa ek hi hai—Bharat Ma! Makra: Sahi baat hai saab!!",
-      "viral_hook_banner": "FOJI KI ASLI YAARI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 28.5,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1796555319.2425938,
-      "created_at": "06 Dec 2026, 04:38 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-17_18:30",
-      "scheduled_epoch": 1797512400.0,
-      "scheduled_display": "17 Dec 2026 at 06:30 PM IST",
-      "date_label": "17 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-17T18:30:00+05:30",
-      "scheduled_for": "2026-12-17 18:30:00",
-      "scheduled_full_badge": "17 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
       "video_file": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
       "title": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update",
@@ -2780,7 +2749,7 @@
       "ig_media_pk": "4053788618097097542"
     }
   ],
-  "updated_epoch": 1797509121.665118,
+  "updated_epoch": 1797512410.072963,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4055,6 +4024,7 @@
     "Video_PRO2C_620_DostoKiBackchodi_Part_05_1206_062041.mp4",
     "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
     "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
-    "Video_181_AgniveerReality_Part_09_1201_112315.mp4"
+    "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
+    "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4"
   ]
 }
