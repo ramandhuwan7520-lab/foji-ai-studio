@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797591042.3178535,
-  "live_logs": [
-    "[04:20:42 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:20:55 PM] Script Ready: Makra Ki Home Duty Kaand | Hook: MAKRA KI FOJAN KA ATTITUDE",
-    "[04:20:55 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[04:20:56 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[04:21:29 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1797591089.9015336,
-  "updated_at": "04:21:29 PM IST"
+  "progress": 32,
+  "updated_at": "04:21:31 PM",
+  "epoch": 1797591091.3668668
 }
