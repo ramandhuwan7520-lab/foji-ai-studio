@@ -1,29 +1,9 @@
 {
   "step_num": 3,
-  "step_title": "Scene 2/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 2/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 38,
-  "pro_master": true,
-  "stage_key": "clip_2",
-  "clips_total": 3,
-  "clips_done": 1,
-  "account_slot": 1,
-  "story_title": "Agniveer Reality & Desi Swag — Part 10: Makra Ki Pehli Salary Ka Josh",
-  "qa_badge": "",
-  "started_epoch": 1797573078.8079534,
-  "live_logs": [
-    "[11:24:15 AM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797573255.mp4...",
-    "[11:24:21 AM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=76a7f080)!",
-    "[11:24:21 AM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
-    "[11:24:23 AM] Starting Scene 2/3 in the same Gemini chat...",
-    "[11:24:23 AM] Scene 2 baseline DOM -> videos=1, model_turns=1",
-    "[11:26:09 AM] ⚠️ Scene 2 failed (retryable_error: Your video is ready!\n\n0:00 / 0:10) -> will retry in SAME chat.",
-    "[11:26:09 AM] Scene 2 retry 1/2 in SAME chat (waiting 35s)...",
-    "[11:26:09 AM] Scene 2/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1797573369.435081,
-  "updated_at": "11:26:09 AM IST"
+  "progress": 41,
+  "updated_at": "11:27:01 AM",
+  "epoch": 1797573421.5721338
 }
