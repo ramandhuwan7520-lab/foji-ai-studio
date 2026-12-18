@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_620_FaujiShayariChutkule_Part_10_1218_062056.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_620_FaujiShayariChutkule_Part_10_1218_062056.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 10,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 10: Makra Ki Desi Shayari Mehfil",
+      "episode_title": "Makra Ki Desi Shayari Mehfil",
+      "caption": "🎖️ Makra Ki Desi Shayari Mehfil | Shayari, Desi Songs & Chutkule (Part #10)\n\n🔥 शेर की दहाड़ और फौजी का जिगर सबसे भारी है,\nशायरी छोड़ मकड़ा, शाम की फटीग ड्यूटी अब तेरी है!\n\n🎵 Vibe: Upbeat desi dholak beats with energetic Haryanvi folk whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #faujimazak",
+      "dialogue": "Billa: Abe Makra! Is mug pe dholak kyu baja raha hai? Makra: Kaan khol ke sun, viral Haryanvi shayari fek! / Makra: Sher jaisi dahaad hai meri, dushman ki pant geeli hoti hai! Billa: Aur CHM ke aate hi teri zubaan! / Makra: Fauji ka jigar aur Haryanvi tevar sabse bhari hai, samjha? Billa: Bas kar shayar, sham ki fatigue duty ab!",
+      "viral_hook_banner": "MAKRA KI VIRAL SHAYARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 17.67,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797555408.9899316,
+      "created_at": "18 Dec 2026, 06:26 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
@@ -2791,7 +2814,7 @@
       "ig_media_pk": "4054151247059562077"
     }
   ],
-  "updated_epoch": 1797538147.2241168,
+  "updated_epoch": 1797555409.577729,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
