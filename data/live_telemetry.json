@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "04:23:08 PM",
-  "epoch": 1797591188.4620397
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797591042.3178535,
+  "live_logs": [
+    "[04:22:45 PM] Scene 1 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_01_1797591165.mp4...",
+    "[04:22:51 PM] ✅ Scene 1/3 UNIQUE clip verified (10.0s | sha=03e9484d)!",
+    "[04:22:51 PM] Scene 2/3 (Same Chat): Generating Scene 2 in persistent Gemini chat...",
+    "[04:22:52 PM] Starting Scene 2/3 in the same Gemini chat...",
+    "[04:22:52 PM] Scene 2 baseline DOM -> videos=1, model_turns=1",
+    "[04:24:02 PM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797591242.mp4...",
+    "[04:24:08 PM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=27555ca3)!",
+    "[04:24:08 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1797591248.8411298,
+  "updated_at": "04:24:08 PM IST"
 }
