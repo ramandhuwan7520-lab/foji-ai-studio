@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 10: Makra Ki Desi Shayari Mehfil",
   "qa_badge": "",
   "started_epoch": 1797555024.1236897,
   "live_logs": [
-    "[06:20:24 AM] Director started 3-Clip (30s) story on Account #1"
+    "[06:20:24 AM] Director started 3-Clip (30s) story on Account #1",
+    "[06:20:58 AM] Script Ready: Makra Ki Desi Shayari Mehfil | Hook: MAKRA KI VIRAL SHAYARI",
+    "[06:20:58 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1797555024.1237428,
-  "updated_at": "06:20:24 AM IST"
+  "epoch": 1797555058.519608,
+  "updated_at": "06:20:58 AM IST"
 }
