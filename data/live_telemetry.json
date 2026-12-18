@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "06:24:22 AM",
-  "epoch": 1797555262.3296602
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Shayari, Desi Songs & Chutkule — Part 10: Makra Ki Desi Shayari Mehfil",
+  "qa_badge": "",
+  "started_epoch": 1797555024.1236897,
+  "live_logs": [
+    "[06:24:05 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=0304e2af)!",
+    "[06:24:05 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
+    "[06:24:06 AM] Starting Scene 3/3 in the same Gemini chat...",
+    "[06:24:06 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[06:25:31 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797555331.mp4...",
+    "[06:25:37 AM] ✅ Scene 3/3 UNIQUE clip verified (20.0s | sha=deeb8a1c)!",
+    "[06:25:37 AM] 🌟 SMART DURATION CHECK: Final video is 20.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
+    "[06:25:38 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1797555338.8935957,
+  "updated_at": "06:25:38 AM IST"
 }
