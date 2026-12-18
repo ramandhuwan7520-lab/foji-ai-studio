@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_2122_ChmBhmClash_Part_11_1218_212222.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_ChmBhmClash_Part_11_1218_212222.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 11,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 11: Makra Aur CHM Ka Kursi Kaand",
+      "episode_title": "Makra Aur CHM Ka Kursi Kaand",
+      "caption": "🎖️ Makra Aur CHM Ka Kursi Kaand | CHM / BHM Se Ladai & Mazak (Part #11)\n\n🔥 CHM ki kursi aur dushman ki goli se darta nahi ye fauji,\nMakra ki baaton mein hai mirchi, aur thoda sa mauji!\n\n🎵 Vibe: Desi Haryanvi funny hook music with dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrabackchodi #chmvsfauji",
+      "dialogue": "CHM: Oye Makra! Meri kursi pe kyu uchhal raha hai? Ye tera sasural hai ya unit ka office? / Makra: Ustad, iski suspension check kar raha hoon! Kahin aapka bhari vajan padte hi ye kursi na toot jaye! / CHM: Abe dhakkan, ja ground ke chakkar laga! Makra: Jaa raha hoon, par dhyan rakhna kursi cheekh na maare!",
+      "viral_hook_banner": "MAKRA VS CHM KI KURSI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797609492.7888446,
+      "created_at": "18 Dec 2026, 09:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4",
@@ -2844,7 +2867,7 @@
       "ig_media_pk": "4054875816498169424"
     }
   ],
-  "updated_epoch": 1797598917.4773362,
+  "updated_epoch": 1797609493.2695444,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
