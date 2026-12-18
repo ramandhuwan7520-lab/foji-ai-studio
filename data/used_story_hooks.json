@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-02 21:24",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 3: Tapti Ret aur Fauji Tevar",
-    "loc": "",
-    "d1": "CHM: Makra! Tapti ret mein tera Gen-Z wala attitude pighal gaya? Makra: Ustad! Loha bhatti mein banta hai, hum kache fau",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-02 21:28",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Station Ka Sannata",
@@ -797,6 +789,14 @@
     "title": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
     "loc": "",
     "d1": "Meera: Aate hi vardi dekhne lage? Ghar aaye ho ya unit badli karwai hai? Makra: Bawli, vardi toh bahana hai!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-18 21:22",
+    "track": "chm_bhm_clash",
+    "title": "CHM / BHM Se Ladai & Mazak — Part 11: Makra Aur CHM Ka Kursi Kaand",
+    "loc": "",
+    "d1": "CHM: Oye Makra! Meri kursi pe kyu uchhal raha hai? Ye tera sasural hai ya unit ka office?",
     "d2": ""
   }
 ]
