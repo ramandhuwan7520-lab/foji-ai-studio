@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1122_AgniveerReality_Part_10_1218_112214.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1122_AgniveerReality_Part_10_1218_112214.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 10,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 10: Makra Ki Pehli Salary Ka Josh",
+      "episode_title": "Makra Ki Pehli Salary Ka Josh",
+      "caption": "🎖️ Makra Ki Pehli Salary Ka Josh | Agniveer Reality & Desi Swag (Part #10)\n\n🔥 Khoon pasina ek kiya tab jaake ye samman mila hai,\nMaa ki dua aur baapu ka sapna vardi ke roop mein armaan mila hai.\n\n🎵 Vibe: Desi Haryanvi instrumental with a proud military beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #agniveer #pehlisalary",
+      "dialogue": "BHM: Abe oye Makra! Is lifafe ko aise kyu chum raha hai jaise Meera ka khat ho? Makra: Sahab, ye! / BHM: Achha? To is salary se sabse pehle kya kharidne ka irada hai? Naya phone ya party? Makra: Sahab, pehle! / BHM: Chal theek hai, par doston ko rumaal mat pakda dena! Makra: Fikar mat karo sahab, Agniveer hu, dil aur!",
+      "viral_hook_banner": "AGNIVEER KI PEHLI KAMAI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 28.6,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797573690.2855055,
+      "created_at": "18 Dec 2026, 11:31 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
@@ -2812,7 +2835,7 @@
       "ig_media_pk": "4054513113497788465"
     }
   ],
-  "updated_epoch": 1797559042.7246232,
+  "updated_epoch": 1797573691.0204177,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
