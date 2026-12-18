@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 19.4s stitched MP4 (9.61 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 19.4s stitched MP4 (9.61 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 19.4s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 19.4s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
   "story_title": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1797591042.3178535,
   "live_logs": [
-    "[04:24:08 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[04:24:10 PM] Starting Scene 3/3 in the same Gemini chat...",
     "[04:24:10 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[04:25:40 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797591340.mp4...",
     "[04:25:46 PM] ✅ Scene 3/3 UNIQUE clip verified (20.0s | sha=5c990409)!",
     "[04:25:46 PM] 🌟 SMART DURATION CHECK: Final video is 20.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[04:25:47 PM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
-    "[04:26:00 PM] FFmpeg done (19.4s, 9.61 MB) -> Running 9-Frame Vision QA"
+    "[04:26:00 PM] FFmpeg done (19.4s, 9.61 MB) -> Running 9-Frame Vision QA",
+    "[04:26:54 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1797591360.4948947,
-  "updated_at": "04:26:00 PM IST"
+  "epoch": 1797591414.6468115,
+  "updated_at": "04:26:54 PM IST"
 }
