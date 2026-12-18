@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1620_LoveMeera_Part_10_1218_162053.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1620_LoveMeera_Part_10_1218_162053.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 10,
+      "emotion_name": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
+      "episode_title": "Makra Ki Home Duty Kaand",
+      "caption": "🎖️ Makra Ki Home Duty Kaand | Foji Love, Meera & Maa (Part #10)\n\n🔥 Vardi ki chamak aur teri aankhon ka noor,\nFauji ki jaan basi hai tujh mein, chahe rahun kitna bhi door!\n\n🎵 Vibe: Haryanvi folk-pop romantic instrumental with dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #11!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #meeraaurmakra #fauji_love",
+      "dialogue": "Meera: Aate hi vardi dekhne lage? Ghar aaye ho ya unit badli karwai hai? Makra: Bawli, vardi toh bahana hai! / Meera: Gyan mat pelo! Phone pe toh yes ustad bolte ho, yahan meri baat pe hanji kyun nahi nikalta? Makra! / Meera: Achha? Toh chalo raste wali kulfi khilao! Makra: Kulfi kya, puri fauji canteen ghar le aaun, par pehle ek!",
+      "viral_hook_banner": "MAKRA KI FOJAN KA ATTITUDE",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.43,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797591426.790613,
+      "created_at": "18 Dec 2026, 04:27 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
@@ -2833,7 +2856,7 @@
       "ig_media_pk": "4054694398748866012"
     }
   ],
-  "updated_epoch": 1797577336.2353826,
+  "updated_epoch": 1797591427.6233087,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
