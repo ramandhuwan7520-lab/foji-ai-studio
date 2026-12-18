@@ -25,6 +25,27 @@
   ],
   "scheduled_posts": [
     {
+      "id": "vid_Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
+      "video_file": "Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
+      "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand",
+      "track_id": "senior_mimicry",
+      "part_number": 1,
+      "dialogue": "Makra: 'Oye dhakkan! Chhaati nikaal, pet andar! Main Ustad hoon, tera chacha nahi!' Ustad: 'Makra! Nakal toh top hai... ab 50 pushups bhi top hi maarna!'",
+      "shayari": "Ustad ki nakal mein maza toh bada aata hai, par jab peeche Ustad khada ho, toh paseena chhoot jaata hai!",
+      "caption": "🎖️ Part 1: Ustad Ki Carbon Copy Ka Kaand | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! Chhaati nikaal, pet andar! Main Ustad hoon, tera chacha nahi!' Ustad: 'Makra! Nakal toh top hai... ab 50 pushups bhi top hi maarna!'\"\n\n🔥 Ustad ki nakal mein maza toh bada aata hai, par jab peeche Ustad khada ho, toh paseena chhoot jaata hai!\n\n🎵 Vibe: Funny Haryanvi dhol beat with a sudden 'thud' sound effect\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #mimicrycomedy #barrackslife",
+      "created_at": "01 Dec 2026, 04:26 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2026-12-18_18:30",
+      "scheduled_epoch": 1797598800.0,
+      "scheduled_display": "18 Dec 2026 at 06:30 PM IST",
+      "date_label": "18 Dec 2026",
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-18T18:30:00+05:30",
+      "scheduled_for": "2026-12-18 18:30:00",
+      "scheduled_full_badge": "18 Dec 2026 • 06:30 PM IST"
+    },
+    {
       "video_file": "Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_621_FaujiShayariChutkule_Part_05_1207_062116.mp4",
       "track_id": "fauji_shayari_chutkule",
@@ -46,14 +67,14 @@
       "created_at": "07 Dec 2026, 06:32 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-18_18:30",
-      "scheduled_epoch": 1797598800.0,
-      "scheduled_display": "18 Dec 2026 at 06:30 PM IST",
-      "date_label": "18 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-18T18:30:00+05:30",
-      "scheduled_for": "2026-12-18 18:30:00",
-      "scheduled_full_badge": "18 Dec 2026 • 06:30 PM IST"
+      "scheduled_slot_key": "2026-12-19_06:30",
+      "scheduled_epoch": 1797642000.0,
+      "scheduled_display": "19 Dec 2026 at 06:30 AM IST",
+      "date_label": "19 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-19T06:30:00+05:30",
+      "scheduled_for": "2026-12-19 06:30:00",
+      "scheduled_full_badge": "19 Dec 2026 • 06:30 AM IST"
     },
     {
       "id": "vid_Video_187_DostoKiBackchodi_Part_01_1201_212015.mp4",
@@ -67,14 +88,14 @@
       "created_at": "01 Dec 2026, 09:24 PM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-19_06:30",
-      "scheduled_epoch": 1797642000.0,
-      "scheduled_display": "19 Dec 2026 at 06:30 AM IST",
+      "scheduled_slot_key": "2026-12-19_12:30",
+      "scheduled_epoch": 1797663600.0,
+      "scheduled_display": "19 Dec 2026 at 12:30 PM IST",
       "date_label": "19 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-19T06:30:00+05:30",
-      "scheduled_for": "2026-12-19 06:30:00",
-      "scheduled_full_badge": "19 Dec 2026 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-19T12:30:00+05:30",
+      "scheduled_for": "2026-12-19 12:30:00",
+      "scheduled_full_badge": "19 Dec 2026 • 12:30 PM IST"
     },
     {
       "id": "vid_Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
@@ -88,14 +109,14 @@
       "created_at": "01 Dec 2026, 09:32 PM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-19_12:30",
-      "scheduled_epoch": 1797663600.0,
-      "scheduled_display": "19 Dec 2026 at 12:30 PM IST",
+      "scheduled_slot_key": "2026-12-19_18:30",
+      "scheduled_epoch": 1797685200.0,
+      "scheduled_display": "19 Dec 2026 at 06:30 PM IST",
       "date_label": "19 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-19T12:30:00+05:30",
-      "scheduled_for": "2026-12-19 12:30:00",
-      "scheduled_full_badge": "19 Dec 2026 • 12:30 PM IST"
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-19T18:30:00+05:30",
+      "scheduled_for": "2026-12-19 18:30:00",
+      "scheduled_full_badge": "19 Dec 2026 • 06:30 PM IST"
     },
     {
       "video_file": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
@@ -119,14 +140,14 @@
       "created_at": "07 Dec 2026, 11:29 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-19_18:30",
-      "scheduled_epoch": 1797685200.0,
-      "scheduled_display": "19 Dec 2026 at 06:30 PM IST",
-      "date_label": "19 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-19T18:30:00+05:30",
-      "scheduled_for": "2026-12-19 18:30:00",
-      "scheduled_full_badge": "19 Dec 2026 • 06:30 PM IST"
+      "scheduled_slot_key": "2026-12-20_06:30",
+      "scheduled_epoch": 1797728400.0,
+      "scheduled_display": "20 Dec 2026 at 06:30 AM IST",
+      "date_label": "20 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-20T06:30:00+05:30",
+      "scheduled_for": "2026-12-20 06:30:00",
+      "scheduled_full_badge": "20 Dec 2026 • 06:30 AM IST"
     },
     {
       "id": "vid_Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
@@ -140,14 +161,14 @@
       "created_at": "02 Dec 2026, 12:37 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-20_06:30",
-      "scheduled_epoch": 1797728400.0,
-      "scheduled_display": "20 Dec 2026 at 06:30 AM IST",
+      "scheduled_slot_key": "2026-12-20_12:30",
+      "scheduled_epoch": 1797750000.0,
+      "scheduled_display": "20 Dec 2026 at 12:30 PM IST",
       "date_label": "20 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-20T06:30:00+05:30",
-      "scheduled_for": "2026-12-20 06:30:00",
-      "scheduled_full_badge": "20 Dec 2026 • 06:30 AM IST"
+      "time_label": "12:30 PM",
+      "scheduled_iso": "2026-12-20T12:30:00+05:30",
+      "scheduled_for": "2026-12-20 12:30:00",
+      "scheduled_full_badge": "20 Dec 2026 • 12:30 PM IST"
     },
     {
       "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
@@ -161,14 +182,14 @@
       "created_at": "02 Dec 2026, 06:22 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-20_12:30",
-      "scheduled_epoch": 1797750000.0,
-      "scheduled_display": "20 Dec 2026 at 12:30 PM IST",
+      "scheduled_slot_key": "2026-12-20_18:30",
+      "scheduled_epoch": 1797771600.0,
+      "scheduled_display": "20 Dec 2026 at 06:30 PM IST",
       "date_label": "20 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-20T12:30:00+05:30",
-      "scheduled_for": "2026-12-20 12:30:00",
-      "scheduled_full_badge": "20 Dec 2026 • 12:30 PM IST"
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2026-12-20T18:30:00+05:30",
+      "scheduled_for": "2026-12-20 18:30:00",
+      "scheduled_full_badge": "20 Dec 2026 • 06:30 PM IST"
     },
     {
       "video_file": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4",
@@ -192,14 +213,14 @@
       "created_at": "08 Dec 2026, 06:30 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-20_18:30",
-      "scheduled_epoch": 1797771600.0,
-      "scheduled_display": "20 Dec 2026 at 06:30 PM IST",
-      "date_label": "20 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-20T18:30:00+05:30",
-      "scheduled_for": "2026-12-20 18:30:00",
-      "scheduled_full_badge": "20 Dec 2026 • 06:30 PM IST"
+      "scheduled_slot_key": "2026-12-21_06:30",
+      "scheduled_epoch": 1797814800.0,
+      "scheduled_display": "21 Dec 2026 at 06:30 AM IST",
+      "date_label": "21 Dec 2026",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-21T06:30:00+05:30",
+      "scheduled_for": "2026-12-21 06:30:00",
+      "scheduled_full_badge": "21 Dec 2026 • 06:30 AM IST"
     },
     {
       "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -2814,7 +2835,7 @@
       "ig_media_pk": "4054513113497788465"
     }
   ],
-  "updated_epoch": 1797577204.0779862,
+  "updated_epoch": 1797577206.6848514,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4113,7 +4134,6 @@
     "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
     "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
     "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
-    "Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
-    "Video_185_SeniorMimicry_Part_01_1201_162339.mp4"
+    "Video_184_ChmBhmClash_Part_01_1201_162019.mp4"
   ]
 }
