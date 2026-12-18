@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797624226871",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO3C_021_SeniorMimicry_Part_11_1219_002156.mp4 -> 25 Jan 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "01:33 AM",
+    "date_str": "19 Dec 2026",
+    "timestamp": 1797624226.871318
+  },
+  {
     "id": "notif_1797624213963",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "01:28 AM",
     "date_str": "10 Dec 2026",
     "timestamp": 1796846336.3345966
-  },
-  {
-    "id": "notif_1796846318890",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4 locked for 04 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "01:28 AM",
-    "date_str": "10 Dec 2026",
-    "timestamp": 1796846318.890865
   }
 ]
