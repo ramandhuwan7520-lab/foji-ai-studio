@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "04:24:26 PM",
-  "epoch": 1797591266.0278597
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Foji Love, Meera & Maa — Part 10: Makra Ki Home Duty Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797591042.3178535,
+  "live_logs": [
+    "[04:24:08 PM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=27555ca3)!",
+    "[04:24:08 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
+    "[04:24:10 PM] Starting Scene 3/3 in the same Gemini chat...",
+    "[04:24:10 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[04:25:40 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797591340.mp4...",
+    "[04:25:46 PM] ✅ Scene 3/3 UNIQUE clip verified (20.0s | sha=5c990409)!",
+    "[04:25:46 PM] 🌟 SMART DURATION CHECK: Final video is 20.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
+    "[04:25:47 PM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1797591347.8916726,
+  "updated_at": "04:25:47 PM IST"
 }
