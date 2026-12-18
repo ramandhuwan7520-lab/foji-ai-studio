@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 28.6s stitched MP4 (7.45 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 28.6s stitched MP4 (7.45 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 28.6s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 28.6s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
   "story_title": "Agniveer Reality & Desi Swag — Part 10: Makra Ki Pehli Salary Ka Josh",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1797573078.8079534,
   "live_logs": [
-    "[11:28:22 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[11:28:23 AM] Starting Scene 3/3 in the same Gemini chat...",
     "[11:28:23 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[11:30:08 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797573608.mp4...",
     "[11:30:14 AM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=40c78638)!",
     "[11:30:14 AM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[11:30:16 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
-    "[11:30:29 AM] FFmpeg done (28.6s, 7.45 MB) -> Running 9-Frame Vision QA"
+    "[11:30:29 AM] FFmpeg done (28.6s, 7.45 MB) -> Running 9-Frame Vision QA",
+    "[11:31:22 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1797573629.843103,
-  "updated_at": "11:30:29 AM IST"
+  "epoch": 1797573682.0131352,
+  "updated_at": "11:31:22 AM IST"
 }
