@@ -25,27 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
-      "video_file": "Video_184_ChmBhmClash_Part_01_1201_162019.mp4",
-      "title": "CHM / BHM Se Ladai & Mazak — Part 1: BHM Ka Digital Ragda Update",
-      "track_id": "chm_bhm_clash",
-      "part_number": 1,
-      "dialogue": "BHM: Oye Makra! Ab sab digital hai, tere gande joote is iPad mein save ho gaye! Makra (Whisper): BHM saab, iPad seedha pakadlo, varna photo mein meri boots upar aur aapki akal neeche dikhegi!",
-      "shayari": "Digital zamana hai par rob wahi purana hai, BHM saab ko iPad se jyada, humein thokane ka bahana hai!",
-      "caption": "🎖️ Part 1: BHM Ka Digital Ragda Update | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"BHM: Oye Makra! Ab sab digital hai, tere gande joote is iPad mein save ho gaye! Makra (Whisper): BHM saab, iPad seedha pakadlo, varna photo mein meri boots upar aur aapki akal neeche dikhegi!\"\n\n🔥 Digital zamana hai par rob wahi purana hai, BHM saab ko iPad se jyada, humein thokane ka bahana hai!\n\n🎵 Vibe: Funny Haryanvi instrumental with a sudden record scratch beat drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujicomedy #desifauji",
-      "created_at": "01 Dec 2026, 04:23 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-18_06:30",
-      "scheduled_epoch": 1797555600.0,
-      "scheduled_display": "18 Dec 2026 at 06:30 AM IST",
-      "date_label": "18 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-18T06:30:00+05:30",
-      "scheduled_for": "2026-12-18 06:30:00",
-      "scheduled_full_badge": "18 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "id": "vid_Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
       "video_file": "Video_185_SeniorMimicry_Part_01_1201_162339.mp4",
       "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Carbon Copy Ka Kaand",
@@ -2814,7 +2793,7 @@
       "ig_media_pk": "4054151247059562077"
     }
   ],
-  "updated_epoch": 1797555409.577729,
+  "updated_epoch": 1797555602.00119,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4101,6 +4080,7 @@
     "Video_180_DutyFatigue_Part_09_1201_112001.mp4",
     "Video_PRO3C_1120_FiringOpsReality_Part_05_1206_112057.mp4",
     "Video_181_AgniveerReality_Part_09_1201_112315.mp4",
-    "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4"
+    "Video_PRO3C_1626_FaujiEmotions_Part_05_1206_162601.mp4",
+    "Video_184_ChmBhmClash_Part_01_1201_162019.mp4"
   ]
 }
