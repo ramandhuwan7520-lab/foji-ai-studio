@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 11,
+      "emotion_name": "Agniveer Training & Discipline — Part 11: Makra Ka Hawa Wali Kursi Kaand",
+      "episode_title": "Makra Ka Hawa Wali Kursi Kaand",
+      "caption": "🎖️ Makra Ka Hawa Wali Kursi Kaand | Agniveer Training & Discipline (Part #11)\n\n🔥 Training mein jo pasina bahana seekh jate hain,\nWahi border pe dushman ki nind udate hain!\n\n🎵 Vibe: High-energy Haryanvi dhol beat with military whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #ustadkikutai #armyfunnyshorts",
+      "dialogue": "Ustad: Oye Makra! Is hawa wali kursi pe AC kahan laga hai? Bilkul hilna nahi chahiye dhakkan! Makra: Ustad ji! / Ustad: Agar ye chai ka glass gira, toh agle do ghante tu isi pose mein murga banega! Makra: Ustad ji! / Ustad: Gira diya na glass? Ab ban murga! Makra: Arre Ustad ji, ye glass nahi gira, dharti upar aa gayi!",
+      "viral_hook_banner": "MAKRA KA AIR-CHAIR SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797659928.9385319,
+      "created_at": "19 Dec 2026, 11:28 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
@@ -2916,7 +2939,7 @@
       "ig_media_pk": "4054875816498169424"
     }
   ],
-  "updated_epoch": 1797645497.9254293,
+  "updated_epoch": 1797659929.6427956,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
