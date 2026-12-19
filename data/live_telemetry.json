@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
-  "status": "active",
-  "progress": 41,
-  "updated_at": "04:27:48 PM",
-  "epoch": 1797677868.807644
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I can't make videos of real people in situations like that. Can ",
+  "step_name": "Pro Master Standby",
+  "detail": "Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I can't make videos of real people in situations like that. Can ",
+  "status": "error",
+  "progress": 0,
+  "pro_master": true,
+  "stage_key": "error",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Ustad Ka Ragda & Punishment — Part 11: Makra Ka Desi Sensor Ragda",
+  "qa_badge": "",
+  "started_epoch": 1797677424.6015198,
+  "live_logs": [
+    "[04:24:33 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:25:10 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:26:56 PM] ⚠️ Scene 2 failed (retryable_error: I can't make videos of real people in situations like that. Can I help you with something else?) -> will retry in SAME chat.",
+    "[04:26:56 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[04:26:56 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:27:32 PM] Scene 2 baseline DOM -> videos=1, model_turns=3",
+    "[04:29:18 PM] ⚠️ Scene 2 failed (retryable_error: I can't make videos of real people in situations like that. Can I help you with something else?) -> will retry in SAME chat.",
+    "[04:29:20 PM] Pro Master Standby — Single-Chat Engine failed: Scene 2/3 failed after retries: retryable_error: I can't make videos of real people in situations like that. Can"
+  ],
+  "epoch": 1797677960.1928008,
+  "updated_at": "04:29:20 PM IST"
 }
