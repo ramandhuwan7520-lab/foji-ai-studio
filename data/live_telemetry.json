@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Dosto Ki Backchodi & Army Fun — Part 11: Makra Ka Fevicol Style Kaand",
-  "qa_badge": "",
-  "started_epoch": 1797641462.3294525,
-  "live_logs": [
-    "[06:21:02 AM] Director started 3-Clip (30s) story on Account #1",
-    "[06:21:17 AM] Script Ready: Makra Ka Fevicol Style Kaand | Hook: MAKRA KA GEL KAAND",
-    "[06:21:17 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1797641477.8252275,
-  "updated_at": "06:21:17 AM IST"
+  "progress": 26,
+  "updated_at": "06:21:27 AM",
+  "epoch": 1797641487.282946
 }
