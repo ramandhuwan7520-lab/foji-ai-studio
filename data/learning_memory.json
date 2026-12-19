@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "19 Dec 2026, 11:28 AM IST",
-  "updated_epoch": 1797659931.298793,
-  "total_recorded": 55,
+  "updated_at": "19 Dec 2026, 09:32 PM IST",
+  "updated_epoch": 1797696138.5531015,
+  "total_recorded": 56,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1268,6 +1268,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_2121_UnitRagda_Part_11_1219_212113.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 11,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Wi-Fi Ragda Scam",
+      "hook_banner": "BALTI WALA WI-FI RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Ye sar pe balti rakh ke Bharat Natyam kyu kar raha hai re dhakkan? Makra: Ustad ji! / Ustad: Bohot tej ban raha hai? Ab is balti ko hawa mein pakad aur murga ban ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797696138.553029,
+      "created_at": "19 Dec 2026, 09:32 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1337,7 +1360,7 @@
       "avg_qa": 98.0
     },
     "unit_ragda": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
