@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797696138555",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Ustad Ka Ragda & Punishment — Part 11: Makra Ka Wi-Fi Ragda Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "09:32 PM",
+    "id": "notif_1797699740438",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_2121_UnitRagda_Part_11_1219_212113.mp4 locked for 28 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "10:32 PM",
     "date_str": "19 Dec 2026",
-    "timestamp": 1797696138.555555
+    "timestamp": 1797699740.4380703
   },
   {
     "id": "notif_1797685343863",
