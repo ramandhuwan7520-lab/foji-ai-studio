@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "06:24:52 AM",
-  "epoch": 1797641692.9107425
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Dosto Ki Backchodi & Army Fun — Part 11: Makra Ka Fevicol Style Kaand",
+  "qa_badge": "",
+  "started_epoch": 1797641462.3294525,
+  "live_logs": [
+    "[06:24:35 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=0d9cdb8d)!",
+    "[06:24:35 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
+    "[06:24:36 AM] Starting Scene 3/3 in the same Gemini chat...",
+    "[06:24:36 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[06:26:16 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797641776.mp4...",
+    "[06:26:22 AM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=c8a26772)!",
+    "[06:26:22 AM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
+    "[06:26:23 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1797641783.6888988,
+  "updated_at": "06:26:23 AM IST"
 }
