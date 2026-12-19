@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Ustad Ka Ragda & Punishment — Part 11: Makra Ka Wi-Fi Ragda Scam",
-  "qa_badge": "",
-  "started_epoch": 1797695462.2330973,
-  "live_logs": [
-    "[09:24:48 PM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1797695688.mp4...",
-    "[09:24:54 PM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=57468c4c)!",
-    "[09:24:54 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
-    "[09:24:56 PM] Starting Scene 3/3 in the same Gemini chat...",
-    "[09:24:56 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[09:26:42 PM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[09:26:42 PM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[09:26:42 PM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1797695802.6395774,
-  "updated_at": "09:26:42 PM IST"
+  "progress": 59,
+  "updated_at": "09:27:34 PM",
+  "epoch": 1797695854.821164
 }
