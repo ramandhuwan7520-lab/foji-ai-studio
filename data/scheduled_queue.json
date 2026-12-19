@@ -1708,14 +1708,14 @@
       "created_at": "19 Dec 2026, 11:28 AM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-27_06:30",
-      "scheduled_epoch": 1801011600.0,
-      "scheduled_display": "27 Jan 2027 at 06:30 AM IST",
+      "scheduled_slot_key": "2027-01-27_18:30",
+      "scheduled_epoch": 1801054800.0,
+      "scheduled_display": "27 Jan 2027 at 06:30 PM IST",
       "date_label": "27 Jan 2027",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2027-01-27T06:30:00+05:30",
-      "scheduled_for": "2027-01-27 06:30:00",
-      "scheduled_full_badge": "27 Jan 2027 • 06:30 AM IST"
+      "time_label": "06:30 PM",
+      "scheduled_iso": "2027-01-27T18:30:00+05:30",
+      "scheduled_for": "2027-01-27 18:30:00",
+      "scheduled_full_badge": "27 Jan 2027 • 06:30 PM IST"
     }
   ],
   "published_posts": [
@@ -2947,7 +2947,7 @@
       "ig_media_pk": "4054875816498169424"
     }
   ],
-  "updated_epoch": 1797663532.6558125,
+  "updated_epoch": 1797663548.3769097,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
