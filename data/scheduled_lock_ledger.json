@@ -90,6 +90,28 @@
     "scheduled_full_badge": "11 Dec 2026 • 06:30 AM IST",
     "locked_at": 1796381079.832853
   },
+  "Video_188_FiringOpsReality_Part_01_1201_212949.mp4": {
+    "id": "vid_Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
+    "video_file": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4",
+    "title": "Firing Drill, Ops & Hard Conditions — Part 1: Midnight Mud Drill & Savage Reply",
+    "track_id": "firing_ops_reality",
+    "part_number": 1,
+    "dialogue": "Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!",
+    "shayari": "Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!",
+    "caption": "🎖️ Part 1: Midnight Mud Drill & Savage Reply | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Ustad: Makra! Keechad dekh kar apology mangega ya drill karega? Makra: Ustad, hum apology nahi, seedha fateh mangte hain!\"\n\n🔥 Vardi pe mud-crawl ka nishaan hai, yehi hamara asli shringaar aur maan hai!\n\n🎵 Vibe: Instrumental high-tempo Haryanvi Phonk beat with heavy bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #muddrill #faujijazba",
+    "created_at": "01 Dec 2026, 09:32 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2026-12-11_12:30",
+    "scheduled_epoch": 1796972400.0,
+    "scheduled_display": "11 Dec 2026 at 12:30 PM IST",
+    "date_label": "11 Dec 2026",
+    "time_label": "12:30 PM",
+    "scheduled_iso": "2026-12-11T12:30:00+05:30",
+    "scheduled_for": "2026-12-11 12:30:00",
+    "scheduled_full_badge": "11 Dec 2026 • 12:30 PM IST",
+    "locked_at": 1796381079.832853
+  },
   "Video_189_FaujiEmotions_Part_01_1202_002037.mp4": {
     "id": "vid_Video_189_FaujiEmotions_Part_01_1202_002037.mp4",
     "video_file": "Video_189_FaujiEmotions_Part_01_1202_002037.mp4",
@@ -623,38 +645,6 @@
     "scheduled_for": "2026-12-16 18:30:00",
     "scheduled_full_badge": "16 Dec 2026 • 06:30 PM IST",
     "locked_at": 1796540579.8609736
-  },
-  "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4": {
-    "video_file": "Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
-    "video_path": "output/raw_videos/Video_PRO3C_1121_ChmBhmClash_Part_06_1207_112100.mp4",
-    "track_id": "chm_bhm_clash",
-    "track_name": "CHM / BHM Se Ladai & Mazak",
-    "part_number": 6,
-    "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 6: Makra Ka CHM Se Panga",
-    "episode_title": "Makra Ka CHM Se Panga",
-    "caption": "🎖️ Makra Ka CHM Se Panga | CHM / BHM Se Ladai & Mazak (Part #6)\n\n🔥 Sher ki dahaad aur CHM ki fatkaar se darta nahi ye Makra,\nKyuki vardi ke niche dil hai desi aur dimaag hai thoda nakhra!\n\n🎵 Vibe: Haryanvi funny upbeat dhol track\n\n🇮🇳 Follow @ai_foji_lovelife for Part #7!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujicommunity #chmcomedy",
-    "dialogue": "CHM: Abe Makra! Ye diwar pakad ke kyo khada hai? Duty hai ya khatiya? Makra: Sahab, ye diwar kamzor thi! / CHM: Zuban mat lada! Kal quarter guard mein tera sahara nikalunga. Chal dhoop mein! Makra: Sahab, dhoop mein toh makkhan! / CHM: Narm dil ke bachche! Zyada dimaag mat chala samjha? Makra: Sahab, dimaag chalane ke liye petrol lagta hai, aur!",
-    "viral_hook_banner": "CHM VS MAKRA ROAST",
-    "is_pro_master": true,
-    "priority_evening_slot": true,
-    "story_clips": 3,
-    "duration_sec": 26.5,
-    "qa_score": 98,
-    "qa_status": "CLEAN",
-    "qa_badge": "Vision QA: 98/100 CLEAN",
-    "created_epoch": 1796623152.9433992,
-    "created_at": "07 Dec 2026, 11:29 AM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-19_18:30",
-    "scheduled_epoch": 1797685200.0,
-    "scheduled_display": "19 Dec 2026 at 06:30 PM IST",
-    "date_label": "19 Dec 2026",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2026-12-19T18:30:00+05:30",
-    "scheduled_for": "2026-12-19 18:30:00",
-    "scheduled_full_badge": "19 Dec 2026 • 06:30 PM IST",
-    "locked_at": 1796626787.56237
   },
   "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4": {
     "video_file": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4",
@@ -1870,7 +1860,7 @@
     "scheduled_iso": "2027-01-26T18:30:00+05:30",
     "scheduled_for": "2027-01-26 18:30:00",
     "scheduled_full_badge": "26 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797645486.516396
+    "locked_at": 1797645489.7711976
   },
   "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4": {
     "video_file": "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4",
@@ -1902,6 +1892,6 @@
     "scheduled_iso": "2027-01-27T18:30:00+05:30",
     "scheduled_for": "2027-01-27 18:30:00",
     "scheduled_full_badge": "27 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797663540.7110436
+    "locked_at": 1797663543.9486616
   }
 }
