@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797659931300",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Agniveer Training & Discipline — Part 11: Makra Ka Hawa Wali Kursi Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:28 AM",
+    "id": "notif_1797663532553",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4 locked for 27 Jan 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "12:28 PM",
     "date_str": "19 Dec 2026",
-    "timestamp": 1797659931.3003035
+    "timestamp": 1797663532.553253
   },
   {
     "id": "notif_1797645501070",
