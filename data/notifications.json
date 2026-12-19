@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797641868296",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 11: Makra Ka Fevicol Style Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:27 AM",
+    "date_str": "19 Dec 2026",
+    "timestamp": 1797641868.2967675
+  },
+  {
     "id": "notif_1797624226871",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "07:37 AM",
     "date_str": "10 Dec 2026",
     "timestamp": 1796868474.2019289
-  },
-  {
-    "id": "notif_1796846336334",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4 -> 25 Dec 2026 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "01:28 AM",
-    "date_str": "10 Dec 2026",
-    "timestamp": 1796846336.3345966
   }
 ]
