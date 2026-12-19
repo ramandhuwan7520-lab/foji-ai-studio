@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797663617766_303",
+    "type": "warning",
+    "title": "Scheduled Post Auto-Shifted",
+    "message": "Video_188_FiringOpsReality_Part_01_1201_212949.mp4 could not post (Distributed Atomic Lock: Video_188_FiringOpsReality_Part_01_1201_212949.mp4 already claime). Auto-shifted to 19 Dec 2026 at 06:30 PM IST & cascaded queue!",
+    "status": "warning",
+    "time_str": "12:30 PM",
+    "date_str": "19 Dec 2026",
+    "timestamp": 1797663617.7670338
+  },
+  {
     "id": "notif_1797663555654",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -588,55 +598,5 @@
     "time_str": "12:35 PM",
     "date_str": "13 Dec 2026",
     "timestamp": 1797145559.0067601
-  },
-  {
-    "id": "notif_1797145532304",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_1121_FaujiShayariChutkule_Part_08_1213_112126.mp4 locked for 07 Jan 2027 at 12:30 PM IST!",
-    "status": "success",
-    "time_str": "12:35 PM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797145532.30461
-  },
-  {
-    "id": "notif_1797127549444",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4 -> 04 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "07:35 AM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797127549.4443045
-  },
-  {
-    "id": "notif_1797127536647",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_621_FaujiEmotions_Part_08_1213_062118.mp4 locked for 07 Jan 2027 at 12:30 PM IST!",
-    "status": "success",
-    "time_str": "07:35 AM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797127536.6471415
-  },
-  {
-    "id": "notif_1797123693993",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_177_TrainingUstad_Part_09_1201_062024.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:31 AM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797123693.993262
-  },
-  {
-    "id": "notif_1797105565499",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_021_FiringOpsReality_Part_08_1213_002136.mp4 -> 03 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "01:29 AM",
-    "date_str": "13 Dec 2026",
-    "timestamp": 1797105565.4996793
   }
 ]
