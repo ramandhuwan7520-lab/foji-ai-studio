@@ -1892,7 +1892,7 @@
     "scheduled_iso": "2027-01-26T18:30:00+05:30",
     "scheduled_for": "2027-01-26 18:30:00",
     "scheduled_full_badge": "26 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797645489.7711976
+    "locked_at": 1797645486.516396
   },
   "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4": {
     "video_file": "Video_PRO3C_1122_TrainingUstad_Part_11_1219_112251.mp4",
@@ -1916,14 +1916,14 @@
     "created_at": "19 Dec 2026, 11:28 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-01-27_06:30",
-    "scheduled_epoch": 1801011600.0,
-    "scheduled_display": "27 Jan 2027 at 06:30 AM IST",
+    "scheduled_slot_key": "2027-01-27_18:30",
+    "scheduled_epoch": 1801054800.0,
+    "scheduled_display": "27 Jan 2027 at 06:30 PM IST",
     "date_label": "27 Jan 2027",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2027-01-27T06:30:00+05:30",
-    "scheduled_for": "2027-01-27 06:30:00",
-    "scheduled_full_badge": "27 Jan 2027 • 06:30 AM IST",
-    "locked_at": 1797663537.8280036
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-01-27T18:30:00+05:30",
+    "scheduled_for": "2027-01-27 18:30:00",
+    "scheduled_full_badge": "27 Jan 2027 • 06:30 PM IST",
+    "locked_at": 1797663540.7110436
   }
 }
