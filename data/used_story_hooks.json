@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-03 06:20",
-    "track": "fauji_emotions",
-    "title": "Fauji Emotions, Dosti & Pride — Part 3: Fauji Ki Yaari Sabse Bhari",
-    "loc": "",
-    "d1": "Makra: Raju, ghar ja raha hoon par man yahin atka hai. Raju: Dhakkan! Tu vardi utaar ke ja raha hai, dil nahi.!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-03 06:26",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Vardi Ka Karz Aur Sacchi Yaari",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 11: Makra Ka Organic Camo Kaand",
     "loc": "",
     "d1": "Ustad: Oye Makra! Ye night drill hai ya beauty parlour? Baraf kyun ragad raha? Makra: Ustad, dimaag thanda rakhenge tabh",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-20 06:22",
+    "track": "duty_fatigue",
+    "title": "Duty Pressure, Fatigue & Pareshani — Part 11: Makra Ki Sleepless Duty Pareshani",
+    "loc": "",
+    "d1": "CHM: Oye Makra! Aankh band karke kya swarg dekh raha hai? Chal uth, kante wali taar lapetni hai! Makra: Ustad!",
     "d2": ""
   }
 ]
