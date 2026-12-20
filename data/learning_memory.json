@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "20 Dec 2026, 12:33 AM IST",
-  "updated_epoch": 1797707006.8521066,
-  "total_recorded": 57,
+  "updated_at": "20 Dec 2026, 06:29 AM IST",
+  "updated_epoch": 1797728348.060037,
+  "total_recorded": 58,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1314,6 +1314,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_622_DutyFatigue_Part_11_1220_062211.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 11,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Sleepless Duty Pareshani",
+      "hook_banner": "MAKRA KA FATIGUE KAAND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Oye Makra! Aankh band karke kya swarg dekh raha hai? Chal uth, kante wali taar lapetni hai! Makra: Ustad! / CHM: Battery low hai? Toh dhup mein khada ho ja solar charge hone! ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797728348.0599744,
+      "created_at": "20 Dec 2026, 06:29 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1389,7 +1412,7 @@
       "avg_qa": 98.0
     },
     "duty_fatigue": {
-      "generated": 1,
+      "generated": 2,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
