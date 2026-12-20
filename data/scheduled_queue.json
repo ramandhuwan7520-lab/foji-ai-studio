@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 11,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 11: Makra Ki Shayrana Fatafat Pitai",
+      "episode_title": "Makra Ki Shayrana Fatafat Pitai",
+      "caption": "🎖️ Makra Ki Shayrana Fatafat Pitai | Shayari, Desi Songs & Chutkule (Part #11)\n\n🔥 Vardi ki shaan mein hum neend bhi gawa dete hain,\nPar canteen ki chai mil jaye toh saare dukh bhula dete hain!\n\n🎵 Vibe: Haryanvi Bass Boot Mix - 'Fauji Ka Swag'\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #indianarmy #armycomedy #haryanvi #faujishayari #desitadka #armylife #proudindian #viralshorts #makrabilla",
+      "dialogue": "Makra: Oye Billa, shayari sun! Teri yaad mein humne roti nahi khayi. Billa: Abe dhakkan, canteen mein aaj paneer khatam! / Makra: Arre sun to sahi! Wo boli phone kyun nahi kiya? Maine kaha, border pe signal nahi, mera dil dhadakta! / Makra: Ab kya boloon? Meri vardi hi mera sachcha ishq hai! Billa: Tabhi toh har hafte vardi press karne ke!",
+      "viral_hook_banner": "MAKRA KI SAVAGE SHAYARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 28.2,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797764583.233376,
+      "created_at": "20 Dec 2026, 04:33 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4",
@@ -3021,7 +3044,7 @@
       "ig_media_pk": "4056143992405986462"
     }
   ],
-  "updated_epoch": 1797750250.6947794,
+  "updated_epoch": 1797764584.032779,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
