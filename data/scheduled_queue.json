@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_021_LoveMeera_Part_11_1221_002144.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_021_LoveMeera_Part_11_1221_002144.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 11,
+      "emotion_name": "Foji Love, Meera & Maa — Part 11: Makra Aur Meera Ka Ghee Scam",
+      "episode_title": "Makra Aur Meera Ka Ghee Scam",
+      "caption": "🎖️ Makra Aur Meera Ka Ghee Scam | Foji Love, Meera & Maa (Part #11)\n\n🔥 Vardi ki shaan hai, ghar ka swaad jaan hai, Meera ki nok-jhok mein hi toh ek fauji ki muskaan hai.\n\n🎵 Vibe: Haryanvi folk-hop upbeat instrumental\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujilove #meera",
+      "dialogue": "Meera: Abe oye! Ye vardi mein dabba kyu chhupa raha hai? Makra: Bawli, ye dabba nahi, mera agla survival kit! / Meera: Maa ne tere liye rakha tha, tu unit mein baant dega! Makra: Unit wale rakshas hain, unhe bas ye! / Meera: Border pe dushman se ladoge ya ghee bachaaoge? Makra: Pehle pet pooja, fir dushman ki thukai, yahi Fauji logic!",
+      "viral_hook_banner": "MAKRA KA GHEE SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 27.67,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797793415.8075728,
+      "created_at": "21 Dec 2026, 12:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -3063,7 +3086,7 @@
       "ig_media_pk": "4056325582155198802"
     }
   ],
-  "updated_epoch": 1797786042.1392946,
+  "updated_epoch": 1797793416.7078092,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
