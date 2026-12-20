@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_622_DutyFatigue_Part_11_1220_062211.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_622_DutyFatigue_Part_11_1220_062211.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 11,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 11: Makra Ki Sleepless Duty Pareshani",
+      "episode_title": "Makra Ki Sleepless Duty Pareshani",
+      "caption": "🎖️ Makra Ki Sleepless Duty Pareshani | Duty Pressure, Fatigue & Pareshani (Part #11)\n\n🔥 Duty ki chakki mein pise hain din raat, neend toh bas ab sapno ki hai baat! Fauji ki zindagi mein aaram kahan, har mod pe khadi ek nayi thakaan!\n\n🎵 Vibe: Fast-paced Haryanvi folk instrumental with dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #indianarmy #armylife #faujimasti #haryanvicomedy #dutycall #soldierlife #viralreels #makracomedy #faujistatus",
+      "dialogue": "CHM: Oye Makra! Aankh band karke kya swarg dekh raha hai? Chal uth, kante wali taar lapetni hai! Makra: Ustad! / CHM: Battery low hai? Toh dhup mein khada ho ja solar charge hone! Das balti mitti bhi dhoni hai! Makra! / CHM: Machine mat ban, fauji ban! Raat ko teri guard duty hai! Makra: Theek hai Sahab! Par dushman ko keh!",
+      "viral_hook_banner": "MAKRA KA FATIGUE KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.33,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797728345.380026,
+      "created_at": "20 Dec 2026, 06:29 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_189_FaujiShayariChutkule_Part_01_1202_003429.mp4",
@@ -2979,7 +3002,7 @@
       "ig_media_pk": "4055600787423924499"
     }
   ],
-  "updated_epoch": 1797710649.6303172,
+  "updated_epoch": 1797728346.2341218,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
