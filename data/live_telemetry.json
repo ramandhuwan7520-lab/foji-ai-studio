@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Foji Love, Meera & Maa — Part 11: Makra Aur Meera Ka Ghee Scam",
   "qa_badge": "",
   "started_epoch": 1797792647.7907624,
   "live_logs": [
-    "[12:20:47 AM] Director started 3-Clip (30s) story on Account #1"
+    "[12:20:47 AM] Director started 3-Clip (30s) story on Account #1",
+    "[12:21:46 AM] Script Ready: Makra Aur Meera Ka Ghee Scam | Hook: MAKRA KA GHEE SCAM",
+    "[12:21:46 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1797792647.790816,
-  "updated_at": "12:20:47 AM IST"
+  "epoch": 1797792706.1339173,
+  "updated_at": "12:21:46 AM IST"
 }
