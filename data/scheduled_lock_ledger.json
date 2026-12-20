@@ -1944,7 +1944,7 @@
     "scheduled_iso": "2027-01-30T18:30:00+05:30",
     "scheduled_for": "2027-01-30 18:30:00",
     "scheduled_full_badge": "30 Jan 2027 • 06:30 PM IST",
-    "locked_at": 1797731972.8406804
+    "locked_at": 1797731976.136257
   },
   "Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4": {
     "video_file": "Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4",
@@ -1977,5 +1977,37 @@
     "scheduled_for": "2027-01-31 18:30:00",
     "scheduled_full_badge": "31 Jan 2027 • 06:30 PM IST",
     "locked_at": 1797750243.251698
+  },
+  "Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4": {
+    "video_file": "Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4",
+    "video_path": "output/raw_videos/Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4",
+    "track_id": "fauji_shayari_chutkule",
+    "track_name": "Shayari, Desi Songs & Chutkule",
+    "part_number": 11,
+    "emotion_name": "Shayari, Desi Songs & Chutkule — Part 11: Makra Ki Shayrana Fatafat Pitai",
+    "episode_title": "Makra Ki Shayrana Fatafat Pitai",
+    "caption": "🎖️ Makra Ki Shayrana Fatafat Pitai | Shayari, Desi Songs & Chutkule (Part #11)\n\n🔥 Vardi ki shaan mein hum neend bhi gawa dete hain,\nPar canteen ki chai mil jaye toh saare dukh bhula dete hain!\n\n🎵 Vibe: Haryanvi Bass Boot Mix - 'Fauji Ka Swag'\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #indianarmy #armycomedy #haryanvi #faujishayari #desitadka #armylife #proudindian #viralshorts #makrabilla",
+    "dialogue": "Makra: Oye Billa, shayari sun! Teri yaad mein humne roti nahi khayi. Billa: Abe dhakkan, canteen mein aaj paneer khatam! / Makra: Arre sun to sahi! Wo boli phone kyun nahi kiya? Maine kaha, border pe signal nahi, mera dil dhadakta! / Makra: Ab kya boloon? Meri vardi hi mera sachcha ishq hai! Billa: Tabhi toh har hafte vardi press karne ke!",
+    "viral_hook_banner": "MAKRA KI SAVAGE SHAYARI",
+    "is_pro_master": true,
+    "priority_evening_slot": true,
+    "story_clips": 2,
+    "duration_sec": 28.2,
+    "qa_score": 98,
+    "qa_status": "CLEAN",
+    "qa_badge": "Vision QA: 98/100 CLEAN",
+    "created_epoch": 1797764583.233376,
+    "created_at": "20 Dec 2026, 04:33 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-02-01_06:30",
+    "scheduled_epoch": 1801443600.0,
+    "scheduled_display": "01 Feb 2027 at 06:30 AM IST",
+    "date_label": "01 Feb 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-02-01T06:30:00+05:30",
+    "scheduled_for": "2027-02-01 06:30:00",
+    "scheduled_full_badge": "01 Feb 2027 • 06:30 AM IST",
+    "locked_at": 1797768193.3104959
   }
 }
