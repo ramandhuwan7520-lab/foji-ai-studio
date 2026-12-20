@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 11,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 11: Makra Ki Vardi Ka Roab",
-      "episode_title": "Makra Ki Vardi Ka Roab",
-      "caption": "🎖️ Makra Ki Vardi Ka Roab | Fauji Emotions, Dosti & Pride (Part #11)\n\n🔥 Kafan mein lipatna toh naseeb ki baat hai, Par is vardi mein marna sabse badi auqaat hai.\n\n🎵 Vibe: Slow emotional instrumental flute version of Teri Mitti\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #indianarmy #armylife #proudindian #viralvideos #faujijazba #desishayar #makrabackchodi #indianarmypride",
-      "dialogue": "Billa: Abe Makra! Itna kyu ragad raha hai? Jooton mein apni shakal dekhni hai kya? Makra: Shakal nahi Billa, aaj! / Billa: Sirf pandrah minute ki parade hai bhai, itna load kyu le raha hai? Makra: Dhakkan! Ye parade pandrah minute! / Billa: Maan gaya tujhe ustad! Makra: Jab ye patti seene pe lagti hai na, tab mere baap ka naam sidha!",
-      "viral_hook_banner": "VARDI KI ASLI CHAMAK",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797746622.0211027,
-      "created_at": "20 Dec 2026, 11:33 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4",
@@ -1738,6 +1715,37 @@
       "scheduled_iso": "2027-01-30T18:30:00+05:30",
       "scheduled_for": "2027-01-30 18:30:00",
       "scheduled_full_badge": "30 Jan 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_1122_FaujiEmotions_Part_11_1220_112252.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 11,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 11: Makra Ki Vardi Ka Roab",
+      "episode_title": "Makra Ki Vardi Ka Roab",
+      "caption": "🎖️ Makra Ki Vardi Ka Roab | Fauji Emotions, Dosti & Pride (Part #11)\n\n🔥 Kafan mein lipatna toh naseeb ki baat hai, Par is vardi mein marna sabse badi auqaat hai.\n\n🎵 Vibe: Slow emotional instrumental flute version of Teri Mitti\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #indianarmy #armylife #proudindian #viralvideos #faujijazba #desishayar #makrabackchodi #indianarmypride",
+      "dialogue": "Billa: Abe Makra! Itna kyu ragad raha hai? Jooton mein apni shakal dekhni hai kya? Makra: Shakal nahi Billa, aaj! / Billa: Sirf pandrah minute ki parade hai bhai, itna load kyu le raha hai? Makra: Dhakkan! Ye parade pandrah minute! / Billa: Maan gaya tujhe ustad! Makra: Jab ye patti seene pe lagti hai na, tab mere baap ka naam sidha!",
+      "viral_hook_banner": "VARDI KI ASLI CHAMAK",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797746622.0211027,
+      "created_at": "20 Dec 2026, 11:33 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-01-31_06:30",
+      "scheduled_epoch": 1801357200.0,
+      "scheduled_display": "31 Jan 2027 at 06:30 AM IST",
+      "date_label": "31 Jan 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-01-31T06:30:00+05:30",
+      "scheduled_for": "2027-01-31 06:30:00",
+      "scheduled_full_badge": "31 Jan 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3013,7 +3021,7 @@
       "ig_media_pk": "4056143992405986462"
     }
   ],
-  "updated_epoch": 1797750093.9905257,
+  "updated_epoch": 1797750228.0851576,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
