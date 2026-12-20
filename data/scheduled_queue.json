@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2123_AgniveerReality_Part_11_1220_212315.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2123_AgniveerReality_Part_11_1220_212315.mp4",
-      "track_id": "agniveer_reality",
-      "track_name": "Agniveer Reality & Desi Swag",
-      "part_number": 11,
-      "emotion_name": "Agniveer Reality & Desi Swag — Part 11: Agniveer Ka Asli Swag",
-      "episode_title": "Agniveer Ka Asli Swag",
-      "caption": "🎖️ Agniveer Ka Asli Swag | Agniveer Reality & Desi Swag (Part #11)\n\n🔥 Vardi ki chamak aur maa ka dular, Agniveer ki rag-rag mein hai desh ka pyar. Chaar saal ho ya chaalis, fauji toh fauji hota hai yaar!\n\n🎵 Vibe: Maa Tujhe Salaam instrumental emotional high pitch\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #agniveer #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #haryanviswag #desifauji",
-      "dialogue": "BHM: Oye Makra! Joota chamka raha hai ya status daal raha hai? Makra: Saheb, Agniveer ka swag hai, joota chamkega! / BHM: Abe chaar saal ka mehmaan hai tu, itna garoor? Kal ko ghar jaake kya dikhayega? Makra: Saheb, chaar saal! / BHM: Theek hai sher, par pehli salary ka kya kiya? Makra: Saheb, saari maa ko bhej di, kyunki Agniveer ki!",
-      "viral_hook_banner": "AGNIVEER KA KADAK JAWAB",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797782407.651538,
-      "created_at": "20 Dec 2026, 09:30 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -1769,6 +1746,37 @@
       "scheduled_iso": "2027-02-01T18:30:00+05:30",
       "scheduled_for": "2027-02-01 18:30:00",
       "scheduled_full_badge": "01 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2123_AgniveerReality_Part_11_1220_212315.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2123_AgniveerReality_Part_11_1220_212315.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 11,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 11: Agniveer Ka Asli Swag",
+      "episode_title": "Agniveer Ka Asli Swag",
+      "caption": "🎖️ Agniveer Ka Asli Swag | Agniveer Reality & Desi Swag (Part #11)\n\n🔥 Vardi ki chamak aur maa ka dular, Agniveer ki rag-rag mein hai desh ka pyar. Chaar saal ho ya chaalis, fauji toh fauji hota hai yaar!\n\n🎵 Vibe: Maa Tujhe Salaam instrumental emotional high pitch\n\n🇮🇳 Follow @ai_foji_lovelife for Part #12!\n\n#faujihomecoming #agniveer #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #haryanviswag #desifauji",
+      "dialogue": "BHM: Oye Makra! Joota chamka raha hai ya status daal raha hai? Makra: Saheb, Agniveer ka swag hai, joota chamkega! / BHM: Abe chaar saal ka mehmaan hai tu, itna garoor? Kal ko ghar jaake kya dikhayega? Makra: Saheb, chaar saal! / BHM: Theek hai sher, par pehli salary ka kya kiya? Makra: Saheb, saari maa ko bhej di, kyunki Agniveer ki!",
+      "viral_hook_banner": "AGNIVEER KA KADAK JAWAB",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797782407.651538,
+      "created_at": "20 Dec 2026, 09:30 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-02_06:30",
+      "scheduled_epoch": 1801530000.0,
+      "scheduled_display": "02 Feb 2027 at 06:30 AM IST",
+      "date_label": "02 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-02T06:30:00+05:30",
+      "scheduled_for": "2027-02-02 06:30:00",
+      "scheduled_full_badge": "02 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3055,7 +3063,7 @@
       "ig_media_pk": "4056325582155198802"
     }
   ],
-  "updated_epoch": 1797782408.6471264,
+  "updated_epoch": 1797786009.4803946,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
