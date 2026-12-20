@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "20 Dec 2026, 11:33 AM IST",
-  "updated_epoch": 1797746624.6297703,
-  "total_recorded": 59,
+  "updated_at": "20 Dec 2026, 04:33 PM IST",
+  "updated_epoch": 1797764585.6555228,
+  "total_recorded": 60,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1360,6 +1360,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 11,
+      "story_clips": 2,
+      "episode_title": "Makra Ki Shayrana Fatafat Pitai",
+      "hook_banner": "MAKRA KI SAVAGE SHAYARI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Billa, shayari sun! Teri yaad mein humne roti nahi khayi. Billa: Abe dhakkan, canteen mein aaj paneer khatam! / Makra: Arre sun to sahi! Wo boli phone kyun nahi kiya? Ma",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797764585.655466,
+      "created_at": "20 Dec 2026, 04:33 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1387,10 +1410,10 @@
       "avg_qa": 96.2
     },
     "fauji_shayari_chutkule": {
-      "generated": 9,
+      "generated": 10,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.4
+      "avg_qa": 96.6
     },
     "chm_bhm_clash": {
       "generated": 8,
