@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1121_SeniorMimicry_Part_12_1221_112128.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_SeniorMimicry_Part_12_1221_112128.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 12,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 12: Makra Ka BHM Mimicry Kaand",
+      "episode_title": "Makra Ka BHM Mimicry Kaand",
+      "caption": "🎖️ Makra Ka BHM Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #12)\n\n🔥 Nakal mein akal chahiye varna band baj jati hai, jab asli sher aata hai to sari hoshiyari nikal jati hai.\n\n🎵 Vibe: Funny Haryanvi instrumental with a sudden record scratch\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimimicry #comedyindia",
+      "dialogue": "Makra: Oye dhakkano! Pet bahar, chhati andar... sharam karo! Ye fauj hai ya tumhare chacha ka dhabba? Billa: Abe ruk! / Makra: Oye Billa! Tu aise dekh raha hai jaise maine teri bhains chura li! Discipline lao varna murga bana dunga!! / BHM: Makra! Mera pet itna bada hai ya kismat kharab hai? Makra: Sahab... main yoga ki weight-loss pose sikha raha!",
+      "viral_hook_banner": "BHM KI NAKAL BHARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797832688.5534372,
+      "created_at": "21 Dec 2026, 11:28 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -3125,7 +3148,7 @@
       "ig_media_pk": "4056325582155198802"
     }
   ],
-  "updated_epoch": 1797818341.1065397,
+  "updated_epoch": 1797832689.8977027,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
