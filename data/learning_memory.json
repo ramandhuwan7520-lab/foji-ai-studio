@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "21 Dec 2026, 09:28 PM IST",
-  "updated_epoch": 1797868708.631713,
-  "total_recorded": 66,
+  "updated_at": "22 Dec 2026, 12:33 AM IST",
+  "updated_epoch": 1797879812.8610692,
+  "total_recorded": 67,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1521,6 +1521,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_UnitRagda_Part_12_1222_002211.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 12,
+      "story_clips": 2,
+      "episode_title": "Makra Ka GPS Front Roll Ragda",
+      "hook_banner": "MAKRA KA GPS RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Ye front roll hai ya jalebi? Makra: Ustad ji, mera GPS rasta bhatak gaya, isliye tedha gaya! / Ustad: GPS kharab hai? Murga ban aur antenna upar kar! Makra: Ustad",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797879812.8609626,
+      "created_at": "22 Dec 2026, 12:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1590,7 +1613,7 @@
       "avg_qa": 98.0
     },
     "unit_ragda": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
