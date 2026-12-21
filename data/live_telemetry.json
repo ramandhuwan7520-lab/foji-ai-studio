@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 19.5s stitched MP4 (8.34 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 19.5s stitched MP4 (8.34 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1797832274.0258985,
   "live_logs": [
-    "[11:25:07 AM] ✅ Scene 2/3 UNIQUE clip verified (10.0s | sha=2f7d03dc)!",
     "[11:25:07 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[11:25:08 AM] Starting Scene 3/3 in the same Gemini chat...",
     "[11:25:08 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[11:26:44 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1797832604.mp4...",
     "[11:26:50 AM] ✅ Scene 3/3 UNIQUE clip verified (20.0s | sha=c73b738f)!",
     "[11:26:50 AM] 🌟 SMART DURATION CHECK: Final video is 20.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
-    "[11:26:52 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+    "[11:26:52 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
+    "[11:27:05 AM] FFmpeg done (19.5s, 8.34 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1797832612.3439722,
-  "updated_at": "11:26:52 AM IST"
+  "epoch": 1797832625.3219492,
+  "updated_at": "11:27:05 AM IST"
 }
