@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "21 Dec 2026, 12:33 AM IST",
-  "updated_epoch": 1797793418.3441627,
-  "total_recorded": 62,
+  "updated_at": "21 Dec 2026, 06:28 AM IST",
+  "updated_epoch": 1797814704.4826052,
+  "total_recorded": 63,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1429,6 +1429,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 12,
+      "story_clips": 1,
+      "episode_title": "Makra Aur CHM Ka Fan Kaand",
+      "hook_banner": "MAKRA VS CHM ROAST",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Oye Makra! Meri trunk pe baith ke mera hi pankha kyu fook raha hai? Makra: Sahab, pankha garam ho! / CHM: Paseene se thanda? Abe ye unit hai ya tera mama ka khet? Neeche utar ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797814704.4825375,
+      "created_at": "21 Dec 2026, 06:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1462,10 +1485,10 @@
       "avg_qa": 96.6
     },
     "chm_bhm_clash": {
-      "generated": 8,
+      "generated": 9,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.0
+      "avg_qa": 96.2
     },
     "senior_mimicry": {
       "generated": 8,
