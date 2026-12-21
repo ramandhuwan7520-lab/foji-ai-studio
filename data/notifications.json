@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797814704484",
-    "type": "success",
-    "title": "Pro Master 18s Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 12: Makra Aur CHM Ka Fan Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:28 AM",
+    "id": "notif_1797818319803",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4 locked for 04 Feb 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:28 AM",
     "date_str": "21 Dec 2026",
-    "timestamp": 1797814704.4846718
+    "timestamp": 1797818319.8030705
   },
   {
     "id": "notif_1797797063945",
