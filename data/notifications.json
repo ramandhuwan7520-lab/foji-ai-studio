@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1797879812863",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Ustad Ka Ragda & Punishment — Part 12: Makra Ka GPS Front Roll Ragda | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "12:33 AM",
+    "id": "notif_1797883429671",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_022_UnitRagda_Part_12_1222_002211.mp4 locked for 08 Feb 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "01:33 AM",
     "date_str": "22 Dec 2026",
-    "timestamp": 1797879812.8634338
+    "timestamp": 1797883429.671779
   },
   {
     "id": "notif_1797872340743",
