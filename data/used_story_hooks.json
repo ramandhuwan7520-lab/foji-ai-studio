@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-03 16:08",
-    "track": "fauji_emotions",
-    "title": "Fauji Emotions, Dosti & Pride — Part 3: Maa Ki Roti Aur Fauji Yaari",
-    "loc": "",
-    "d1": "Sonu: Oye Makra! Akela kya soongh raha hai? Laddoo chhupa raha hai kya? Makra: Laddoo nahi bhai, Maa ke hath ki thandi!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-03 16:24",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 3: Diwali Night Duty Aur Fauji Dosti",
@@ -797,6 +789,14 @@
     "title": "Seniors & Ustad Ki Mimicry — Part 12: Makra Ka BHM Mimicry Kaand",
     "loc": "",
     "d1": "Makra: Oye dhakkano! Pet bahar, chhati andar... sharam karo! Ye fauj hai ya tumhare chacha ka dhabba? Billa: Abe ruk!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-21 16:22",
+    "track": "dosto_ki_backchodi",
+    "title": "Dosto Ki Backchodi & Army Fun — Part 12: Makra Ka Centrifugal Washing Machine",
+    "loc": "",
+    "d1": "Billa: Abe Makra! Ye fan pe socks kyu latkaye hain? Makra: Abe dhakkan, isse centrifugal force se saari badboo nikal!",
     "d2": ""
   }
 ]
