@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "21 Dec 2026, 04:34 PM IST",
-  "updated_epoch": 1797851043.487003,
-  "total_recorded": 65,
+  "updated_at": "21 Dec 2026, 09:28 PM IST",
+  "updated_epoch": 1797868708.631713,
+  "total_recorded": 66,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1498,6 +1498,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_TrainingUstad_Part_12_1221_212233.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 12,
+      "story_clips": 3,
+      "episode_title": "Makra Ka Digital Boot Polish",
+      "hook_banner": "MAKRA KA DIGITAL SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra! Itne chamkile joote? Kya scam hai? Ustad, ye pasina hai! Meri kismat aur vardi dono chamak rahi hain! / Tera pasina nahi, ye mirror pakda gaya! Kya bakchodi hai? Ustad! Ye d",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797868708.6315665,
+      "created_at": "21 Dec 2026, 09:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1561,7 +1584,7 @@
       "avg_qa": 92.7
     },
     "training_ustad": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
