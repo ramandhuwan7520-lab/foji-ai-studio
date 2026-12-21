@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 2 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 29.1s stitched MP4 (12.13 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 29.1s stitched MP4 (12.13 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1797879114.1370564,
   "live_logs": [
-    "[12:28:19 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[12:30:14 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
     "[12:30:14 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[12:30:14 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[12:30:51 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[12:32:45 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
     "[12:32:47 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
-    "[12:32:47 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)"
+    "[12:32:47 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
+    "[12:33:07 AM] FFmpeg done (29.1s, 12.13 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1797879767.1809335,
-  "updated_at": "12:32:47 AM IST"
+  "epoch": 1797879787.3755608,
+  "updated_at": "12:33:07 AM IST"
 }
