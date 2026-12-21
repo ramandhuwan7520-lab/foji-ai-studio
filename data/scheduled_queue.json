@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 12,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 12: Makra Aur CHM Ka Fan Kaand",
-      "episode_title": "Makra Aur CHM Ka Fan Kaand",
-      "caption": "🎖️ Makra Aur CHM Ka Fan Kaand | CHM / BHM Se Ladai & Mazak (Part #12)\n\n🔥 Duty pe dushman ki hadd tod dete hain,\nAur jab CHM gussa kare, toh hum rasta mod dete hain!\n\n🎵 Vibe: Fast-paced Haryanvi comic dhol beat with a funny flute whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimasti #chmroast",
-      "dialogue": "CHM: Oye Makra! Meri trunk pe baith ke mera hi pankha kyu fook raha hai? Makra: Sahab, pankha garam ho! / CHM: Paseene se thanda? Abe ye unit hai ya tera mama ka khet? Neeche utar jaldi! Makra: Sahab, mama ke! / CHM: Zabaan mat lada! Kal parade mein tujhe itna bhagaunga ki paseena rasta bhool jayega! Makra: Sahab, bhagane ki tension!",
-      "viral_hook_banner": "MAKRA VS CHM ROAST",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 18.0,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797814702.1059577,
-      "created_at": "21 Dec 2026, 06:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
@@ -1831,6 +1808,37 @@
       "scheduled_iso": "2027-02-03T18:30:00+05:30",
       "scheduled_for": "2027-02-03 18:30:00",
       "scheduled_full_badge": "03 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_622_ChmBhmClash_Part_12_1221_062210.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 12,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 12: Makra Aur CHM Ka Fan Kaand",
+      "episode_title": "Makra Aur CHM Ka Fan Kaand",
+      "caption": "🎖️ Makra Aur CHM Ka Fan Kaand | CHM / BHM Se Ladai & Mazak (Part #12)\n\n🔥 Duty pe dushman ki hadd tod dete hain,\nAur jab CHM gussa kare, toh hum rasta mod dete hain!\n\n🎵 Vibe: Fast-paced Haryanvi comic dhol beat with a funny flute whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimasti #chmroast",
+      "dialogue": "CHM: Oye Makra! Meri trunk pe baith ke mera hi pankha kyu fook raha hai? Makra: Sahab, pankha garam ho! / CHM: Paseene se thanda? Abe ye unit hai ya tera mama ka khet? Neeche utar jaldi! Makra: Sahab, mama ke! / CHM: Zabaan mat lada! Kal parade mein tujhe itna bhagaunga ki paseena rasta bhool jayega! Makra: Sahab, bhagane ki tension!",
+      "viral_hook_banner": "MAKRA VS CHM ROAST",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 18.0,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797814702.1059577,
+      "created_at": "21 Dec 2026, 06:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-04_06:30",
+      "scheduled_epoch": 1801702800.0,
+      "scheduled_display": "04 Feb 2027 at 06:30 AM IST",
+      "date_label": "04 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-04T06:30:00+05:30",
+      "scheduled_for": "2027-02-04 06:30:00",
+      "scheduled_full_badge": "04 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3117,7 +3125,7 @@
       "ig_media_pk": "4056325582155198802"
     }
   ],
-  "updated_epoch": 1797814702.7667985,
+  "updated_epoch": 1797818316.8899186,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
