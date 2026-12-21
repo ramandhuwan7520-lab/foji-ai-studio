@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_2122_TrainingUstad_Part_12_1221_212233.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_TrainingUstad_Part_12_1221_212233.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 12,
+      "emotion_name": "Agniveer Training & Discipline — Part 12: Makra Ka Digital Boot Polish",
+      "episode_title": "Makra Ka Digital Boot Polish",
+      "caption": "🎖️ Makra Ka Digital Boot Polish | Agniveer Training & Discipline (Part #12)\n\n🔥 Joote chamkane mein dimag lagaya, par ustad ne pakad liya mera khel, Fauji training mein shortcut nahi chalta, yahan mehnat hi karti hai mail!\n\n🎵 Vibe: High-energy Haryanvi dhol beat with whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#mondaymotivation #agniveerbharti #indianarmy #divisioncomedy #faujilife #armyreels #desifauji #viralreels #makracomedy #ustadkaragda",
+      "dialogue": "Makra! Itne chamkile joote? Kya scam hai? Ustad, ye pasina hai! Meri kismat aur vardi dono chamak rahi hain! / Tera pasina nahi, ye mirror pakda gaya! Kya bakchodi hai? Ustad! Ye digital India ka smart polish shortcut hai! / Ab digital nahi, asli ragda hoga! Baahar nikal! Ustad, software update maang raha tha, aapne toh system format kar diya!",
+      "viral_hook_banner": "MAKRA KA DIGITAL SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.33,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797868705.8855512,
+      "created_at": "21 Dec 2026, 09:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
@@ -3157,7 +3180,7 @@
       "ig_media_pk": "4057050418049544093"
     }
   ],
-  "updated_epoch": 1797858202.580067,
+  "updated_epoch": 1797868706.7883246,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
