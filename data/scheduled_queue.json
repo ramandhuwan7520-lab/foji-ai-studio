@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1622_DostoKiBackchodi_Part_12_1221_162236.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_DostoKiBackchodi_Part_12_1221_162236.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 12,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 12: Makra Ka Centrifugal Washing Machine",
+      "episode_title": "Makra Ka Centrifugal Washing Machine",
+      "caption": "🎖️ Makra Ka Centrifugal Washing Machine | Dosto Ki Backchodi & Army Fun (Part #12)\n\n🔥 Dosti apni pakki hai par laundry apni kacchi hai,\nMakra ki akal dekho, socks se banayi chassi hai!\n\n🎵 Vibe: Fast-paced Haryanvi folk beat with dholak and funny sound effects\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujibackchodi #armyfunny",
+      "dialogue": "Billa: Abe Makra! Ye fan pe socks kyu latkaye hain? Makra: Abe dhakkan, isse centrifugal force se saari badboo nikal! / Billa: Abe oye! Tera ek juraab BHM ki chaai mein gira! Makra: Kya? Fan band kar, varna court martial pakka! / Billa: Bhaag Makra! BHM pooch raha hai Socks-Soup kisne banaya? Makra: Bol dena wo rumaal tha, jo hawa mein udd!",
+      "viral_hook_banner": "SOCKS SOUP KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797851040.8398633,
+      "created_at": "21 Dec 2026, 04:34 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4",
@@ -3146,7 +3169,7 @@
       "ig_media_pk": "4056868704585233443"
     }
   ],
-  "updated_epoch": 1797836486.0665805,
+  "updated_epoch": 1797851041.6829774,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
