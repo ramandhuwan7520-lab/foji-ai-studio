@@ -25,27 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
-      "video_file": "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
-      "title": "Seniors & Ustad Ki Mimicry — Part 2: CHM Ki Chaal Aur Makra Ka Bawaal",
-      "track_id": "senior_mimicry",
-      "part_number": 2,
-      "dialogue": "Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'",
-      "shayari": "उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!",
-      "caption": "🎖️ Part 2: CHM Ki Chaal Aur Makra Ka Bawaal | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! CHM Sahab ka danda dekhke saans phoolti hai?' CHM: 'Saans toh ab phoolegi Makra, do sau sit-ups shuru kar!'\"\n\n🔥 उस्ताद की नक़ल उतार कर शेखी बघार रहा था जवान,\nपीछे मुड़कर देखा तो यमराज बनके खड़े थे हवलदार जान!\n\n🎵 Vibe: Upbeat desi Haryanvi comic horn roll dropping into a heavy ragda march beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #armymimicry #ragdatime",
-      "created_at": "02 Dec 2026, 06:27 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-22_06:30",
-      "scheduled_epoch": 1797901200.0,
-      "scheduled_display": "22 Dec 2026 at 06:30 AM IST",
-      "date_label": "22 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-22T06:30:00+05:30",
-      "scheduled_for": "2026-12-22 06:30:00",
-      "scheduled_full_badge": "22 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "video_file": "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
       "track_id": "firing_ops_reality",
@@ -3242,7 +3221,7 @@
       "ig_media_pk": "4057050418049544093"
     }
   ],
-  "updated_epoch": 1797901088.7492485,
+  "updated_epoch": 1797901207.5087006,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4650,6 +4629,7 @@
     "Video_191_ChmBhmClash_Part_02_1202_062021.mp4",
     "Video_PRO3C_621_SeniorMimicry_Part_06_1208_062143.mp4",
     "Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
-    "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4"
+    "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4",
+    "Video_193_SeniorMimicry_Part_02_1202_062446.mp4"
   ]
 }
