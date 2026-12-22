@@ -2124,7 +2124,7 @@
     "scheduled_iso": "2027-02-08T18:30:00+05:30",
     "scheduled_for": "2027-02-08 18:30:00",
     "scheduled_full_badge": "08 Feb 2027 • 06:30 PM IST",
-    "locked_at": 1797883435.5836015
+    "locked_at": 1797883442.0916493
   },
   "Video_PRO3C_621_FiringOpsReality_Part_12_1222_062150.mp4": {
     "video_file": "Video_PRO3C_621_FiringOpsReality_Part_12_1222_062150.mp4",
@@ -2148,14 +2148,14 @@
     "created_at": "22 Dec 2026, 06:28 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-02-09_18:30",
-    "scheduled_epoch": 1802178000.0,
-    "scheduled_display": "09 Feb 2027 at 06:30 PM IST",
+    "scheduled_slot_key": "2027-02-09_06:30",
+    "scheduled_epoch": 1802134800.0,
+    "scheduled_display": "09 Feb 2027 at 06:30 AM IST",
     "date_label": "09 Feb 2027",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2027-02-09T18:30:00+05:30",
-    "scheduled_for": "2027-02-09 18:30:00",
-    "scheduled_full_badge": "09 Feb 2027 • 06:30 PM IST",
-    "locked_at": 1797904698.7665071
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-02-09T06:30:00+05:30",
+    "scheduled_for": "2027-02-09 06:30:00",
+    "scheduled_full_badge": "09 Feb 2027 • 06:30 AM IST",
+    "locked_at": 1797904713.4029205
   }
 }
