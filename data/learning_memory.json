@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "22 Dec 2026, 11:27 AM IST",
-  "updated_epoch": 1797919033.7651024,
-  "total_recorded": 69,
+  "updated_at": "22 Dec 2026, 04:27 PM IST",
+  "updated_epoch": 1797937072.3780465,
+  "total_recorded": 70,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1590,6 +1590,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 12,
+      "story_clips": 1,
+      "episode_title": "Fauji Ki Asli Diwali",
+      "hook_banner": "FAUJI KI ASLI DIWALI",
+      "bgm_mood": "emotional",
+      "dialogue_preview": "Raju: Abe Makra! Is purani chitthi ko kab tak padhega? Kya ghar ki yaad mein aaj aankhen nam kar raha! / Makra: Yaad nahi Raju, ye zimmedari hai. Maa ne likha hai ki tu wahan khada",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797937072.3779738,
+      "created_at": "22 Dec 2026, 04:27 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1611,10 +1634,10 @@
   ],
   "mode_stats": {
     "fauji_emotions": {
-      "generated": 9,
+      "generated": 10,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.2
+      "avg_qa": 96.4
     },
     "fauji_shayari_chutkule": {
       "generated": 10,
