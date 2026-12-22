@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_021_AgniveerReality_Part_12_1223_002127.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_021_AgniveerReality_Part_12_1223_002127.mp4",
-      "track_id": "agniveer_reality",
-      "track_name": "Agniveer Reality & Desi Swag",
-      "part_number": 12,
-      "emotion_name": "Agniveer Reality & Desi Swag — Part 12: Agniveer Ki Pehli Salary Swag",
-      "episode_title": "Agniveer Ki Pehli Salary Swag",
-      "caption": "🎖️ Agniveer Ki Pehli Salary Swag | Agniveer Reality & Desi Swag (Part #12)\n\n🔥 Tankhah chhoti hai par hausle bade hain,\nHum Agniveer desh ki hifaazat mein sabse aage khade hain.\n\n🎵 Vibe: Desi Haryanvi instrumental with a patriotic flute undertone\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #agniveer #faujiswag #haryanvi #desijazba #armyrealism #explorepage",
-      "dialogue": "BHM: Abe Makra! Phone dekh ke kyu hase hai? Duty bhool gaya? Makra: Sahab, pehli tankhah aayi hai, aaj toh! / BHM: Party kab de raha hai? Saara paisa udayega? Makra: Na sahab! Ye party nahi, bapu ka purana karza aur! / BHM: Maan gaye sher! Zimmedari seekh gaya. Makra: Sahab, Agniveer toh tag hai, par khoon mein wahi purana fauji jazba!",
-      "viral_hook_banner": "AGNIVEER KI PEHLI SALARY",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797965944.8495178,
-      "created_at": "23 Dec 2026, 12:29 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
@@ -2006,6 +1983,37 @@
       "scheduled_iso": "2027-02-12T18:30:00+05:30",
       "scheduled_for": "2027-02-12 18:30:00",
       "scheduled_full_badge": "12 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_021_AgniveerReality_Part_12_1223_002127.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_021_AgniveerReality_Part_12_1223_002127.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 12,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 12: Agniveer Ki Pehli Salary Swag",
+      "episode_title": "Agniveer Ki Pehli Salary Swag",
+      "caption": "🎖️ Agniveer Ki Pehli Salary Swag | Agniveer Reality & Desi Swag (Part #12)\n\n🔥 Tankhah chhoti hai par hausle bade hain,\nHum Agniveer desh ki hifaazat mein sabse aage khade hain.\n\n🎵 Vibe: Desi Haryanvi instrumental with a patriotic flute undertone\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #agniveer #faujiswag #haryanvi #desijazba #armyrealism #explorepage",
+      "dialogue": "BHM: Abe Makra! Phone dekh ke kyu hase hai? Duty bhool gaya? Makra: Sahab, pehli tankhah aayi hai, aaj toh! / BHM: Party kab de raha hai? Saara paisa udayega? Makra: Na sahab! Ye party nahi, bapu ka purana karza aur! / BHM: Maan gaye sher! Zimmedari seekh gaya. Makra: Sahab, Agniveer toh tag hai, par khoon mein wahi purana fauji jazba!",
+      "viral_hook_banner": "AGNIVEER KI PEHLI SALARY",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797965944.8495178,
+      "created_at": "23 Dec 2026, 12:29 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-13_06:30",
+      "scheduled_epoch": 1802480400.0,
+      "scheduled_display": "13 Feb 2027 at 06:30 AM IST",
+      "date_label": "13 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-13T06:30:00+05:30",
+      "scheduled_for": "2027-02-13 06:30:00",
+      "scheduled_full_badge": "13 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3336,7 +3344,7 @@
       "ig_media_pk": "4057775139187711555"
     }
   ],
-  "updated_epoch": 1797965945.279974,
+  "updated_epoch": 1797969555.251428,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
