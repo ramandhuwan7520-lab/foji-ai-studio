@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 12,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 12: Fauji Ki Asli Diwali",
-      "episode_title": "Fauji Ki Asli Diwali",
-      "caption": "🎖️ Fauji Ki Asli Diwali | Fauji Emotions, Dosti & Pride (Part #12)\n\n🔥 Ghar ki galiyon mein tyohar ki raunak hogi zaroor,\nPar vardi ka sukoon humein ghar se dur rakhta hai huzoor.\n\n🎵 Vibe: Soulful Haryanvi flute with a patriotic undertone\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujiemotions #brotherhood",
-      "dialogue": "Raju: Abe Makra! Is purani chitthi ko kab tak padhega? Kya ghar ki yaad mein aaj aankhen nam kar raha! / Makra: Yaad nahi Raju, ye zimmedari hai. Maa ne likha hai ki tu wahan khada hai tabhi hum chain se! / Raju: Sahi kaha bhai! Civil wali Diwali mein diye jalte hain, par hamari vardi mein pura desh roshan hota hai!",
-      "viral_hook_banner": "FAUJI KI ASLI DIWALI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.43,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797937068.7113676,
-      "created_at": "22 Dec 2026, 04:27 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
@@ -1975,6 +1952,37 @@
       "scheduled_iso": "2027-02-10T18:30:00+05:30",
       "scheduled_for": "2027-02-10 18:30:00",
       "scheduled_full_badge": "10 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 12,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 12: Fauji Ki Asli Diwali",
+      "episode_title": "Fauji Ki Asli Diwali",
+      "caption": "🎖️ Fauji Ki Asli Diwali | Fauji Emotions, Dosti & Pride (Part #12)\n\n🔥 Ghar ki galiyon mein tyohar ki raunak hogi zaroor,\nPar vardi ka sukoon humein ghar se dur rakhta hai huzoor.\n\n🎵 Vibe: Soulful Haryanvi flute with a patriotic undertone\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujiemotions #brotherhood",
+      "dialogue": "Raju: Abe Makra! Is purani chitthi ko kab tak padhega? Kya ghar ki yaad mein aaj aankhen nam kar raha! / Makra: Yaad nahi Raju, ye zimmedari hai. Maa ne likha hai ki tu wahan khada hai tabhi hum chain se! / Raju: Sahi kaha bhai! Civil wali Diwali mein diye jalte hain, par hamari vardi mein pura desh roshan hota hai!",
+      "viral_hook_banner": "FAUJI KI ASLI DIWALI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.43,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797937068.7113676,
+      "created_at": "22 Dec 2026, 04:27 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-11_06:30",
+      "scheduled_epoch": 1802307600.0,
+      "scheduled_display": "11 Feb 2027 at 06:30 AM IST",
+      "date_label": "11 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-11T06:30:00+05:30",
+      "scheduled_for": "2027-02-11 06:30:00",
+      "scheduled_full_badge": "11 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3294,7 +3302,7 @@
       "ig_media_pk": "4057412290653245229"
     }
   ],
-  "updated_epoch": 1797937070.158498,
+  "updated_epoch": 1797940686.9620223,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
