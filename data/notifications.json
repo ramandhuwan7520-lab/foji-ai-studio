@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797901090232",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 12: Makra Ka Keechad Vigilance Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:28 AM",
+    "date_str": "22 Dec 2026",
+    "timestamp": 1797901090.2328348
+  },
+  {
     "id": "notif_1797883460255",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "07:33 AM",
     "date_str": "14 Dec 2026",
     "timestamp": 1797213811.4122427
-  },
-  {
-    "id": "notif_1797213798134",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_621_FiringOpsReality_Part_09_1214_062117.mp4 locked for 09 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "07:33 AM",
-    "date_str": "14 Dec 2026",
-    "timestamp": 1797213798.134873
   }
 ]
