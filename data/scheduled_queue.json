@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2122_FaujiShayariChutkule_Part_12_1222_212210.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2122_FaujiShayariChutkule_Part_12_1222_212210.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 12,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 12: Makra Ki Shayrana Pitai Kaand",
-      "episode_title": "Makra Ki Shayrana Pitai Kaand",
-      "caption": "🎖️ Makra Ki Shayrana Pitai Kaand | Shayari, Desi Songs & Chutkule (Part #12)\n\n🔥 Vardi ka roab hai, dil mein desh ki aan hai,\nMakra ke hathon mein shayari aur Billa ki jaan hai!\n\n🎵 Vibe: Haryanvi Folk Beat with Desi Swag\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
-      "dialogue": "Makra: Oye Billa! Is vardi pe aaj ek aisi shayari thokenge ki tu mera fan ho jayega! Billa: Abe oye! / Makra: Mera dukh tu kya samjhega re, border pe khada banda hi ye dard pehchanta hai! Billa: Border ka pata! / Makra: Zindagi rahi to milenge dobara, varna yaad rakhna ye chehra! Billa: Zindagi chhod, CHM sahab peeche khade hain, ab!",
-      "viral_hook_banner": "MAKRA KI DHASU SHAYARI",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797955130.6803694,
-      "created_at": "22 Dec 2026, 09:28 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
@@ -1975,6 +1952,37 @@
       "scheduled_iso": "2027-02-11T18:30:00+05:30",
       "scheduled_for": "2027-02-11 18:30:00",
       "scheduled_full_badge": "11 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_FaujiShayariChutkule_Part_12_1222_212210.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_FaujiShayariChutkule_Part_12_1222_212210.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 12,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 12: Makra Ki Shayrana Pitai Kaand",
+      "episode_title": "Makra Ki Shayrana Pitai Kaand",
+      "caption": "🎖️ Makra Ki Shayrana Pitai Kaand | Shayari, Desi Songs & Chutkule (Part #12)\n\n🔥 Vardi ka roab hai, dil mein desh ki aan hai,\nMakra ke hathon mein shayari aur Billa ki jaan hai!\n\n🎵 Vibe: Haryanvi Folk Beat with Desi Swag\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
+      "dialogue": "Makra: Oye Billa! Is vardi pe aaj ek aisi shayari thokenge ki tu mera fan ho jayega! Billa: Abe oye! / Makra: Mera dukh tu kya samjhega re, border pe khada banda hi ye dard pehchanta hai! Billa: Border ka pata! / Makra: Zindagi rahi to milenge dobara, varna yaad rakhna ye chehra! Billa: Zindagi chhod, CHM sahab peeche khade hain, ab!",
+      "viral_hook_banner": "MAKRA KI DHASU SHAYARI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1797955130.6803694,
+      "created_at": "22 Dec 2026, 09:28 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-12_06:30",
+      "scheduled_epoch": 1802394000.0,
+      "scheduled_display": "12 Feb 2027 at 06:30 AM IST",
+      "date_label": "12 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-12T06:30:00+05:30",
+      "scheduled_for": "2027-02-12 06:30:00",
+      "scheduled_full_badge": "12 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3305,7 +3313,7 @@
       "ig_media_pk": "4057775139187711555"
     }
   ],
-  "updated_epoch": 1797955131.5862973,
+  "updated_epoch": 1797958740.2881024,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
