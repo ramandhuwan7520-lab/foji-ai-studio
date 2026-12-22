@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "22 Dec 2026, 06:28 AM IST",
-  "updated_epoch": 1797901090.2302299,
-  "total_recorded": 68,
+  "updated_at": "22 Dec 2026, 11:27 AM IST",
+  "updated_epoch": 1797919033.7651024,
+  "total_recorded": 69,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1567,6 +1567,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1120_DutyFatigue_Part_12_1222_112059.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 12,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Triple Duty Pareshani",
+      "hook_banner": "MAKRA KI TRIPLE DUTY",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Oye Makra! Khade-khade so raha hai? Duty hai ya Daadi ka aangan? Makra: Ustad, aankhein band karke dushman ki! / CHM: Aahat sun raha tha? Chal, abhi ration godown ke pachas ka",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797919033.7649472,
+      "created_at": "22 Dec 2026, 11:27 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1642,7 +1665,7 @@
       "avg_qa": 98.0
     },
     "duty_fatigue": {
-      "generated": 2,
+      "generated": 3,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
