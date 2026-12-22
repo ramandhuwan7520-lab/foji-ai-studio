@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797937072380",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Fauji Emotions, Dosti & Pride — Part 12: Fauji Ki Asli Diwali | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "04:27 PM",
+    "date_str": "22 Dec 2026",
+    "timestamp": 1797937072.3802125
+  },
+  {
     "id": "notif_1797922670528",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "01:32 AM",
     "date_str": "15 Dec 2026",
     "timestamp": 1797278555.9549732
-  },
-  {
-    "id": "notif_1797253335989",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_PRO2C_022_SeniorMimicry_Part_05_1206_002200.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:32 PM",
-    "date_str": "14 Dec 2026",
-    "timestamp": 1797253335.9895308
   }
 ]
