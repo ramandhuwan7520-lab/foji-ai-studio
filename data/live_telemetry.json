@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Firing Drill, Ops & Hard Conditions — Part 12: Makra Ka Keechad Vigilance Scam",
-  "qa_badge": "",
-  "started_epoch": 1797900651.0440667,
-  "live_logs": [
-    "[06:20:51 AM] Director started 3-Clip (30s) story on Account #1",
-    "[06:21:51 AM] Script Ready: Makra Ka Keechad Vigilance Scam | Hook: MAKRA KA DESI CAMOUFLAGE",
-    "[06:21:51 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1797900711.9893003,
-  "updated_at": "06:21:51 AM IST"
+  "progress": 26,
+  "updated_at": "06:22:04 AM",
+  "epoch": 1797900724.383826
 }
