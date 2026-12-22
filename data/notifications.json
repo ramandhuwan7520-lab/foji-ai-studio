@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1797940711737",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4 -> 11 Feb 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "05:28 PM",
+    "date_str": "22 Dec 2026",
+    "timestamp": 1797940711.7371697
+  },
+  {
     "id": "notif_1797940696728",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "01:32 AM",
     "date_str": "15 Dec 2026",
     "timestamp": 1797278572.1183183
-  },
-  {
-    "id": "notif_1797278555954",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_021_FaujiShayariChutkule_Part_09_1215_002136.mp4 locked for 11 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "01:32 AM",
-    "date_str": "15 Dec 2026",
-    "timestamp": 1797278555.9549732
   }
 ]
