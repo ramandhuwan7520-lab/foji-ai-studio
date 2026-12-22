@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "22 Dec 2026, 12:33 AM IST",
-  "updated_epoch": 1797879812.8610692,
-  "total_recorded": 67,
+  "updated_at": "22 Dec 2026, 06:28 AM IST",
+  "updated_epoch": 1797901090.2302299,
+  "total_recorded": 68,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1544,6 +1544,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_621_FiringOpsReality_Part_12_1222_062150.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 12,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Keechad Vigilance Scam",
+      "hook_banner": "MAKRA KA DESI CAMOUFLAGE",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Is keechad mein mendak ki tarah kyu baitha hai? Yeh night drill hai ya naha raha hai?! / Ustad: Dushman behosh ho na ho, par teri harkaton se mera BP zaroor badh ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797901090.2301548,
+      "created_at": "22 Dec 2026, 06:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1595,10 +1618,10 @@
       "avg_qa": 96.0
     },
     "firing_ops_reality": {
-      "generated": 8,
+      "generated": 9,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 93.9
+      "avg_qa": 94.4
     },
     "love_meera": {
       "generated": 3,
