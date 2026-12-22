@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "22 Dec 2026, 04:27 PM IST",
-  "updated_epoch": 1797937072.3780465,
-  "total_recorded": 70,
+  "updated_at": "22 Dec 2026, 09:28 PM IST",
+  "updated_epoch": 1797955133.424512,
+  "total_recorded": 71,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1613,6 +1613,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_FaujiShayariChutkule_Part_12_1222_212210.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 12,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Shayrana Pitai Kaand",
+      "hook_banner": "MAKRA KI DHASU SHAYARI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Billa! Is vardi pe aaj ek aisi shayari thokenge ki tu mera fan ho jayega! Billa: Abe oye! / Makra: Mera dukh tu kya samjhega re, border pe khada banda hi ye dard pehchan",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1797955133.4244468,
+      "created_at": "22 Dec 2026, 09:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1640,10 +1663,10 @@
       "avg_qa": 96.4
     },
     "fauji_shayari_chutkule": {
-      "generated": 10,
+      "generated": 11,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.6
+      "avg_qa": 96.7
     },
     "chm_bhm_clash": {
       "generated": 9,
