@@ -1,9 +1,26 @@
 {
-  "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
-  "status": "active",
-  "progress": 26,
-  "updated_at": "06:21:19 AM",
-  "epoch": 1797987079.9288802
+  "step_num": 0,
+  "step_title": "Pro Master Standby",
+  "sub_detail": "Could not verify Gemini login within timeout.",
+  "step_name": "Pro Master Standby",
+  "detail": "Could not verify Gemini login within timeout.",
+  "status": "error",
+  "progress": 0,
+  "pro_master": true,
+  "stage_key": "error",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Foji Love, Meera & Maa — Part 12: Makra Aur Meera Ka Kitchen Ragda",
+  "qa_badge": "",
+  "started_epoch": 1797987055.8126447,
+  "live_logs": [
+    "[06:20:55 AM] Director started 3-Clip (30s) story on Account #1",
+    "[06:21:11 AM] Script Ready: Makra Aur Meera Ka Kitchen Ragda | Hook: MEERA KA DESI RAGDA",
+    "[06:21:11 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[06:21:13 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[06:23:09 AM] Pro Master Standby — Could not verify Gemini login within timeout."
+  ],
+  "epoch": 1797987189.0329804,
+  "updated_at": "06:23:09 AM IST"
 }
