@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798041815182",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 13: Makra Ka SM System Hang Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "09:33 PM",
+    "date_str": "23 Dec 2026",
+    "timestamp": 1798041815.1821547
+  },
+  {
     "id": "notif_1798030946586",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "10:32 PM",
     "date_str": "15 Dec 2026",
     "timestamp": 1797354138.9303896
-  },
-  {
-    "id": "notif_1797354125612",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_2121_DostoKiBackchodi_Part_10_1215_212131.mp4 locked for 15 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "10:32 PM",
-    "date_str": "15 Dec 2026",
-    "timestamp": 1797354125.6128964
   }
 ]
