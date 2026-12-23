@@ -2276,14 +2276,14 @@
     "created_at": "23 Dec 2026, 11:27 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-02-14_06:30",
-    "scheduled_epoch": 1802566800.0,
-    "scheduled_display": "14 Feb 2027 at 06:30 AM IST",
+    "scheduled_slot_key": "2027-02-14_18:30",
+    "scheduled_epoch": 1802610000.0,
+    "scheduled_display": "14 Feb 2027 at 06:30 PM IST",
     "date_label": "14 Feb 2027",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2027-02-14T06:30:00+05:30",
-    "scheduled_for": "2027-02-14 06:30:00",
-    "scheduled_full_badge": "14 Feb 2027 • 06:30 AM IST",
-    "locked_at": 1798009076.9469857
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-02-14T18:30:00+05:30",
+    "scheduled_for": "2027-02-14 18:30:00",
+    "scheduled_full_badge": "14 Feb 2027 • 06:30 PM IST",
+    "locked_at": 1798009078.842239
   }
 }
