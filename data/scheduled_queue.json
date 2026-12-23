@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_022_DostoKiBackchodi_Part_13_1224_002203.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_022_DostoKiBackchodi_Part_13_1224_002203.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 13,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 13: Makra Ka Shahi Laddoo Scam",
-      "episode_title": "Makra Ka Shahi Laddoo Scam",
-      "caption": "🎖️ Makra Ka Shahi Laddoo Scam | Dosto Ki Backchodi & Army Fun (Part #13)\n\n🔥 Ghar ke laddoo aur fauji ki yaari,\nDono hi hote hain sabse bhari!\n\n🎵 Vibe: Desi Haryanvi upbeat instrumental dhol\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #faujifun #milliaryhumor",
-      "dialogue": "Raju: 'Oye Makra! Munh kyu chal raha? Bakra hai kya?' Makra: 'Abe yaadein chaba raha hoon, tu apna kaam kar.' / Raju: 'Yaadein mein ghee ki khushbu? Nikaal laddoo jaldi!' Makra: 'Abe ye dukh-dard ki desi goli hai, gyan mat pel.' / Raju: 'La ek goli mujhe bhi de!' Makra: 'Nahi bhai, tujhe muft-khori ki bimari hai, ye laddoo over-dose kar dega!'",
-      "viral_hook_banner": "MAKRA KA CHORI CHORI LADDOO",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 3,
-      "duration_sec": 28.17,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798052320.4326937,
-      "created_at": "24 Dec 2026, 12:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
@@ -2078,6 +2055,37 @@
       "scheduled_iso": "2027-02-16T18:30:00+05:30",
       "scheduled_for": "2027-02-16 18:30:00",
       "scheduled_full_badge": "16 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_022_DostoKiBackchodi_Part_13_1224_002203.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_022_DostoKiBackchodi_Part_13_1224_002203.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 13,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 13: Makra Ka Shahi Laddoo Scam",
+      "episode_title": "Makra Ka Shahi Laddoo Scam",
+      "caption": "🎖️ Makra Ka Shahi Laddoo Scam | Dosto Ki Backchodi & Army Fun (Part #13)\n\n🔥 Ghar ke laddoo aur fauji ki yaari,\nDono hi hote hain sabse bhari!\n\n🎵 Vibe: Desi Haryanvi upbeat instrumental dhol\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #faujifun #milliaryhumor",
+      "dialogue": "Raju: 'Oye Makra! Munh kyu chal raha? Bakra hai kya?' Makra: 'Abe yaadein chaba raha hoon, tu apna kaam kar.' / Raju: 'Yaadein mein ghee ki khushbu? Nikaal laddoo jaldi!' Makra: 'Abe ye dukh-dard ki desi goli hai, gyan mat pel.' / Raju: 'La ek goli mujhe bhi de!' Makra: 'Nahi bhai, tujhe muft-khori ki bimari hai, ye laddoo over-dose kar dega!'",
+      "viral_hook_banner": "MAKRA KA CHORI CHORI LADDOO",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 28.17,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798052320.4326937,
+      "created_at": "24 Dec 2026, 12:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-17_06:30",
+      "scheduled_epoch": 1802826000.0,
+      "scheduled_display": "17 Feb 2027 at 06:30 AM IST",
+      "date_label": "17 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-17T06:30:00+05:30",
+      "scheduled_for": "2027-02-17 06:30:00",
+      "scheduled_full_badge": "17 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3430,7 +3438,7 @@
       "ig_media_pk": "4058499913274690072"
     }
   ],
-  "updated_epoch": 1798052320.9238734,
+  "updated_epoch": 1798055921.351693,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
