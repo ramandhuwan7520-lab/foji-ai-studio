@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Foji Love, Meera & Maa — Part 12: Makra Aur Meera Ka Kitchen Ragda",
   "qa_badge": "",
   "started_epoch": 1797987055.8126447,
   "live_logs": [
-    "[06:20:55 AM] Director started 3-Clip (30s) story on Account #1"
+    "[06:20:55 AM] Director started 3-Clip (30s) story on Account #1",
+    "[06:21:11 AM] Script Ready: Makra Aur Meera Ka Kitchen Ragda | Hook: MEERA KA DESI RAGDA",
+    "[06:21:11 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1797987055.812684,
-  "updated_at": "06:20:55 AM IST"
+  "epoch": 1797987071.763812,
+  "updated_at": "06:21:11 AM IST"
 }
