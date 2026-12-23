@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1121_LoveMeera_Part_12_1223_112139.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1121_LoveMeera_Part_12_1223_112139.mp4",
-      "track_id": "love_meera",
-      "track_name": "Foji Love, Meera & Maa",
-      "part_number": 12,
-      "emotion_name": "Foji Love, Meera & Maa — Part 12: Makra Ka Home Sentry Kaand",
-      "episode_title": "Makra Ka Home Sentry Kaand",
-      "caption": "🎖️ Makra Ka Home Sentry Kaand | Foji Love, Meera & Maa (Part #12)\n\n🔥 Vardi ki garmi aur tere ishq ka nasha dono bhari hain,\nFoji ki asli chhutti toh bas teri baaton mein jaari hai.\n\n🎵 Vibe: Haryanvi romantic beat with dholak and flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #haryanviculture #faujikapyar",
-      "dialogue": "Meera: Uth ja mere bhole foji, suraj sar pe chadh gaya! Makra: Halt! Password bata, varna front roll lagva doonga! / Meera: Baura gaya hai ke? Meera hoon teri! Ghar pe sentry duty chhod de, varna belan chalega aaj. / Meera: Aaj movie leke chal, varna unit mein shikayat karungi! Makra: Baawli, tere saath toh bina hathiyar jung ladd loon!",
-      "viral_hook_banner": "FOJI KA HOME ATTACK",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 17.87,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798005449.4351172,
-      "created_at": "23 Dec 2026, 11:27 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
@@ -2037,6 +2014,37 @@
       "scheduled_iso": "2027-02-13T18:30:00+05:30",
       "scheduled_for": "2027-02-13 18:30:00",
       "scheduled_full_badge": "13 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1121_LoveMeera_Part_12_1223_112139.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_LoveMeera_Part_12_1223_112139.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 12,
+      "emotion_name": "Foji Love, Meera & Maa — Part 12: Makra Ka Home Sentry Kaand",
+      "episode_title": "Makra Ka Home Sentry Kaand",
+      "caption": "🎖️ Makra Ka Home Sentry Kaand | Foji Love, Meera & Maa (Part #12)\n\n🔥 Vardi ki garmi aur tere ishq ka nasha dono bhari hain,\nFoji ki asli chhutti toh bas teri baaton mein jaari hai.\n\n🎵 Vibe: Haryanvi romantic beat with dholak and flute\n\n🇮🇳 Follow @ai_foji_lovelife for Part #13!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #haryanviculture #faujikapyar",
+      "dialogue": "Meera: Uth ja mere bhole foji, suraj sar pe chadh gaya! Makra: Halt! Password bata, varna front roll lagva doonga! / Meera: Baura gaya hai ke? Meera hoon teri! Ghar pe sentry duty chhod de, varna belan chalega aaj. / Meera: Aaj movie leke chal, varna unit mein shikayat karungi! Makra: Baawli, tere saath toh bina hathiyar jung ladd loon!",
+      "viral_hook_banner": "FOJI KA HOME ATTACK",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 17.87,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798005449.4351172,
+      "created_at": "23 Dec 2026, 11:27 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-14_06:30",
+      "scheduled_epoch": 1802566800.0,
+      "scheduled_display": "14 Feb 2027 at 06:30 AM IST",
+      "date_label": "14 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-14T06:30:00+05:30",
+      "scheduled_for": "2027-02-14 06:30:00",
+      "scheduled_full_badge": "14 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3367,7 +3375,7 @@
       "ig_media_pk": "4057775139187711555"
     }
   ],
-  "updated_epoch": 1798005450.6558928,
+  "updated_epoch": 1798009069.3842313,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
