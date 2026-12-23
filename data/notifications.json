@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798052322739",
+    "type": "success",
+    "title": "Pro Master 28s Reel Ready!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 13: Makra Ka Shahi Laddoo Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "12:28 AM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798052322.7394834
+  },
+  {
     "id": "notif_1798045465682",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "11:33 AM",
     "date_str": "16 Dec 2026",
     "timestamp": 1797401007.2614079
-  },
-  {
-    "id": "notif_1797360735051",
-    "type": "error",
-    "title": "Create Video Limit (Account #1)",
-    "message": "Create Video Not Active on Account #1 — Create video composer ('Describe your video') did not activate (Limit Full)",
-    "status": "error",
-    "time_str": "12:22 AM",
-    "date_str": "16 Dec 2026",
-    "timestamp": 1797360735.0513391
   }
 ]
