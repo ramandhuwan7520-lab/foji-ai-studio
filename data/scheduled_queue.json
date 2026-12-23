@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1621_ChmBhmClash_Part_13_1223_162129.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_ChmBhmClash_Part_13_1223_162129.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 13,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 13: Makra Aur BHM Ka System Check",
-      "episode_title": "Makra Aur BHM Ka System Check",
-      "caption": "🎖️ Makra Aur BHM Ka System Check | CHM / BHM Se Ladai & Mazak (Part #13)\n\n🔥 BHM sahab ki kursi hilti hai jab Makra us pe baithta hai,\nFauji dosti mein maza tabhi hai jab junior senior ko lapet-ta hai!\n\n🎵 Vibe: Savage Haryanvi instrumental beat with a heavy dhol twist\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #haryanviroast #faujimasti",
-      "dialogue": "BHM: Makra! Meri kursi pe baith ke kiska CM ban raha hai? Makra: Sahab, check kar raha tha, aapka bhari-bharkam! / BHM: Zabaan ladata hai? Kal parade mein tera tel nikalunga! Makra: Sahab, tel toh niklega, par kursi ki cheekh sunke! / BHM: Abe ye kursi kyun hil rahi hai? Kya kiya tune? Makra: Sahab, maine toh sirf kursi check kari, par!",
-      "viral_hook_banner": "BHM VS MAKRA ROAST",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798023604.2526166,
-      "created_at": "23 Dec 2026, 04:30 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
@@ -2047,6 +2024,37 @@
       "scheduled_iso": "2027-02-14T18:30:00+05:30",
       "scheduled_for": "2027-02-14 18:30:00",
       "scheduled_full_badge": "14 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_ChmBhmClash_Part_13_1223_162129.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_ChmBhmClash_Part_13_1223_162129.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 13,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 13: Makra Aur BHM Ka System Check",
+      "episode_title": "Makra Aur BHM Ka System Check",
+      "caption": "🎖️ Makra Aur BHM Ka System Check | CHM / BHM Se Ladai & Mazak (Part #13)\n\n🔥 BHM sahab ki kursi hilti hai jab Makra us pe baithta hai,\nFauji dosti mein maza tabhi hai jab junior senior ko lapet-ta hai!\n\n🎵 Vibe: Savage Haryanvi instrumental beat with a heavy dhol twist\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #haryanviroast #faujimasti",
+      "dialogue": "BHM: Makra! Meri kursi pe baith ke kiska CM ban raha hai? Makra: Sahab, check kar raha tha, aapka bhari-bharkam! / BHM: Zabaan ladata hai? Kal parade mein tera tel nikalunga! Makra: Sahab, tel toh niklega, par kursi ki cheekh sunke! / BHM: Abe ye kursi kyun hil rahi hai? Kya kiya tune? Makra: Sahab, maine toh sirf kursi check kari, par!",
+      "viral_hook_banner": "BHM VS MAKRA ROAST",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798023604.2526166,
+      "created_at": "23 Dec 2026, 04:30 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-15_06:30",
+      "scheduled_epoch": 1802653200.0,
+      "scheduled_display": "15 Feb 2027 at 06:30 AM IST",
+      "date_label": "15 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-15T06:30:00+05:30",
+      "scheduled_for": "2027-02-15 06:30:00",
+      "scheduled_full_badge": "15 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3388,7 +3396,7 @@
       "ig_media_pk": "4058318251291113052"
     }
   ],
-  "updated_epoch": 1798023604.7164376,
+  "updated_epoch": 1798027212.4027488,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
