@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798005452763",
-    "type": "success",
-    "title": "Pro Master 18s Reel Ready!",
-    "message": "Foji Love, Meera & Maa — Part 12: Makra Ka Home Sentry Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:27 AM",
+    "id": "notif_1798009072165",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1121_LoveMeera_Part_12_1223_112139.mp4 locked for 14 Feb 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "12:27 PM",
     "date_str": "23 Dec 2026",
-    "timestamp": 1798005452.7639115
+    "timestamp": 1798009072.165129
   },
   {
     "id": "notif_1797969587519",
