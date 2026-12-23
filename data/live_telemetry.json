@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Seniors & Ustad Ki Mimicry — Part 13: Makra Ka SM System Hang Kaand",
-  "qa_badge": "",
-  "started_epoch": 1798041101.3130732,
-  "live_logs": [
-    "[09:26:12 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[09:27:59 PM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[09:27:59 PM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[09:27:59 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[09:28:35 PM] Scene 3 baseline DOM -> videos=3, model_turns=3",
-    "[09:30:22 PM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
-    "[09:30:22 PM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[09:30:22 PM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1798041622.3983018,
-  "updated_at": "09:30:22 PM IST"
+  "progress": 59,
+  "updated_at": "09:31:15 PM",
+  "epoch": 1798041675.3268483
 }
