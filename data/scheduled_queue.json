@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_2121_SeniorMimicry_Part_13_1223_212157.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_2121_SeniorMimicry_Part_13_1223_212157.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 13,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 13: Makra Ka SM System Hang Kaand",
+      "episode_title": "Makra Ka SM System Hang Kaand",
+      "caption": "🎖️ Makra Ka SM System Hang Kaand | Seniors & Ustad Ki Mimicry (Part #13)\n\n🔥 Senior ki nakal mein asali system jab aata hai, \nMakra jaise sheron ka phir dimaag hang ho jaata hai!\n\n🎵 Vibe: Funny Haryanvi upbeat dhol beat with sudden silence\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #senior_mimicry #faujimazak #fauji_comedy #army_life #haryanvi_comedy #explorepage",
+      "dialogue": "Makra: Oye dhakkano! SM Sahab ki chaal dekho. Pet bahar, gardan tedi! Billa: Abe Makra, tu toh asli SM lag! / Makra: Main SM hoon! Agar kisi ne barracks mein bidi pi, toh system hang kar dunga! Billa: Abe peeche dekh! / SM: Oye Makra! Mera system toh fit hai, par teri memory aaj main format karunga. Ground ke bees chakkar! Makra!",
+      "viral_hook_banner": "MAKRA KA SM MIMICRY KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 28.4,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798041812.2736015,
+      "created_at": "23 Dec 2026, 09:33 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
@@ -3376,7 +3399,7 @@
       "ig_media_pk": "4058499913274690072"
     }
   ],
-  "updated_epoch": 1798030943.0172293,
+  "updated_epoch": 1798041813.1315036,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
