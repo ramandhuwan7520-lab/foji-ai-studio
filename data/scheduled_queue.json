@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-      "video_file": "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-      "title": "Dosto Ki Backchodi & Army Fun — Part 2: Mess Ki Kheer Aur Gen-Z Maafi",
-      "track_id": "dosto_ki_backchodi",
-      "part_number": 2,
-      "dialogue": "Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!",
-      "shayari": "Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!",
-      "caption": "🎖️ Part 2: Mess Ki Kheer Aur Gen-Z Maafi | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Mess Cook: Makra! Saari kheer chat kar gaya? Ab CHM ko kya bolega? Makra: Bol dunga Maafi, Gen-Z bhook hai, control nahi hoti!\"\n\n🔥 Kheer churaai hai toh ragda bhi khayenge,\nGen-Z foji hain, maafi maang kar nikal jayenge!\n\n🎵 Vibe: Funny Haryanvi folk beat with a sharp 'Oops' record scratch SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#fojifojan #indianarmy #armybackchodi #faujilife #genzarmy #indianarmyvideo #faujicomedy #explorepage #faujistatus #armyhumor",
-      "created_at": "02 Dec 2026, 06:31 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-23_12:30",
-      "scheduled_epoch": 1798009200.0,
-      "scheduled_display": "23 Dec 2026 at 12:30 PM IST",
-      "date_label": "23 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-23T12:30:00+05:30",
-      "scheduled_for": "2026-12-23 12:30:00",
-      "scheduled_full_badge": "23 Dec 2026 • 12:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
       "track_id": "fauji_emotions",
@@ -3375,7 +3354,7 @@
       "ig_media_pk": "4057775139187711555"
     }
   ],
-  "updated_epoch": 1798009090.4942033,
+  "updated_epoch": 1798009203.878584,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4807,6 +4786,7 @@
     "Video_192_SeniorMimicry_Part_02_1202_062339.mp4",
     "Video_PRO3C_1621_DostoKiBackchodi_Part_06_1208_162102.mp4",
     "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
-    "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4"
+    "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
+    "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4"
   ]
 }
