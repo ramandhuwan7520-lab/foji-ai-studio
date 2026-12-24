@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 38.5s stitched MP4 (14.4 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 38.5s stitched MP4 (14.4 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 38.5s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 38.5s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Agniveer Training & Discipline — Part 13: Makra Ka Invisible Pull-up Kaand",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798073464.9820576,
   "live_logs": [
-    "[06:31:30 AM] ⚠️ Scene 3 failed (retryable_error: I'm having a hard time fulfilling your request. Can I help you with something else instead?) -> will retry in SAME chat.",
     "[06:31:30 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[06:31:30 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[06:32:06 AM] Scene 3 baseline DOM -> videos=4, model_turns=5",
     "[06:34:01 AM] ⚠️ Scene 3 failed (retryable_error: I'm having a hard time fulfilling your request. Can I help you with something else instead?) -> will retry in SAME chat.",
     "[06:34:02 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[06:34:02 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[06:34:19 AM] FFmpeg done (38.5s, 14.4 MB) -> Running 9-Frame Vision QA"
+    "[06:34:19 AM] FFmpeg done (38.5s, 14.4 MB) -> Running 9-Frame Vision QA",
+    "[06:34:31 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798074259.4264371,
-  "updated_at": "06:34:19 AM IST"
+  "epoch": 1798074271.3039842,
+  "updated_at": "06:34:31 AM IST"
 }
