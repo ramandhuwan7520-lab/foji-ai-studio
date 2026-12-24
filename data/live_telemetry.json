@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 29.0s stitched MP4 (10.95 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 29.0s stitched MP4 (10.95 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 29.0s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 29.0s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
   "story_title": "Duty Pressure, Fatigue & Pareshani — Part 13: Makra Ki Sleepless Chuna Duty",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798127459.5290706,
   "live_logs": [
-    "[09:25:22 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[09:25:24 PM] Starting Scene 3/3 in the same Gemini chat...",
     "[09:25:24 PM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[09:26:59 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798127819.mp4...",
     "[09:27:05 PM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=68952dcb)!",
     "[09:27:05 PM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[09:27:06 PM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
-    "[09:27:21 PM] FFmpeg done (29.0s, 10.95 MB) -> Running 9-Frame Vision QA"
+    "[09:27:21 PM] FFmpeg done (29.0s, 10.95 MB) -> Running 9-Frame Vision QA",
+    "[09:28:14 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798127841.1932788,
-  "updated_at": "09:27:21 PM IST"
+  "epoch": 1798127894.886781,
+  "updated_at": "09:28:14 PM IST"
 }
