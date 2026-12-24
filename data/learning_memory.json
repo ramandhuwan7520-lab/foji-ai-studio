@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "24 Dec 2026, 04:33 PM IST",
-  "updated_epoch": 1798110219.5148861,
-  "total_recorded": 79,
+  "updated_at": "24 Dec 2026, 09:28 PM IST",
+  "updated_epoch": 1798127907.4945042,
+  "total_recorded": 80,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1820,6 +1820,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 13,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Sleepless Chuna Duty",
+      "hook_banner": "MAKRA KA SLEEPLESS RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Havildar: Oye Makra! Aankh khol saale! Makra: Ustad, dimaag border pe tha, bas do minute ki jhalki le raha tha! / Havildar: Sharir fatigue mein laga! Ye balti utha! Makra: Ustad, i",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798127907.4944417,
+      "created_at": "24 Dec 2026, 09:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1895,7 +1918,7 @@
       "avg_qa": 98.0
     },
     "duty_fatigue": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
