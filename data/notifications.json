@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798110219517",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 13: Makra Ka Desi Night Vision Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:33 PM",
+    "id": "notif_1798113824527",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4 locked for 20 Feb 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:33 PM",
     "date_str": "24 Dec 2026",
-    "timestamp": 1798110219.51762
+    "timestamp": 1798113824.5275335
   },
   {
     "id": "notif_1798095571753",
