@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "24 Dec 2026, 12:28 AM IST",
-  "updated_epoch": 1798052322.736871,
-  "total_recorded": 76,
+  "updated_at": "24 Dec 2026, 06:34 AM IST",
+  "updated_epoch": 1798074285.5606012,
+  "total_recorded": 77,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1751,6 +1751,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_621_TrainingUstad_Part_13_1224_062124.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 13,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Invisible Pull-up Kaand",
+      "hook_banner": "USTAD KA DIGITAL RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Abe oye Makra! Ye bar pe latak ke dhoop sek raha hai ya pull-up maarega? Makra: Ustad ji, main! / Ustad: Invisible pull-up? Saale, ye naya system kab se aaya? Makra: Jab se ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798074285.5604615,
+      "created_at": "24 Dec 2026, 06:34 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1814,7 +1837,7 @@
       "avg_qa": 94.0
     },
     "training_ustad": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
