@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4",
-      "track_id": "firing_ops_reality",
-      "track_name": "Firing Drill, Ops & Hard Conditions",
-      "part_number": 13,
-      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 13: Makra Ka Desi Night Vision Kaand",
-      "episode_title": "Makra Ka Desi Night Vision Kaand",
-      "caption": "🎖️ Makra Ka Desi Night Vision Kaand | Firing Drill, Ops & Hard Conditions (Part #13)\n\n🔥 Dushman ki aahat pe jo kaanp jaye wo fauji nahi, \nAur jo Makra ki bakchodi pe na hase wo mauji nahi!\n\n🎵 Vibe: Fast-paced Haryanvi folk beat with heavy dholak and funny whistle sounds.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujimasti #desicomedy #nightdrill #armyhumor",
-      "dialogue": "Ustad: Oye Makra! Ye night drill hai, aankh band karke sapne kyun dekh raha? Makra: Ustad, ye desi night vision! / Ustad: Baavli pooch, focus ke chakkar mein poora tharthara kyun raha hai? Makra: Ustad, dushman ki aahat pehchanne ko sharir! / Ustad: Vibration nahi, tera system hang hai! Ghar jaake phone chala, yahan sirf hosh chala! Makra: Ji Ustad, vibration abhi!",
-      "viral_hook_banner": "MAKRA KA SYSTEM HANG",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798110217.2106597,
-      "created_at": "24 Dec 2026, 04:33 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
@@ -2150,6 +2127,37 @@
       "scheduled_iso": "2027-02-19T18:30:00+05:30",
       "scheduled_for": "2027-02-19 18:30:00",
       "scheduled_full_badge": "19 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 13,
+      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 13: Makra Ka Desi Night Vision Kaand",
+      "episode_title": "Makra Ka Desi Night Vision Kaand",
+      "caption": "🎖️ Makra Ka Desi Night Vision Kaand | Firing Drill, Ops & Hard Conditions (Part #13)\n\n🔥 Dushman ki aahat pe jo kaanp jaye wo fauji nahi, \nAur jo Makra ki bakchodi pe na hase wo mauji nahi!\n\n🎵 Vibe: Fast-paced Haryanvi folk beat with heavy dholak and funny whistle sounds.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujimasti #desicomedy #nightdrill #armyhumor",
+      "dialogue": "Ustad: Oye Makra! Ye night drill hai, aankh band karke sapne kyun dekh raha? Makra: Ustad, ye desi night vision! / Ustad: Baavli pooch, focus ke chakkar mein poora tharthara kyun raha hai? Makra: Ustad, dushman ki aahat pehchanne ko sharir! / Ustad: Vibration nahi, tera system hang hai! Ghar jaake phone chala, yahan sirf hosh chala! Makra: Ji Ustad, vibration abhi!",
+      "viral_hook_banner": "MAKRA KA SYSTEM HANG",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798110217.2106597,
+      "created_at": "24 Dec 2026, 04:33 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-20_06:30",
+      "scheduled_epoch": 1803085200.0,
+      "scheduled_display": "20 Feb 2027 at 06:30 AM IST",
+      "date_label": "20 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-20T06:30:00+05:30",
+      "scheduled_for": "2027-02-20 06:30:00",
+      "scheduled_full_badge": "20 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3513,7 +3521,7 @@
       "ig_media_pk": "4058861808041218927"
     }
   ],
-  "updated_epoch": 1798110217.828309,
+  "updated_epoch": 1798113820.8889139,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
