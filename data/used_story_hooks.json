@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-05 06:20",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 4: Makra Ki Keechad Wali Drill",
-    "loc": "",
-    "d1": "Ustad: Abe Makra! Keechad mein sandbag sar par rakh ke kya tamasha banaya? Makra: Desi raincoat hai, Ustad!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-05 11:20",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 4: Sacchi Yaari Aur Vardi Ki Kasam",
@@ -797,6 +789,14 @@
     "title": "Duty Pressure, Fatigue & Pareshani — Part 13: Makra Ki Sleepless Chuna Duty",
     "loc": "",
     "d1": "Havildar: Oye Makra! Aankh khol saale! Makra: Ustad, dimaag border pe tha, bas do minute ki jhalki le raha tha!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-25 00:21",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 13: Makra Ki Fauji Dosti Ka Saboot",
+    "loc": "",
+    "d1": "Raju: Bhai Makra, behen ki shaadi hai par meri chhutti cancel! Makra: Abe ro mat! Mera pass le, tu jaayega!",
     "d2": ""
   }
 ]
