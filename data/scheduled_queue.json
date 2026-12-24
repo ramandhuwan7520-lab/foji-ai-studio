@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_621_TrainingUstad_Part_13_1224_062124.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_621_TrainingUstad_Part_13_1224_062124.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 13,
+      "emotion_name": "Agniveer Training & Discipline — Part 13: Makra Ka Invisible Pull-up Kaand",
+      "episode_title": "Makra Ka Invisible Pull-up Kaand",
+      "caption": "🎖️ Makra Ka Invisible Pull-up Kaand | Agniveer Training & Discipline (Part #13)\n\n🔥 Vardi ki shaan mein hum dushman ko dhool chatate hain,\nAur jab Ustad ragda de, toh hum dimaag se pull-up lagate hain!\n\n🎵 Vibe: High-energy Haryanvi dhol beats with a funny whistle twist\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #agniveer #desi_comedy",
+      "dialogue": "Ustad: Abe oye Makra! Ye bar pe latak ke dhoop sek raha hai ya pull-up maarega? Makra: Ustad ji, main! / Ustad: Invisible pull-up? Saale, ye naya system kab se aaya? Makra: Jab se aapne kaha tha ki fauji ki taqat! / Ustad: Achha? Toh ab dimaag se invisible ragda bhi kha! Chal bees baar gol ghoom! Makra: Ustad ji, dimaag toh!",
+      "viral_hook_banner": "USTAD KA DIGITAL RAGDA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 38.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798074282.9753387,
+      "created_at": "24 Dec 2026, 06:34 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
@@ -3428,7 +3451,7 @@
       "ig_media_pk": "4058861808041218927"
     }
   ],
-  "updated_epoch": 1798074083.1859136,
+  "updated_epoch": 1798074283.8494246,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4895,7 +4918,6 @@
     "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
     "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
     "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-    "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
-    "Video_197_FiringOpsReality_Part_02_1202_112027.mp4"
+    "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4"
   ]
 }
