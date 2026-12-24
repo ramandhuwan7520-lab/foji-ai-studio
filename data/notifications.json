@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798077904787",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO2C_621_TrainingUstad_Part_13_1224_062124.mp4 -> 18 Feb 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "07:35 AM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798077904.7872307
+  },
+  {
     "id": "notif_1798077890252",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
@@ -788,15 +798,5 @@
     "time_str": "06:32 PM",
     "date_str": "16 Dec 2026",
     "timestamp": 1797426151.1584597
-  },
-  {
-    "id": "notif_1797404657592",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4 -> 16 Jan 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "12:34 PM",
-    "date_str": "16 Dec 2026",
-    "timestamp": 1797404657.5924675
   }
 ]
