@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
-      "video_file": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4",
-      "title": "Firing Drill, Ops & Hard Conditions — Part 2: Tapti Ret aur Fauji Tevar",
-      "track_id": "firing_ops_reality",
-      "part_number": 2,
-      "dialogue": "Ustad: Makra! Is tapti dhoop mein Gen-Z ki tarah maafi mangega? Makra: Ustad, Fauji ke naseeb mein sirf paseena hota hai, maafi nahi!",
-      "shayari": "Garmi toh jism jalaati hai, par vardi rooh ko thandak deti hai, \nHum mitti ke wo sher hain, jinke naseeb mein sirf vijay hoti hai.",
-      "caption": "🎖️ Part 2: Tapti Ret aur Fauji Tevar | Firing Drill, Ops & Hard Conditions\n\n🗣️ \"Ustad: Makra! Is tapti dhoop mein Gen-Z ki tarah maafi mangega? Makra: Ustad, Fauji ke naseeb mein sirf paseena hota hai, maafi nahi!\"\n\n🔥 Garmi toh jism jalaati hai, par vardi rooh ko thandak deti hai, \nHum mitti ke wo sher hain, jinke naseeb mein sirf vijay hoti hai.\n\n🎵 Vibe: High-energy cinematic percussion with a deep bass sub-thump.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #desertops #faujiattitude #agniveer #armyready #grit #militarism #hindustan #savagearmy #fauji",
-      "created_at": "02 Dec 2026, 11:23 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-24_06:30",
-      "scheduled_epoch": 1798074000.0,
-      "scheduled_display": "24 Dec 2026 at 06:30 AM IST",
-      "date_label": "24 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-24T06:30:00+05:30",
-      "scheduled_for": "2026-12-24 06:30:00",
-      "scheduled_full_badge": "24 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "video_file": "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
       "track_id": "fauji_shayari_chutkule",
@@ -3438,7 +3417,7 @@
       "ig_media_pk": "4058499913274690072"
     }
   ],
-  "updated_epoch": 1798055946.6896107,
+  "updated_epoch": 1798074006.4068718,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -4894,6 +4873,7 @@
     "Video_193_SeniorMimicry_Part_02_1202_062446.mp4",
     "Video_PRO3C_621_FiringOpsReality_Part_06_1209_062111.mp4",
     "Video_195_DostoKiBackchodi_Part_02_1202_062739.mp4",
-    "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4"
+    "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
+    "Video_197_FiringOpsReality_Part_02_1202_112027.mp4"
   ]
 }
