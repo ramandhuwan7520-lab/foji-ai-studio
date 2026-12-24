@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798131546524",
+    "type": "success",
+    "title": "Auto-Scheduled (1h)",
+    "message": "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4 -> 21 Feb 2027 at 06:30 PM IST",
+    "status": "schedule",
+    "time_str": "10:29 PM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798131546.5245986
+  },
+  {
     "id": "notif_1798131532597",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
