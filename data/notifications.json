@@ -1,13 +1,23 @@
 [
   {
-    "id": "notif_1798074285562",
-    "type": "success",
-    "title": "Pro Master 39s Reel Ready!",
-    "message": "Agniveer Training & Discipline — Part 13: Makra Ka Invisible Pull-up Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:34 AM",
+    "id": "notif_1798077890252",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_621_TrainingUstad_Part_13_1224_062124.mp4 locked for 18 Feb 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:34 AM",
     "date_str": "24 Dec 2026",
-    "timestamp": 1798074285.5623024
+    "timestamp": 1798077890.2523768
+  },
+  {
+    "id": "notif_1798074087787",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:31 AM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798074087.787886
   },
   {
     "id": "notif_1798055949845",
@@ -788,15 +798,5 @@
     "time_str": "12:34 PM",
     "date_str": "16 Dec 2026",
     "timestamp": 1797404657.5924675
-  },
-  {
-    "id": "notif_1797404639751",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_1121_TrainingUstad_Part_10_1216_112136.mp4 locked for 16 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "12:33 PM",
-    "date_str": "16 Dec 2026",
-    "timestamp": 1797404639.7519262
   }
 ]
