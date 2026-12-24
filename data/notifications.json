@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798127907496",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Duty Pressure, Fatigue & Pareshani — Part 13: Makra Ki Sleepless Chuna Duty | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "09:28 PM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798127907.4962783
+  },
+  {
     "id": "notif_1798117370288",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "12:33 PM",
     "date_str": "17 Dec 2026",
     "timestamp": 1797491013.0992432
-  },
-  {
-    "id": "notif_1797490999805",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_1121_FiringOpsReality_Part_10_1217_112101.mp4 locked for 18 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "12:33 PM",
-    "date_str": "17 Dec 2026",
-    "timestamp": 1797490999.805111
   }
 ]
