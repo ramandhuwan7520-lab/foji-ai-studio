@@ -1,9 +1,29 @@
 {
-  "step_num": 3,
-  "step_title": "\ud83d\ude80 Scene 2/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 2/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 4,
+  "step_title": "Scene 3/3 (Same Chat)",
+  "sub_detail": "Generating Scene 3 in persistent Gemini chat...",
+  "step_name": "Scene 3/3 (Same Chat)",
+  "detail": "Generating Scene 3 in persistent Gemini chat...",
   "status": "active",
-  "progress": 41,
-  "updated_at": "04:28:52 PM",
-  "epoch": 1798109932.5847132
+  "progress": 51,
+  "pro_master": true,
+  "stage_key": "clip_3",
+  "clips_total": 3,
+  "clips_done": 2,
+  "account_slot": 1,
+  "story_title": "Firing Drill, Ops & Hard Conditions — Part 13: Makra Ka Desi Night Vision Kaand",
+  "qa_badge": "",
+  "started_epoch": 1798109454.6967616,
+  "live_logs": [
+    "[04:26:13 PM] Scene 2 baseline DOM -> videos=1, model_turns=2",
+    "[04:28:00 PM] ⚠️ Scene 2 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[04:28:00 PM] Scene 2 retry 2/2 in SAME chat (waiting 35s)...",
+    "[04:28:00 PM] Scene 2/3 Retry: Retrying same prompt in same chat...",
+    "[04:28:36 PM] Scene 2 baseline DOM -> videos=1, model_turns=3",
+    "[04:30:11 PM] Scene 2 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_02_1798110011.mp4...",
+    "[04:30:17 PM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=e4292cd7)!",
+    "[04:30:17 PM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat..."
+  ],
+  "epoch": 1798110017.8812454,
+  "updated_at": "04:30:17 PM IST"
 }
