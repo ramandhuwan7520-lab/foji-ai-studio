@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_021_FaujiEmotions_Part_13_1225_002132.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_021_FaujiEmotions_Part_13_1225_002132.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 13,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 13: Makra Ki Fauji Dosti Ka Saboot",
-      "episode_title": "Makra Ki Fauji Dosti Ka Saboot",
-      "caption": "🎖️ Makra Ki Fauji Dosti Ka Saboot | Fauji Emotions, Dosti & Pride (Part #13)\n\n🔥 वर्दी का मान भी रख लेंगे, निभाएंगे भाई का भी प्यार, \nघर भले ना जाऊं मैं, पर खुश रहेगा मेरा यार।\n\n🎵 Vibe: Emotional patriotic dosti acoustic guitar hum with soft bugle tune\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts",
-      "dialogue": "Raju: Bhai Makra, behen ki shaadi hai par meri chhutti cancel! Makra: Abe ro mat! Mera pass le, tu jaayega! / Raju: Par Makra, teri maa bhi tera rasta dekh rahi! Makra: Maa meri hai toh behen sabki saanjhi hai bhai! / Raju: Teri jaisi dosti kismat se milti hai fauji bhai! Makra: Vardi ka farz baad mein, pehle yaar ka farz!",
-      "viral_hook_banner": "FOJI BHAI KA TYAG",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.17,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798138673.3593957,
-      "created_at": "25 Dec 2026, 12:27 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -2181,6 +2158,37 @@
       "scheduled_iso": "2027-02-21T18:30:00+05:30",
       "scheduled_for": "2027-02-21 18:30:00",
       "scheduled_full_badge": "21 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_021_FaujiEmotions_Part_13_1225_002132.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_021_FaujiEmotions_Part_13_1225_002132.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 13,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 13: Makra Ki Fauji Dosti Ka Saboot",
+      "episode_title": "Makra Ki Fauji Dosti Ka Saboot",
+      "caption": "🎖️ Makra Ki Fauji Dosti Ka Saboot | Fauji Emotions, Dosti & Pride (Part #13)\n\n🔥 वर्दी का मान भी रख लेंगे, निभाएंगे भाई का भी प्यार, \nघर भले ना जाऊं मैं, पर खुश रहेगा मेरा यार।\n\n🎵 Vibe: Emotional patriotic dosti acoustic guitar hum with soft bugle tune\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts",
+      "dialogue": "Raju: Bhai Makra, behen ki shaadi hai par meri chhutti cancel! Makra: Abe ro mat! Mera pass le, tu jaayega! / Raju: Par Makra, teri maa bhi tera rasta dekh rahi! Makra: Maa meri hai toh behen sabki saanjhi hai bhai! / Raju: Teri jaisi dosti kismat se milti hai fauji bhai! Makra: Vardi ka farz baad mein, pehle yaar ka farz!",
+      "viral_hook_banner": "FOJI BHAI KA TYAG",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.17,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798138673.3593957,
+      "created_at": "25 Dec 2026, 12:27 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-22_06:30",
+      "scheduled_epoch": 1803258000.0,
+      "scheduled_display": "22 Feb 2027 at 06:30 AM IST",
+      "date_label": "22 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-22T06:30:00+05:30",
+      "scheduled_for": "2027-02-22 06:30:00",
+      "scheduled_full_badge": "22 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3555,7 +3563,7 @@
       "ig_media_pk": "4059224660929338519"
     }
   ],
-  "updated_epoch": 1798138673.9012306,
+  "updated_epoch": 1798142276.193989,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
