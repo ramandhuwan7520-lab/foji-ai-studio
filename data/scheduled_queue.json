@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
-      "track_id": "duty_fatigue",
-      "track_name": "Duty Pressure, Fatigue & Pareshani",
-      "part_number": 13,
-      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 13: Makra Ki Sleepless Chuna Duty",
-      "episode_title": "Makra Ki Sleepless Chuna Duty",
-      "caption": "🎖️ Makra Ki Sleepless Chuna Duty | Duty Pressure, Fatigue & Pareshani (Part #13)\n\n🔥 Wardi ki shaan mein raatein gawa di humne,\nSote hue bhi chuna lagane ki aadat paa li humne!\n\n🎵 Vibe: Energetic Haryanvi instrumental with a heavy bass dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujilife #ragda #haryanvicomedy #desiswag",
-      "dialogue": "Havildar: Oye Makra! Aankh khol saale! Makra: Ustad, dimaag border pe tha, bas do minute ki jhalki le raha tha! / Havildar: Sharir fatigue mein laga! Ye balti utha! Makra: Ustad, itna chuna ghisa hai ki ab kismat bhi safed ho! / Havildar: Ab seedha PT ground pahunch, inspection hai! Makra: Ustad, Yamraj bhi itni duty nahi karwata, ab sapne mein bhi!",
-      "viral_hook_banner": "MAKRA KA SLEEPLESS RAGDA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.0,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798127905.1572437,
-      "created_at": "24 Dec 2026, 09:28 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -2150,6 +2127,37 @@
       "scheduled_iso": "2027-02-20T18:30:00+05:30",
       "scheduled_for": "2027-02-20 18:30:00",
       "scheduled_full_badge": "20 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 13,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 13: Makra Ki Sleepless Chuna Duty",
+      "episode_title": "Makra Ki Sleepless Chuna Duty",
+      "caption": "🎖️ Makra Ki Sleepless Chuna Duty | Duty Pressure, Fatigue & Pareshani (Part #13)\n\n🔥 Wardi ki shaan mein raatein gawa di humne,\nSote hue bhi chuna lagane ki aadat paa li humne!\n\n🎵 Vibe: Energetic Haryanvi instrumental with a heavy bass dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujilife #ragda #haryanvicomedy #desiswag",
+      "dialogue": "Havildar: Oye Makra! Aankh khol saale! Makra: Ustad, dimaag border pe tha, bas do minute ki jhalki le raha tha! / Havildar: Sharir fatigue mein laga! Ye balti utha! Makra: Ustad, itna chuna ghisa hai ki ab kismat bhi safed ho! / Havildar: Ab seedha PT ground pahunch, inspection hai! Makra: Ustad, Yamraj bhi itni duty nahi karwata, ab sapne mein bhi!",
+      "viral_hook_banner": "MAKRA KA SLEEPLESS RAGDA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.0,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798127905.1572437,
+      "created_at": "24 Dec 2026, 09:28 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-21_06:30",
+      "scheduled_epoch": 1803171600.0,
+      "scheduled_display": "21 Feb 2027 at 06:30 AM IST",
+      "date_label": "21 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-21T06:30:00+05:30",
+      "scheduled_for": "2027-02-21 06:30:00",
+      "scheduled_full_badge": "21 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3524,7 +3532,7 @@
       "ig_media_pk": "4059224660929338519"
     }
   ],
-  "updated_epoch": 1798127905.8448355,
+  "updated_epoch": 1798131505.4860156,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
