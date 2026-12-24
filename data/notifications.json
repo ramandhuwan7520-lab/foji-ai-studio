@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798074087787",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:31 AM",
+    "date_str": "24 Dec 2026",
+    "timestamp": 1798074087.787886
+  },
+  {
     "id": "notif_1798055949845",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:33 PM",
     "date_str": "16 Dec 2026",
     "timestamp": 1797404639.7519262
-  },
-  {
-    "id": "notif_1797404417815_795",
-    "type": "warning",
-    "title": "Scheduled Post Auto-Shifted",
-    "message": "Video_180_DutyFatigue_Part_09_1201_112001.mp4 could not post (Distributed Atomic Lock: Video_180_DutyFatigue_Part_09_1201_112001.mp4 already claimed (HT). Auto-shifted to 16 Dec 2026 at 06:30 PM IST & cascaded queue!",
-    "status": "warning",
-    "time_str": "12:30 PM",
-    "date_str": "16 Dec 2026",
-    "timestamp": 1797404417.8158813
   }
 ]
