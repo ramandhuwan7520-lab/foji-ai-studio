@@ -2368,7 +2368,7 @@
     "scheduled_iso": "2027-02-20T18:30:00+05:30",
     "scheduled_for": "2027-02-20 18:30:00",
     "scheduled_full_badge": "20 Feb 2027 • 06:30 PM IST",
-    "locked_at": 1798113831.6666315
+    "locked_at": 1798113839.2387066
   },
   "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4": {
     "video_file": "Video_PRO3C_2122_DutyFatigue_Part_13_1224_212201.mp4",
@@ -2392,14 +2392,14 @@
     "created_at": "24 Dec 2026, 09:28 PM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-02-21_18:30",
-    "scheduled_epoch": 1803214800.0,
-    "scheduled_display": "21 Feb 2027 at 06:30 PM IST",
+    "scheduled_slot_key": "2027-02-21_06:30",
+    "scheduled_epoch": 1803171600.0,
+    "scheduled_display": "21 Feb 2027 at 06:30 AM IST",
     "date_label": "21 Feb 2027",
-    "time_label": "06:30 PM",
-    "scheduled_iso": "2027-02-21T18:30:00+05:30",
-    "scheduled_for": "2027-02-21 18:30:00",
-    "scheduled_full_badge": "21 Feb 2027 • 06:30 PM IST",
-    "locked_at": 1798131514.5690293
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-02-21T06:30:00+05:30",
+    "scheduled_for": "2027-02-21 06:30:00",
+    "scheduled_full_badge": "21 Feb 2027 • 06:30 AM IST",
+    "locked_at": 1798131534.1089232
   }
 }
