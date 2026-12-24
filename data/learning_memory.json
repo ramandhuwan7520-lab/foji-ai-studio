@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "24 Dec 2026, 06:34 AM IST",
-  "updated_epoch": 1798074285.5606012,
-  "total_recorded": 77,
+  "updated_at": "24 Dec 2026, 11:28 AM IST",
+  "updated_epoch": 1798091932.2157743,
+  "total_recorded": 78,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1774,6 +1774,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1122_UnitRagda_Part_13_1224_112208.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 13,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Solar Powered Ragda",
+      "hook_banner": "MAKRA KA SOLAR RAGDA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Ye front roll ho rahi hai ya dhoop mein bhains ki tarah leta hai? Makra: Ustad ji! / Ustad: Battery charge kar raha hai? Beta, agar maine switch daba diya na, toh",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798091932.2156575,
+      "created_at": "24 Dec 2026, 11:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1843,7 +1866,7 @@
       "avg_qa": 98.0
     },
     "unit_ragda": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
