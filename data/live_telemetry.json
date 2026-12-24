@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "11:25:51 AM",
-  "epoch": 1798091751.3811285
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Ustad Ka Ragda & Punishment — Part 13: Makra Ka Solar Powered Ragda",
+  "qa_badge": "",
+  "started_epoch": 1798091473.4079509,
+  "live_logs": [
+    "[11:25:34 AM] ✅ Scene 2/3 UNIQUE clip verified (20.0s | sha=1f282004)!",
+    "[11:25:34 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
+    "[11:25:35 AM] Starting Scene 3/3 in the same Gemini chat...",
+    "[11:25:35 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
+    "[11:27:16 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798091836.mp4...",
+    "[11:27:22 AM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=9f8dc565)!",
+    "[11:27:22 AM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
+    "[11:27:23 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1798091843.544605,
+  "updated_at": "11:27:23 AM IST"
 }
