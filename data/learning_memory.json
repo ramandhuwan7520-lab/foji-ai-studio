@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "24 Dec 2026, 11:28 AM IST",
-  "updated_epoch": 1798091932.2157743,
-  "total_recorded": 78,
+  "updated_at": "24 Dec 2026, 04:33 PM IST",
+  "updated_epoch": 1798110219.5148861,
+  "total_recorded": 79,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1797,6 +1797,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1621_FiringOpsReality_Part_13_1224_162151.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 13,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Desi Night Vision Kaand",
+      "hook_banner": "MAKRA KA SYSTEM HANG",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Ye night drill hai, aankh band karke sapne kyun dekh raha? Makra: Ustad, ye desi night vision! / Ustad: Baavli pooch, focus ke chakkar mein poora tharthara kyun r",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798110219.5148141,
+      "created_at": "24 Dec 2026, 04:33 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1848,10 +1871,10 @@
       "avg_qa": 96.2
     },
     "firing_ops_reality": {
-      "generated": 9,
+      "generated": 10,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 94.4
+      "avg_qa": 94.8
     },
     "love_meera": {
       "generated": 4,
