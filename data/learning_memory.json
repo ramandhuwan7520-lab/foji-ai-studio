@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "25 Dec 2026, 09:28 PM IST",
-  "updated_epoch": 1798214292.7098725,
-  "total_recorded": 85,
+  "updated_at": "26 Dec 2026, 12:34 AM IST",
+  "updated_epoch": 1798225443.4784546,
+  "total_recorded": 86,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1958,6 +1958,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_SeniorMimicry_Part_14_1226_002218.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 14,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Ustad Mimicry Kaand",
+      "hook_banner": "USTAD KI COPY BHARI PADI",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Abe oye dhakkano! Pet bahar nikaalo, vardi phatni chahiye! Raju: Abe dheere bol, Ustad Bali peeche hi khada hai! / Makra: Ustad ki chai toh dekho, adrak kam aur gussa zyada ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798225443.4783845,
+      "created_at": "26 Dec 2026, 12:34 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1997,7 +2020,7 @@
       "avg_qa": 96.5
     },
     "senior_mimicry": {
-      "generated": 10,
+      "generated": 11,
       "hits": 0,
       "flops": 0,
       "avg_qa": 97.7
