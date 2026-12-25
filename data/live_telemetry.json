@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "CHM / BHM Se Ladai & Mazak — Part 14: Makra Aur CHM Ka Vibration Kaand",
   "qa_badge": "",
   "started_epoch": 1798213890.1120646,
   "live_logs": [
-    "[09:21:30 PM] Director started 3-Clip (30s) story on Account #1"
+    "[09:21:30 PM] Director started 3-Clip (30s) story on Account #1",
+    "[09:22:28 PM] Script Ready: Makra Aur CHM Ka Vibration Kaand | Hook: MAKRA KA VIBRATION SCAM",
+    "[09:22:28 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1798213890.112122,
-  "updated_at": "09:21:30 PM IST"
+  "epoch": 1798213948.5621536,
+  "updated_at": "09:22:28 PM IST"
 }
