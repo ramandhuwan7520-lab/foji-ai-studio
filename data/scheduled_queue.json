@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1121_AgniveerReality_Part_13_1225_112144.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_AgniveerReality_Part_13_1225_112144.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 13,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 13: Agniveer Ka Asli Tevar Aur Swag",
+      "episode_title": "Agniveer Ka Asli Tevar Aur Swag",
+      "caption": "🎖️ Agniveer Ka Asli Tevar Aur Swag | Agniveer Reality & Desi Swag (Part #13)\n\n🔥 Vardi ki chamak char saal ki nahi hoti, fauji ki pehchan kabhi purani nahi hoti, Agni se nikal kar loha bante hain hum, hamari shaan ki koi expiry nahi hoti.\n\n🎵 Vibe: Dumdaar Haryanvi bass boost with military drum beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #agniveerswag #faujibanda",
+      "dialogue": "Abe oye Makra! Pehli salary aayi nahi ki kharche chalu? Char saal baad kya khet mein hal chalaega? / Sahab, vardi char saal ki hai par junoon zindagi bhar ka! Sher pinjre mein ho ya jungle mein, rahega sher. / Log kehte char saal, hum kehte maut tak fauji! Agni ka veer hoon Sahab, raakh hona humne kabhi seekha nahi.",
+      "viral_hook_banner": "CHAR SAAL YA ZINDAGI BHAR",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 39.43,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798178426.8257158,
+      "created_at": "25 Dec 2026, 11:30 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -3594,7 +3617,7 @@
       "ig_media_pk": "4059224660929338519"
     }
   ],
-  "updated_epoch": 1798163972.8000941,
+  "updated_epoch": 1798178427.354469,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
