@@ -2442,7 +2442,7 @@
     "scheduled_iso": "2027-02-23T18:30:00+05:30",
     "scheduled_for": "2027-02-23 18:30:00",
     "scheduled_full_badge": "23 Feb 2027 • 06:30 PM IST",
-    "locked_at": 1798163953.722431
+    "locked_at": 1798163961.9841292
   },
   "Video_PRO3C_1121_AgniveerReality_Part_13_1225_112144.mp4": {
     "video_file": "Video_PRO3C_1121_AgniveerReality_Part_13_1225_112144.mp4",
@@ -2475,5 +2475,37 @@
     "scheduled_for": "2027-02-24 18:30:00",
     "scheduled_full_badge": "24 Feb 2027 • 06:30 PM IST",
     "locked_at": 1798182100.663456
+  },
+  "Video_PRO3C_1622_LoveMeera_Part_13_1225_162227.mp4": {
+    "video_file": "Video_PRO3C_1622_LoveMeera_Part_13_1225_162227.mp4",
+    "video_path": "output/raw_videos/Video_PRO3C_1622_LoveMeera_Part_13_1225_162227.mp4",
+    "track_id": "love_meera",
+    "track_name": "Foji Love, Meera & Maa",
+    "part_number": 13,
+    "emotion_name": "Foji Love, Meera & Maa — Part 13: Makra Ki Tactical Roti Kaand",
+    "episode_title": "Makra Ki Tactical Roti Kaand",
+    "caption": "🎖️ Makra Ki Tactical Roti Kaand | Foji Love, Meera & Maa (Part #13)\n\n🔥 Vardi ki shaan mein toh dushman bhi jhuk jaaya kare hai, par ghar aate hi foji ki saari chaud kitchen mein ruk jaaya kare hai!\n\n🎵 Vibe: Sandal sandal tedi-medi chaal chale... funny Haryanvi remix\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #fojin #meera",
+    "dialogue": "Meera: Abe oye foji! Ye kitchen hai, unit ka quarter-guard nahi. Kya dhool dhoond raha hai? Makra: Madam, safai mein! / Meera: Bade aaye inspector! Ye pakad belan aur gol roti nikaal, varna tera kitchen transfer permanent kar dungi. Makra: Bawli! / Meera: Ye roti hai ya Bharat ka naksha? Itni tedi-medi toh teri unit ki pahadiyan bhi nahi hoti! Makra: Arre!",
+    "viral_hook_banner": "FOJI KI TACTICAL ROTI",
+    "is_pro_master": true,
+    "priority_evening_slot": true,
+    "story_clips": 1,
+    "duration_sec": 19.53,
+    "qa_score": 98,
+    "qa_status": "CLEAN",
+    "qa_badge": "Vision QA: 98/100 CLEAN",
+    "created_epoch": 1798196326.7088184,
+    "created_at": "25 Dec 2026, 04:28 PM IST",
+    "status": "scheduled",
+    "scheduled_by": "Auto-Approve (1h)",
+    "scheduled_slot_key": "2027-02-25_06:30",
+    "scheduled_epoch": 1803517200.0,
+    "scheduled_display": "25 Feb 2027 at 06:30 AM IST",
+    "date_label": "25 Feb 2027",
+    "time_label": "06:30 AM",
+    "scheduled_iso": "2027-02-25T06:30:00+05:30",
+    "scheduled_for": "2027-02-25 06:30:00",
+    "scheduled_full_badge": "25 Feb 2027 • 06:30 AM IST",
+    "locked_at": 1798199940.2912009
   }
 }
