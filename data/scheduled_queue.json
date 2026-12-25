@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_13_1225_062145.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_621_FaujiShayariChutkule_Part_13_1225_062145.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 13,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 13: Makra Aur Billa Ka Desi Protein Scam",
-      "episode_title": "Makra Aur Billa Ka Desi Protein Scam",
-      "caption": "🎖️ Makra Aur Billa Ka Desi Protein Scam | Shayari, Desi Songs & Chutkule (Part #13)\n\n🔥 Fauji ki zindagi mein aata aur protein ka khel nirala hai, sach bolo toh bhai, dosti mein hi asli ujala hai.\n\n🎵 Vibe: Haryanvi folk remix with energetic dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrafauji #barracksfun",
-      "dialogue": "Billa: Abe Makra, ye dabba kiska hai? Doodh chupa raha hai ya meri protein chura raha hai? / Makra: Billa, wo protein nahi aate hai, ye meri ma ke hath ka desi aata hai bhai! / Billa: Chori karke roti khayega? Chal canteen chal, aaj tere aata-roti ka bill main bharunga!",
-      "viral_hook_banner": "MAKRA KA PROTEIN SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798160328.4603412,
-      "created_at": "25 Dec 2026, 06:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
@@ -2212,6 +2189,37 @@
       "scheduled_iso": "2027-02-22T18:30:00+05:30",
       "scheduled_for": "2027-02-22 18:30:00",
       "scheduled_full_badge": "22 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_13_1225_062145.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_621_FaujiShayariChutkule_Part_13_1225_062145.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 13,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 13: Makra Aur Billa Ka Desi Protein Scam",
+      "episode_title": "Makra Aur Billa Ka Desi Protein Scam",
+      "caption": "🎖️ Makra Aur Billa Ka Desi Protein Scam | Shayari, Desi Songs & Chutkule (Part #13)\n\n🔥 Fauji ki zindagi mein aata aur protein ka khel nirala hai, sach bolo toh bhai, dosti mein hi asli ujala hai.\n\n🎵 Vibe: Haryanvi folk remix with energetic dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #14!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrafauji #barracksfun",
+      "dialogue": "Billa: Abe Makra, ye dabba kiska hai? Doodh chupa raha hai ya meri protein chura raha hai? / Makra: Billa, wo protein nahi aate hai, ye meri ma ke hath ka desi aata hai bhai! / Billa: Chori karke roti khayega? Chal canteen chal, aaj tere aata-roti ka bill main bharunga!",
+      "viral_hook_banner": "MAKRA KA PROTEIN SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798160328.4603412,
+      "created_at": "25 Dec 2026, 06:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-23_06:30",
+      "scheduled_epoch": 1803344400.0,
+      "scheduled_display": "23 Feb 2027 at 06:30 AM IST",
+      "date_label": "23 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-23T06:30:00+05:30",
+      "scheduled_for": "2027-02-23 06:30:00",
+      "scheduled_full_badge": "23 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3586,7 +3594,7 @@
       "ig_media_pk": "4059224660929338519"
     }
   ],
-  "updated_epoch": 1798160329.8640685,
+  "updated_epoch": 1798163945.3904715,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
