@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798225443481",
+    "type": "success",
+    "title": "Pro Master 19s Reel Ready!",
+    "message": "Seniors & Ustad Ki Mimicry — Part 14: Makra Ka Ustad Mimicry Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "12:34 AM",
+    "date_str": "26 Dec 2026",
+    "timestamp": 1798225443.48186
+  },
+  {
     "id": "notif_1798217930157",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:27 PM",
     "date_str": "18 Dec 2026",
     "timestamp": 1797595049.5308244
-  },
-  {
-    "id": "notif_1797595033702",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_1620_LoveMeera_Part_10_1218_162053.mp4 locked for 23 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "05:27 PM",
-    "date_str": "18 Dec 2026",
-    "timestamp": 1797595033.702144
   }
 ]
