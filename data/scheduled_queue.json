@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_022_SeniorMimicry_Part_14_1226_002218.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_SeniorMimicry_Part_14_1226_002218.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 14,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 14: Makra Ka Ustad Mimicry Kaand",
+      "episode_title": "Makra Ka Ustad Mimicry Kaand",
+      "caption": "🎖️ Makra Ka Ustad Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #14)\n\n🔥 Ustad ki nakal karna pad gaya bhari,\nAb mess mein banegi adrak wali chai saari!\n\n🎵 Vibe: Desi Haryanvi funny beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #ustadkikutai #makrashorts",
+      "dialogue": "Makra: Abe oye dhakkano! Pet bahar nikaalo, vardi phatni chahiye! Raju: Abe dheere bol, Ustad Bali peeche hi khada hai! / Makra: Ustad ki chai toh dekho, adrak kam aur gussa zyada ubalta hai! Bali: Oye Makra! Meri chai ka swad! / Makra: Ustad, main toh acting seekh raha tha! Bali: Acting chhodo, poori unit ke liye ab chai tu hi banayega!",
+      "viral_hook_banner": "USTAD KI COPY BHARI PADI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 19.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798225441.538836,
+      "created_at": "26 Dec 2026, 12:34 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
@@ -3657,7 +3680,7 @@
       "ig_media_pk": "4059949532122719512"
     }
   ],
-  "updated_epoch": 1798217926.983587,
+  "updated_epoch": 1798225442.0541058,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
