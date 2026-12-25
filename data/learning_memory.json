@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "25 Dec 2026, 06:28 AM IST",
-  "updated_epoch": 1798160332.0408072,
-  "total_recorded": 82,
+  "updated_at": "25 Dec 2026, 11:30 AM IST",
+  "updated_epoch": 1798178428.84241,
+  "total_recorded": 83,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1889,6 +1889,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1121_AgniveerReality_Part_13_1225_112144.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 13,
+      "story_clips": 1,
+      "episode_title": "Agniveer Ka Asli Tevar Aur Swag",
+      "hook_banner": "CHAR SAAL YA ZINDAGI BHAR",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Abe oye Makra! Pehli salary aayi nahi ki kharche chalu? Char saal baad kya khet mein hal chalaega? / Sahab, vardi char saal ki hai par junoon zindagi bhar ka! Sher pinjre mein ho y",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798178428.8422759,
+      "created_at": "25 Dec 2026, 11:30 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -1970,7 +1993,7 @@
       "avg_qa": 98.0
     },
     "agniveer_reality": {
-      "generated": 3,
+      "generated": 4,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
