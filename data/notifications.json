@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798214292712",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "CHM / BHM Se Ladai & Mazak — Part 14: Makra Aur CHM Ka Vibration Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "09:28 PM",
+    "date_str": "25 Dec 2026",
+    "timestamp": 1798214292.7130089
+  },
+  {
     "id": "notif_1798203755092",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "12:32 PM",
     "date_str": "18 Dec 2026",
     "timestamp": 1797577333.0834591
-  },
-  {
-    "id": "notif_1797577319885",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_1122_AgniveerReality_Part_10_1218_112214.mp4 locked for 22 Jan 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "12:31 PM",
-    "date_str": "18 Dec 2026",
-    "timestamp": 1797577319.885363
   }
 ]
