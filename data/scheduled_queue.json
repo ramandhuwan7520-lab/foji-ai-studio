@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_022_DutyFatigue_Part_14_1227_002229.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_022_DutyFatigue_Part_14_1227_002229.mp4",
-      "track_id": "duty_fatigue",
-      "track_name": "Duty Pressure, Fatigue & Pareshani",
-      "part_number": 14,
-      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 14: Makra Ki Sleepless Fatigue Scam",
-      "episode_title": "Makra Ki Sleepless Fatigue Scam",
-      "caption": "🎖️ Makra Ki Sleepless Fatigue Scam | Duty Pressure, Fatigue & Pareshani (Part #14)\n\n🔥 Kismat mein likhi hai duty, aur hathon mein ye jhadu hai, Fauji ki thakan ka ustad, bas wahi ek jaadu hai!\n\n🎵 Vibe: Zindagi maut na ban jaye sambhalo yaaro... slow lofi version\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujihomecoming #armylife #faujimasti #dutyfirst #haryanvicomedy #indianarmy #makrascam #faujifatigue #viralvideos #desifauji",
-      "dialogue": "Havildar: Oye Makra! Ye jhadu pakad ke khade-khade sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankh! / Havildar: Jyada gyan mat pel! Chuna khatam ho gaya hai, jaake store se bori utha ke la, jaldi! Makra: Ustad! / Havildar: Toh soya kyu nahi? Poori raat mobile pe backchodi pel raha tha? Makra: Guard toh kismat ka hoon ustad!",
-      "viral_hook_banner": "MAKRA KA NIND SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 28.9,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798311820.0280194,
-      "created_at": "27 Dec 2026, 12:33 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
@@ -2387,6 +2364,37 @@
       "scheduled_iso": "2027-03-03T18:30:00+05:30",
       "scheduled_for": "2027-03-03 18:30:00",
       "scheduled_full_badge": "03 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_022_DutyFatigue_Part_14_1227_002229.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_DutyFatigue_Part_14_1227_002229.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 14,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 14: Makra Ki Sleepless Fatigue Scam",
+      "episode_title": "Makra Ki Sleepless Fatigue Scam",
+      "caption": "🎖️ Makra Ki Sleepless Fatigue Scam | Duty Pressure, Fatigue & Pareshani (Part #14)\n\n🔥 Kismat mein likhi hai duty, aur hathon mein ye jhadu hai, Fauji ki thakan ka ustad, bas wahi ek jaadu hai!\n\n🎵 Vibe: Zindagi maut na ban jaye sambhalo yaaro... slow lofi version\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujihomecoming #armylife #faujimasti #dutyfirst #haryanvicomedy #indianarmy #makrascam #faujifatigue #viralvideos #desifauji",
+      "dialogue": "Havildar: Oye Makra! Ye jhadu pakad ke khade-khade sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankh! / Havildar: Jyada gyan mat pel! Chuna khatam ho gaya hai, jaake store se bori utha ke la, jaldi! Makra: Ustad! / Havildar: Toh soya kyu nahi? Poori raat mobile pe backchodi pel raha tha? Makra: Guard toh kismat ka hoon ustad!",
+      "viral_hook_banner": "MAKRA KA NIND SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 28.9,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798311820.0280194,
+      "created_at": "27 Dec 2026, 12:33 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-04_06:30",
+      "scheduled_epoch": 1804122000.0,
+      "scheduled_display": "04 Mar 2027 at 06:30 AM IST",
+      "date_label": "04 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-04T06:30:00+05:30",
+      "scheduled_for": "2027-03-04 06:30:00",
+      "scheduled_full_badge": "04 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3805,7 +3813,7 @@
       "ig_media_pk": "4060674232364868338"
     }
   ],
-  "updated_epoch": 1798311821.6098127,
+  "updated_epoch": 1798315440.462316,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
