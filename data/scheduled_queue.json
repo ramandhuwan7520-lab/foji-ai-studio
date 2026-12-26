@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1121_TrainingUstad_Part_14_1226_112159.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1121_TrainingUstad_Part_14_1226_112159.mp4",
-      "track_id": "training_ustad",
-      "track_name": "Agniveer Training & Discipline",
-      "part_number": 14,
-      "emotion_name": "Agniveer Training & Discipline — Part 14: Makra Ka Pithu Ragda Scam",
-      "episode_title": "Makra Ka Pithu Ragda Scam",
-      "caption": "🎖️ Makra Ka Pithu Ragda Scam | Agniveer Training & Discipline (Part #14)\n\n🔥 Kandhon pe bojh hai par dil mein masti bhari hai,\nUstad ki aankhon mein thodi sakhti khadi hai!\n\n🎵 Vibe: High energy Haryanvi dhol beats with a whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makracomedy #ustadragda",
-      "dialogue": "Ustad: Oye Makra! Tera pithu itna phoola hua kyun hai? Makra: Ustad ji, desh ka bojh hai kandhon pe! / Ustad: Abe dhakkan, desh ka bojh itna halka? Zara jumping jack kar, varna tera system hang kar doonga! / Ustad: Abe Makra! Bricks ki jagah takiye? Makra: Ustad ji, rasta lamba tha, socha thoda aaram bhi zaroori hai!",
-      "viral_hook_banner": "MAKRA KA TAKIYA SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798264691.4058807,
-      "created_at": "26 Dec 2026, 11:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
@@ -2325,6 +2302,37 @@
       "scheduled_iso": "2027-02-28T18:30:00+05:30",
       "scheduled_for": "2027-02-28 18:30:00",
       "scheduled_full_badge": "28 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1121_TrainingUstad_Part_14_1226_112159.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_TrainingUstad_Part_14_1226_112159.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 14,
+      "emotion_name": "Agniveer Training & Discipline — Part 14: Makra Ka Pithu Ragda Scam",
+      "episode_title": "Makra Ka Pithu Ragda Scam",
+      "caption": "🎖️ Makra Ka Pithu Ragda Scam | Agniveer Training & Discipline (Part #14)\n\n🔥 Kandhon pe bojh hai par dil mein masti bhari hai,\nUstad ki aankhon mein thodi sakhti khadi hai!\n\n🎵 Vibe: High energy Haryanvi dhol beats with a whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makracomedy #ustadragda",
+      "dialogue": "Ustad: Oye Makra! Tera pithu itna phoola hua kyun hai? Makra: Ustad ji, desh ka bojh hai kandhon pe! / Ustad: Abe dhakkan, desh ka bojh itna halka? Zara jumping jack kar, varna tera system hang kar doonga! / Ustad: Abe Makra! Bricks ki jagah takiye? Makra: Ustad ji, rasta lamba tha, socha thoda aaram bhi zaroori hai!",
+      "viral_hook_banner": "MAKRA KA TAKIYA SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798264691.4058807,
+      "created_at": "26 Dec 2026, 11:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-01_06:30",
+      "scheduled_epoch": 1803862800.0,
+      "scheduled_display": "01 Mar 2027 at 06:30 AM IST",
+      "date_label": "01 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-01T06:30:00+05:30",
+      "scheduled_for": "2027-03-01 06:30:00",
+      "scheduled_full_badge": "01 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3732,7 +3740,7 @@
       "ig_media_pk": "4060311482597971067"
     }
   ],
-  "updated_epoch": 1798264692.2447774,
+  "updated_epoch": 1798268293.1855285,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
