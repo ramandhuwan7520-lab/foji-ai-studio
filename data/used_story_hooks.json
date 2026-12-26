@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-06 11:20",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 5: Makra Ka Waterproof Mud Crawl",
-    "loc": "",
-    "d1": "Ustad: Oye Makra! Sab keechad mein lat-pat hain aur tu is panni ke neeche kya haryali dhoond raha hai? Makra!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-06 16:26",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 5: Makra Ki Diwali Aur Yaari",
@@ -797,6 +789,14 @@
     "title": "Agniveer Training & Discipline — Part 14: Makra Ka Pithu Ragda Scam",
     "loc": "",
     "d1": "Ustad: Oye Makra! Tera pithu itna phoola hua kyun hai? Makra: Ustad ji, desh ka bojh hai kandhon pe!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-26 16:22",
+    "track": "unit_ragda",
+    "title": "Ustad Ka Ragda & Punishment — Part 14: Makra Ka Tactical Chai Scam",
+    "loc": "",
+    "d1": "Havildar: Oye Makra! Ye plate ke neeche kya chhupaya hai? Chai ki patti hai ya bomb?",
     "d2": ""
   }
 ]
