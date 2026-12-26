@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_621_DostoKiBackchodi_Part_14_1226_062125.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_621_DostoKiBackchodi_Part_14_1226_062125.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 14,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 14: Makra Ka Barracks Iron Toast Scam",
-      "episode_title": "Makra Ka Barracks Iron Toast Scam",
-      "caption": "🎖️ Makra Ka Barracks Iron Toast Scam | Dosto Ki Backchodi & Army Fun (Part #14)\n\n🔥 Fauji jugaad ka koi tod nahi hota mere bhai,\nBarracks ki backchodi mein hi chhipi hai asli kamai!\n\n🎵 Vibe: Haryanvi funny acoustic folk beats with energetic dhinchak dholak drops\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Raju: Abe Makra! Barracks mein kya jal raha hai? Makra: Gyan mat pel Raju, desi toaster pe papad sek raha! / Raju: Kamine! CHM Sahab ne dekh liya toh ragda pakka hai! Makra: Dhuan mat dekh, aadha crispy papad tera bhi! / Raju: Abey crunch ki aawaz sunke bahar BHM aa gaya! Makra: Shanti rakh, bol denge iron khud taali baja rahi!",
-      "viral_hook_banner": "MAKRA KA DESI TOASTER SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.3,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798246688.7744339,
-      "created_at": "26 Dec 2026, 06:28 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
@@ -2294,6 +2271,37 @@
       "scheduled_iso": "2027-02-27T18:30:00+05:30",
       "scheduled_for": "2027-02-27 18:30:00",
       "scheduled_full_badge": "27 Feb 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_621_DostoKiBackchodi_Part_14_1226_062125.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_621_DostoKiBackchodi_Part_14_1226_062125.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 14,
+      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 14: Makra Ka Barracks Iron Toast Scam",
+      "episode_title": "Makra Ka Barracks Iron Toast Scam",
+      "caption": "🎖️ Makra Ka Barracks Iron Toast Scam | Dosto Ki Backchodi & Army Fun (Part #14)\n\n🔥 Fauji jugaad ka koi tod nahi hota mere bhai,\nBarracks ki backchodi mein hi chhipi hai asli kamai!\n\n🎵 Vibe: Haryanvi funny acoustic folk beats with energetic dhinchak dholak drops\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "dialogue": "Raju: Abe Makra! Barracks mein kya jal raha hai? Makra: Gyan mat pel Raju, desi toaster pe papad sek raha! / Raju: Kamine! CHM Sahab ne dekh liya toh ragda pakka hai! Makra: Dhuan mat dekh, aadha crispy papad tera bhi! / Raju: Abey crunch ki aawaz sunke bahar BHM aa gaya! Makra: Shanti rakh, bol denge iron khud taali baja rahi!",
+      "viral_hook_banner": "MAKRA KA DESI TOASTER SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.3,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798246688.7744339,
+      "created_at": "26 Dec 2026, 06:28 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-02-28_06:30",
+      "scheduled_epoch": 1803776400.0,
+      "scheduled_display": "28 Feb 2027 at 06:30 AM IST",
+      "date_label": "28 Feb 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-02-28T06:30:00+05:30",
+      "scheduled_for": "2027-02-28 06:30:00",
+      "scheduled_full_badge": "28 Feb 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3701,7 +3709,7 @@
       "ig_media_pk": "4060311482597971067"
     }
   ],
-  "updated_epoch": 1798246898.9101975,
+  "updated_epoch": 1798250304.7879345,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
