@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-06 21:20",
-    "track": "fauji_shayari_chutkule",
-    "title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Ki Mess Wali Savage Shayari",
-    "loc": "",
-    "d1": "Makra: Oye Billa! Teri yaad mein kaju khaye, par mess mein sirf namak mile! Billa: Abe dhakkan, shayari band kar!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-07 00:21",
     "track": "fauji_shayari_chutkule",
     "title": "Shayari, Desi Songs & Chutkule — Part 5: Makra Aur Mess Ke Laddoo Kaand",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 14: Makra Ka Tactical Mud Scam",
     "loc": "",
     "d1": "Ustad: Oye Makra! Ye ghutno pe polythene kyu baandhi hai? Makra: Ustad, mummy ne bola tha vardi mat gandi karna!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-27 00:22",
+    "track": "duty_fatigue",
+    "title": "Duty Pressure, Fatigue & Pareshani — Part 14: Makra Ki Sleepless Fatigue Scam",
+    "loc": "",
+    "d1": "Havildar: Oye Makra! Ye jhadu pakad ke khade-khade sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aan",
     "d2": ""
   }
 ]
