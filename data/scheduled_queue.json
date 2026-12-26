@@ -25,27 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
-      "video_file": "Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
-      "title": "Fauji Emotions, Dosti & Pride — Part 2: Siachen ki chai aur barfeeli yaadein",
-      "track_id": "fauji_emotions",
-      "part_number": 2,
-      "dialogue": "Raju: Oye Makra, is minus 40 degree mein ghar ki garmi bhool gaya kya? Makra: Ghar ki yaad toh dil mein hai bhai, ye chai bas shareer ko zinda rakhti hai.",
-      "shayari": "Barf ki chadar odh kar soye hain hum, Watan ki hifazat mein sab kuch khoye hain hum.",
-      "caption": "🎖️ Part 2: Siachen ki chai aur barfeeli yaadein | Fauji Emotions, Dosti & Pride\n\n🗣️ \"Raju: Oye Makra, is minus 40 degree mein ghar ki garmi bhool gaya kya? Makra: Ghar ki yaad toh dil mein hai bhai, ye chai bas shareer ko zinda rakhti hai.\"\n\n🔥 Barf ki chadar odh kar soye hain hum, Watan ki hifazat mein sab kuch khoye hain hum.\n\n🎵 Vibe: Instrumental flute version of 'Sandese Aate Hain' with heavy wind howling SFX.\n\n🇮🇳 Follow @ai_foji_lovelife for Part #3!\n\n#indianarmy #siachen #fauji #brotherhood #soldierlife #deshbhakti #faujidiaries #reelsindia #armypride #himalayas",
-      "created_at": "02 Dec 2026, 11:28 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-26_06:30",
-      "scheduled_epoch": 1798246800.0,
-      "scheduled_display": "26 Dec 2026 at 06:30 AM IST",
-      "date_label": "26 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-26T06:30:00+05:30",
-      "scheduled_for": "2026-12-26 06:30:00",
-      "scheduled_full_badge": "26 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
       "track_id": "senior_mimicry",
@@ -3711,7 +3690,7 @@
       "ig_media_pk": "4059949532122719512"
     }
   ],
-  "updated_epoch": 1798246689.3433795,
+  "updated_epoch": 1798246816.8600388,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5214,6 +5193,7 @@
     "Video_PRO2C_1121_FaujiEmotions_Part_06_1209_112128.mp4",
     "Video_PRO2C_2121_FaujiShayariChutkule_Part_06_1209_212117.mp4",
     "Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
-    "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4"
+    "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4",
+    "Video_199_FaujiEmotions_Part_02_1202_112444.mp4"
   ]
 }
