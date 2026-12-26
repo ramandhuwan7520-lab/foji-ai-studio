@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "26 Dec 2026, 11:28 AM IST",
-  "updated_epoch": 1798264694.0233843,
-  "total_recorded": 88,
+  "updated_at": "26 Dec 2026, 04:28 PM IST",
+  "updated_epoch": 1798282687.8696156,
+  "total_recorded": 89,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2027,6 +2027,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1622_UnitRagda_Part_14_1226_162219.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Tactical Chai Scam",
+      "hook_banner": "MAKRA KA CHAI SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Havildar: Oye Makra! Ye plate ke neeche kya chhupaya hai? Chai ki patti hai ya bomb? / Makra: Ustad ji, ye toh meri emergency ration hai. Kal raat duty par neend aa gayi thi. / Hav",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798282687.8695333,
+      "created_at": "26 Dec 2026, 04:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2096,7 +2119,7 @@
       "avg_qa": 98.0
     },
     "unit_ragda": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
