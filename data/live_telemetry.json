@@ -1,9 +1,26 @@
 {
   "step_num": 2,
-  "step_title": "Step 2: Connecting 3D Studio",
-  "sub_detail": "Verifying Google session & 2FA authentication...",
+  "step_title": "Scene 1/3 (Same Chat)",
+  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_name": "Scene 1/3 (Same Chat)",
+  "detail": "Generating Scene 1 in persistent Gemini chat...",
   "status": "active",
-  "progress": 26,
-  "updated_at": "11:22:09 AM",
-  "epoch": 1798264329.3280392
+  "progress": 15,
+  "pro_master": true,
+  "stage_key": "clip_1",
+  "clips_total": 3,
+  "clips_done": 0,
+  "account_slot": 1,
+  "story_title": "Agniveer Training & Discipline — Part 14: Makra Ka Pithu Ragda Scam",
+  "qa_badge": "",
+  "started_epoch": 1798264307.755849,
+  "live_logs": [
+    "[11:21:47 AM] Director started 3-Clip (30s) story on Account #1",
+    "[11:22:01 AM] Script Ready: Makra Ka Pithu Ragda Scam | Hook: MAKRA KA TAKIYA SCAM",
+    "[11:22:01 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
+    "[11:22:02 AM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
+    "[11:22:42 AM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
+  ],
+  "epoch": 1798264362.0462122,
+  "updated_at": "11:22:42 AM IST"
 }
