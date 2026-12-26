@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1622_UnitRagda_Part_14_1226_162219.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_UnitRagda_Part_14_1226_162219.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 14,
+      "emotion_name": "Ustad Ka Ragda & Punishment — Part 14: Makra Ka Tactical Chai Scam",
+      "episode_title": "Makra Ka Tactical Chai Scam",
+      "caption": "🎖️ Makra Ka Tactical Chai Scam | Ustad Ka Ragda & Punishment (Part #14)\n\n🔥 Chai ki chuski ka aisa hua hai bura haal, \nPush-up karte Makra ki nikal gayi hai saari chaal.\n\n🎵 Vibe: Haryanvi Beat - Fauji Swag Instrumental\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makrakaand #armypunishment",
+      "dialogue": "Havildar: Oye Makra! Ye plate ke neeche kya chhupaya hai? Chai ki patti hai ya bomb? / Makra: Ustad ji, ye toh meri emergency ration hai. Kal raat duty par neend aa gayi thi. / Havildar: Emergency khatam, ab seedha grounding shuru kar. Do sau push-up, bina pani piye! Chal hup!",
+      "viral_hook_banner": "MAKRA KA CHAI SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798282684.9295962,
+      "created_at": "26 Dec 2026, 04:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
@@ -3740,7 +3763,7 @@
       "ig_media_pk": "4060311482597971067"
     }
   ],
-  "updated_epoch": 1798268316.782802,
+  "updated_epoch": 1798282685.9927595,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
