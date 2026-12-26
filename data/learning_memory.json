@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "26 Dec 2026, 12:34 AM IST",
-  "updated_epoch": 1798225443.4784546,
-  "total_recorded": 86,
+  "updated_at": "26 Dec 2026, 06:28 AM IST",
+  "updated_epoch": 1798246691.0603325,
+  "total_recorded": 87,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -1981,6 +1981,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_621_DostoKiBackchodi_Part_14_1226_062125.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Barracks Iron Toast Scam",
+      "hook_banner": "MAKRA KA DESI TOASTER SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Raju: Abe Makra! Barracks mein kya jal raha hai? Makra: Gyan mat pel Raju, desi toaster pe papad sek raha! / Raju: Kamine! CHM Sahab ne dekh liya toh ragda pakka hai! Makra: Dhuan ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798246691.0601876,
+      "created_at": "26 Dec 2026, 06:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2026,10 +2049,10 @@
       "avg_qa": 97.7
     },
     "dosto_ki_backchodi": {
-      "generated": 10,
+      "generated": 11,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.2
+      "avg_qa": 96.4
     },
     "firing_ops_reality": {
       "generated": 10,
