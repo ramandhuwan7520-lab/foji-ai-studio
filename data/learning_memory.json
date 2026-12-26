@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "26 Dec 2026, 06:28 AM IST",
-  "updated_epoch": 1798246691.0603325,
-  "total_recorded": 87,
+  "updated_at": "26 Dec 2026, 11:28 AM IST",
+  "updated_epoch": 1798264694.0233843,
+  "total_recorded": 88,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2004,6 +2004,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1121_TrainingUstad_Part_14_1226_112159.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Pithu Ragda Scam",
+      "hook_banner": "MAKRA KA TAKIYA SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Tera pithu itna phoola hua kyun hai? Makra: Ustad ji, desh ka bojh hai kandhon pe! / Ustad: Abe dhakkan, desh ka bojh itna halka? Zara jumping jack kar, varna ter",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798264694.023307,
+      "created_at": "26 Dec 2026, 11:28 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2067,7 +2090,7 @@
       "avg_qa": 94.8
     },
     "training_ustad": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
