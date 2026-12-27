@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "27 Dec 2026, 09:28 PM IST",
-  "updated_epoch": 1798387135.3254168,
-  "total_recorded": 94,
+  "updated_at": "28 Dec 2026, 12:27 AM IST",
+  "updated_epoch": 1798397870.2166414,
+  "total_recorded": 95,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2165,6 +2165,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_022_LoveMeera_Part_14_1228_002214.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Tactical Shopping Check",
+      "hook_banner": "MAKRA KA SHOPPING SCAM",
+      "bgm_mood": "love",
+      "dialogue_preview": "Meera: Oye Makra! Ye jhola kyu chhan raha hai? Border samajh liya ke mera ghar? Makra: Madam, intelligence report mili! / Meera: Dushman nahi, teri salary ka funeral hai isme! Jyad",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798397870.2164838,
+      "created_at": "28 Dec 2026, 12:27 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2222,10 +2245,10 @@
       "avg_qa": 95.1
     },
     "love_meera": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 94.8
+      "avg_qa": 95.3
     },
     "training_ustad": {
       "generated": 5,
