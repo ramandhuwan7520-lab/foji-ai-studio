@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 7,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 7: Makra Ka Desi Iron Toaster Kaand",
-      "episode_title": "Makra Ka Desi Iron Toaster Kaand",
-      "caption": "🎖️ Makra Ka Desi Iron Toaster Kaand | Dosto Ki Backchodi & Army Fun (Part #7)\n\n🔥 जुगाड़ के दम पे ही तो चलती है ये फौजी यारी,\nआयरन पे टोस्ट सेक के जीत ली बाज़ी सारी!\n\n🎵 Vibe: Haryanvi fauji dosti upbeat energetic beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #barrackslife #faujijugaad",
-      "dialogue": "Abe Makra! Press ulta karke roti sekega? Oye Raju, ye Army toaster hai, tuition mat de! / Aadha hissa de, nahi toh CHM sahab ko abhi bolunga! Abe dhakkan, fuse uda toh CHM tera roast banayega! / Roti toh jal gayi! Ab kya khayega re makra? Roti jali nahi, Haryanvi crunch aaya hai, tu bas plate pakad!",
-      "viral_hook_banner": "DESI ARMY TOASTER KAAND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.03,
-      "qa_score": 82,
-      "qa_status": "PASS_WITH_NOTES",
-      "qa_badge": "Vision QA: 82/100 PASS_WITH_NOTES",
-      "created_epoch": 1796882586.207972,
-      "created_at": "10 Dec 2026, 11:33 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-28_06:30",
-      "scheduled_epoch": 1798419600.0,
-      "scheduled_display": "28 Dec 2026 at 06:30 AM IST",
-      "date_label": "28 Dec 2026",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2026-12-28T06:30:00+05:30",
-      "scheduled_for": "2026-12-28 06:30:00",
-      "scheduled_full_badge": "28 Dec 2026 • 06:30 AM IST"
-    },
-    {
       "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
       "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
       "title": "Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad",
@@ -44,14 +13,14 @@
       "created_at": "02 Dec 2026, 04:29 PM IST",
       "status": "scheduled",
       "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-28_12:30",
-      "scheduled_epoch": 1798441200.0,
-      "scheduled_display": "28 Dec 2026 at 12:30 PM IST",
+      "scheduled_slot_key": "2026-12-28_06:30",
+      "scheduled_epoch": 1798419600.0,
+      "scheduled_display": "28 Dec 2026 at 06:30 AM IST",
       "date_label": "28 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-28T12:30:00+05:30",
-      "scheduled_for": "2026-12-28 12:30:00",
-      "scheduled_full_badge": "28 Dec 2026 • 12:30 PM IST"
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2026-12-28T06:30:00+05:30",
+      "scheduled_for": "2026-12-28 06:30:00",
+      "scheduled_full_badge": "28 Dec 2026 • 06:30 AM IST"
     },
     {
       "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
@@ -3863,9 +3832,20 @@
       "published_at": "27 Dec 2026, 12:31 PM IST",
       "published_epoch": 1798354883.790646,
       "ig_media_pk": "4061217356808133826"
+    },
+    {
+      "id": "pub_1798376543051",
+      "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+      "title": "Foji 3D Reel (Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Makra Ka Desi Iron Toaster Kaand | Dosto Ki Backchodi & Army Fun (Part #7)\n\n🔥 जुगाड़ के दम पे ही तो चलती है ये फौजी यारी,\nआयरन पे टोस्ट सेक के जीत ली बाज़ी सारी!\n\n🎵 Vibe: Haryanvi fauji dosti upbeat energetic beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #barrackslife #faujijugaad",
+      "status": "published",
+      "published_at": "27 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1798376543.0519438,
+      "ig_media_pk": "4061399040811647716"
     }
   ],
-  "updated_epoch": 1798376418.3207762,
+  "updated_epoch": 1798376545.7547817,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5350,6 +5330,17 @@
       "published_at": "27 Dec 2026, 12:31 PM IST",
       "published_epoch": 1798354883.790646,
       "ig_media_pk": "4061217356808133826"
+    },
+    {
+      "id": "pub_1798376543051",
+      "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+      "title": "Foji 3D Reel (Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Makra Ka Desi Iron Toaster Kaand | Dosto Ki Backchodi & Army Fun (Part #7)\n\n🔥 जुगाड़ के दम पे ही तो चलती है ये फौजी यारी,\nआयरन पे टोस्ट सेक के जीत ली बाज़ी सारी!\n\n🎵 Vibe: Haryanvi fauji dosti upbeat energetic beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #barrackslife #faujijugaad",
+      "status": "published",
+      "published_at": "27 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1798376543.0519438,
+      "ig_media_pk": "4061399040811647716"
     }
   ],
   "upload_claimed_files": [
@@ -5404,6 +5395,7 @@
     "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4",
     "Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
     "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
-    "Video_202_ChmBhmClash_Part_03_1202_162420.mp4"
+    "Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
+    "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4"
   ]
 }
