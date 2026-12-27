@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "27 Dec 2026, 06:28 AM IST",
-  "updated_epoch": 1798333107.7737489,
-  "total_recorded": 92,
+  "updated_at": "27 Dec 2026, 04:28 PM IST",
+  "updated_epoch": 1798369084.208909,
+  "total_recorded": 93,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2119,6 +2119,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1622_FaujiShayariChutkule_Part_14_1227_162218.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Shayrana Pitai",
+      "hook_banner": "MAKRA KA SHAYARI SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Billa sun! Teri aankhon mein doob jane ko dil karta hai. Billa: Abe dhakkan, teri shakal dekh ke! / Makra: Bewafa sanam se achha to maut aa jaye! Billa: Maut ka pata nah",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798369084.208815,
+      "created_at": "27 Dec 2026, 04:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2146,10 +2169,10 @@
       "avg_qa": 96.6
     },
     "fauji_shayari_chutkule": {
-      "generated": 12,
+      "generated": 13,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.8
+      "avg_qa": 96.9
     },
     "chm_bhm_clash": {
       "generated": 11,
