@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "27 Dec 2026, 04:28 PM IST",
-  "updated_epoch": 1798369084.208909,
-  "total_recorded": 93,
+  "updated_at": "27 Dec 2026, 09:28 PM IST",
+  "updated_epoch": 1798387135.3254168,
+  "total_recorded": 94,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2142,6 +2142,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2123_AgniveerReality_Part_14_1227_212300.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 14,
+      "story_clips": 1,
+      "episode_title": "Agniveer Ki Pehli Kamai Ka Swag",
+      "hook_banner": "AGNIVEER KI PEHLI SALARY SWAG",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "BHM: Oye Makra! Mobile mein kya ghoor raha hai? Lottery lagi hai ya ghar se chithi aayi hai? Makra: Saheb! / BHM: Abe oye, chhatees hazaar mein itna uchhal raha hai? Chaar saal baa",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798387135.3253386,
+      "created_at": "27 Dec 2026, 09:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2223,7 +2246,7 @@
       "avg_qa": 98.0
     },
     "agniveer_reality": {
-      "generated": 4,
+      "generated": 5,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
