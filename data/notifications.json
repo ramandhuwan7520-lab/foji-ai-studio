@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798397870219",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Foji Love, Meera & Maa — Part 14: Makra Ki Tactical Shopping Check | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "12:27 AM",
+    "date_str": "28 Dec 2026",
+    "timestamp": 1798397870.2192733
+  },
+  {
     "id": "notif_1798390774966",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:33 PM",
     "date_str": "20 Dec 2026",
     "timestamp": 1797768211.210846
-  },
-  {
-    "id": "notif_1797768197856",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO2C_1622_FaujiShayariChutkule_Part_11_1220_162200.mp4 locked for 01 Feb 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "05:33 PM",
-    "date_str": "20 Dec 2026",
-    "timestamp": 1797768197.856037
   }
 ]
