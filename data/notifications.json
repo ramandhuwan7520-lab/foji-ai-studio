@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798333107777",
-    "type": "success",
-    "title": "Pro Master 28s Reel Ready!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 14: Makra Ki Yaari Aur Ghar Wali Chhutti | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:28 AM",
+    "id": "notif_1798336718420",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_622_FaujiEmotions_Part_14_1227_062242.mp4 locked for 05 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:28 AM",
     "date_str": "27 Dec 2026",
-    "timestamp": 1798333107.7776008
+    "timestamp": 1798336718.4208565
   },
   {
     "id": "notif_1798315469804",
