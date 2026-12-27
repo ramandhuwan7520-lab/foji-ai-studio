@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_2123_AgniveerReality_Part_14_1227_212300.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2123_AgniveerReality_Part_14_1227_212300.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 14,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 14: Agniveer Ki Pehli Kamai Ka Swag",
+      "episode_title": "Agniveer Ki Pehli Kamai Ka Swag",
+      "caption": "🎖️ Agniveer Ki Pehli Kamai Ka Swag | Agniveer Reality & Desi Swag (Part #14)\n\n🔥 Vardi ki chamak aur Agniveer ka jazba purana hai,\nChaar saal nahi, hume toh poora itihaas banana hai.\n\n🎵 Vibe: High-energy Haryanvi motivational bass beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#agniveer #indianarmy #desiswag #haryanvi #fauji #proudindian #armyvideo #viralfauji #armylife #savagefauji",
+      "dialogue": "BHM: Oye Makra! Mobile mein kya ghoor raha hai? Lottery lagi hai ya ghar se chithi aayi hai? Makra: Saheb! / BHM: Abe oye, chhatees hazaar mein itna uchhal raha hai? Chaar saal baad toh baniya ki dukaan kholega na? Makra! / BHM: Badi badi baatein mat pel! Paise bacha le, kaam aayenge. Makra: Paise toh bank mein rahenge Saheb, par ye!",
+      "viral_hook_banner": "AGNIVEER KI PEHLI SALARY SWAG",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798387133.161808,
+      "created_at": "27 Dec 2026, 09:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
@@ -3845,7 +3868,7 @@
       "ig_media_pk": "4061399040811647716"
     }
   ],
-  "updated_epoch": 1798376545.7547817,
+  "updated_epoch": 1798387133.729631,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
