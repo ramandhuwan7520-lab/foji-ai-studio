@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_022_LoveMeera_Part_14_1228_002214.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_022_LoveMeera_Part_14_1228_002214.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 14,
+      "emotion_name": "Foji Love, Meera & Maa — Part 14: Makra Ki Tactical Shopping Check",
+      "episode_title": "Makra Ki Tactical Shopping Check",
+      "caption": "🎖️ Makra Ki Tactical Shopping Check | Foji Love, Meera & Maa (Part #14)\n\n🔥 Border pe dushman ki goli seh leta hai foji hans ke,\nPar ghar pe biwi ka shopping bill uda deta hai hosh sabke!\n\n🎵 Vibe: Haryanvi folk beat with light romantic dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #fojilove #meera",
+      "dialogue": "Meera: Oye Makra! Ye jhola kyu chhan raha hai? Border samajh liya ke mera ghar? Makra: Madam, intelligence report mili! / Meera: Dushman nahi, teri salary ka funeral hai isme! Jyada CID mat ban, jaake chai bana! Makra: Chai? Foji dushman! / Meera: Accha? Toh ye le suit ka bill, isse dekh ke toh tere hosh ke bunker ud jayenge! Makra: Bawli!",
+      "viral_hook_banner": "MAKRA KA SHOPPING SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798397867.5382943,
+      "created_at": "28 Dec 2026, 12:27 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
@@ -3876,7 +3899,7 @@
       "ig_media_pk": "4061399040811647716"
     }
   ],
-  "updated_epoch": 1798390772.0578532,
+  "updated_epoch": 1798397868.4468586,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
