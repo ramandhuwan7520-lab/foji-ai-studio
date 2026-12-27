@@ -227,28 +227,6 @@
     "shifted_for_pro_master": true,
     "locked_at": 1796868482.1918843
   },
-  "Video_202_ChmBhmClash_Part_03_1202_162420.mp4": {
-    "id": "vid_Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
-    "video_file": "Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
-    "title": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag",
-    "track_id": "chm_bhm_clash",
-    "part_number": 3,
-    "dialogue": "CHM: Makra! Ye baal hain ya sar pe ghaas ugayi hai? Makra: Saab, ye Gen-Z fauji cut hai, thoda stylish lagna zaroori hai!",
-    "shayari": "CHM ki daant aur Makra ka swag nirala hai, foji discipline mein bhi Gen-Z ka tadka daala hai!",
-    "caption": "🎖️ Part 3: CHM Ka Ghaas-Cut vs Makra Swag | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"CHM: Makra! Ye baal hain ya sar pe ghaas ugayi hai? Makra: Saab, ye Gen-Z fauji cut hai, thoda stylish lagna zaroori hai!\"\n\n🔥 CHM ki daant aur Makra ka swag nirala hai, foji discipline mein bhi Gen-Z ka tadka daala hai!\n\n🎵 Vibe: Haryanvi instrumental dhol beats with a heavy bass drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fauji #indianarmy #chmclash #armyhumor #haryanviswag #makrabackchodi #faujilife #armyvibe #desitadka #soldierlife",
-    "created_at": "02 Dec 2026, 04:26 PM IST",
-    "status": "scheduled",
-    "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2026-12-16_06:30",
-    "scheduled_epoch": 1797382800.0,
-    "scheduled_display": "16 Dec 2026 at 06:30 AM IST",
-    "date_label": "16 Dec 2026",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2026-12-16T06:30:00+05:30",
-    "scheduled_for": "2026-12-16 06:30:00",
-    "scheduled_full_badge": "16 Dec 2026 • 06:30 AM IST",
-    "locked_at": 1796381079.832853
-  },
   "Video_203_SeniorMimicry_Part_03_1202_162702.mp4": {
     "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
     "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
@@ -2676,6 +2654,6 @@
     "scheduled_iso": "2027-03-05T18:30:00+05:30",
     "scheduled_for": "2027-03-05 18:30:00",
     "scheduled_full_badge": "05 Mar 2027 • 06:30 PM IST",
-    "locked_at": 1798336733.1450758
+    "locked_at": 1798336723.3004293
   }
 }
