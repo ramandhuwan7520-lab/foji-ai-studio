@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1622_FaujiShayariChutkule_Part_14_1227_162218.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_FaujiShayariChutkule_Part_14_1227_162218.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 14,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 14: Makra Ki Shayrana Pitai",
+      "episode_title": "Makra Ki Shayrana Pitai",
+      "caption": "🎖️ Makra Ki Shayrana Pitai | Shayari, Desi Songs & Chutkule (Part #14)\n\n🔥 Vardi ki shaan aur doston ka saath,\nMakra ki shayari mein hai alag hi baat!\n\n🎵 Vibe: Desi Haryanvi rap beat with dholak background\n\n🇮🇳 Follow @ai_foji_lovelife for Part #15!\n\n#faujihomecoming #surprisevisit #indianarmy #fojifojan #emotionalreunion #armylife #proudindian #viralvideos #haryanvicomedy #faujijokes",
+      "dialogue": "Makra: Oye Billa sun! Teri aankhon mein doob jane ko dil karta hai. Billa: Abe dhakkan, teri shakal dekh ke! / Makra: Bewafa sanam se achha to maut aa jaye! Billa: Maut ka pata nahi, par mess wali daal khake teri! / Makra: Chal bey! Meri shayari dard deti hai, par tere kharrate puri paltan ki neend aur chain uda dete hain!",
+      "viral_hook_banner": "MAKRA KA SHAYARI SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.3,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798369081.1921525,
+      "created_at": "27 Dec 2026, 04:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
@@ -3834,7 +3857,7 @@
       "ig_media_pk": "4061217356808133826"
     }
   ],
-  "updated_epoch": 1798354885.4905097,
+  "updated_epoch": 1798369082.273905,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
