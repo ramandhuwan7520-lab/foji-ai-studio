@@ -2,27 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
-      "video_file": "Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
-      "title": "CHM / BHM Se Ladai & Mazak — Part 3: CHM Ka Ghaas-Cut vs Makra Swag",
-      "track_id": "chm_bhm_clash",
-      "part_number": 3,
-      "dialogue": "CHM: Makra! Ye baal hain ya sar pe ghaas ugayi hai? Makra: Saab, ye Gen-Z fauji cut hai, thoda stylish lagna zaroori hai!",
-      "shayari": "CHM ki daant aur Makra ka swag nirala hai, foji discipline mein bhi Gen-Z ka tadka daala hai!",
-      "caption": "🎖️ Part 3: CHM Ka Ghaas-Cut vs Makra Swag | CHM / BHM Se Ladai & Mazak\n\n🗣️ \"CHM: Makra! Ye baal hain ya sar pe ghaas ugayi hai? Makra: Saab, ye Gen-Z fauji cut hai, thoda stylish lagna zaroori hai!\"\n\n🔥 CHM ki daant aur Makra ka swag nirala hai, foji discipline mein bhi Gen-Z ka tadka daala hai!\n\n🎵 Vibe: Haryanvi instrumental dhol beats with a heavy bass drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fauji #indianarmy #chmclash #armyhumor #haryanviswag #makrabackchodi #faujilife #armyvibe #desitadka #soldierlife",
-      "created_at": "02 Dec 2026, 04:26 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-27_12:30",
-      "scheduled_epoch": 1798354800.0,
-      "scheduled_display": "27 Dec 2026 at 12:30 PM IST",
-      "date_label": "27 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-27T12:30:00+05:30",
-      "scheduled_for": "2026-12-27 12:30:00",
-      "scheduled_full_badge": "27 Dec 2026 • 12:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
       "track_id": "dosto_ki_backchodi",
@@ -3844,7 +3823,7 @@
       "ig_media_pk": "4060674232364868338"
     }
   ],
-  "updated_epoch": 1798336738.9256895,
+  "updated_epoch": 1798354808.2890103,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5371,6 +5350,7 @@
     "Video_198_FaujiEmotions_Part_02_1202_112339.mp4",
     "Video_PRO3C_020_ChmBhmClash_Part_07_1210_002048.mp4",
     "Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
-    "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4"
+    "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
+    "Video_202_ChmBhmClash_Part_03_1202_162420.mp4"
   ]
 }
