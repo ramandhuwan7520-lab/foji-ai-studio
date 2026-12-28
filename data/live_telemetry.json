@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Seniors & Ustad Ki Mimicry — Part 15: Makra Ka BHM Mimicry Kaand",
-  "qa_badge": "",
-  "started_epoch": 1798437093.3169088,
-  "live_logs": [
-    "[11:21:33 AM] Director started 3-Clip (30s) story on Account #1",
-    "[11:21:54 AM] Script Ready: Makra Ka BHM Mimicry Kaand | Hook: MAKRA VS KHADOOS BHM",
-    "[11:21:54 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1798437114.1632712,
-  "updated_at": "11:21:54 AM IST"
+  "progress": 26,
+  "updated_at": "11:21:57 AM",
+  "epoch": 1798437117.6887925
 }
