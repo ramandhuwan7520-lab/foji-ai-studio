@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_621_ChmBhmClash_Part_15_1228_062147.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_621_ChmBhmClash_Part_15_1228_062147.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 15,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 15: Makra Ki Meditation Aur CHM Ka Ragda",
+      "episode_title": "Makra Ki Meditation Aur CHM Ka Ragda",
+      "caption": "🎖️ Makra Ki Meditation Aur CHM Ka Ragda | CHM / BHM Se Ladai & Mazak (Part #15)\n\n🔥 CHM ki danta aur Makra ka swaad, Unit mein hamesha rahega hamara vivaad!\n\n🎵 Vibe: Haryanvi funny upbeat instrumental hook\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #faujimasti #chmvsfauji",
+      "dialogue": "CHM: Abe Makra! Aankh band karke kyu baitha hai? Naali saaf karni thi! Makra: Sahab, main pehle andar ki gandagi! / CHM: Zada gyan mat pel saale! Andar ki chhod, pehle bahar ka kachra utha! Makra: Sahab, bina mann ki shanti! / CHM: Ye le jhadu, yehi teri shanti hai! Makra: Sahab, aapka dimaag aur unit ki naali dono saath mein saaf!",
+      "viral_hook_banner": "MAKRA VS KHADOOS CHM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798419447.9412308,
+      "created_at": "28 Dec 2026, 06:27 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
@@ -3907,7 +3930,7 @@
       "ig_media_pk": "4061399040811647716"
     }
   ],
-  "updated_epoch": 1798401507.8513374,
+  "updated_epoch": 1798419448.5211656,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
