@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1121_SeniorMimicry_Part_15_1228_112152.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_SeniorMimicry_Part_15_1228_112152.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 15,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 15: Makra Ka BHM Mimicry Kaand",
+      "episode_title": "Makra Ka BHM Mimicry Kaand",
+      "caption": "🎖️ Makra Ka BHM Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #15)\n\n🔥 Ustad ki mimicry aur doston ka saath,\nFauji life mein har din hai alag hi baat!\n\n🎵 Vibe: Haryanvi High-Voltage Swag Beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #mimicrycomedy #faujijoke",
+      "dialogue": "Makra: Oye dhakkano, BHM saab ki ungli dekho! Jahan lag gayi, wahan ragda pakka hai, samjhe ki nahi? Raju: Zyada! / Makra: BHM bolta hai—'Abe Makra! Ye dhool hai ya tera dimaag?' Oye Raju, meri awaaz bilkul vesi hai na? Havildar! / Makra: Havildar saab! Aap toh mess mein kheer pel rahe honge? Havildar: Kheer kha li, ab teri khichdi banaunga! Chal!",
+      "viral_hook_banner": "MAKRA VS KHADOOS BHM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.1,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798437509.192917,
+      "created_at": "28 Dec 2026, 11:28 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
@@ -3928,7 +3951,7 @@
       "ig_media_pk": "4061761039974526724"
     }
   ],
-  "updated_epoch": 1798423075.5796723,
+  "updated_epoch": 1798437510.7012274,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
