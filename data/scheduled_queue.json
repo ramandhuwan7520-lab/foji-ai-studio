@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_022_UnitRagda_Part_15_1229_002222.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_022_UnitRagda_Part_15_1229_002222.mp4",
-      "track_id": "unit_ragda",
-      "track_name": "Ustad Ka Ragda & Punishment",
-      "part_number": 15,
-      "emotion_name": "Ustad Ka Ragda & Punishment — Part 15: Makra Ka Invisible Ragda Kaand",
-      "episode_title": "Makra Ka Invisible Ragda Kaand",
-      "caption": "🎖️ Makra Ka Invisible Ragda Kaand | Ustad Ka Ragda & Punishment (Part #15)\n\n🔥 Ustad ka ragda aur Makra ki dheetpanthi, dono hi bade bemisaal hain. Invisible baalti ne kar diya, mere bhai Makra ka bura haal hai!\n\n🎵 Vibe: Upbeat Haryanvi folk instrumental with funny dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
-      "dialogue": "Ustad: Abe oye Makra! Ye hawa mein kya pakad rakha hai? Makra: Ustad ji, invisible baalti hai, bohot bhaari hai! / Ustad: Abe ye le invisible paani! Ab hilna mat! Makra: Ustad ji, paani gir gaya, meri invisible chappal geeli ho! / Ustad: Chappal geeli hui? Chal ab invisible pocha maar! Makra: Ustad ji, pocha nahi hai, kya invisible banyan se saaf!",
-      "viral_hook_banner": "MAKRA KA INVISIBLE RAGDA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.33,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798484439.0523875,
-      "created_at": "29 Dec 2026, 12:30 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
@@ -2562,6 +2539,37 @@
       "scheduled_iso": "2027-03-12T18:30:00+05:30",
       "scheduled_for": "2027-03-12 18:30:00",
       "scheduled_full_badge": "12 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_022_UnitRagda_Part_15_1229_002222.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_022_UnitRagda_Part_15_1229_002222.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 15,
+      "emotion_name": "Ustad Ka Ragda & Punishment — Part 15: Makra Ka Invisible Ragda Kaand",
+      "episode_title": "Makra Ka Invisible Ragda Kaand",
+      "caption": "🎖️ Makra Ka Invisible Ragda Kaand | Ustad Ka Ragda & Punishment (Part #15)\n\n🔥 Ustad ka ragda aur Makra ki dheetpanthi, dono hi bade bemisaal hain. Invisible baalti ne kar diya, mere bhai Makra ka bura haal hai!\n\n🎵 Vibe: Upbeat Haryanvi folk instrumental with funny dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #makracomedy #desifauji",
+      "dialogue": "Ustad: Abe oye Makra! Ye hawa mein kya pakad rakha hai? Makra: Ustad ji, invisible baalti hai, bohot bhaari hai! / Ustad: Abe ye le invisible paani! Ab hilna mat! Makra: Ustad ji, paani gir gaya, meri invisible chappal geeli ho! / Ustad: Chappal geeli hui? Chal ab invisible pocha maar! Makra: Ustad ji, pocha nahi hai, kya invisible banyan se saaf!",
+      "viral_hook_banner": "MAKRA KA INVISIBLE RAGDA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.33,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798484439.0523875,
+      "created_at": "29 Dec 2026, 12:30 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-13_06:30",
+      "scheduled_epoch": 1804899600.0,
+      "scheduled_display": "13 Mar 2027 at 06:30 AM IST",
+      "date_label": "13 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-13T06:30:00+05:30",
+      "scheduled_for": "2027-03-13 06:30:00",
+      "scheduled_full_badge": "13 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4024,7 +4032,7 @@
       "ig_media_pk": "4062123787107390976"
     }
   ],
-  "updated_epoch": 1798484439.8520553,
+  "updated_epoch": 1798488043.9522207,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
