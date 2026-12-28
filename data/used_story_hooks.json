@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-08 11:20",
-    "track": "dosto_ki_backchodi",
-    "title": "Dosto Ki Backchodi & Army Fun — Part 6: Makra Ki Foj Me Jugad Bazi",
-    "loc": "",
-    "d1": "Raju: Abe Makra! Ye kettle chupane se PT thodi ruk jayegi teri!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-08 16:21",
     "track": "dosto_ki_backchodi",
     "title": "Dosto Ki Backchodi & Army Fun — Part 6: Makra Ka Desi Lassi Kaand",
@@ -797,6 +789,14 @@
     "title": "Dosto Ki Backchodi & Army Fun — Part 15: Makra Ka Tactical Makkhan Scam",
     "loc": "",
     "d1": "Raju: Oye Makra! Mess se ye makkhan ki tikiya kahan gayi? Makra: Dheere bol dhakkan! Ye makkhan nahi, meri chamdi!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-28 21:22",
+    "track": "training_ustad",
+    "title": "Agniveer Training & Discipline — Part 15: Makra Ka Tactical Cooling Scam",
+    "loc": "",
+    "d1": "Ustad: Oye Makra! Pura ground tap raha hai, aur tu AC se nikla lag raha hai? Pasina kahan hai tera?",
     "d2": ""
   }
 ]
