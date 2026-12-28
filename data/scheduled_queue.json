@@ -25,27 +25,6 @@
   ],
   "scheduled_posts": [
     {
-      "id": "vid_Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
-      "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
-      "title": "Seniors & Ustad Ki Mimicry — Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad",
-      "track_id": "senior_mimicry",
-      "part_number": 3,
-      "dialogue": "Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'",
-      "shayari": "Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!",
-      "caption": "🎖️ Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'\"\n\n🔥 Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!\n\n🎵 Vibe: Funny Haryanvi instrumental 'Danda-Danda' beat with sudden dramatic horn SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fojifojan #faujilove #indianarmy #seniorreels #armylife #faujimimicry #comedyreels #desisavage #explorepage #faujijoke",
-      "created_at": "02 Dec 2026, 04:29 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-28_12:30",
-      "scheduled_epoch": 1798441200.0,
-      "scheduled_display": "28 Dec 2026 at 12:30 PM IST",
-      "date_label": "28 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-28T12:30:00+05:30",
-      "scheduled_for": "2026-12-28 12:30:00",
-      "scheduled_full_badge": "28 Dec 2026 • 12:30 PM IST"
-    },
-    {
       "video_file": "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
       "track_id": "firing_ops_reality",
@@ -3928,9 +3907,20 @@
       "published_at": "27 Dec 2026, 06:32 PM IST",
       "published_epoch": 1798376543.0519438,
       "ig_media_pk": "4061399040811647716"
+    },
+    {
+      "id": "pub_1798419710979",
+      "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
+      "title": "Foji 3D Reel (Video_203_SeniorMimicry_Part_03_1202_162702.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'\"\n\n🔥 Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!\n\n🎵 Vibe: Funny Haryanvi instrumental 'Danda-Danda' beat with sudden dramatic horn SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fojifojan #faujilove #indianarmy #seniorreels #armylife #faujimimicry #comedyreels #desisavage #explorepage #faujijoke",
+      "status": "published",
+      "published_at": "28 Dec 2026, 06:31 AM IST",
+      "published_epoch": 1798419710.9798834,
+      "ig_media_pk": "4061761039974526724"
     }
   ],
-  "updated_epoch": 1798419624.6079628,
+  "updated_epoch": 1798419713.6005497,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5426,6 +5416,17 @@
       "published_at": "27 Dec 2026, 06:32 PM IST",
       "published_epoch": 1798376543.0519438,
       "ig_media_pk": "4061399040811647716"
+    },
+    {
+      "id": "pub_1798419710979",
+      "video_file": "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
+      "title": "Foji 3D Reel (Video_203_SeniorMimicry_Part_03_1202_162702.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Part 3: SM Sahab Ki Copy, Makra Ki Dhobi-Pachaad | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'SM Sahab style- Oye dhakkan, ye baal hain ya ghaas ka dher?' Sonu: 'Peeche dekh, asli SM Sahab teri cutting karne khade hain!'\"\n\n🔥 Vardi ki shaan mein kabhi gustakhi nahi karte,\nSenior ke peeche hum kabhi bak-bak nahi karte!\n\n🎵 Vibe: Funny Haryanvi instrumental 'Danda-Danda' beat with sudden dramatic horn SFX\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#fojifojan #faujilove #indianarmy #seniorreels #armylife #faujimimicry #comedyreels #desisavage #explorepage #faujijoke",
+      "status": "published",
+      "published_at": "28 Dec 2026, 06:31 AM IST",
+      "published_epoch": 1798419710.9798834,
+      "ig_media_pk": "4061761039974526724"
     }
   ],
   "upload_claimed_files": [
@@ -5481,6 +5482,7 @@
     "Video_199_FaujiEmotions_Part_02_1202_112444.mp4",
     "Video_PRO2C_621_SeniorMimicry_Part_07_1210_062130.mp4",
     "Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
-    "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4"
+    "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
+    "Video_203_SeniorMimicry_Part_03_1202_162702.mp4"
   ]
 }
