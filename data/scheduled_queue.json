@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2122_TrainingUstad_Part_15_1228_212222.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2122_TrainingUstad_Part_15_1228_212222.mp4",
-      "track_id": "training_ustad",
-      "track_name": "Agniveer Training & Discipline",
-      "part_number": 15,
-      "emotion_name": "Agniveer Training & Discipline — Part 15: Makra Ka Tactical Cooling Scam",
-      "episode_title": "Makra Ka Tactical Cooling Scam",
-      "caption": "🎖️ Makra Ka Tactical Cooling Scam | Agniveer Training & Discipline (Part #15)\n\n🔥 Ragda jitna bhari ho, Fauji utna nikharta hai, \nMakra jaisa ho koi toh dushman bhi sar pakadta hai!\n\n🎵 Vibe: High energy Haryanvi dhol beats with training whistles\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #makracomedy",
-      "dialogue": "Ustad: Oye Makra! Pura ground tap raha hai, aur tu AC se nikla lag raha hai? Pasina kahan hai tera? / Makra: Ustad ji, mera pasina andar hi sukh jata hai, discipline itna tight hai meri body ka engine garam nahi! / Ustad: Abe oye dhakkan! Tu tanker ke peeche chhupa tha? Ye tyre ke nishaan teri peeth pe kaise aaye?",
-      "viral_hook_banner": "MAKRA KA WATERPROOF SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798473485.7955568,
-      "created_at": "28 Dec 2026, 09:28 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
@@ -2531,6 +2508,37 @@
       "scheduled_iso": "2027-03-11T18:30:00+05:30",
       "scheduled_for": "2027-03-11 18:30:00",
       "scheduled_full_badge": "11 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_TrainingUstad_Part_15_1228_212222.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_TrainingUstad_Part_15_1228_212222.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 15,
+      "emotion_name": "Agniveer Training & Discipline — Part 15: Makra Ka Tactical Cooling Scam",
+      "episode_title": "Makra Ka Tactical Cooling Scam",
+      "caption": "🎖️ Makra Ka Tactical Cooling Scam | Agniveer Training & Discipline (Part #15)\n\n🔥 Ragda jitna bhari ho, Fauji utna nikharta hai, \nMakra jaisa ho koi toh dushman bhi sar pakadta hai!\n\n🎵 Vibe: High energy Haryanvi dhol beats with training whistles\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#mondaymotivation #agniveerbharti #indianarmy #haryanvishayari #faujilife #armyreels #desifauji #viralreels #makracomedy",
+      "dialogue": "Ustad: Oye Makra! Pura ground tap raha hai, aur tu AC se nikla lag raha hai? Pasina kahan hai tera? / Makra: Ustad ji, mera pasina andar hi sukh jata hai, discipline itna tight hai meri body ka engine garam nahi! / Ustad: Abe oye dhakkan! Tu tanker ke peeche chhupa tha? Ye tyre ke nishaan teri peeth pe kaise aaye?",
+      "viral_hook_banner": "MAKRA KA WATERPROOF SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798473485.7955568,
+      "created_at": "28 Dec 2026, 09:28 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-12_06:30",
+      "scheduled_epoch": 1804813200.0,
+      "scheduled_display": "12 Mar 2027 at 06:30 AM IST",
+      "date_label": "12 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-12T06:30:00+05:30",
+      "scheduled_for": "2027-03-12 06:30:00",
+      "scheduled_full_badge": "12 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -3993,7 +4001,7 @@
       "ig_media_pk": "4062123787107390976"
     }
   ],
-  "updated_epoch": 1798473486.7676375,
+  "updated_epoch": 1798477095.5643258,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
