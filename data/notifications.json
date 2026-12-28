@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798484441865",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Ustad Ka Ragda & Punishment — Part 15: Makra Ka Invisible Ragda Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "12:30 AM",
+    "id": "notif_1798488047601",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_022_UnitRagda_Part_15_1229_002222.mp4 locked for 13 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "01:30 AM",
     "date_str": "29 Dec 2026",
-    "timestamp": 1798484441.8655221
+    "timestamp": 1798488047.6017935
   },
   {
     "id": "notif_1798477128468",
