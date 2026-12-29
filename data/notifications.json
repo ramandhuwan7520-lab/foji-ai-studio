@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798560037919",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Shayari, Desi Songs & Chutkule — Part 15: Makra Ki Dard-e-Biscuit Shayari | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "09:30 PM",
+    "id": "notif_1798563641612",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4 locked for 17 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "10:30 PM",
     "date_str": "29 Dec 2026",
-    "timestamp": 1798560037.9194217
+    "timestamp": 1798563641.6127336
   },
   {
     "id": "notif_1798549335651",
