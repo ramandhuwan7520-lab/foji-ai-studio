@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 15: Makra Ki Yaari Aur Duty Ka Karz",
   "qa_badge": "",
   "started_epoch": 1798541489.505874,
   "live_logs": [
-    "[04:21:29 PM] Director started 3-Clip (30s) story on Account #1"
+    "[04:21:29 PM] Director started 3-Clip (30s) story on Account #1",
+    "[04:22:32 PM] Script Ready: Makra Ki Yaari Aur Duty Ka Karz | Hook: FOJI KI ASLI CHUTTI",
+    "[04:22:32 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1798541489.5059285,
-  "updated_at": "04:21:29 PM IST"
+  "epoch": 1798541552.144726,
+  "updated_at": "04:22:32 PM IST"
 }
