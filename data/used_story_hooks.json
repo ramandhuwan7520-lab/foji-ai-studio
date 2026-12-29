@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-09 06:21",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 6: Makra Ki Night Vigilance Bakchodi",
-    "loc": "",
-    "d1": "Biru: Abe Makra! Dushman border pe khada hai aur tu yahan keechad mein baith ke paranthe tod raha hai?",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-09 11:21",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 6: Fauji Dosti Aur Diwali Ka Farz",
@@ -797,6 +789,14 @@
     "title": "Duty Pressure, Fatigue & Pareshani — Part 15: Makra Ki Endless Night Duty",
     "loc": "",
     "d1": "Havildar: Oye Makra! Register pakad ke kyu jhoom raha hai? Makra: Ustad, ye register itna bhari hai ki neend aa!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-29 16:22",
+    "track": "fauji_emotions",
+    "title": "Fauji Emotions, Dosti & Pride — Part 15: Makra Ki Yaari Aur Duty Ka Karz",
+    "loc": "",
+    "d1": "Makra: Oye Raju! Ticket haath mein aur mooh latka rakha hai? Packing shuru nahi kari tune ab tak? Raju: Bhai!",
     "d2": ""
   }
 ]
