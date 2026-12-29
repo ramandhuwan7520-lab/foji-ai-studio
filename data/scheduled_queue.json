@@ -4077,9 +4077,20 @@
       "published_at": "29 Dec 2026, 12:31 PM IST",
       "published_epoch": 1798527693.8518414,
       "ig_media_pk": "4062666993893001983"
+    },
+    {
+      "id": "pub_1798549329670",
+      "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
+      "title": "Foji 3D Reel (Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Fauji Yaari Aur Vardi Ka Maan | Fauji Emotions, Dosti & Pride (Part #7)\n\n🔥 Ghar ki yaad aati hai par farz bada hota hai,\nFauji wahi jo har mushkil mein saath khada hota hai.\n\n🎵 Vibe: Soulful patriotic flute theme with a slow desi dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "status": "published",
+      "published_at": "29 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1798549329.670053,
+      "ig_media_pk": "4062848491619216797"
     }
   ],
-  "updated_epoch": 1798549208.4657905,
+  "updated_epoch": 1798549331.948603,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5608,6 +5619,17 @@
       "published_at": "29 Dec 2026, 12:31 PM IST",
       "published_epoch": 1798527693.8518414,
       "ig_media_pk": "4062666993893001983"
+    },
+    {
+      "id": "pub_1798549329670",
+      "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
+      "title": "Foji 3D Reel (Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4)",
+      "dialogue": "Published to Instagram (@ai_foji_lovelife)",
+      "caption": "🎖️ Fauji Yaari Aur Vardi Ka Maan | Fauji Emotions, Dosti & Pride (Part #7)\n\n🔥 Ghar ki yaad aati hai par farz bada hota hai,\nFauji wahi jo har mushkil mein saath khada hota hai.\n\n🎵 Vibe: Soulful patriotic flute theme with a slow desi dhol beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #8!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
+      "status": "published",
+      "published_at": "29 Dec 2026, 06:32 PM IST",
+      "published_epoch": 1798549329.670053,
+      "ig_media_pk": "4062848491619216797"
     }
   ],
   "upload_claimed_files": [
