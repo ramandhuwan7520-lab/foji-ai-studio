@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_022_AgniveerReality_Part_15_1230_002228.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_AgniveerReality_Part_15_1230_002228.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 15,
+      "emotion_name": "Agniveer Reality & Desi Swag — Part 15: Agniveer Ka Asli Jigra Aur Swag",
+      "episode_title": "Agniveer Ka Asli Jigra Aur Swag",
+      "caption": "🎖️ Agniveer Ka Asli Jigra Aur Swag | Agniveer Reality & Desi Swag (Part #15)\n\n🔥 चार साल की नौकरी कहके जो हंसते हैं वो क्या जानें,\nअग्निवीर का जिगरा तो मौत भी देखकर सलाम ठोके!\n\n🎵 Vibe: High-octane Haryanvi fauji swag beats with proud dhol roll\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage",
+      "dialogue": "Havildar: Oye Makra! Log bolte hain chaar saal baad kya karega? Makra: Ustad! Sher chaar saal khele ya das, dahad! / Havildar: Chaar saal mein pension nahi milti dhakkan! Makra: Par chaar saal mein milti hai aisi chhaati jo toofaan rok! / Havildar: Baat mein dum hai chhore! Makra: Agniveer tag nahi ustad, ye toh desh pe mar mitne ka license hai!",
+      "viral_hook_banner": "AGNIVEER KA ASLI JIGRA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.03,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798571007.7444015,
+      "created_at": "30 Dec 2026, 12:33 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_206_FiringOpsReality_Part_03_1202_212422.mp4",
@@ -4121,7 +4144,7 @@
       "ig_media_pk": "4062848491619216797"
     }
   ],
-  "updated_epoch": 1798563659.8867512,
+  "updated_epoch": 1798571008.3006616,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
