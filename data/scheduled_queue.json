@@ -2,32 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
-      "video_file": "Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
-      "title": "Dosto Ki Backchodi & Army Fun — Part 3: Mess Ki Maggi Aur Billa Ka Jugaad",
-      "track_id": "dosto_ki_backchodi",
-      "part_number": 3,
-      "dialogue": "Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!",
-      "shayari": "Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!",
-      "caption": "🎖️ Part 3: Mess Ki Maggi Aur Billa Ka Jugaad | Dosto Ki Backchodi & Army Fun\n\n🗣️ \"Billa: Oye Amit, switch off kar jaldi, BHM aa gaya toh court-martial pakka hai apna! Amit: Ruk ja saale, maggi banne de, bhookh se jaan nikal rahi hai meri!\"\n\n🔥 Raat ke sannate mein jab bhookh satati hai,\nFauji ki jaan phir maggi hi bachati hai!\n\n🎵 Vibe: Suspenseful heist whistle mixed with desi dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #4!\n\n#faujilife #indianarmy #barracksbackchodi #faujifriends #messlife #desiromance #armyhumor #viralreels #explorepage",
-      "created_at": "02 Dec 2026, 09:22 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-29_12:30",
-      "scheduled_epoch": 1798527600.0,
-      "scheduled_display": "29 Dec 2026 at 12:30 PM IST",
-      "date_label": "29 Dec 2026",
-      "time_label": "12:30 PM",
-      "scheduled_iso": "2026-12-29T12:30:00+05:30",
-      "scheduled_for": "2026-12-29 12:30:00",
-      "scheduled_full_badge": "29 Dec 2026 • 12:30 PM IST",
-      "locked_at": 1796230239.0085635,
-      "vault_status": "scheduled",
-      "status_badge": "📅 SCHEDULED (12 Jan 2027 at 06:30 AM IST)",
-      "video_number": 186,
-      "clean_video_code": "Video_204_DostoKiBackchodi_Part_03_1202_212019"
-    },
-    {
       "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
       "video_path": "output/raw_videos/Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
       "track_id": "fauji_emotions",
@@ -4094,7 +4068,7 @@
       "ig_media_pk": "4062123787107390976"
     }
   ],
-  "updated_epoch": 1798527531.1873236,
+  "updated_epoch": 1798527617.9573798,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5669,6 +5643,7 @@
     "Video_202_ChmBhmClash_Part_03_1202_162420.mp4",
     "Video_PRO2C_1121_DostoKiBackchodi_Part_07_1210_112144.mp4",
     "Video_203_SeniorMimicry_Part_03_1202_162702.mp4",
-    "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4"
+    "Video_PRO3C_1120_FiringOpsReality_Part_07_1211_112044.mp4",
+    "Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4"
   ]
 }
