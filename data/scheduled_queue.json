@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1622_FaujiEmotions_Part_15_1229_162229.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_FaujiEmotions_Part_15_1229_162229.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 15,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 15: Makra Ki Yaari Aur Duty Ka Karz",
+      "episode_title": "Makra Ki Yaari Aur Duty Ka Karz",
+      "caption": "🎖️ Makra Ki Yaari Aur Duty Ka Karz | Fauji Emotions, Dosti & Pride (Part #15)\n\n🔥 Ghar ki yaad toh aati hai par farz bada hota hai,\nFoji wahi jo har mushkil mein seena taan khada hota hai.\n\n🎵 Vibe: Emotional Desi Patriotic Lo-fi Beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #brotherhood #faujiemotion",
+      "dialogue": "Makra: Oye Raju! Ticket haath mein aur mooh latka rakha hai? Packing shuru nahi kari tune ab tak? Raju: Bhai! / Makra: Abe bawli pooch, foji ki kismat mein tyohar border pe hi likhe hain. Tension mat le, hum hain na!! / Makra: Maa ko bol de, uska ek beta nahi, poori paltan uski raksha kar rahi hai. Chal, duty pe chalein!!",
+      "viral_hook_banner": "FOJI KI ASLI CHUTTI",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798541892.2281418,
+      "created_at": "29 Dec 2026, 04:28 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
@@ -4079,7 +4102,7 @@
       "ig_media_pk": "4062666993893001983"
     }
   ],
-  "updated_epoch": 1798527696.1521418,
+  "updated_epoch": 1798541893.216447,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
