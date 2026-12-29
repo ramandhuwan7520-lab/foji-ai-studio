@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "29 Dec 2026, 09:30 PM IST",
-  "updated_epoch": 1798560037.9170218,
-  "total_recorded": 104,
+  "updated_at": "30 Dec 2026, 12:33 AM IST",
+  "updated_epoch": 1798571010.0840588,
+  "total_recorded": 105,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2395,6 +2395,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_AgniveerReality_Part_15_1230_002228.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 15,
+      "story_clips": 2,
+      "episode_title": "Agniveer Ka Asli Jigra Aur Swag",
+      "hook_banner": "AGNIVEER KA ASLI JIGRA",
+      "bgm_mood": "action",
+      "dialogue_preview": "Havildar: Oye Makra! Log bolte hain chaar saal baad kya karega? Makra: Ustad! Sher chaar saal khele ya das, dahad! / Havildar: Chaar saal mein pension nahi milti dhakkan! Makra: Pa",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798571010.0838697,
+      "created_at": "30 Dec 2026, 12:33 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2476,7 +2499,7 @@
       "avg_qa": 98.0
     },
     "agniveer_reality": {
-      "generated": 5,
+      "generated": 6,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
