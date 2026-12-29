@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798571010087",
+    "type": "success",
+    "title": "Pro Master 29s Reel Ready!",
+    "message": "Agniveer Reality & Desi Swag — Part 15: Agniveer Ka Asli Jigra Aur Swag | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "12:33 AM",
+    "date_str": "30 Dec 2026",
+    "timestamp": 1798571010.0879972
+  },
+  {
     "id": "notif_1798563662975",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "12:27 PM",
     "date_str": "22 Dec 2026",
     "timestamp": 1797922670.5283637
-  },
-  {
-    "id": "notif_1797922653271",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_1120_DutyFatigue_Part_12_1222_112059.mp4 locked for 10 Feb 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "12:27 PM",
-    "date_str": "22 Dec 2026",
-    "timestamp": 1797922653.2712317
   }
 ]
