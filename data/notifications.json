@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798549335651",
+    "type": "success",
+    "title": "📸 Reel Posted on Instagram!",
+    "message": "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4 is now LIVE on @ai_foji_lovelife!",
+    "status": "success",
+    "time_str": "06:32 PM",
+    "date_str": "29 Dec 2026",
+    "timestamp": 1798549335.6510465
+  },
+  {
     "id": "notif_1798545531532",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "07:28 AM",
     "date_str": "22 Dec 2026",
     "timestamp": 1797904708.4504309
-  },
-  {
-    "id": "notif_1797904693078",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_621_FiringOpsReality_Part_12_1222_062150.mp4 locked for 09 Feb 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "07:28 AM",
-    "date_str": "22 Dec 2026",
-    "timestamp": 1797904693.0789123
   }
 ]
