@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1121_DutyFatigue_Part_15_1229_112152.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1121_DutyFatigue_Part_15_1229_112152.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 15,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 15: Makra Ki Endless Night Duty",
+      "episode_title": "Makra Ki Endless Night Duty",
+      "caption": "🎖️ Makra Ki Endless Night Duty | Duty Pressure, Fatigue & Pareshani (Part #15)\n\n🔥 Duty ki thakan aur neend ka ye ghera hai,\nFauji ki zindagi mein bas hukum ka hi savera hai!\n\n🎵 Vibe: Desi Haryanvi slow instrumental beat\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #nightduty #makracomedy",
+      "dialogue": "Havildar: Oye Makra! Register pakad ke kyu jhoom raha hai? Makra: Ustad, ye register itna bhari hai ki neend aa! / Havildar: Abhi to duty shuru hui hai, poori raat baaki hai! Makra: Ustad, meri aankhon mein to abhi se dhundh! / Havildar: Zuban kam chala, jaake guard badli kar! Makra: Theek hai Ustad, par raaste mein bhoot mila toh neend khul!",
+      "viral_hook_banner": "MAKRA KI NIGHT DUTY",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798523890.6556575,
+      "created_at": "29 Dec 2026, 11:28 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_204_DostoKiBackchodi_Part_03_1202_212019.mp4",
@@ -4063,7 +4086,7 @@
       "ig_media_pk": "4062123787107390976"
     }
   ],
-  "updated_epoch": 1798509557.5807247,
+  "updated_epoch": 1798523891.157739,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
