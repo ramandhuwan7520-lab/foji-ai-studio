@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 15,
-      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 15: Makra Ki Dard-e-Biscuit Shayari",
-      "episode_title": "Makra Ki Dard-e-Biscuit Shayari",
-      "caption": "🎖️ Makra Ki Dard-e-Biscuit Shayari | Shayari, Desi Songs & Chutkule (Part #15)\n\n🔥 Dil mein dard aur jeb mein udhaar hai, Fauji ki shayari mein bhi canteen ka intezaar hai!\n\n🎵 Vibe: Desi Haryanvi beat with humorous dholak rhythm\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujimazak #desistyle",
-      "dialogue": "Billa: Oye Makra! Ye khali kagaz ghoor ke kya ro raha hai? Chhutti mang raha hai kya? Makra: Dhakkan! Ye! / Billa: Khamoshi ki shayari? Pichhle hafte tune Dal-makhni pe kavita likhi thi, wo kahan gayi? Makra: Wo jazbaat thhe! Jab! / Billa: To ye dard chupaane ke liye mera biscuit udaya hai? Makra: Usey chori nahi, inspiration kehte hain! Agli line!",
-      "viral_hook_banner": "MAKRA KA SHAYARI SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.43,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798560033.558336,
-      "created_at": "29 Dec 2026, 09:30 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_206_FiringOpsReality_Part_03_1202_212422.mp4",
@@ -2629,6 +2606,37 @@
       "scheduled_iso": "2027-03-16T18:30:00+05:30",
       "scheduled_for": "2027-03-16 18:30:00",
       "scheduled_full_badge": "16 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4",
+      "track_id": "fauji_shayari_chutkule",
+      "track_name": "Shayari, Desi Songs & Chutkule",
+      "part_number": 15,
+      "emotion_name": "Shayari, Desi Songs & Chutkule — Part 15: Makra Ki Dard-e-Biscuit Shayari",
+      "episode_title": "Makra Ki Dard-e-Biscuit Shayari",
+      "caption": "🎖️ Makra Ki Dard-e-Biscuit Shayari | Shayari, Desi Songs & Chutkule (Part #15)\n\n🔥 Dil mein dard aur jeb mein udhaar hai, Fauji ki shayari mein bhi canteen ka intezaar hai!\n\n🎵 Vibe: Desi Haryanvi beat with humorous dholak rhythm\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #faujimazak #desistyle",
+      "dialogue": "Billa: Oye Makra! Ye khali kagaz ghoor ke kya ro raha hai? Chhutti mang raha hai kya? Makra: Dhakkan! Ye! / Billa: Khamoshi ki shayari? Pichhle hafte tune Dal-makhni pe kavita likhi thi, wo kahan gayi? Makra: Wo jazbaat thhe! Jab! / Billa: To ye dard chupaane ke liye mera biscuit udaya hai? Makra: Usey chori nahi, inspiration kehte hain! Agli line!",
+      "viral_hook_banner": "MAKRA KA SHAYARI SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.43,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798560033.558336,
+      "created_at": "29 Dec 2026, 09:30 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-17_06:30",
+      "scheduled_epoch": 1805245200.0,
+      "scheduled_display": "17 Mar 2027 at 06:30 AM IST",
+      "date_label": "17 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-17T06:30:00+05:30",
+      "scheduled_for": "2027-03-17 06:30:00",
+      "scheduled_full_badge": "17 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4113,7 +4121,7 @@
       "ig_media_pk": "4062848491619216797"
     }
   ],
-  "updated_epoch": 1798560034.9274695,
+  "updated_epoch": 1798563638.5583785,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
