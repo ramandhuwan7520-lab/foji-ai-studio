@@ -1,13 +1,13 @@
 {
-  "step_num": 7,
-  "step_title": "Syncing Final Reel & Telegram",
-  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 29.4s reel to Studio Vault & Telegram...",
-  "step_name": "Syncing Final Reel & Telegram",
-  "detail": "Vision QA: 98/100 CLEAN | Uploading final 29.4s reel to Studio Vault & Telegram...",
-  "status": "active",
-  "progress": 96,
+  "step_num": 8,
+  "step_title": "Pro Master Ready! (29s | Vision QA: 98/100 CLEAN)",
+  "sub_detail": "Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "step_name": "Pro Master Ready! (29s | Vision QA: 98/100 CLEAN)",
+  "detail": "Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4 is live in Pending Review -> 6:30 PM IST Priority Slot!",
+  "status": "completed",
+  "progress": 100,
   "pro_master": true,
-  "stage_key": "telegram",
+  "stage_key": "done",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798559512.0134044,
   "live_logs": [
-    "[09:27:19 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[09:27:55 PM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[09:29:46 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798559986.mp4...",
     "[09:29:52 PM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=9cf2ecde)!",
     "[09:29:52 PM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[09:29:54 PM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
     "[09:30:08 PM] FFmpeg done (29.4s, 10.23 MB) -> Running 9-Frame Vision QA",
-    "[09:30:20 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
+    "[09:30:20 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview",
+    "[09:30:46 PM] DONE! Video_PRO3C_2122_FaujiShayariChutkule_Part_15_1229_212203.mp4 ready for 6:30 PM IST Priority Slot"
   ],
-  "epoch": 1798560020.0747805,
-  "updated_at": "09:30:20 PM IST"
+  "epoch": 1798560046.7409186,
+  "updated_at": "09:30:46 PM IST"
 }
