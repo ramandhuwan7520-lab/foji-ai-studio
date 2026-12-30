@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1123_ChmBhmClash_Part_16_1230_112306.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1123_ChmBhmClash_Part_16_1230_112306.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 16,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 16: Makra Aur CHM Ka Memory Foam Kaand",
-      "episode_title": "Makra Aur CHM Ka Memory Foam Kaand",
-      "caption": "🎖️ Makra Aur CHM Ka Memory Foam Kaand | CHM / BHM Se Ladai & Mazak (Part #16)\n\n🔥 CHM saab ka gussa aur Makra ki dheetai dono mashhoor hain, ek deta hai ragda toh dooja khata hai kootai!\n\n🎵 Vibe: Funny Haryanvi upbeat instrumental with dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #chmvsfauji #haryanvicomedy",
-      "dialogue": "CHM: Abe Makra! Ye fauji bister pe ye rui ka dher kahan se laya? Makra: Saab, ye memory foam hai! / CHM: Memory foam hai? Ispe soke toh tu kal PT bhi bhool jayega! Makra: Nahi saab, dimaag itna tez ho! / CHM: Zabaan zyada chal rahi hai, abhi quarter-guard bhejoon? Makra: Saab, wahan bhi bhej do, bas ye pillow saath lene!",
-      "viral_hook_banner": "MAKRA KA MEMORY FOAM SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 19.17,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798610522.390874,
-      "created_at": "30 Dec 2026, 11:32 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
@@ -2701,6 +2678,37 @@
       "scheduled_iso": "2027-03-19T18:30:00+05:30",
       "scheduled_for": "2027-03-19 18:30:00",
       "scheduled_full_badge": "19 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1123_ChmBhmClash_Part_16_1230_112306.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1123_ChmBhmClash_Part_16_1230_112306.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 16,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 16: Makra Aur CHM Ka Memory Foam Kaand",
+      "episode_title": "Makra Aur CHM Ka Memory Foam Kaand",
+      "caption": "🎖️ Makra Aur CHM Ka Memory Foam Kaand | CHM / BHM Se Ladai & Mazak (Part #16)\n\n🔥 CHM saab ka gussa aur Makra ki dheetai dono mashhoor hain, ek deta hai ragda toh dooja khata hai kootai!\n\n🎵 Vibe: Funny Haryanvi upbeat instrumental with dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage #chmvsfauji #haryanvicomedy",
+      "dialogue": "CHM: Abe Makra! Ye fauji bister pe ye rui ka dher kahan se laya? Makra: Saab, ye memory foam hai! / CHM: Memory foam hai? Ispe soke toh tu kal PT bhi bhool jayega! Makra: Nahi saab, dimaag itna tez ho! / CHM: Zabaan zyada chal rahi hai, abhi quarter-guard bhejoon? Makra: Saab, wahan bhi bhej do, bas ye pillow saath lene!",
+      "viral_hook_banner": "MAKRA KA MEMORY FOAM SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.17,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798610522.390874,
+      "created_at": "30 Dec 2026, 11:32 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-20_06:30",
+      "scheduled_epoch": 1805504400.0,
+      "scheduled_display": "20 Mar 2027 at 06:30 AM IST",
+      "date_label": "20 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-20T06:30:00+05:30",
+      "scheduled_for": "2027-03-20 06:30:00",
+      "scheduled_full_badge": "20 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4196,7 +4204,7 @@
       "ig_media_pk": "4063210452160621049"
     }
   ],
-  "updated_epoch": 1798610524.2760575,
+  "updated_epoch": 1798614125.260535,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
