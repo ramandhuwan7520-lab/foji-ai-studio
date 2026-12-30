@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798592375794",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Foji Love, Meera & Maa — Part 15: Makra Aur Meera Ka Laddoo Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "06:29 AM",
+    "date_str": "30 Dec 2026",
+    "timestamp": 1798592375.7940295
+  },
+  {
     "id": "notif_1798574649105",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "05:28 PM",
     "date_str": "22 Dec 2026",
     "timestamp": 1797940711.7371697
-  },
-  {
-    "id": "notif_1797940696728",
-    "type": "schedule",
-    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
-    "message": "Video_PRO3C_1621_FaujiEmotions_Part_12_1222_162108.mp4 locked for 11 Feb 2027 at 06:30 AM IST!",
-    "status": "success",
-    "time_str": "05:28 PM",
-    "date_str": "22 Dec 2026",
-    "timestamp": 1797940696.7281773
   }
 ]
