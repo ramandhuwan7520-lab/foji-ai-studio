@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798646345843",
+    "type": "success",
+    "title": "Pro Master 30s Reel Ready!",
+    "message": "Dosto Ki Backchodi & Army Fun — Part 16: Makra Ka Personal AC Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "09:29 PM",
+    "date_str": "30 Dec 2026",
+    "timestamp": 1798646345.843022
+  },
+  {
     "id": "notif_1798635736564",
     "type": "success",
     "title": "📸 Reel Posted on Instagram!",
@@ -788,15 +798,5 @@
     "time_str": "06:32 PM",
     "date_str": "23 Dec 2026",
     "timestamp": 1798030946.5867634
-  },
-  {
-    "id": "notif_1798027230663",
-    "type": "success",
-    "title": "Auto-Scheduled (1h)",
-    "message": "Video_PRO3C_1621_ChmBhmClash_Part_13_1223_162129.mp4 -> 15 Feb 2027 at 06:30 PM IST",
-    "status": "schedule",
-    "time_str": "05:30 PM",
-    "date_str": "23 Dec 2026",
-    "timestamp": 1798027230.6632435
   }
 ]
