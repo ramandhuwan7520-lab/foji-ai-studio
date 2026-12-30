@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_622_LoveMeera_Part_15_1230_062245.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_622_LoveMeera_Part_15_1230_062245.mp4",
-      "track_id": "love_meera",
-      "track_name": "Foji Love, Meera & Maa",
-      "part_number": 15,
-      "emotion_name": "Foji Love, Meera & Maa — Part 15: Makra Aur Meera Ka Laddoo Kaand",
-      "episode_title": "Makra Aur Meera Ka Laddoo Kaand",
-      "caption": "🎖️ Makra Aur Meera Ka Laddoo Kaand | Foji Love, Meera & Maa (Part #15)\n\n🔥 सरहद की ठंड भी पिघल जाए जब तू सामने मुस्कावे,\nफौजी का दिल बस तेरी इक मीठी डांट पे कुर्बान हो जावे।\n\n🎵 Vibe: Sweet acoustic dholak and flute melody with romantic Haryanvi wedding rhythm\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage",
-      "dialogue": "Meera: Abe oye foji! Aate hi dabba saaf kar diya? Makra: Bawli, border pe tere haath ke laddoo sapne mein! / Meera: Gyan mat pel Makra! Pura dabba akele chat kar gaya? Makra: Suno fojan, bina laddoo test kiye ghar aana! / Meera: Acha ji, ab saari chalaki yahi dikhaoge? Makra: Ye dekh jhumke! Laddoo bahana tha, teri muskan dekhni thi!",
-      "viral_hook_banner": "FOJI KA LADDOO SCAM",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798592373.302722,
-      "created_at": "30 Dec 2026, 06:29 AM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
@@ -2670,6 +2647,37 @@
       "scheduled_iso": "2027-03-18T18:30:00+05:30",
       "scheduled_for": "2027-03-18 18:30:00",
       "scheduled_full_badge": "18 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_622_LoveMeera_Part_15_1230_062245.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_622_LoveMeera_Part_15_1230_062245.mp4",
+      "track_id": "love_meera",
+      "track_name": "Foji Love, Meera & Maa",
+      "part_number": 15,
+      "emotion_name": "Foji Love, Meera & Maa — Part 15: Makra Aur Meera Ka Laddoo Kaand",
+      "episode_title": "Makra Aur Meera Ka Laddoo Kaand",
+      "caption": "🎖️ Makra Aur Meera Ka Laddoo Kaand | Foji Love, Meera & Maa (Part #15)\n\n🔥 सरहद की ठंड भी पिघल जाए जब तू सामने मुस्कावे,\nफौजी का दिल बस तेरी इक मीठी डांट पे कुर्बान हो जावे।\n\n🎵 Vibe: Sweet acoustic dholak and flute melody with romantic Haryanvi wedding rhythm\n\n🇮🇳 Follow @ai_foji_lovelife for Part #16!\n\n#fojifojan #faujilove #kuchupuchu #indianarmy #longdistancelove #faujiwife #romanticreels #explorepage",
+      "dialogue": "Meera: Abe oye foji! Aate hi dabba saaf kar diya? Makra: Bawli, border pe tere haath ke laddoo sapne mein! / Meera: Gyan mat pel Makra! Pura dabba akele chat kar gaya? Makra: Suno fojan, bina laddoo test kiye ghar aana! / Meera: Acha ji, ab saari chalaki yahi dikhaoge? Makra: Ye dekh jhumke! Laddoo bahana tha, teri muskan dekhni thi!",
+      "viral_hook_banner": "FOJI KA LADDOO SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798592373.302722,
+      "created_at": "30 Dec 2026, 06:29 AM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-19_06:30",
+      "scheduled_epoch": 1805418000.0,
+      "scheduled_display": "19 Mar 2027 at 06:30 AM IST",
+      "date_label": "19 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-19T06:30:00+05:30",
+      "scheduled_for": "2027-03-19 06:30:00",
+      "scheduled_full_badge": "19 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4165,7 +4173,7 @@
       "ig_media_pk": "4063210452160621049"
     }
   ],
-  "updated_epoch": 1798592483.8571339,
+  "updated_epoch": 1798595981.1798956,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
