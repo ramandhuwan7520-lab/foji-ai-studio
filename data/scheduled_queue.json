@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1622_SeniorMimicry_Part_16_1230_162204.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1622_SeniorMimicry_Part_16_1230_162204.mp4",
-      "track_id": "senior_mimicry",
-      "track_name": "Seniors & Ustad Ki Mimicry",
-      "part_number": 16,
-      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 16: Makra Ki Ustad Wali Mimicry",
-      "episode_title": "Makra Ki Ustad Wali Mimicry",
-      "caption": "🎖️ Makra Ki Ustad Wali Mimicry | Seniors & Ustad Ki Mimicry (Part #16)\n\n🔥 Ustad ki daant mein bhi ek gehra raaz hota hai,\nFauji wahi jo har ragda seh kar bhi baaz hota hai!\n\n🎵 Vibe: Desi Haryanvi beat with a heavy dhol and bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#fojifojan #indianarmy #ustadkimimicry #faujimax #faujimasti #haryanvicomedy #armybarracks #desifauji #humor #explorepage",
-      "dialogue": "Makra: Oye Billa, dekh Tyagi saab ki chaal! Pet bahar aur thodi upar, bilkul kisi akdu desi saand jaisa! / Billa: Abe Makra, piche dekh le! Tyagi: Badiya acting hai beta, zara dikha main gussa kaise karta hoon? / Makra: Saab, galti acting mein nahi! Aapki personality itni bhaari hai ki meri haddiyan chatar patar bolne lagti hain!",
-      "viral_hook_banner": "USTAD KI NAKAL KAAND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 18.87,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798628508.5717075,
-      "created_at": "30 Dec 2026, 04:31 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
@@ -2732,6 +2709,37 @@
       "scheduled_iso": "2027-03-20T18:30:00+05:30",
       "scheduled_for": "2027-03-20 18:30:00",
       "scheduled_full_badge": "20 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1622_SeniorMimicry_Part_16_1230_162204.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_SeniorMimicry_Part_16_1230_162204.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 16,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 16: Makra Ki Ustad Wali Mimicry",
+      "episode_title": "Makra Ki Ustad Wali Mimicry",
+      "caption": "🎖️ Makra Ki Ustad Wali Mimicry | Seniors & Ustad Ki Mimicry (Part #16)\n\n🔥 Ustad ki daant mein bhi ek gehra raaz hota hai,\nFauji wahi jo har ragda seh kar bhi baaz hota hai!\n\n🎵 Vibe: Desi Haryanvi beat with a heavy dhol and bass\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#fojifojan #indianarmy #ustadkimimicry #faujimax #faujimasti #haryanvicomedy #armybarracks #desifauji #humor #explorepage",
+      "dialogue": "Makra: Oye Billa, dekh Tyagi saab ki chaal! Pet bahar aur thodi upar, bilkul kisi akdu desi saand jaisa! / Billa: Abe Makra, piche dekh le! Tyagi: Badiya acting hai beta, zara dikha main gussa kaise karta hoon? / Makra: Saab, galti acting mein nahi! Aapki personality itni bhaari hai ki meri haddiyan chatar patar bolne lagti hain!",
+      "viral_hook_banner": "USTAD KI NAKAL KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 18.87,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798628508.5717075,
+      "created_at": "30 Dec 2026, 04:31 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-21_06:30",
+      "scheduled_epoch": 1805590800.0,
+      "scheduled_display": "21 Mar 2027 at 06:30 AM IST",
+      "date_label": "21 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-21T06:30:00+05:30",
+      "scheduled_for": "2027-03-21 06:30:00",
+      "scheduled_full_badge": "21 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4227,7 +4235,7 @@
       "ig_media_pk": "4063210452160621049"
     }
   ],
-  "updated_epoch": 1798628510.06183,
+  "updated_epoch": 1798632124.05482,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
