@@ -1,29 +1,9 @@
 {
   "step_num": 4,
-  "step_title": "Scene 3/3 Retry",
-  "sub_detail": "Retrying same prompt in same chat...",
-  "step_name": "Scene 3/3 Retry",
-  "detail": "Retrying same prompt in same chat...",
+  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
+  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
   "status": "active",
-  "progress": 56,
-  "pro_master": true,
-  "stage_key": "clip_3",
-  "clips_total": 3,
-  "clips_done": 2,
-  "account_slot": 1,
-  "story_title": "Agniveer Training & Discipline — Part 16: Makra Ka Tactical Takiya Scam",
-  "qa_badge": "",
-  "started_epoch": 1798656712.728804,
-  "live_logs": [
-    "[12:26:29 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
-    "[12:28:16 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
-    "[12:28:16 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
-    "[12:28:16 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
-    "[12:28:52 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
-    "[12:30:49 AM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
-    "[12:30:49 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
-    "[12:30:49 AM] Scene 3/3 Retry: Retrying same prompt in same chat..."
-  ],
-  "epoch": 1798657249.3365533,
-  "updated_at": "12:30:49 AM IST"
+  "progress": 59,
+  "updated_at": "12:31:48 AM",
+  "epoch": 1798657308.7688878
 }
