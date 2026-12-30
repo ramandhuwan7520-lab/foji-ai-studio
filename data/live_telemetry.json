@@ -1,13 +1,13 @@
 {
-  "step_num": 5,
-  "step_title": "FFmpeg Pro Master Stitch",
-  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
-  "step_name": "FFmpeg Pro Master Stitch",
-  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_num": 6,
+  "step_title": "Gemini Vision QA Audit",
+  "sub_detail": "Inspecting 9 frames of 19.2s stitched MP4 (5.94 MB)...",
+  "step_name": "Gemini Vision QA Audit",
+  "detail": "Inspecting 9 frames of 19.2s stitched MP4 (5.94 MB)...",
   "status": "active",
-  "progress": 82,
+  "progress": 91,
   "pro_master": true,
-  "stage_key": "ffmpeg",
+  "stage_key": "qa",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
@@ -15,15 +15,15 @@
   "qa_badge": "",
   "started_epoch": 1798609930.496025,
   "live_logs": [
-    "[11:28:30 AM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
     "[11:28:30 AM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
     "[11:28:30 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[11:29:06 AM] Scene 3 baseline DOM -> videos=2, model_turns=3",
     "[11:30:37 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798610437.mp4...",
     "[11:30:43 AM] ✅ Scene 3/3 UNIQUE clip verified (20.0s | sha=235dc1ca)!",
     "[11:30:43 AM] 🌟 SMART DURATION CHECK: Final video is 20.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
-    "[11:30:45 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+    "[11:30:45 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
+    "[11:30:58 AM] FFmpeg done (19.2s, 5.94 MB) -> Running 9-Frame Vision QA"
   ],
-  "epoch": 1798610445.111929,
-  "updated_at": "11:30:45 AM IST"
+  "epoch": 1798610458.4979594,
+  "updated_at": "11:30:58 AM IST"
 }
