@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO2C_022_TrainingUstad_Part_16_1231_002248.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_022_TrainingUstad_Part_16_1231_002248.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 16,
+      "emotion_name": "Agniveer Training & Discipline — Part 16: Makra Ka Tactical Takiya Scam",
+      "episode_title": "Makra Ka Tactical Takiya Scam",
+      "caption": "🎖️ Makra Ka Tactical Takiya Scam | Agniveer Training & Discipline (Part #16)\n\n🔥 Fauji ki ragon mein khoon nahi, junoon daudta hai,\nAur Makra jaisa ho toh drill mein bhi sukoon dhoondta hai!\n\n🎵 Vibe: High-energy Haryanvi dhol beat with whistle\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps #makracomedy #agniveerlife",
+      "dialogue": "Ustad: Oye Makra! Aaj teri chhati chhappan inch kaise ho gayi? Makra: Ustad ji, ye toh desh bhakti ka ubaal! / Ustad: Abe ye desh bhakti hai ya rui ka dher? Banyan ke neeche takiya thons ke drill karega? Bol! / Makra: Abe Raju, bola tha na idea flop hoga! Ab ye takiya hi meri kismat ban gaya hai, saale!",
+      "viral_hook_banner": "MAKRA KA TAKIYA EXPOSED",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798657480.4323509,
+      "created_at": "31 Dec 2026, 12:34 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_182_AgniveerReality_Part_09_1201_112323.mp4",
@@ -4246,7 +4269,7 @@
       "ig_media_pk": "4063573256353078646"
     }
   ],
-  "updated_epoch": 1798649985.523937,
+  "updated_epoch": 1798657481.8650072,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
