@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "30 Dec 2026, 09:29 PM IST",
-  "updated_epoch": 1798646345.839221,
-  "total_recorded": 109,
+  "updated_at": "31 Dec 2026, 12:34 AM IST",
+  "updated_epoch": 1798657484.2061014,
+  "total_recorded": 110,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2510,6 +2510,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_022_TrainingUstad_Part_16_1231_002248.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 16,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Tactical Takiya Scam",
+      "hook_banner": "MAKRA KA TAKIYA EXPOSED",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Aaj teri chhati chhappan inch kaise ho gayi? Makra: Ustad ji, ye toh desh bhakti ka ubaal! / Ustad: Abe ye desh bhakti hai ya rui ka dher? Banyan ke neeche takiya",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798657484.206032,
+      "created_at": "31 Dec 2026, 12:34 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2573,7 +2596,7 @@
       "avg_qa": 95.7
     },
     "training_ustad": {
-      "generated": 6,
+      "generated": 7,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
