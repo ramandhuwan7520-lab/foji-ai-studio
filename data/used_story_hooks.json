@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-10 16:21",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Target Kaand",
-    "loc": "",
-    "d1": "Ustad: Makra! Ye drill hai ya bhains ka nahana? Target dikh raha hai? Makra: Ustad, ye keechad toh face-wash lag!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-11 00:22",
     "track": "firing_ops_reality",
     "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ki Night Vigilance Kaand",
@@ -797,6 +789,14 @@
     "title": "Dosto Ki Backchodi & Army Fun — Part 16: Makra Ka Personal AC Kaand",
     "loc": "",
     "d1": "Abe Makra! Ye mosquito net mein table fan kyu latka raha hai? Pagal ho gaya kya? Abe dhakkan, ye AC!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-31 00:22",
+    "track": "training_ustad",
+    "title": "Agniveer Training & Discipline — Part 16: Makra Ka Tactical Takiya Scam",
+    "loc": "",
+    "d1": "Ustad: Oye Makra! Aaj teri chhati chhappan inch kaise ho gayi? Makra: Ustad ji, ye toh desh bhakti ka ubaal!",
     "d2": ""
   }
 ]
