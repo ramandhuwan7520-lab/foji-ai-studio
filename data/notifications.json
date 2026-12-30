@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798610526626",
-    "type": "success",
-    "title": "Pro Master 19s Reel Ready!",
-    "message": "CHM / BHM Se Ladai & Mazak — Part 16: Makra Aur CHM Ka Memory Foam Kaand | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "11:32 AM",
+    "id": "notif_1798614128462",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1123_ChmBhmClash_Part_16_1230_112306.mp4 locked for 20 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "12:32 PM",
     "date_str": "30 Dec 2026",
-    "timestamp": 1798610526.6266527
+    "timestamp": 1798614128.4628716
   },
   {
     "id": "notif_1798596009886",
