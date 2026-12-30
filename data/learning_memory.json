@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "30 Dec 2026, 04:31 PM IST",
-  "updated_epoch": 1798628512.278917,
-  "total_recorded": 108,
+  "updated_at": "30 Dec 2026, 09:29 PM IST",
+  "updated_epoch": 1798646345.839221,
+  "total_recorded": 109,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2487,6 +2487,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_DostoKiBackchodi_Part_16_1230_212205.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 16,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Personal AC Kaand",
+      "hook_banner": "MAKRA KA DESI AC",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Abe Makra! Ye mosquito net mein table fan kyu latka raha hai? Pagal ho gaya kya? Abe dhakkan, ye AC! / Fan ki awaz se pura barracks goonj raha hai. Havildar danda dega! Chup kar, u",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798646345.839102,
+      "created_at": "30 Dec 2026, 09:29 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2532,10 +2555,10 @@
       "avg_qa": 97.7
     },
     "dosto_ki_backchodi": {
-      "generated": 12,
+      "generated": 13,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.5
+      "avg_qa": 96.6
     },
     "firing_ops_reality": {
       "generated": 12,
