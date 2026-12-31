@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_2124_FaujiEmotions_Part_16_1231_212432.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_2124_FaujiEmotions_Part_16_1231_212432.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 16,
-      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 16: Makra Ki Yaari Aur Fauji Farz",
-      "episode_title": "Makra Ki Yaari Aur Fauji Farz",
-      "caption": "🎖️ Makra Ki Yaari Aur Fauji Farz | Fauji Emotions, Dosti & Pride (Part #16)\n\n🔥 Wardi ke dhaagon mein bandhi aisi anokhi yaari hai,\nBhai ke aanso ponchh sake to apni jaan bhi pyari hai!\n\n🎵 Vibe: Desi patriotic flute anthem with slow emotional army dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps",
-      "dialogue": "Raju: Makra, behen ki shaadi hai, par convoy ticket cancel ho gayi! Makra: Abe chup! Foji rote achhe nahi lagte! / Raju: Kamine, tu apni chhutti ka ticket mujhe kyu thama raha? Makra: Behen teri nahi, is fauji wardi ki shaan! / Raju: Bhai, ye ehsaan zindagi bhar kaise chukaunga main? Makra: Fauji yaari mein ehsaan nahi, tirange ka garv hota hai!",
-      "viral_hook_banner": "FAUJI YAARI KA BALIDAAN",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798733053.3146982,
-      "created_at": "31 Dec 2026, 09:34 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
@@ -2834,6 +2811,37 @@
       "scheduled_iso": "2027-03-26T18:30:00+05:30",
       "scheduled_for": "2027-03-26 18:30:00",
       "scheduled_full_badge": "26 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_2124_FaujiEmotions_Part_16_1231_212432.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2124_FaujiEmotions_Part_16_1231_212432.mp4",
+      "track_id": "fauji_emotions",
+      "track_name": "Fauji Emotions, Dosti & Pride",
+      "part_number": 16,
+      "emotion_name": "Fauji Emotions, Dosti & Pride — Part 16: Makra Ki Yaari Aur Fauji Farz",
+      "episode_title": "Makra Ki Yaari Aur Fauji Farz",
+      "caption": "🎖️ Makra Ki Yaari Aur Fauji Farz | Fauji Emotions, Dosti & Pride (Part #16)\n\n🔥 Wardi ke dhaagon mein bandhi aisi anokhi yaari hai,\nBhai ke aanso ponchh sake to apni jaan bhi pyari hai!\n\n🎵 Vibe: Desi patriotic flute anthem with slow emotional army dholak beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#locborder #siachenheroes #indianarmy #maakapyar #faujiduty #tiranga #armybrotherhood #goosebumps",
+      "dialogue": "Raju: Makra, behen ki shaadi hai, par convoy ticket cancel ho gayi! Makra: Abe chup! Foji rote achhe nahi lagte! / Raju: Kamine, tu apni chhutti ka ticket mujhe kyu thama raha? Makra: Behen teri nahi, is fauji wardi ki shaan! / Raju: Bhai, ye ehsaan zindagi bhar kaise chukaunga main? Makra: Fauji yaari mein ehsaan nahi, tirange ka garv hota hai!",
+      "viral_hook_banner": "FAUJI YAARI KA BALIDAAN",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798733053.3146982,
+      "created_at": "31 Dec 2026, 09:34 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-27_06:30",
+      "scheduled_epoch": 1806109200.0,
+      "scheduled_display": "27 Mar 2027 at 06:30 AM IST",
+      "date_label": "27 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-27T06:30:00+05:30",
+      "scheduled_for": "2027-03-27 06:30:00",
+      "scheduled_full_badge": "27 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4362,7 +4370,7 @@
       "ig_media_pk": "4064298036899337563"
     }
   ],
-  "updated_epoch": 1798733054.2193263,
+  "updated_epoch": 1798736673.293547,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
