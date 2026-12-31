@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 8,
-      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 8: Makra Ka CHM Inspection Roast",
-      "episode_title": "Makra Ka CHM Inspection Roast",
-      "caption": "🎖️ Makra Ka CHM Inspection Roast | CHM / BHM Se Ladai & Mazak (Part #8)\n\n🔥 CHM sahab ka danda aur Makra ki masti hamesha lajawab hai, fauji barrack mein har subah hasi ka naya hisaab hai!\n\n🎵 Vibe: Desi Haryanvi comic dholak beat drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "CHM: Abe Makra! Bootlace se farsh kyu naap raha hai? Makra: Ustad, check kar raha hu aapka gussa kahan girega! / CHM: Abe dhakkan! Farsh ragadne ko bola tha, gyan pelne nahi! Makra: Sahab, itna ragda hai ki aapki muchhein chamak! / CHM: Abe Makra! Bakchodi band kar, varna do ghante murga banaunga! Makra: Sahab, murga ban jaunga, par ande nahi dunga!",
-      "viral_hook_banner": "CHM KO DIYA ROAST",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 28.9,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797055409.7992814,
-      "created_at": "12 Dec 2026, 11:33 AM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2026-12-31_18:30",
-      "scheduled_epoch": 1798722000.0,
-      "scheduled_display": "31 Dec 2026 at 06:30 PM IST",
-      "date_label": "31 Dec 2026",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2026-12-31T18:30:00+05:30",
-      "scheduled_for": "2026-12-31 18:30:00",
-      "scheduled_full_badge": "31 Dec 2026 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
       "video_file": "Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
       "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi",
@@ -4359,7 +4328,7 @@
       "ig_media_pk": "4064116518503374501"
     }
   ],
-  "updated_epoch": 1798718358.682936,
+  "updated_epoch": 1798722008.2066357,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -5994,6 +5963,7 @@
     "Video_PRO2C_021_FaujiEmotions_Part_07_1212_002131.mp4",
     "Video_206_FiringOpsReality_Part_03_1202_212422.mp4",
     "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
-    "Video_182_AgniveerReality_Part_09_1201_112323.mp4"
+    "Video_182_AgniveerReality_Part_09_1201_112323.mp4",
+    "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4"
   ]
 }
