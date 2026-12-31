@@ -1,5 +1,15 @@
 [
   {
+    "id": "notif_1798696765506",
+    "type": "success",
+    "title": "Pro Master 20s Reel Ready!",
+    "message": "Firing Drill, Ops & Hard Conditions — Part 16: Makra Ki Mud Drill Aur Tactical Facial | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
+    "status": "video",
+    "time_str": "11:29 AM",
+    "date_str": "31 Dec 2026",
+    "timestamp": 1798696765.5062668
+  },
+  {
     "id": "notif_1798682464562",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
@@ -788,15 +798,5 @@
     "time_str": "07:34 AM",
     "date_str": "24 Dec 2026",
     "timestamp": 1798077890.2523768
-  },
-  {
-    "id": "notif_1798074087787",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_197_FiringOpsReality_Part_02_1202_112027.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:31 AM",
-    "date_str": "24 Dec 2026",
-    "timestamp": 1798074087.787886
   }
 ]
