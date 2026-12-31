@@ -1,9 +1,29 @@
 {
-  "step_num": 4,
-  "step_title": "\ud83d\ude80 Scene 3/3 Prompt Sent (Same Chat)",
-  "sub_detail": "Scene 3/3 sent in SAME Gemini chat \u2014 waiting for NEW video render...",
+  "step_num": 5,
+  "step_title": "FFmpeg Pro Master Stitch",
+  "sub_detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
+  "step_name": "FFmpeg Pro Master Stitch",
+  "detail": "Stitching 1 clips + 114% Zoom + Corner Logo + 3s Hook Banner + BGM (-20 dB)...",
   "status": "active",
-  "progress": 59,
-  "updated_at": "09:30:57 PM",
-  "epoch": 1798732857.9396775
+  "progress": 82,
+  "pro_master": true,
+  "stage_key": "ffmpeg",
+  "clips_total": 3,
+  "clips_done": 1,
+  "account_slot": 1,
+  "story_title": "Fauji Emotions, Dosti & Pride — Part 16: Makra Ki Yaari Aur Fauji Farz",
+  "qa_badge": "",
+  "started_epoch": 1798732437.646051,
+  "live_logs": [
+    "[09:30:05 PM] ⚠️ Scene 3 failed (retryable_error: I'm generating your video. This could take a few minutes, so check back to see when your video is ready.) -> will retry in SAME chat.",
+    "[09:30:05 PM] Scene 3 retry 1/2 in SAME chat (waiting 35s)...",
+    "[09:30:05 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
+    "[09:30:42 PM] Scene 3 baseline DOM -> videos=2, model_turns=3",
+    "[09:32:20 PM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798732940.mp4...",
+    "[09:32:26 PM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=2a5ae858)!",
+    "[09:32:26 PM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
+    "[09:32:28 PM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)"
+  ],
+  "epoch": 1798732948.018258,
+  "updated_at": "09:32:28 PM IST"
 }
