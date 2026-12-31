@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "31 Dec 2026, 11:29 AM IST",
-  "updated_epoch": 1798696765.5034497,
-  "total_recorded": 112,
+  "updated_at": "31 Dec 2026, 04:28 PM IST",
+  "updated_epoch": 1798714732.2069228,
+  "total_recorded": 113,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2579,6 +2579,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 16,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Sleepless Duty Scam",
+      "hook_banner": "DUTY PRESSURE AUR NEEND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Havildar: Abe Makra! Ye jhadu pakad ke sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankhein band! / Havildar: Low battery hai toh mess ki chhat chamka! Neend ",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798714732.206842,
+      "created_at": "31 Dec 2026, 04:28 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2654,7 +2677,7 @@
       "avg_qa": 98.0
     },
     "duty_fatigue": {
-      "generated": 6,
+      "generated": 7,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
