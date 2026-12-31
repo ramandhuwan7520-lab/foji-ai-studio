@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 29.5s stitched MP4 (12.01 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 29.5s stitched MP4 (12.01 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 29.5s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 29.5s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
   "story_title": "Ustad Ka Ragda & Punishment — Part 16: Makra Ka Soft Murga Kaand",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798678386.1848934,
   "live_logs": [
-    "[06:27:23 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[06:27:24 AM] Starting Scene 3/3 in the same Gemini chat...",
     "[06:27:24 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[06:28:50 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798678730.mp4...",
     "[06:28:55 AM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=3a2bd14c)!",
     "[06:28:56 AM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[06:28:57 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
-    "[06:29:13 AM] FFmpeg done (29.5s, 12.01 MB) -> Running 9-Frame Vision QA"
+    "[06:29:13 AM] FFmpeg done (29.5s, 12.01 MB) -> Running 9-Frame Vision QA",
+    "[06:30:06 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798678753.43904,
-  "updated_at": "06:29:13 AM IST"
+  "epoch": 1798678806.455973,
+  "updated_at": "06:30:06 AM IST"
 }
