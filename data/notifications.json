@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798733056241",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Fauji Emotions, Dosti & Pride — Part 16: Makra Ki Yaari Aur Fauji Farz | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "09:34 PM",
+    "id": "notif_1798736676755",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_2124_FaujiEmotions_Part_16_1231_212432.mp4 locked for 27 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "10:34 PM",
     "date_str": "31 Dec 2026",
-    "timestamp": 1798733056.2411098
+    "timestamp": 1798736676.7556515
   },
   {
     "id": "notif_1798722162493",
