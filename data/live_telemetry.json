@@ -1,22 +1,24 @@
 {
   "step_num": 1,
-  "step_title": "Director: Writing 3-Clip (30s) Story",
-  "sub_detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
-  "step_name": "Director: Writing 3-Clip (30s) Story",
-  "detail": "Reading Learning Brain & crafting crisp multi-character script (Account #1)...",
+  "step_title": "Single-Chat Login (Acc #1)",
+  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_name": "Single-Chat Login (Acc #1)",
+  "detail": "Opening 1 persistent Gemini session for all scenes...",
   "status": "active",
   "progress": 10,
   "pro_master": true,
-  "stage_key": "director",
+  "stage_key": "clip_1",
   "clips_total": 3,
   "clips_done": 0,
   "account_slot": 1,
-  "story_title": "",
+  "story_title": "Ustad Ka Ragda & Punishment — Part 16: Makra Ka Soft Murga Kaand",
   "qa_badge": "",
   "started_epoch": 1798678386.1848934,
   "live_logs": [
-    "[06:23:06 AM] Director started 3-Clip (30s) story on Account #1"
+    "[06:23:06 AM] Director started 3-Clip (30s) story on Account #1",
+    "[06:23:43 AM] Script Ready: Makra Ka Soft Murga Kaand | Hook: MAKRA KA LUXURY RAGDA",
+    "[06:23:43 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
   ],
-  "epoch": 1798678386.1849594,
-  "updated_at": "06:23:06 AM IST"
+  "epoch": 1798678423.2154253,
+  "updated_at": "06:23:43 AM IST"
 }
