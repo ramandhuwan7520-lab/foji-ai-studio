@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798714732212",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Duty Pressure, Fatigue & Pareshani — Part 16: Makra Ki Sleepless Duty Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:28 PM",
+    "id": "notif_1798718340227",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4 locked for 26 Mar 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:29 PM",
     "date_str": "31 Dec 2026",
-    "timestamp": 1798714732.2124374
+    "timestamp": 1798718340.227648
   },
   {
     "id": "notif_1798700496750",
