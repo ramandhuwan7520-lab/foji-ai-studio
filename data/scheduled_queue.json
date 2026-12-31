@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4",
-      "track_id": "duty_fatigue",
-      "track_name": "Duty Pressure, Fatigue & Pareshani",
-      "part_number": 16,
-      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 16: Makra Ki Sleepless Duty Scam",
-      "episode_title": "Makra Ki Sleepless Duty Scam",
-      "caption": "🎖️ Makra Ki Sleepless Duty Scam | Duty Pressure, Fatigue & Pareshani (Part #16)\n\n🔥 Watan ki raah mein neendein kurbaan kar di humne,\nAb toh sapnon mein bhi unit ka register dikhta hai!\n\n🎵 Vibe: Desi Haryanvi beat with heavy bass and fatigue theme\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujilife #haryanvicomedy #dutyfirst",
-      "dialogue": "Havildar: Abe Makra! Ye jhadu pakad ke sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankhein band! / Havildar: Low battery hai toh mess ki chhat chamka! Neend apne aap bhaag jayegi! Makra: Saab, thoda reham khao! Body! / Havildar: Zyada gyan mat pel! Chhat saaf nahi hui toh teri ragda-drill shuru! Makra: Theek hai saab, par chhat pe!",
-      "viral_hook_banner": "DUTY PRESSURE AUR NEEND",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 29.53,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798714728.6194544,
-      "created_at": "31 Dec 2026, 04:28 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
@@ -2834,6 +2811,37 @@
       "scheduled_iso": "2027-03-25T18:30:00+05:30",
       "scheduled_for": "2027-03-25 18:30:00",
       "scheduled_full_badge": "25 Mar 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1622_DutyFatigue_Part_16_1231_162245.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 16,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 16: Makra Ki Sleepless Duty Scam",
+      "episode_title": "Makra Ki Sleepless Duty Scam",
+      "caption": "🎖️ Makra Ki Sleepless Duty Scam | Duty Pressure, Fatigue & Pareshani (Part #16)\n\n🔥 Watan ki raah mein neendein kurbaan kar di humne,\nAb toh sapnon mein bhi unit ka register dikhta hai!\n\n🎵 Vibe: Desi Haryanvi beat with heavy bass and fatigue theme\n\n🇮🇳 Follow @ai_foji_lovelife for Part #17!\n\n#locborder #siachenheroes #indianarmy #faujiduty #armybrotherhood #goosebumps #faujilife #haryanvicomedy #dutyfirst",
+      "dialogue": "Havildar: Abe Makra! Ye jhadu pakad ke sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankhein band! / Havildar: Low battery hai toh mess ki chhat chamka! Neend apne aap bhaag jayegi! Makra: Saab, thoda reham khao! Body! / Havildar: Zyada gyan mat pel! Chhat saaf nahi hui toh teri ragda-drill shuru! Makra: Theek hai saab, par chhat pe!",
+      "viral_hook_banner": "DUTY PRESSURE AUR NEEND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798714728.6194544,
+      "created_at": "31 Dec 2026, 04:28 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-03-26_06:30",
+      "scheduled_epoch": 1806022800.0,
+      "scheduled_display": "26 Mar 2027 at 06:30 AM IST",
+      "date_label": "26 Mar 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-03-26T06:30:00+05:30",
+      "scheduled_for": "2027-03-26 06:30:00",
+      "scheduled_full_badge": "26 Mar 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4351,7 +4359,7 @@
       "ig_media_pk": "4064116518503374501"
     }
   ],
-  "updated_epoch": 1798714729.9186673,
+  "updated_epoch": 1798718335.9539633,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
