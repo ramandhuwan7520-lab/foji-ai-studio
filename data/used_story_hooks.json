@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-11 11:20",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 7: Makra Ka Muddy Beauty Parlour",
-    "loc": "",
-    "d1": "Oye Makra! Dushman border paar kar gaya aur tu yahan keechad mein soya hai? Ustad, main toh camouflage facial kar!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-11 16:20",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 7: Makra Aur Train Ka Foji Safar",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 16: Makra Ki Mud Drill Aur Tactical Facial",
     "loc": "",
     "d1": "Havildar: Oye Makra! Kichad mein mitti kyu mal raha hai? Makra: Saab, ye tactical facial hai, dushman chamak dekh ke!",
+    "d2": ""
+  },
+  {
+    "ts": "2026-12-31 16:22",
+    "track": "duty_fatigue",
+    "title": "Duty Pressure, Fatigue & Pareshani — Part 16: Makra Ki Sleepless Duty Scam",
+    "loc": "",
+    "d1": "Havildar: Abe Makra! Ye jhadu pakad ke sapne kiske dekh raha hai? Duty hai ya dharamshala? Makra: Ustad, aankhein band!",
     "d2": ""
   }
 ]
