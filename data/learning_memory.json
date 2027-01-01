@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "01 Jan 2027, 04:37 PM IST",
-  "updated_epoch": 1798801644.1001434,
-  "total_recorded": 118,
+  "updated_at": "01 Jan 2027, 09:29 PM IST",
+  "updated_epoch": 1798819159.1530154,
+  "total_recorded": 119,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2717,6 +2717,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_2122_SeniorMimicry_Part_17_0101_212256.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 17,
+      "story_clips": 3,
+      "episode_title": "Makra Ki Kadak Chai Mimicry",
+      "hook_banner": "USTAD KI MIMICRY KAAND",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Makra: Oye Raju! Havildar saab ki surrrr wali chai dekh, chhati phool gayi! Raju: Abe Makra, itni nautanki mat pel! / Raju: Makra chup kar, peeche to ghoom le saale! Makra: Raju da",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798819159.1521757,
+      "created_at": "01 Jan 2027, 09:29 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2756,7 +2779,7 @@
       "avg_qa": 96.8
     },
     "senior_mimicry": {
-      "generated": 13,
+      "generated": 14,
       "hits": 0,
       "flops": 0,
       "avg_qa": 97.7
