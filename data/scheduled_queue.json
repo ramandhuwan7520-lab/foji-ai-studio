@@ -2,28 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "id": "vid_Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
-      "video_file": "Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
-      "title": "Seniors & Ustad Ki Mimicry — Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi",
-      "track_id": "senior_mimicry",
-      "part_number": 1,
-      "dialogue": "Makra: 'Oye dhakkan! Chhaati nikaal! PT mein memna banta hai?' Ustad: 'Makra! Sher main hoon, tu abhi memna ban ke 50 pushups laga!'",
-      "shayari": "Ustad ki mimicry pad gayi bhari,\nAb ragde mein nikalegi saari hoshiyari!",
-      "caption": "🎖️ Part 1: Ustad Ki Mimicry, Makra Ki Dhunayi | Seniors & Ustad Ki Mimicry\n\n🗣️ \"Makra: 'Oye dhakkan! Chhaati nikaal! PT mein memna banta hai?' Ustad: 'Makra! Sher main hoon, tu abhi memna ban ke 50 pushups laga!'\"\n\n🔥 Ustad ki mimicry pad gayi bhari,\nAb ragde mein nikalegi saari hoshiyari!\n\n🎵 Vibe: Haryanvi Instrumental Tumbi Hook (Upbeat & Funny)\n\n🇮🇳 Follow @ai_foji_lovelife for Part #2!\n\n#ustadkaragda #faujattitude #indianarmy #armylover #haryanvistatus #agniveer #faujistatus #trendingreels #mimicry #armycomedy",
-      "created_at": "01 Dec 2026, 04:27 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-01_06:30",
-      "scheduled_epoch": 1798765200.0,
-      "scheduled_display": "01 Jan 2027 at 06:30 AM IST",
-      "date_label": "01 Jan 2027",
-      "time_label": "06:30 AM",
-      "scheduled_iso": "2027-01-01T06:30:00+05:30",
-      "scheduled_for": "2027-01-01 06:30:00",
-      "scheduled_full_badge": "01 Jan 2027 • 06:30 AM IST",
-      "shifted_for_pro_master": true
-    },
-    {
       "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
       "video_path": "output/raw_videos/Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
       "track_id": "senior_mimicry",
@@ -4401,7 +4379,7 @@
       "ig_media_pk": "4064298036899337563"
     }
   ],
-  "updated_epoch": 1798747476.058081,
+  "updated_epoch": 1798765204.4646084,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -6048,6 +6026,7 @@
     "Video_206_FiringOpsReality_Part_03_1202_212422.mp4",
     "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
     "Video_182_AgniveerReality_Part_09_1201_112323.mp4",
-    "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4"
+    "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
+    "Video_184_SeniorMimicry_Part_01_1201_162416.mp4"
   ]
 }
