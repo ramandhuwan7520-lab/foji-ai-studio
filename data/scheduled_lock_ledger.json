@@ -3234,14 +3234,14 @@
     "created_at": "02 Jan 2027, 12:29 AM IST",
     "status": "scheduled",
     "scheduled_by": "Auto-Approve (1h)",
-    "scheduled_slot_key": "2027-04-02_06:30",
-    "scheduled_epoch": 1806627600.0,
-    "scheduled_display": "02 Apr 2027 at 06:30 AM IST",
+    "scheduled_slot_key": "2027-04-02_18:30",
+    "scheduled_epoch": 1806670800.0,
+    "scheduled_display": "02 Apr 2027 at 06:30 PM IST",
     "date_label": "02 Apr 2027",
-    "time_label": "06:30 AM",
-    "scheduled_iso": "2027-04-02T06:30:00+05:30",
-    "scheduled_for": "2027-04-02 06:30:00",
-    "scheduled_full_badge": "02 Apr 2027 • 06:30 AM IST",
-    "locked_at": 1798833574.0395198
+    "time_label": "06:30 PM",
+    "scheduled_iso": "2027-04-02T18:30:00+05:30",
+    "scheduled_for": "2027-04-02 18:30:00",
+    "scheduled_full_badge": "02 Apr 2027 • 06:30 PM IST",
+    "locked_at": 1798833577.993963
   }
 }
