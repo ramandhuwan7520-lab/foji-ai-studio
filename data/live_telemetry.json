@@ -1,26 +1,9 @@
 {
-  "step_num": 2,
-  "step_title": "Scene 1/3 (Same Chat)",
-  "sub_detail": "Generating Scene 1 in persistent Gemini chat...",
-  "step_name": "Scene 1/3 (Same Chat)",
-  "detail": "Generating Scene 1 in persistent Gemini chat...",
+  "step_num": 3,
+  "step_title": "Step 3: Video Mode (Acc #1)",
+  "sub_detail": "Selecting Auto model & activating Gemini Video Mode...",
   "status": "active",
-  "progress": 15,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "CHM / BHM Se Ladai & Mazak — Part 17: Makra Ka Desi Inverter Scam",
-  "qa_badge": "",
-  "started_epoch": 1798801238.6897557,
-  "live_logs": [
-    "[04:30:38 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:31:02 PM] Script Ready: Makra Ka Desi Inverter Scam | Hook: CHM VS MAKRA JUGAAD",
-    "[04:31:02 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes...",
-    "[04:31:03 PM] Launching Chrome & signing into Gemini (Acc #1 | foji=True, fojan=False)...",
-    "[04:31:42 PM] Scene 1/3 (Same Chat): Generating Scene 1 in persistent Gemini chat..."
-  ],
-  "epoch": 1798801302.9996014,
-  "updated_at": "04:31:42 PM IST"
+  "progress": 32,
+  "updated_at": "04:31:44 PM",
+  "epoch": 1798801304.367861
 }
