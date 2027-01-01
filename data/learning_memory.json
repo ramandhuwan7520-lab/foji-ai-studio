@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "01 Jan 2027, 12:34 AM IST",
-  "updated_epoch": 1798743844.4628193,
-  "total_recorded": 115,
+  "updated_at": "01 Jan 2027, 06:31 AM IST",
+  "updated_epoch": 1798765261.499988,
+  "total_recorded": 116,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2648,6 +2648,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_622_AgniveerReality_Part_16_0101_062238.mp4",
+      "track_id": "agniveer_reality",
+      "track_name": "Agniveer Reality & Desi Swag",
+      "part_number": 16,
+      "story_clips": 1,
+      "episode_title": "Agniveer Makra Ka Kadak Jawab",
+      "hook_banner": "AGNIVEER KA KADAK SWAG",
+      "bgm_mood": "action",
+      "dialogue_preview": "Havildar: Abe Makra! Gaon wale poochte hain char saal baad kya karega? Makra: Ustad, sher ek din bhi dahade toh! / Havildar: Abe tere dost private naukri ka package dikha rahe hain",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798765261.4999163,
+      "created_at": "01 Jan 2027, 06:31 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2729,7 +2752,7 @@
       "avg_qa": 98.0
     },
     "agniveer_reality": {
-      "generated": 6,
+      "generated": 7,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
