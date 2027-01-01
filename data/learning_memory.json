@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "01 Jan 2027, 09:29 PM IST",
-  "updated_epoch": 1798819159.1530154,
-  "total_recorded": 119,
+  "updated_at": "02 Jan 2027, 12:29 AM IST",
+  "updated_epoch": 1798829944.8561707,
+  "total_recorded": 120,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2740,6 +2740,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_022_DostoKiBackchodi_Part_17_0102_002234.mp4",
+      "track_id": "dosto_ki_backchodi",
+      "track_name": "Dosto Ki Backchodi & Army Fun",
+      "part_number": 17,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Tactical Wi-Fi Scam",
+      "hook_banner": "MAKRA KA TACTICAL ANTENNA",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Raju: Abe Makra! Ye sarr pe chammach kyun baandh rakhi hai? Makra: Oye Raju, ye tactical antenna hai, dhoop se! / Raju: Kaunsa signal? Teri dimaag ki battery toh dead hai! Makra: A",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798829944.8560839,
+      "created_at": "02 Jan 2027, 12:29 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2785,10 +2808,10 @@
       "avg_qa": 97.7
     },
     "dosto_ki_backchodi": {
-      "generated": 13,
+      "generated": 14,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.6
+      "avg_qa": 96.7
     },
     "firing_ops_reality": {
       "generated": 13,
