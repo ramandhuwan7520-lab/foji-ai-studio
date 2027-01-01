@@ -1,8 +1,8 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "01 Jan 2027, 11:34 AM IST",
-  "updated_epoch": 1798783463.9637582,
-  "total_recorded": 117,
+  "updated_at": "01 Jan 2027, 04:37 PM IST",
+  "updated_epoch": 1798801644.1001434,
+  "total_recorded": 118,
   "episodes_log": [
     {
       "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
@@ -2694,6 +2694,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1631_ChmBhmClash_Part_17_0101_163100.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 17,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Desi Inverter Scam",
+      "hook_banner": "CHM VS MAKRA JUGAAD",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "CHM: Abe Makra! Ye bijli ka kaisa jaal hai? Makra: Saab, light chali gayi thi, isliye ye jugaad lagaya hai! / CHM: Jugaad? Abe gadi ki battery utha laya? Makra: Saab, generator sho",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798801644.1000578,
+      "created_at": "01 Jan 2027, 04:37 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2727,10 +2750,10 @@
       "avg_qa": 97.1
     },
     "chm_bhm_clash": {
-      "generated": 13,
+      "generated": 14,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 96.7
+      "avg_qa": 96.8
     },
     "senior_mimicry": {
       "generated": 13,
