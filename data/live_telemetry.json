@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 29.5s stitched MP4 (8.5 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 29.5s stitched MP4 (8.5 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 29.5s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 29.5s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 1,
   "account_slot": 1,
   "story_title": "Dosto Ki Backchodi & Army Fun — Part 17: Makra Ka Tactical Wi-Fi Scam",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798829517.3621442,
   "live_logs": [
-    "[12:25:50 AM] Scene 3/3 (Same Chat): Generating Scene 3 in persistent Gemini chat...",
     "[12:25:51 AM] Starting Scene 3/3 in the same Gemini chat...",
     "[12:25:51 AM] Scene 3 baseline DOM -> videos=2, model_turns=2",
     "[12:27:41 AM] Scene 3 NEW video confirmed in DOM! Downloading strictly latest clip -> scene_03_1798829861.mp4...",
     "[12:27:47 AM] ✅ Scene 3/3 UNIQUE clip verified (30.0s | sha=c92d3288)!",
     "[12:27:47 AM] 🌟 SMART DURATION CHECK: Final video is 30.0s (>11.5s) -> Using ONLY this single extended video for FFmpeg!",
     "[12:27:48 AM] FFmpeg stitching 1 clips with Hook Banner & BGM (-20 dB)",
-    "[12:28:01 AM] FFmpeg done (29.5s, 8.5 MB) -> Running 9-Frame Vision QA"
+    "[12:28:01 AM] FFmpeg done (29.5s, 8.5 MB) -> Running 9-Frame Vision QA",
+    "[12:28:54 AM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798829881.3691607,
-  "updated_at": "12:28:01 AM IST"
+  "epoch": 1798829934.0690978,
+  "updated_at": "12:28:54 AM IST"
 }
