@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "CHM / BHM Se Ladai & Mazak — Part 17: Makra Ka Desi Inverter Scam",
-  "qa_badge": "",
-  "started_epoch": 1798801238.6897557,
-  "live_logs": [
-    "[04:30:38 PM] Director started 3-Clip (30s) story on Account #1",
-    "[04:31:02 PM] Script Ready: Makra Ka Desi Inverter Scam | Hook: CHM VS MAKRA JUGAAD",
-    "[04:31:02 PM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1798801262.4504285,
-  "updated_at": "04:31:02 PM IST"
+  "progress": 26,
+  "updated_at": "04:31:10 PM",
+  "epoch": 1798801270.204521
 }
