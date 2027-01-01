@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1631_ChmBhmClash_Part_17_0101_163100.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1631_ChmBhmClash_Part_17_0101_163100.mp4",
+      "track_id": "chm_bhm_clash",
+      "track_name": "CHM / BHM Se Ladai & Mazak",
+      "part_number": 17,
+      "emotion_name": "CHM / BHM Se Ladai & Mazak — Part 17: Makra Ka Desi Inverter Scam",
+      "episode_title": "Makra Ka Desi Inverter Scam",
+      "caption": "🎖️ Makra Ka Desi Inverter Scam | CHM / BHM Se Ladai & Mazak (Part #17)\n\n🔥 CHM saab ki dhons aur Makra ka swaad,\nFauji barracks mein chalta hai bas desi jugaad!\n\n🎵 Vibe: Haryanvi high-beat instrumental with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts #makrabackchodi #chmragda",
+      "dialogue": "CHM: Abe Makra! Ye bijli ka kaisa jaal hai? Makra: Saab, light chali gayi thi, isliye ye jugaad lagaya hai! / CHM: Jugaad? Abe gadi ki battery utha laya? Makra: Saab, generator shor karta hai, silent mode pe charger chala raha! / CHM: Chup kar! Ise wapas rakh, warna ragda pakka! Makra: Saab, ragda maar lunga, par bina fan ke aapki shakal!",
+      "viral_hook_banner": "CHM VS MAKRA JUGAAD",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798801640.591092,
+      "created_at": "01 Jan 2027, 04:37 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
@@ -4452,7 +4475,7 @@
       "ig_media_pk": "4064660034140861177"
     }
   ],
-  "updated_epoch": 1798787092.6832318,
+  "updated_epoch": 1798801641.8670864,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
