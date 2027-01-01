@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_2122_SeniorMimicry_Part_17_0101_212256.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_2122_SeniorMimicry_Part_17_0101_212256.mp4",
+      "track_id": "senior_mimicry",
+      "track_name": "Seniors & Ustad Ki Mimicry",
+      "part_number": 17,
+      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 17: Makra Ki Kadak Chai Mimicry",
+      "episode_title": "Makra Ki Kadak Chai Mimicry",
+      "caption": "🎖️ Makra Ki Kadak Chai Mimicry | Seniors & Ustad Ki Mimicry (Part #17)\n\n🔥 उस्ताद की चाय और रौब दोनों हैं सबसे भारी,\nमिमिक्री पकड़ी गई तो याद आ गई पूरी यारी!\n\n🎵 Vibe: Desi funny Haryanvi dholak brass comedy bounce track\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#haryanvishayar #fojishayari #desifauji #indianarmy #attitudestatus #faujireality #reelsindia #viralshorts",
+      "dialogue": "Makra: Oye Raju! Havildar saab ki surrrr wali chai dekh, chhati phool gayi! Raju: Abe Makra, itni nautanki mat pel! / Raju: Makra chup kar, peeche to ghoom le saale! Makra: Raju dar mat, saab ki moochh aise phadakti hai dekh! / Havildar: Abe oye Makra! Moochh chhod, chal pachaas baithak pel! Makra: Saab ji, main to aapka kadak swag dikha raha!",
+      "viral_hook_banner": "USTAD KI MIMICRY KAAND",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 3,
+      "duration_sec": 27.93,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798819156.9823375,
+      "created_at": "01 Jan 2027, 09:29 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
@@ -4463,7 +4486,7 @@
       "ig_media_pk": "4065022834365315463"
     }
   ],
-  "updated_epoch": 1798808533.9842064,
+  "updated_epoch": 1798819157.6286361,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
