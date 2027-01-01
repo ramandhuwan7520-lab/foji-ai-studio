@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
-      "video_path": "output/raw_videos/Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
-      "track_id": "senior_mimicry",
-      "track_name": "Seniors & Ustad Ki Mimicry",
-      "part_number": 8,
-      "emotion_name": "Seniors & Ustad Ki Mimicry — Part 8: Makra Ki BHM Mimicry Kaand",
-      "episode_title": "Makra Ki BHM Mimicry Kaand",
-      "caption": "🎖️ Makra Ki BHM Mimicry Kaand | Seniors & Ustad Ki Mimicry (Part #8)\n\n🔥 Sher ki dahaad aur BHM ki fatkaar,\nMakra ki nakal ne kar diya beda paar!\n\n🎵 Vibe: Funny Haryanvi upbeat brass band music\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #bhmcomedy #makrabakchodi",
-      "dialogue": "Makra: Dhakkano! BHM ki entry dekho, sher jaisi chaal! Raju: Abe Makra, peeche dekh, BHM tere sar pe khada hai! / Makra: BHM kya ukhaad lega? Woh biwi se darta hai! BHM: Achha Makra? Tujhe bada pata hai ghar ki baaton! / Makra: Saheb, dushman ki biwi se ladne ki practice kar raha! BHM: Chal ab bees pushups maar, line mein khada!",
-      "viral_hook_banner": "BHM KI SAVAGE ENTRY",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 1,
-      "duration_sec": 18.97,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797073257.5348992,
-      "created_at": "12 Dec 2026, 04:30 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-01_18:30",
-      "scheduled_epoch": 1798808400.0,
-      "scheduled_display": "01 Jan 2027 at 06:30 PM IST",
-      "date_label": "01 Jan 2027",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2027-01-01T18:30:00+05:30",
-      "scheduled_for": "2027-01-01 18:30:00",
-      "scheduled_full_badge": "01 Jan 2027 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
       "video_file": "Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
       "title": "CHM / BHM Se Ladai & Mazak — Part 2: BHM Ka Laddoo Attack aur Makra Ka Meetha Jawab",
@@ -4483,7 +4452,7 @@
       "ig_media_pk": "4064660034140861177"
     }
   ],
-  "updated_epoch": 1798805281.5779183,
+  "updated_epoch": 1798808409.984907,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -6142,6 +6111,7 @@
     "Video_PRO3C_621_FaujiShayariChutkule_Part_07_1212_062120.mp4",
     "Video_182_AgniveerReality_Part_09_1201_112323.mp4",
     "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
-    "Video_184_SeniorMimicry_Part_01_1201_162416.mp4"
+    "Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
+    "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4"
   ]
 }
