@@ -1,103 +1,93 @@
 [
   {
-    "id": "notif_1798851850265",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Agniveer Training & Discipline — Part 17: Makra Ka Turbo Polish Kaand | Vision QA: 80/100 PASS_WITH_NOTES | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "06:34 AM",
+    "id": "notif_1798855461708",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_623_TrainingUstad_Part_17_0102_062301.mp4 locked for 03 Apr 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "07:34 AM",
     "date_str": "02 Jan 2027",
-    "timestamp": 1798851850.2658486
+    "timestamp": 1798855461.7081583
   },
   {
-    "id": "notif_1798833587427",
+    "id": "notif_1798833565269",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_022_DostoKiBackchodi_Part_17_0102_002234.mp4 -> 02 Apr 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "01:29 AM",
     "date_str": "02 Jan 2027",
-    "timestamp": 1798833587.427565
+    "timestamp": 1798833565.2692273
   },
   {
-    "id": "notif_1798833572030",
+    "id": "notif_1798833552240",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_022_DostoKiBackchodi_Part_17_0102_002234.mp4 locked for 02 Apr 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "01:29 AM",
     "date_str": "02 Jan 2027",
-    "timestamp": 1798833572.030882
+    "timestamp": 1798833552.2405133
   },
   {
-    "id": "notif_1798822796768",
+    "id": "notif_1798822789534",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_2122_SeniorMimicry_Part_17_0101_212256.mp4 -> 01 Apr 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "10:29 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798822796.768764
+    "timestamp": 1798822789.534998
   },
   {
-    "id": "notif_1798822781895",
+    "id": "notif_1798822774607",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_2122_SeniorMimicry_Part_17_0101_212256.mp4 locked for 01 Apr 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "10:29 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798822781.895172
+    "timestamp": 1798822774.6071677
   },
   {
-    "id": "notif_1798808537580",
-    "type": "success",
-    "title": "📸 Reel Posted on Instagram!",
-    "message": "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4 is now LIVE on @ai_foji_lovelife!",
-    "status": "success",
-    "time_str": "06:32 PM",
-    "date_str": "01 Jan 2027",
-    "timestamp": 1798808537.580865
-  },
-  {
-    "id": "notif_1798805263639",
+    "id": "notif_1798805284811",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO3C_1631_ChmBhmClash_Part_17_0101_163100.mp4 -> 31 Mar 2027 at 06:30 PM IST",
     "status": "schedule",
-    "time_str": "05:37 PM",
+    "time_str": "05:38 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798805263.6391783
+    "timestamp": 1798805284.8110688
   },
   {
-    "id": "notif_1798805247957",
+    "id": "notif_1798805269537",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO3C_1631_ChmBhmClash_Part_17_0101_163100.mp4 locked for 31 Mar 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "05:37 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798805247.9577448
+    "timestamp": 1798805269.5370622
   },
   {
-    "id": "notif_1798787085059",
+    "id": "notif_1798787095676",
     "type": "success",
     "title": "Auto-Scheduled (1h)",
     "message": "Video_PRO2C_1123_LoveMeera_Part_16_0101_112344.mp4 -> 30 Mar 2027 at 06:30 PM IST",
     "status": "schedule",
     "time_str": "12:34 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798787085.0596673
+    "timestamp": 1798787095.6766024
   },
   {
-    "id": "notif_1798787070005",
+    "id": "notif_1798787076149",
     "type": "schedule",
     "title": "📅 Video Scheduled (Auto-Approve (1h))!",
     "message": "Video_PRO2C_1123_LoveMeera_Part_16_0101_112344.mp4 locked for 30 Mar 2027 at 06:30 AM IST!",
     "status": "success",
     "time_str": "12:34 PM",
     "date_str": "01 Jan 2027",
-    "timestamp": 1798787070.005946
+    "timestamp": 1798787076.149293
   },
   {
     "id": "notif_1798768898600",
