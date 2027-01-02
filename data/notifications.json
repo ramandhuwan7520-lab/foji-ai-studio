@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798906010803",
-    "type": "success",
-    "title": "Pro Master 29s Reel Ready!",
-    "message": "Firing Drill, Ops & Hard Conditions — Part 17: Makra Ka Tactical Laundry Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "09:36 PM",
+    "id": "notif_1798909635237",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO2C_2125_FiringOpsReality_Part_17_0102_212500.mp4 locked for 05 Apr 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "10:37 PM",
     "date_str": "02 Jan 2027",
-    "timestamp": 1798906010.8033898
+    "timestamp": 1798909635.2373385
   },
   {
     "id": "notif_1798894952682",
