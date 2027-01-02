@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-13 00:21",
-    "track": "firing_ops_reality",
-    "title": "Firing Drill, Ops & Hard Conditions — Part 8: Makra Ka Muddy Night Drill",
-    "loc": "",
-    "d1": "Ustad: Oye Makra! Ye dushman ka intezaar ho raha hai ya yahan keechad mein sone ka plan bana liya? Makra!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-13 06:21",
     "track": "fauji_emotions",
     "title": "Fauji Emotions, Dosti & Pride — Part 8: Makra Aur Fauji Dosti Ka Farz",
@@ -797,6 +789,14 @@
     "title": "Dosto Ki Backchodi & Army Fun — Part 17: Makra Ka Tactical Wi-Fi Scam",
     "loc": "",
     "d1": "Raju: Abe Makra! Ye sarr pe chammach kyun baandh rakhi hai? Makra: Oye Raju, ye tactical antenna hai, dhoop se!",
+    "d2": ""
+  },
+  {
+    "ts": "2027-01-02 06:23",
+    "track": "training_ustad",
+    "title": "Agniveer Training & Discipline — Part 17: Makra Ka Turbo Polish Kaand",
+    "loc": "",
+    "d1": "Ustad: Abe oye Makra! Ye jooton pe bijli ki machine kyon ghoom rahi hai? Makra: Ustad ji, ye Tactical Shine!",
     "d2": ""
   }
 ]
