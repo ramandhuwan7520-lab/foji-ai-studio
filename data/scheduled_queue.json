@@ -2,37 +2,6 @@
   "unapproved_videos": [],
   "scheduled_posts": [
     {
-      "video_file": "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
-      "track_id": "dosto_ki_backchodi",
-      "track_name": "Dosto Ki Backchodi & Army Fun",
-      "part_number": 8,
-      "emotion_name": "Dosto Ki Backchodi & Army Fun — Part 8: Makra Ka Barracks Paratha Kaand",
-      "episode_title": "Makra Ka Barracks Paratha Kaand",
-      "caption": "🎖️ Makra Ka Barracks Paratha Kaand | Dosto Ki Backchodi & Army Fun (Part #8)\n\n🔥 Barracks ki dosti aur canteen ka swaad, CHM ke dar mein bhi aati hai paratho ki yaad!\n\n🎵 Vibe: Desi Haryanvi funny background beat with dholak\n\n🇮🇳 Follow @ai_foji_lovelife for Part #9!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments",
-      "dialogue": "Raju: Abe Makra! Takiye mein kya ghusa raha hai? Makra: Abe chup kar, canteen ka paratha hai, CHM dekh lega! / Raju: Aadha mera hai, varna abhi shor macha dunga! Makra: Saale gaddar, ye le... par jaldi kha, CHM ke juton! / CHM: Oye Makra! Takiye pe pushups kyu maar raha hai? Makra: Sahab, takiya naram hai, dil ko thandak milti hai!",
-      "viral_hook_banner": "TAKIYE MEIN PARATHA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1797091358.8585794,
-      "created_at": "12 Dec 2026, 09:32 PM IST",
-      "status": "scheduled",
-      "scheduled_by": "Auto-Approve (1h)",
-      "scheduled_slot_key": "2027-01-02_18:30",
-      "scheduled_epoch": 1798894800.0,
-      "scheduled_display": "02 Jan 2027 at 06:30 PM IST",
-      "date_label": "02 Jan 2027",
-      "time_label": "06:30 PM",
-      "scheduled_iso": "2027-01-02T18:30:00+05:30",
-      "scheduled_for": "2027-01-02 18:30:00",
-      "scheduled_full_badge": "02 Jan 2027 • 06:30 PM IST"
-    },
-    {
       "id": "vid_Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
       "video_file": "Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
       "title": "Dosto Ki Backchodi & Army Fun — Part 2: Paratha Press Aur Makra Ka Jugad",
@@ -4576,7 +4545,7 @@
       "ig_media_pk": "4065566028576502628"
     }
   ],
-  "updated_epoch": 1798891214.2840765,
+  "updated_epoch": 1798894823.304408,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
@@ -6259,6 +6228,7 @@
     "Video_PRO2C_1121_ChmBhmClash_Part_08_1212_112113.mp4",
     "Video_184_SeniorMimicry_Part_01_1201_162416.mp4",
     "Video_PRO3C_1621_SeniorMimicry_Part_08_1212_162134.mp4",
-    "Video_191_ChmBhmClash_Part_02_1202_062113.mp4"
+    "Video_191_ChmBhmClash_Part_02_1202_062113.mp4",
+    "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4"
   ]
 }
