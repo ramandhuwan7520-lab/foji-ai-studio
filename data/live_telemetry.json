@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 29.1s stitched MP4 (15.63 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 29.1s stitched MP4 (15.63 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 98/100 CLEAN | Uploading final 29.1s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 98/100 CLEAN | Uploading final 29.1s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Firing Drill, Ops & Hard Conditions — Part 17: Makra Ka Tactical Laundry Scam",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 98/100 CLEAN",
   "started_epoch": 1798905203.0942433,
   "live_logs": [
-    "[09:33:01 PM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[09:33:01 PM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[09:33:01 PM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[09:33:37 PM] Scene 3 baseline DOM -> videos=4, model_turns=4",
     "[09:35:23 PM] ⚠️ Scene 3 failed (retryable_error: I can create more videos as soon as your limit resets. Check your usage in Settings.) -> will retry in SAME chat.",
     "[09:35:25 PM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[09:35:25 PM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[09:35:43 PM] FFmpeg done (29.1s, 15.63 MB) -> Running 9-Frame Vision QA"
+    "[09:35:43 PM] FFmpeg done (29.1s, 15.63 MB) -> Running 9-Frame Vision QA",
+    "[09:36:37 PM] Vision QA: 98/100 CLEAN -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798905943.7455118,
-  "updated_at": "09:35:43 PM IST"
+  "epoch": 1798905997.1810336,
+  "updated_at": "09:36:37 PM IST"
 }
