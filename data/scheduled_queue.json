@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_1623_UnitRagda_Part_17_0102_162327.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_1623_UnitRagda_Part_17_0102_162327.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 17,
+      "emotion_name": "Ustad Ka Ragda & Punishment — Part 17: Makra Ka Khushbudar Ragda Scam",
+      "episode_title": "Makra Ka Khushbudar Ragda Scam",
+      "caption": "🎖️ Makra Ka Khushbudar Ragda Scam | Ustad Ka Ragda & Punishment (Part #17)\n\n🔥 Ragda ho ya pulti, fauji kabhi na haare, par Makra jaise dheet toh bas ustad ke hi sahare!\n\n🎵 Vibe: Desi Haryanvi beat with heavy dhol and comic timing\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #ustadkaragda #makrashorts",
+      "dialogue": "Ustad: Oye Makra! Itna paseena? Aaj toh lagta hai pura ground naap diya tune! Makra: Ustad ji, mehnat ki chamak! / Ustad: Abe bawli pooch, paseene mein se chameli ki khushbu kab se aane lagi? Ye kya kaand hai? Makra: Ustad! / Ustad: Abe ye toh deo hai! Chal ab isi khushbu mein pachas pulti maar! Makra: Dhoka ho gaya! Agli baar!",
+      "viral_hook_banner": "MAKRA KA PERFUME SCAM",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 29.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798887577.7137215,
+      "created_at": "02 Jan 2027, 04:29 PM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "video_file": "Video_PRO2C_2121_DostoKiBackchodi_Part_08_1212_212142.mp4",
@@ -4545,7 +4568,7 @@
       "ig_media_pk": "4065566028576502628"
     }
   ],
-  "updated_epoch": 1798873287.978917,
+  "updated_epoch": 1798887578.420551,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
