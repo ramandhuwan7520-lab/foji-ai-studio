@@ -1,32 +1,9 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "02 Jan 2027, 09:36 PM IST",
-  "updated_epoch": 1798906010.7999635,
-  "total_recorded": 123,
+  "updated_at": "03 Jan 2027, 12:30 AM IST",
+  "updated_epoch": 1798916429.1327145,
+  "total_recorded": 124,
   "episodes_log": [
-    {
-      "video_file": "Video_PRO3C_1146_ChmBhmClash_Part_04_1204_114632.mp4",
-      "track_id": "chm_bhm_clash",
-      "track_name": "CHM / BHM Se Ladai & Mazak",
-      "part_number": 4,
-      "story_clips": 3,
-      "episode_title": "Makra Aur Khadoos CHM Ka Fallin Roast",
-      "hook_banner": "MAKRA VS KHADOOS CHM ROAST",
-      "bgm_mood": "comedy",
-      "dialogue_preview": "CHM: Oye Makra! Fall-in se bachne ko nakli patti kyun baandhi hai? Makra: Ustad ji, patti nakli hai par dukh! / CHM: Bakwas mat kar! Chal abhi guard room ke paanch chakkar laga! Ma",
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "created_epoch": 1796365842.8422368,
-      "created_at": "04 Dec 2026, 12:00 PM IST",
-      "published_epoch": 0.0,
-      "ig_media_id": "",
-      "yt_video_id": "",
-      "analyzed_72h": false,
-      "views_72h": 0,
-      "likes_72h": 0,
-      "comments_72h": 0,
-      "verdict": "pending"
-    },
     {
       "video_file": "Video_PRO3C_1621_SeniorMimicry_Part_04_1204_162157.mp4",
       "track_id": "senior_mimicry",
@@ -2763,6 +2740,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_024_DutyFatigue_Part_17_0103_002419.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 17,
+      "story_clips": 1,
+      "episode_title": "Makra Ki Midnight Duty Pareshani",
+      "hook_banner": "MAKRA KA SCREENSAVER MODE",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Havildar: Abe Makra! Khali balti leke aadhi raat kahan ghoom raha? Makra: Ustad! Double guard ke baad dimaag screensaver pe! / Havildar: Screensaver chhod! Chupchaap ration truck s",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798916429.1326163,
+      "created_at": "03 Jan 2027, 12:30 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2838,7 +2838,7 @@
       "avg_qa": 98.0
     },
     "duty_fatigue": {
-      "generated": 7,
+      "generated": 8,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
