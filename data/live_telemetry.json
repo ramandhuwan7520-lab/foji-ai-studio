@@ -1,24 +1,9 @@
 {
-  "step_num": 1,
-  "step_title": "Single-Chat Login (Acc #1)",
-  "sub_detail": "Opening 1 persistent Gemini session for all scenes...",
-  "step_name": "Single-Chat Login (Acc #1)",
-  "detail": "Opening 1 persistent Gemini session for all scenes...",
+  "step_num": 2,
+  "step_title": "Step 2: Connecting 3D Studio",
+  "sub_detail": "Verifying Google session & 2FA authentication...",
   "status": "active",
-  "progress": 10,
-  "pro_master": true,
-  "stage_key": "clip_1",
-  "clips_total": 3,
-  "clips_done": 0,
-  "account_slot": 1,
-  "story_title": "Duty Pressure, Fatigue & Pareshani — Part 17: Makra Ki Midnight Duty Pareshani",
-  "qa_badge": "",
-  "started_epoch": 1798916018.6713386,
-  "live_logs": [
-    "[12:23:38 AM] Director started 3-Clip (30s) story on Account #1",
-    "[12:24:20 AM] Script Ready: Makra Ki Midnight Duty Pareshani | Hook: MAKRA KA SCREENSAVER MODE",
-    "[12:24:20 AM] Single-Chat Login (Acc #1): Opening 1 persistent Gemini session for all scenes..."
-  ],
-  "epoch": 1798916060.8501155,
-  "updated_at": "12:24:20 AM IST"
+  "progress": 26,
+  "updated_at": "12:24:23 AM",
+  "epoch": 1798916063.6902869
 }
