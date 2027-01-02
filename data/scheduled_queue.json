@@ -1,5 +1,28 @@
 {
-  "unapproved_videos": [],
+  "unapproved_videos": [
+    {
+      "video_file": "Video_PRO3C_024_DutyFatigue_Part_17_0103_002419.mp4",
+      "video_path": "output/raw_videos/Video_PRO3C_024_DutyFatigue_Part_17_0103_002419.mp4",
+      "track_id": "duty_fatigue",
+      "track_name": "Duty Pressure, Fatigue & Pareshani",
+      "part_number": 17,
+      "emotion_name": "Duty Pressure, Fatigue & Pareshani — Part 17: Makra Ki Midnight Duty Pareshani",
+      "episode_title": "Makra Ki Midnight Duty Pareshani",
+      "caption": "🎖️ Makra Ki Midnight Duty Pareshani | Duty Pressure, Fatigue & Pareshani (Part #17)\n\n🔥 रातों की ड्यूटी और थकी हुई आँखें, फौजी कभी रुकते नहीं,\nचाहे टूट जाए जिस्म पूरा, पर ये कदम कभी झुकते नहीं!\n\n🎵 Vibe: Desi fauji struggle beats with emotional sarangi and sudden funny horn drop\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#faujiduty #armylife #faujimemes #indianarmy #midnightduty #agniveer #armystruggles #proudindian #viralvideos",
+      "dialogue": "Havildar: Abe Makra! Khali balti leke aadhi raat kahan ghoom raha? Makra: Ustad! Double guard ke baad dimaag screensaver pe! / Havildar: Screensaver chhod! Chupchaap ration truck se aate ki boriyaan utaar! Makra: Ustad, aatma so chuki, bas shareer overtime pe! / Havildar: Ye chai pee! Fauji ka engine chai se chalta hai! Makra: Ustad, ek ghoont mein thakaan LOC paar bhaag!",
+      "viral_hook_banner": "MAKRA KA SCREENSAVER MODE",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 1,
+      "duration_sec": 19.53,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798916426.6797915,
+      "created_at": "03 Jan 2027, 12:30 AM IST",
+      "status": "pending"
+    }
+  ],
   "scheduled_posts": [
     {
       "id": "vid_Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
@@ -4587,7 +4610,7 @@
       "ig_media_pk": "4065747693118594411"
     }
   ],
-  "updated_epoch": 1798909646.8770735,
+  "updated_epoch": 1798916427.3805008,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
