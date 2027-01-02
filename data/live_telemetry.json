@@ -1,29 +1,29 @@
 {
-  "step_num": 6,
-  "step_title": "Gemini Vision QA Audit",
-  "sub_detail": "Inspecting 9 frames of 29.1s stitched MP4 (11.47 MB)...",
-  "step_name": "Gemini Vision QA Audit",
-  "detail": "Inspecting 9 frames of 29.1s stitched MP4 (11.47 MB)...",
+  "step_num": 7,
+  "step_title": "Syncing Final Reel & Telegram",
+  "sub_detail": "Vision QA: 80/100 PASS_WITH_NOTES | Uploading final 29.1s reel to Studio Vault & Telegram...",
+  "step_name": "Syncing Final Reel & Telegram",
+  "detail": "Vision QA: 80/100 PASS_WITH_NOTES | Uploading final 29.1s reel to Studio Vault & Telegram...",
   "status": "active",
-  "progress": 91,
+  "progress": 96,
   "pro_master": true,
-  "stage_key": "qa",
+  "stage_key": "telegram",
   "clips_total": 3,
   "clips_done": 2,
   "account_slot": 1,
   "story_title": "Agniveer Training & Discipline — Part 17: Makra Ka Turbo Polish Kaand",
-  "qa_badge": "",
+  "qa_badge": "Vision QA: 80/100 PASS_WITH_NOTES",
   "started_epoch": 1798851153.7372584,
   "live_logs": [
-    "[06:30:29 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[06:30:29 AM] Scene 3 retry 2/2 in SAME chat (waiting 35s)...",
     "[06:30:29 AM] Scene 3/3 Retry: Retrying same prompt in same chat...",
     "[06:31:06 AM] Scene 3 baseline DOM -> videos=4, model_turns=4",
     "[06:32:51 AM] ⚠️ Scene 3 failed (retryable_error: Generation stopped without new video) -> will retry in SAME chat.",
     "[06:32:53 AM] Zero-Waste Guard: assembling 2 completed clips as full 20s reel",
     "[06:32:53 AM] FFmpeg stitching 2 clips with Hook Banner & BGM (-20 dB)",
-    "[06:33:10 AM] FFmpeg done (29.1s, 11.47 MB) -> Running 9-Frame Vision QA"
+    "[06:33:10 AM] FFmpeg done (29.1s, 11.47 MB) -> Running 9-Frame Vision QA",
+    "[06:33:58 AM] Vision QA: 80/100 PASS_WITH_NOTES -> Uploading final video & sending Telegram preview"
   ],
-  "epoch": 1798851790.5219133,
-  "updated_at": "06:33:10 AM IST"
+  "epoch": 1798851838.742622,
+  "updated_at": "06:33:58 AM IST"
 }
