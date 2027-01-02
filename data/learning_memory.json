@@ -1,32 +1,9 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "02 Jan 2027, 12:29 AM IST",
-  "updated_epoch": 1798829944.8561707,
-  "total_recorded": 120,
+  "updated_at": "02 Jan 2027, 06:34 AM IST",
+  "updated_epoch": 1798851850.2628837,
+  "total_recorded": 121,
   "episodes_log": [
-    {
-      "video_file": "Video_PRO3C_1854_FaujiEmotions_Part_03_1203_185435.mp4",
-      "track_id": "fauji_emotions",
-      "track_name": "Fauji Emotions, Dosti & Pride",
-      "part_number": 3,
-      "story_clips": 3,
-      "episode_title": "Makra Aur Vardi Ka Saccha Asli Imtehan",
-      "hook_banner": "VARDI KA ASLI IMTEHAN",
-      "bgm_mood": "emotional",
-      "dialogue_preview": "Havildar: Oye Makra! Train ka time ho gaya, bag kyun khol raha hai? Chutti cancel ho gayi kya? / Makra: Nahi Ustad! Maa ki chitti mili thi, unhone kaha border mat chhodna, tiranga ",
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "created_epoch": 1796304826.4062905,
-      "created_at": "03 Dec 2026, 07:03 PM IST",
-      "published_epoch": 0.0,
-      "ig_media_id": "",
-      "yt_video_id": "",
-      "analyzed_72h": false,
-      "views_72h": 0,
-      "likes_72h": 0,
-      "comments_72h": 0,
-      "verdict": "pending"
-    },
     {
       "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
       "track_id": "fauji_shayari_chutkule",
@@ -2763,6 +2740,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO2C_623_TrainingUstad_Part_17_0102_062301.mp4",
+      "track_id": "training_ustad",
+      "track_name": "Agniveer Training & Discipline",
+      "part_number": 17,
+      "story_clips": 2,
+      "episode_title": "Makra Ka Turbo Polish Kaand",
+      "hook_banner": "MAKRA KA TURBO SHINE",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Abe oye Makra! Ye jooton pe bijli ki machine kyon ghoom rahi hai? Makra: Ustad ji, ye Tactical Shine! / Ustad: Oye dhakkan! Ye mess ka mixer churaya hai? CHM saab dekhenge t",
+      "qa_score": 80,
+      "qa_status": "PASS_WITH_NOTES",
+      "created_epoch": 1798851850.2628179,
+      "created_at": "02 Jan 2027, 06:34 AM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2826,10 +2826,10 @@
       "avg_qa": 96.0
     },
     "training_ustad": {
-      "generated": 7,
+      "generated": 8,
       "hits": 0,
       "flops": 0,
-      "avg_qa": 98.0
+      "avg_qa": 95.8
     },
     "unit_ragda": {
       "generated": 7,
