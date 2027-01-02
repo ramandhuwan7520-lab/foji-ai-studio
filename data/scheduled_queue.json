@@ -1,28 +1,5 @@
 {
-  "unapproved_videos": [
-    {
-      "video_file": "Video_PRO2C_2125_FiringOpsReality_Part_17_0102_212500.mp4",
-      "video_path": "output/raw_videos/Video_PRO2C_2125_FiringOpsReality_Part_17_0102_212500.mp4",
-      "track_id": "firing_ops_reality",
-      "track_name": "Firing Drill, Ops & Hard Conditions",
-      "part_number": 17,
-      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 17: Makra Ka Tactical Laundry Scam",
-      "episode_title": "Makra Ka Tactical Laundry Scam",
-      "caption": "🎖️ Makra Ka Tactical Laundry Scam | Firing Drill, Ops & Hard Conditions (Part #17)\n\n🔥 Fauji ke kaam mein shortcut ka koi naam nahi hota, \nIstri na ho toh duty pe beta koi aaram nahi hota.\n\n🎵 Vibe: Haryanvi folk remix with energetic dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makra #fauji",
-      "dialogue": "Ustad: Abe oye Makra, ye canteen se kapde press ho rahe hain ya chaye ban rahi hai? / Makra: Ustad ji, smartness ka naya shortcut hai, electricity bacha raha hoon desh ki sewa ke liye. / Ustad: Beta, desh ki sewa mein kapde sukha, varna kal parade mein tu hi sukh jayega, samjha?",
-      "viral_hook_banner": "LAUNDRY KA ASLI JIGRA",
-      "is_pro_master": true,
-      "priority_evening_slot": true,
-      "story_clips": 2,
-      "duration_sec": 29.07,
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "qa_badge": "Vision QA: 98/100 CLEAN",
-      "created_epoch": 1798906007.842863,
-      "created_at": "02 Jan 2027, 09:36 PM IST",
-      "status": "pending"
-    }
-  ],
+  "unapproved_videos": [],
   "scheduled_posts": [
     {
       "id": "vid_Video_194_DostoKiBackchodi_Part_02_1202_062725.mp4",
@@ -3007,6 +2984,37 @@
       "scheduled_iso": "2027-04-04T18:30:00+05:30",
       "scheduled_for": "2027-04-04 18:30:00",
       "scheduled_full_badge": "04 Apr 2027 • 06:30 PM IST"
+    },
+    {
+      "video_file": "Video_PRO2C_2125_FiringOpsReality_Part_17_0102_212500.mp4",
+      "video_path": "output/raw_videos/Video_PRO2C_2125_FiringOpsReality_Part_17_0102_212500.mp4",
+      "track_id": "firing_ops_reality",
+      "track_name": "Firing Drill, Ops & Hard Conditions",
+      "part_number": 17,
+      "emotion_name": "Firing Drill, Ops & Hard Conditions — Part 17: Makra Ka Tactical Laundry Scam",
+      "episode_title": "Makra Ka Tactical Laundry Scam",
+      "caption": "🎖️ Makra Ka Tactical Laundry Scam | Firing Drill, Ops & Hard Conditions (Part #17)\n\n🔥 Fauji ke kaam mein shortcut ka koi naam nahi hota, \nIstri na ho toh duty pe beta koi aaram nahi hota.\n\n🎵 Vibe: Haryanvi folk remix with energetic dhol beats\n\n🇮🇳 Follow @ai_foji_lovelife for Part #18!\n\n#faujimasti #barracklife #armycomedy #indianarmy #faujiyaari #desicomedy #agniveerlife #funnymoments #makra #fauji",
+      "dialogue": "Ustad: Abe oye Makra, ye canteen se kapde press ho rahe hain ya chaye ban rahi hai? / Makra: Ustad ji, smartness ka naya shortcut hai, electricity bacha raha hoon desh ki sewa ke liye. / Ustad: Beta, desh ki sewa mein kapde sukha, varna kal parade mein tu hi sukh jayega, samjha?",
+      "viral_hook_banner": "LAUNDRY KA ASLI JIGRA",
+      "is_pro_master": true,
+      "priority_evening_slot": true,
+      "story_clips": 2,
+      "duration_sec": 29.07,
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "qa_badge": "Vision QA: 98/100 CLEAN",
+      "created_epoch": 1798906007.842863,
+      "created_at": "02 Jan 2027, 09:36 PM IST",
+      "status": "scheduled",
+      "scheduled_by": "Auto-Approve (1h)",
+      "scheduled_slot_key": "2027-04-05_06:30",
+      "scheduled_epoch": 1806886800.0,
+      "scheduled_display": "05 Apr 2027 at 06:30 AM IST",
+      "date_label": "05 Apr 2027",
+      "time_label": "06:30 AM",
+      "scheduled_iso": "2027-04-05T06:30:00+05:30",
+      "scheduled_for": "2027-04-05 06:30:00",
+      "scheduled_full_badge": "05 Apr 2027 • 06:30 AM IST"
     }
   ],
   "published_posts": [
@@ -4579,7 +4587,7 @@
       "ig_media_pk": "4065747693118594411"
     }
   ],
-  "updated_epoch": 1798906008.6852422,
+  "updated_epoch": 1798909631.877066,
   "unapproved_reels": [
     {
       "id": "vid_raw_video_1108_060049_p1.mp4",
