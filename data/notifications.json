@@ -1,13 +1,13 @@
 [
   {
-    "id": "notif_1798887580099",
-    "type": "success",
-    "title": "Pro Master 30s Reel Ready!",
-    "message": "Ustad Ka Ragda & Punishment — Part 17: Makra Ka Khushbudar Ragda Scam | Vision QA: 98/100 CLEAN | Auto-schedules to 6:30 PM IST after 1h",
-    "status": "video",
-    "time_str": "04:29 PM",
+    "id": "notif_1798891201229",
+    "type": "schedule",
+    "title": "📅 Video Scheduled (Auto-Approve (1h))!",
+    "message": "Video_PRO3C_1623_UnitRagda_Part_17_0102_162327.mp4 locked for 04 Apr 2027 at 06:30 AM IST!",
+    "status": "success",
+    "time_str": "05:30 PM",
     "date_str": "02 Jan 2027",
-    "timestamp": 1798887580.0994956
+    "timestamp": 1798891201.2293673
   },
   {
     "id": "notif_1798873293282",
