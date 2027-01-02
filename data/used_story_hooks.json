@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-12-13 21:21",
-    "track": "senior_mimicry",
-    "title": "Seniors & Ustad Ki Mimicry — Part 9: Makra Ki Ustad Mimicry Kaand",
-    "loc": "",
-    "d1": "Makra: Oye dhakkano! Pet andar, chhati bahar! Baraat mein aaye ho kya? Raju: Abe Makra chup, Ustad ne pakda toh!",
-    "d2": ""
-  },
-  {
     "ts": "2026-12-14 00:22",
     "track": "dosto_ki_backchodi",
     "title": "Dosto Ki Backchodi & Army Fun — Part 9: Makra Ka Anda Scam",
@@ -797,6 +789,14 @@
     "title": "Firing Drill, Ops & Hard Conditions — Part 17: Makra Ka Tactical Laundry Scam",
     "loc": "",
     "d1": "Ustad: Abe oye Makra, ye canteen se kapde press ho rahe hain ya chaye ban rahi hai?",
+    "d2": ""
+  },
+  {
+    "ts": "2027-01-03 00:24",
+    "track": "duty_fatigue",
+    "title": "Duty Pressure, Fatigue & Pareshani — Part 17: Makra Ki Midnight Duty Pareshani",
+    "loc": "",
+    "d1": "Havildar: Abe Makra! Khali balti leke aadhi raat kahan ghoom raha? Makra: Ustad! Double guard ke baad dimaag screensaver",
     "d2": ""
   }
 ]
