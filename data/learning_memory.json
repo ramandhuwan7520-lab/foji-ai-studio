@@ -1,32 +1,9 @@
 {
   "version": "pro_master_v2",
-  "updated_at": "02 Jan 2027, 06:34 AM IST",
-  "updated_epoch": 1798851850.2628837,
-  "total_recorded": 121,
+  "updated_at": "02 Jan 2027, 04:29 PM IST",
+  "updated_epoch": 1798887580.0961516,
+  "total_recorded": 122,
   "episodes_log": [
-    {
-      "video_file": "Video_PRO3C_621_FaujiShayariChutkule_Part_03_1204_062102.mp4",
-      "track_id": "fauji_shayari_chutkule",
-      "track_name": "Shayari, Desi Songs & Chutkule",
-      "part_number": 3,
-      "story_clips": 3,
-      "episode_title": "Makra Ka Dard E Dil",
-      "hook_banner": "MAKRA BANA NAKLI SHAYAR",
-      "bgm_mood": "comedy",
-      "dialogue_preview": "Makra: Oye Billa, aaj chand ko dekh ke dil mein dard utha hai. Billa: Abe dhakkan, ye dard nahi, sham! / Makra: Arre sun to sahi! Ishq mein hum barbad ho gaye. Billa: Abe tu barbad",
-      "qa_score": 98,
-      "qa_status": "CLEAN",
-      "created_epoch": 1796345940.3700838,
-      "created_at": "04 Dec 2026, 06:29 AM IST",
-      "published_epoch": 0.0,
-      "ig_media_id": "",
-      "yt_video_id": "",
-      "analyzed_72h": false,
-      "views_72h": 0,
-      "likes_72h": 0,
-      "comments_72h": 0,
-      "verdict": "pending"
-    },
     {
       "video_file": "Video_PRO2C_631_FaujiShayariChutkule_Part_03_1204_063123.mp4",
       "track_id": "fauji_shayari_chutkule",
@@ -2763,6 +2740,29 @@
       "likes_72h": 0,
       "comments_72h": 0,
       "verdict": "pending"
+    },
+    {
+      "video_file": "Video_PRO3C_1623_UnitRagda_Part_17_0102_162327.mp4",
+      "track_id": "unit_ragda",
+      "track_name": "Ustad Ka Ragda & Punishment",
+      "part_number": 17,
+      "story_clips": 1,
+      "episode_title": "Makra Ka Khushbudar Ragda Scam",
+      "hook_banner": "MAKRA KA PERFUME SCAM",
+      "bgm_mood": "comedy",
+      "dialogue_preview": "Ustad: Oye Makra! Itna paseena? Aaj toh lagta hai pura ground naap diya tune! Makra: Ustad ji, mehnat ki chamak! / Ustad: Abe bawli pooch, paseene mein se chameli ki khushbu kab se",
+      "qa_score": 98,
+      "qa_status": "CLEAN",
+      "created_epoch": 1798887580.0960312,
+      "created_at": "02 Jan 2027, 04:29 PM IST",
+      "published_epoch": 0.0,
+      "ig_media_id": "",
+      "yt_video_id": "",
+      "analyzed_72h": false,
+      "views_72h": 0,
+      "likes_72h": 0,
+      "comments_72h": 0,
+      "verdict": "pending"
     }
   ],
   "hit_patterns": [
@@ -2832,7 +2832,7 @@
       "avg_qa": 95.8
     },
     "unit_ragda": {
-      "generated": 7,
+      "generated": 8,
       "hits": 0,
       "flops": 0,
       "avg_qa": 98.0
